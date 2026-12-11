@@ -159,7 +159,7 @@ const en: Dictionary = {
     'We connect clients with qualified appraisers in every province and territory in Canada. Wherever your property is located, we can help.',
   serv_area_on: 'Ontario',
   serv_area_on_d:
-    'Ottawa, Toronto (GTA), Mississauga, Brampton, Hamilton, London, Kitchener–Waterloo, Kingston, Windsor, Barrie, Sudbury, Thunder Bay and surrounding communities.',
+    'Ottawa & the Ottawa Valley, the GTA, Durham & York Region, Simcoe County, Waterloo Region & Hamilton, Eastern Ontario (Kingston, Belleville, Brockville, Prince Edward County), Northern Ontario (Sudbury, North Bay, Manitoulin), plus London, Windsor and surrounding communities.',
   serv_area_qc: 'Quebec',
   serv_area_qc_d:
     'Montréal, Québec City, Laval, Gatineau, Longueuil, Sherbrooke, Trois-Rivières, Saguenay and surrounding regions.',
@@ -169,7 +169,7 @@ const en: Dictionary = {
   serv_area_ab: 'Alberta',
   serv_area_ab_d: 'Calgary, Edmonton, Red Deer, Lethbridge, Fort McMurray and surrounding areas.',
   serv_area_prairies: 'Manitoba & Saskatchewan',
-  serv_area_prairies_d: 'Winnipeg, Brandon, Saskatoon, Regina, Prince Albert and nearby communities.',
+  serv_area_prairies_d: 'Winnipeg, Brandon, Saskatoon, Regina, Moose Jaw, Swift Current, Yorkton, Weyburn, Estevan, Prince Albert and nearby communities.',
   serv_area_atlantic: 'Atlantic Canada',
   serv_area_atlantic_d:
     'Halifax, Moncton, Fredericton, Saint John, St. John’s, Charlottetown and the Maritime provinces.',
@@ -371,7 +371,7 @@ const fr: Dictionary = {
     'Nous mettons les clients en relation avec des évaluateurs qualifiés dans chaque province et territoire du Canada. Où que se trouve votre propriété, nous pouvons vous aider.',
   serv_area_on: 'Ontario',
   serv_area_on_d:
-    'Ottawa, Toronto (RGT), Mississauga, Brampton, Hamilton, London, Kitchener–Waterloo, Kingston, Windsor, Barrie, Sudbury, Thunder Bay et les environs.',
+    'Ottawa et la vallée de l’Outaouais, la RGT, les régions de Durham et York, le comté de Simcoe, la région de Waterloo et Hamilton, l’Est de l’Ontario (Kingston, Belleville, Brockville, comté de Prince Edward), le Nord de l’Ontario (Sudbury, North Bay, Manitoulin), ainsi que London, Windsor et les environs.',
   serv_area_qc: 'Québec',
   serv_area_qc_d:
     'Montréal, Ville de Québec, Laval, Gatineau, Longueuil, Sherbrooke, Trois-Rivières, Saguenay et les régions avoisinantes.',
@@ -381,7 +381,7 @@ const fr: Dictionary = {
   serv_area_ab: 'Alberta',
   serv_area_ab_d: 'Calgary, Edmonton, Red Deer, Lethbridge, Fort McMurray et les environs.',
   serv_area_prairies: 'Manitoba et Saskatchewan',
-  serv_area_prairies_d: 'Winnipeg, Brandon, Saskatoon, Regina, Prince Albert et les communautés avoisinantes.',
+  serv_area_prairies_d: 'Winnipeg, Brandon, Saskatoon, Regina, Moose Jaw, Swift Current, Yorkton, Weyburn, Estevan, Prince Albert et les communautés avoisinantes.',
   serv_area_atlantic: 'Canada atlantique',
   serv_area_atlantic_d:
     'Halifax, Moncton, Fredericton, Saint John, St. John’s, Charlottetown et les provinces maritimes.',
@@ -582,7 +582,7 @@ const es: Dictionary = {
   serv_areas_intro:
     'Conectamos a los clientes con tasadores calificados en cada provincia y territorio de Canadá. Dondequiera que esté tu propiedad, podemos ayudarte.',
   serv_area_on: 'Ontario',
-  serv_area_on_d: 'Ottawa, Toronto (GTA), Mississauga, Brampton, Hamilton, London, Kitchener–Waterloo, Kingston, Windsor, Barrie, Sudbury, Thunder Bay y alrededores.',
+  serv_area_on_d: 'Ottawa y el valle del Ottawa, el GTA, las regiones de Durham y York, el condado de Simcoe, la región de Waterloo y Hamilton, el este de Ontario (Kingston, Belleville, Brockville, Prince Edward County), el norte de Ontario (Sudbury, North Bay, Manitoulin), además de London, Windsor y alrededores.',
   serv_area_qc: 'Quebec',
   serv_area_qc_d: 'Montreal, Ciudad de Quebec, Laval, Gatineau, Longueuil, Sherbrooke, Trois-Rivières, Saguenay y regiones cercanas.',
   serv_area_bc: 'Columbia Británica',
@@ -590,7 +590,7 @@ const es: Dictionary = {
   serv_area_ab: 'Alberta',
   serv_area_ab_d: 'Calgary, Edmonton, Red Deer, Lethbridge, Fort McMurray y alrededores.',
   serv_area_prairies: 'Manitoba y Saskatchewan',
-  serv_area_prairies_d: 'Winnipeg, Brandon, Saskatoon, Regina, Prince Albert y comunidades cercanas.',
+  serv_area_prairies_d: 'Winnipeg, Brandon, Saskatoon, Regina, Moose Jaw, Swift Current, Yorkton, Weyburn, Estevan, Prince Albert y comunidades cercanas.',
   serv_area_atlantic: 'Canadá atlántico',
   serv_area_atlantic_d: 'Halifax, Moncton, Fredericton, Saint John, St. John’s, Charlottetown y las provincias marítimas.',
   serv_area_north: 'Norte de Canadá',

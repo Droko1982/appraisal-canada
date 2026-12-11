@@ -7,7 +7,6 @@ import Swal from 'sweetalert2';
 import { ActivatedRoute, Router } from '@angular/router';
 import { LanguageService } from '../../services/language.service';
 import { SeoService } from '../../services/seo.service';
-import { CITY_BY_SLUG } from '../../data/cities';
 
 /**
  * Where appraisal leads are delivered.
@@ -75,9 +74,13 @@ export class ContactComponent implements OnInit {
   ngOnInit(): void {
     // Arriving from a city landing page (/contact?city=toronto) pre-fills the city,
     // so visitors coming from a local page or ad have one less field to type.
+    // The city data is loaded on demand so it stays out of the initial bundle.
     const slug = this.activated.snapshot.queryParamMap.get('city');
-    if (slug && CITY_BY_SLUG[slug]) {
-      this.contacDto.city = CITY_BY_SLUG[slug].name;
+    if (slug) {
+      import('../../data/cities').then(({ CITY_BY_SLUG }) => {
+        const c = CITY_BY_SLUG[slug];
+        if (c && !this.contacDto.city) { this.contacDto.city = c.name; }
+      });
     }
     this.uploadPropertyType();
     this.uploadDwellingStyle();

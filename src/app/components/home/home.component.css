@@ -246,6 +246,13 @@
   margin-bottom: 8px;
 }
 .areas-sub { color: var(--muted); margin-bottom: 24px; }
+.areas-group { margin-bottom: 26px; }
+.areas-region {
+  font-family: 'Poppins', sans-serif; font-size: 1.1rem; font-weight: 700; margin: 0 0 12px;
+}
+.areas-region, .areas-region a { color: var(--heading); }
+.areas-region a { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 4px; }
+.areas-region a:hover { color: var(--gold-text); }
 .areas-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
 .areas-links a {
   background: var(--card);

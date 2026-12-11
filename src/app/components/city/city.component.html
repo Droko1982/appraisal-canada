@@ -1,5 +1,12 @@
 <section class="city-hero">
   <div class="city-hero-inner">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a routerLink="/">{{ homeLabel() }}</a> <span aria-hidden="true">›</span>
+      @if (region(); as r) {
+      <a [routerLink]="['/areas', r.slug]">{{ regionLabel() }}</a> <span aria-hidden="true">›</span>
+      }
+      <span>{{ cityName() }}</span>
+    </nav>
     <h1>{{ heading() }}</h1>
     <p>{{ subhead() }}</p>
     <div class="city-actions">
@@ -69,5 +76,8 @@
       <a [routerLink]="['/appraisal', c.slug]">{{ nearbyLabel(c) }}</a>
       }
     </div>
+    @if (region(); as r) {
+    <p class="all-towns"><a [routerLink]="['/areas', r.slug]">{{ allTownsLabel() }} <i class="fa-solid fa-arrow-right"></i></a></p>
+    }
   </section>
 </div>

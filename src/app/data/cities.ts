@@ -16,12 +16,22 @@ export interface CityInfo {
   market?: string;
   marketFr?: string;
   marketEs?: string;
+  /** Slug of the regional hub page (/areas/<region>/) this town belongs to, if any. */
+  region?: string;
 }
 
-/** Target city markets for local SEO landing pages (/appraisal/<slug>). */
-export const CITIES: CityInfo[] = [
+import { OTTAWA_VALLEY_CITIES } from './city-regions/ottawa-valley';
+import { GTA_CITIES } from './city-regions/gta';
+import { DURHAM_YORK_CITIES } from './city-regions/durham-york';
+import { SIMCOE_CITIES } from './city-regions/simcoe';
+import { EASTERN_ONTARIO_CITIES } from './city-regions/eastern-ontario';
+import { NORTHERN_ONTARIO_CITIES } from './city-regions/northern-ontario';
+import { SOUTHERN_SASKATCHEWAN_CITIES } from './city-regions/southern-saskatchewan';
+
+/** Original city markets. Towns added per region live in ./city-regions/. */
+const BASE_CITIES: CityInfo[] = [
   {
-    slug: 'ottawa', name: 'Ottawa', nameFr: 'Ottawa', nameEs: 'Ottawa', prov: 'Ontario', provFr: 'Ontario', provEs: 'Ontario',
+    slug: 'ottawa', name: 'Ottawa', nameFr: 'Ottawa', nameEs: 'Ottawa', prov: 'Ontario', provFr: 'Ontario', provEs: 'Ontario', region: 'ottawa-valley',
     blurb: 'From Centretown and the Glebe to Kanata, Barrhaven and Orléans, we cover condos, single-family homes and commercial property across the National Capital Region.',
     blurbFr: 'De Centretown et du Glebe à Kanata, Barrhaven et Orléans, nous couvrons les condos, les maisons unifamiliales et les propriétés commerciales dans toute la région de la capitale nationale.',
     blurbEs: 'De Centretown y el Glebe a Kanata, Barrhaven y Orléans, cubrimos condominios, casas unifamiliares y propiedades comerciales en toda la región de la capital nacional.',
@@ -30,7 +40,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "El parque residencial de Ottawa va de los bungalós de ladrillo de posguerra en Alta Vista y Carlington a las viviendas nuevas de redensificación en Westboro y Hintonburg, y a los lotes rurales subdivididos hacia Osgoode, Manotick y North Gower. Los traslados federales, incluidos los expedientes de BGRS y los nombramientos ministeriales, mantienen una demanda constante, al igual que los proyectos de vivienda secundaria junto al corredor del O-Train. Los tasadores que le referimos también preparan informes de ganancia de capital para propietarios con inmuebles a ambos lados del río.",
   },
   {
-    slug: 'toronto', name: 'Toronto', nameFr: 'Toronto', nameEs: 'Toronto', prov: 'Ontario', provFr: 'Ontario', provEs: 'Ontario',
+    slug: 'toronto', name: 'Toronto', nameFr: 'Toronto', nameEs: 'Toronto', prov: 'Ontario', provFr: 'Ontario', provEs: 'Ontario', region: 'gta',
     blurb: 'From downtown condos to homes in North York, Scarborough and Etobicoke, we serve residential and commercial property across the Greater Toronto Area.',
     blurbFr: 'Des condos du centre-ville aux maisons de North York, Scarborough et Etobicoke, nous desservons les propriétés résidentielles et commerciales dans toute la région du Grand Toronto.',
     blurbEs: 'De los condominios del centro a las casas de North York, Scarborough y Etobicoke, atendemos propiedades residenciales y comerciales en toda la región del Gran Toronto.',
@@ -39,7 +49,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "En Toronto el valor está en el detalle: dos condominios casi idénticos en CityPlace o sobre la calle Yonge pueden diferir por piso, orientación, bodega y estacionamiento. Los barrios antiguos plantean otras preguntas: casas pareadas eduardianas en Riverdale y The Annex, bungalós de posguerra en Scarborough reconstruidos en dos plantas, y viviendas de callejón o de patio agregadas al fondo del lote. Los casos de divorcio, sucesión y ganancia de capital sobre inmuebles comprados hace décadas concentran buena parte de las solicitudes.",
   },
   {
-    slug: 'mississauga', name: 'Mississauga', nameFr: 'Mississauga', nameEs: 'Mississauga', prov: 'Ontario', provFr: 'Ontario', provEs: 'Ontario',
+    slug: 'mississauga', name: 'Mississauga', nameFr: 'Mississauga', nameEs: 'Mississauga', prov: 'Ontario', provFr: 'Ontario', provEs: 'Ontario', region: 'gta',
     blurb: 'Port Credit, Streetsville, Meadowvale and City Centre — residential and commercial valuations across Peel Region.',
     blurbFr: 'Port Credit, Streetsville, Meadowvale et City Centre — évaluations résidentielles et commerciales dans toute la région de Peel.',
     blurbEs: 'Port Credit, Streetsville, Meadowvale y City Centre — avalúos residenciales y comerciales en toda la región de Peel.',
@@ -48,7 +58,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "Mississauga combina una fuerte base de empleo con suburbios construidos por etapas: barrios de los años setenta y ochenta en Erin Mills y Applewood, torres residenciales recientes alrededor de Square One y lotes antiguos frente al lago en Clarkson y Lorne Park, donde es común demoler y construir a medida. Las bodegas y naves industriales multiinquilino cerca del aeropuerto Pearson sostienen la demanda comercial, y los traslados de personal de las sedes corporativas del corredor Hurontario generan avalúos de relocalización todo el año.",
   },
   {
-    slug: 'hamilton', name: 'Hamilton', nameFr: 'Hamilton', nameEs: 'Hamilton', prov: 'Ontario', provFr: 'Ontario', provEs: 'Ontario',
+    slug: 'hamilton', name: 'Hamilton', nameFr: 'Hamilton', nameEs: 'Hamilton', prov: 'Ontario', provFr: 'Ontario', provEs: 'Ontario', region: 'waterloo-hamilton',
     blurb: 'From the escarpment and Ancaster to Stoney Creek and Dundas, we appraise homes and commercial property across the city.',
     blurbFr: 'De l’escarpement et d’Ancaster à Stoney Creek et Dundas, nous évaluons maisons et propriétés commerciales dans toute la ville.',
     blurbEs: 'Del escarpe y Ancaster a Stoney Creek y Dundas, evaluamos casas y propiedades comerciales en toda la ciudad.',
@@ -66,16 +76,16 @@ export const CITIES: CityInfo[] = [
     marketEs: "La vivienda estudiantil pesa mucho en el mercado de London: las casas cerca de Western y Fanshawe convertidas en alquileres de varias habitaciones se valoran en parte por su renta y no solo por comparables ocupados por sus dueños. El resto de la ciudad se reparte entre el patrimonio de Wortley Village y Old South, los bungalós de los años cincuenta en Oakridge y Westmount, y la obra nueva que avanza hacia Hyde Park y Sunningdale. Las subdivisiones de tierras agrícolas en Ilderton, Komoka y Thorndale suman avalúos de terreno en el condado de Middlesex.",
   },
   {
-    slug: 'kitchener-waterloo', name: 'Kitchener–Waterloo', nameFr: 'Kitchener–Waterloo', nameEs: 'Kitchener–Waterloo', prov: 'Ontario', provFr: 'Ontario', provEs: 'Ontario',
-    blurb: 'Serving Waterloo Region including Cambridge, uptown Waterloo and the surrounding tech corridor.',
-    blurbFr: 'Au service de la région de Waterloo, y compris Cambridge, le centre de Waterloo et le corridor technologique environnant.',
-    blurbEs: 'Al servicio de la región de Waterloo, incluidos Cambridge, el centro de Waterloo y el corredor tecnológico.',
+    slug: 'kitchener-waterloo', name: 'Kitchener–Waterloo', nameFr: 'Kitchener–Waterloo', nameEs: 'Kitchener–Waterloo', prov: 'Ontario', provFr: 'Ontario', provEs: 'Ontario', region: 'waterloo-hamilton',
+    blurb: "From uptown Waterloo and downtown Kitchener along the ION line to Laurelwood, Doon and Stanley Park, we appraise condos, student rentals, family homes and commercial property in Kitchener and Waterloo.",
+    blurbFr: "Du secteur uptown de Waterloo et du centre-ville de Kitchener le long du train léger ION jusqu'à Laurelwood, Doon et Stanley Park, nous évaluons condos, logements étudiants, maisons familiales et propriétés commerciales à Kitchener et à Waterloo.",
+    blurbEs: "Del sector uptown de Waterloo y el centro de Kitchener a lo largo del tren ligero ION hasta Laurelwood, Doon y Stanley Park, valuamos condominios, viviendas estudiantiles, casas familiares y propiedades comerciales en Kitchener y Waterloo.",
     market: "Waterloo Region's valuation questions rarely repeat: purpose-built student housing near the two universities trades on per-bed income, while the ION light rail line has concentrated intensification along the King Street spine from downtown Kitchener into uptown Waterloo. Victoria Park's Victorian homes, Cambridge's stone-fronted Galt and Hespeler cores, and Mennonite farmland around Elmira, St. Jacobs and New Hamburg draw on entirely separate evidence, as do new-build purchases in Doon South and Vista Hills financed through progress advances.",
     marketFr: "Dans la région de Waterloo, deux mandats se ressemblent rarement : les résidences construites expressément pour les étudiants près des deux universités s'analysent au revenu par chambre, tandis que le train léger ION a concentré la densification le long de la rue King, du centre-ville de Kitchener au secteur uptown de Waterloo. Les maisons victoriennes de Victoria Park, les noyaux de pierre de Galt et de Hespeler à Cambridge et les terres agricoles mennonites d'Elmira, de St. Jacobs et de New Hamburg reposent sur des preuves de marché tout autres, comme les achats de constructions neuves à Doon South et Vista Hills financés par avances progressives.",
     marketEs: "En la región de Waterloo casi ningún encargo se repite: las residencias construidas expresamente para estudiantes junto a las dos universidades se analizan por ingreso por cama, mientras que el tren ligero ION concentró la densificación a lo largo de King Street, del centro de Kitchener al sector uptown de Waterloo. Las casas victorianas de Victoria Park, los núcleos de piedra de Galt y Hespeler en Cambridge y las tierras agrícolas menonitas de Elmira, St. Jacobs y New Hamburg se apoyan en evidencia totalmente distinta, igual que las compras de obra nueva en Doon South y Vista Hills financiadas con avances de obra.",
   },
   {
-    slug: 'kingston', name: 'Kingston', nameFr: 'Kingston', nameEs: 'Kingston', prov: 'Ontario', provFr: 'Ontario', provEs: 'Ontario',
+    slug: 'kingston', name: 'Kingston', nameFr: 'Kingston', nameEs: 'Kingston', prov: 'Ontario', provFr: 'Ontario', provEs: 'Ontario', region: 'eastern-ontario',
     blurb: 'From historic limestone homes downtown to the west end and CFB Kingston, across Frontenac County.',
     blurbFr: 'Des maisons historiques en pierre calcaire du centre-ville jusqu’à l’ouest et la BFC Kingston, dans tout le comté de Frontenac.',
     blurbEs: 'De las históricas casas de piedra caliza del centro al oeste y la BFC Kingston, en todo el condado de Frontenac.',
@@ -84,10 +94,10 @@ export const CITIES: CityInfo[] = [
     marketEs: "El parque inmobiliario de Kingston va desde las casas patrimoniales de piedra caliza del barrio Sydenham hasta los bungalós de posguerra de Reddendale y los desarrollos más recientes hacia Westbrook y Amherstview. Las viviendas estudiantiles cerca de la Universidad Queen's y del St. Lawrence College se negocian por su rentabilidad, de modo que el tasador analiza los contratos de alquiler junto con las ventas comparables. Los traslados militares de la BFC Kingston y las propiedades frente al agua del condado de Frontenac generan un flujo constante de avalúos por reubicación, sucesión y financiamiento.",
   },
   {
-    slug: 'barrie', name: 'Barrie', nameFr: 'Barrie', nameEs: 'Barrie', prov: 'Ontario', provFr: 'Ontario', provEs: 'Ontario',
-    blurb: 'Simcoe County waterfront, Painswick and the surrounding communities around Lake Simcoe.',
-    blurbFr: 'Le bord de l’eau du comté de Simcoe, Painswick et les communautés environnantes autour du lac Simcoe.',
-    blurbEs: 'La costa del condado de Simcoe, Painswick y las comunidades alrededor del lago Simcoe.',
+    slug: 'barrie', name: 'Barrie', nameFr: 'Barrie', nameEs: 'Barrie', prov: 'Ontario', provFr: 'Ontario', provEs: 'Ontario', region: 'simcoe',
+    blurb: "From Kempenfelt Bay and the downtown waterfront to Allandale, Painswick, Holly and Ardagh, we appraise condos, family homes, commuter new builds and commercial property across Barrie.",
+    blurbFr: "De la baie de Kempenfelt et du secteur riverain du centre-ville à Allandale, Painswick, Holly et Ardagh, nous évaluons condos, maisons familiales, constructions neuves de navetteurs et propriétés commerciales partout à Barrie.",
+    blurbEs: "De la bahía Kempenfelt y la costanera del centro a Allandale, Painswick, Holly y Ardagh, valuamos condominios, casas familiares, obra nueva para quienes viajan a diario y propiedades comerciales en todo Barrie.",
     market: "Barrie grew outward along the GO corridor, and appraisal work reflects it: 1970s-era Allandale and Holly homes, Ardagh Bluffs family housing, and continuous new construction on the south and north edges toward Innisfil and Midhurst. Values near Kempenfelt Bay behave differently from inland subdivisions only a few kilometres away. Add recreational property around Oro-Medonte and Springwater, plus rural severances, and the assignment mix leans heavily on financing, matrimonial and capital gains valuations.",
     marketFr: "Barrie s'est étendue le long du corridor du train GO, ce qui se reflète dans les mandats d'évaluation : maisons des années 1970 à Allandale et Holly, résidences familiales d'Ardagh Bluffs et construction neuve continue vers Innisfil et Midhurst. Les valeurs près de la baie Kempenfelt évoluent autrement que celles des quartiers situés à quelques kilomètres à l'intérieur des terres. S'ajoutent les propriétés de villégiature d'Oro-Medonte et de Springwater ainsi que les lotissements ruraux, d'où de nombreux mandats de financement, de séparation et de gain en capital.",
     marketEs: "Barrie creció a lo largo del corredor del tren GO, y los encargos de avalúo lo reflejan: casas de los años setenta en Allandale y Holly, viviendas familiares en Ardagh Bluffs y obra nueva continua hacia Innisfil y Midhurst. Los valores junto a la bahía Kempenfelt se comportan distinto de los de barrios ubicados apenas unos kilómetros tierra adentro. A esto se suman las propiedades recreativas de Oro-Medonte y Springwater y las subdivisiones rurales, por lo que predominan los avalúos por financiamiento, separación y ganancia de capital.",
@@ -111,7 +121,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "El inventario de Gatineau va desde los plex y edificios antiguos del sector Hull, junto a los complejos federales, hasta los desarrollos recientes de Aylmer y los antiguos pueblos industriales de Buckingham y Masson-Angers, además de terrenos amplios hacia Val-des-Monts y Chelsea. La demanda de avalúos proviene sobre todo de los traslados de funcionarios federales, de la diferencia de precios con Ottawa y de los casos de sucesión y separación regidos por el derecho civil quebequense; se suman los lotes ribereños en zona inundable y las impugnaciones del rol de evaluación municipal.",
   },
   {
-    slug: 'vancouver', name: 'Vancouver', nameFr: 'Vancouver', nameEs: 'Vancouver', prov: 'British Columbia', provFr: 'Colombie-Britannique', provEs: 'Columbia Británica',
+    slug: 'vancouver', name: 'Vancouver', nameFr: 'Vancouver', nameEs: 'Vancouver', prov: 'British Columbia', provFr: 'Colombie-Britannique', provEs: 'Columbia Británica', region: 'metro-vancouver',
     blurb: 'From the West End and Kitsilano to Burnaby, Richmond and the North Shore across Metro Vancouver.',
     blurbFr: 'Du West End et de Kitsilano à Burnaby, Richmond et la Rive-Nord, dans tout le Grand Vancouver.',
     blurbEs: 'Del West End y Kitsilano a Burnaby, Richmond y la North Shore, en todo el Gran Vancouver.',
@@ -183,7 +193,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "El Gran Victoria combina un patrimonio antiguo —casas convertidas de Fairfield y James Bay, residencias estilo Tudor en Oak Bay, propiedades de Rockland— con los barrios nuevos de Langford y Colwood que completan el Westshore. Los avalúos por sucesión y trámite testamentario son frecuentes por la población propietaria de mayor edad, al igual que las parcelas de la península Saanich dentro de la reserva agrícola, los condominios de Songhees y Vic West, y los traslados vinculados a la base militar de Esquimalt.",
   },
   {
-    slug: 'surrey', name: 'Surrey', nameFr: 'Surrey', nameEs: 'Surrey', prov: 'British Columbia', provFr: 'Colombie-Britannique', provEs: 'Columbia Británica',
+    slug: 'surrey', name: 'Surrey', nameFr: 'Surrey', nameEs: 'Surrey', prov: 'British Columbia', provFr: 'Colombie-Britannique', provEs: 'Columbia Británica', region: 'metro-vancouver',
     blurb: 'Fleetwood, Guildford, Newton, Cloverdale and South Surrey — one of Canada’s fastest-growing markets, plus Langley and White Rock.',
     blurbFr: 'Fleetwood, Guildford, Newton, Cloverdale et South Surrey — l’un des marchés à plus forte croissance au Canada, ainsi que Langley et White Rock.',
     blurbEs: 'Fleetwood, Guildford, Newton, Cloverdale y South Surrey — uno de los mercados de mayor crecimiento de Canadá, además de Langley y White Rock.',
@@ -210,7 +220,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "La vivienda de Windsor abarca las construcciones antiguas de Sandwich Towne, las casas centenarias de Olde Walkerville y las calles compactas de posguerra de Ford City, además de las casas de una planta de los años sesenta en South Windsor y la obra nueva de Tecumseh y LaSalle. La propiedad transfronteriza es habitual y los vendedores no residentes suelen necesitar un avalúo para efectos fiscales canadienses. El condado de Essex añade los invernaderos de Leamington y Kingsville, las tierras agrícolas y las naves industriales ligadas al sector automotriz.",
   },
   {
-    slug: 'regina', name: 'Regina', nameFr: 'Regina', nameEs: 'Regina', prov: 'Saskatchewan', provFr: 'Saskatchewan', provEs: 'Saskatchewan',
+    slug: 'regina', name: 'Regina', nameFr: 'Regina', nameEs: 'Regina', prov: 'Saskatchewan', provFr: 'Saskatchewan', provEs: 'Saskatchewan', region: 'southern-saskatchewan',
     blurb: 'Cathedral, Lakeview, Harbour Landing and the surrounding area — homes, commercial property and farmland around Saskatchewan’s capital.',
     blurbFr: 'Cathedral, Lakeview, Harbour Landing et les environs — maisons, propriétés commerciales et terres agricoles autour de la capitale de la Saskatchewan.',
     blurbEs: 'Cathedral, Lakeview, Harbour Landing y alrededores — casas, propiedades comerciales y tierras agrícolas en torno a la capital de Saskatchewan.',
@@ -246,7 +256,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "El parque antiguo de St. John’s rara vez encaja en un molde estándar: casas en hilera sobre lotes angostos en el centro, saltbox y viviendas de madera de dos plantas en The Battery y Georgestown, muchas cimentadas sobre roca y ampliadas a lo largo de un siglo. Mount Pearl, Paradise y Conception Bay South aportan los fraccionamientos convencionales, y Torbay y Portugal Cove–St. Philip’s los lotes rurales grandes. El empleo del petróleo costa afuera, los propietarios que viven fuera de la provincia y las sucesiones mueven buena parte de la demanda.",
   },
   {
-    slug: 'brampton', name: "Brampton", nameFr: "Brampton", nameEs: "Brampton", prov: "Ontario", provFr: "Ontario", provEs: "Ontario",
+    slug: 'brampton', name: "Brampton", nameFr: "Brampton", nameEs: "Brampton", prov: "Ontario", provFr: "Ontario", provEs: "Ontario", region: 'gta',
     blurb: "From the Four Corners downtown and Bramalea to Springdale, Mount Pleasant, Castlemore and Credit Valley, we cover detached homes, freehold towns and industrial property across Peel Region.",
     blurbFr: "Des Four Corners au centre-ville et de Bramalea à Springdale, Mount Pleasant, Castlemore et Credit Valley, nous couvrons maisons unifamiliales, maisons de ville en propriété franche et immeubles industriels dans la région de Peel.",
     blurbEs: "De los Four Corners del centro y Bramalea a Springdale, Mount Pleasant, Castlemore y Credit Valley, cubrimos casas independientes, townhouses en propiedad plena e inmuebles industriales en la región de Peel.",
@@ -255,7 +265,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "El parque inmobiliario de Brampton está dominado por urbanizaciones construidas desde el año 2000 — casas independientes, semiadosadas y townhouses en propiedad plena en Springdale, Fletcher's Meadow, Mount Pleasant y Credit Valley —, junto con los sectores planificados de los años sesenta en Bramalea y los edificios centenarios de los Four Corners, en el centro. Los hogares multigeneracionales y las viviendas secundarias son comunes, lo que impulsa el refinanciamiento, mientras que el corredor logístico de la autopista 407 y Airport Road genera encargos industriales y de terrenos.",
   },
   {
-    slug: 'vaughan', name: "Vaughan", nameFr: "Vaughan", nameEs: "Vaughan", prov: "Ontario", provFr: "Ontario", provEs: "Ontario",
+    slug: 'vaughan', name: "Vaughan", nameFr: "Vaughan", nameEs: "Vaughan", prov: "Ontario", provFr: "Ontario", provEs: "Ontario", region: 'gta',
     blurb: "Woodbridge, Maple, Kleinburg, Concord and the Vaughan Metropolitan Centre — custom-built homes, estate lots, new condo towers and employment lands across southern York Region.",
     blurbFr: "Woodbridge, Maple, Kleinburg, Concord et le Vaughan Metropolitan Centre — maisons construites sur mesure, grands terrains, nouvelles tours de condos et zones d'emploi dans le sud de la région d'York.",
     blurbEs: "Woodbridge, Maple, Kleinburg, Concord y el Vaughan Metropolitan Centre — casas hechas a medida, lotes amplios, nuevas torres de condominios y zonas industriales en el sur de la región de York.",
@@ -264,7 +274,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "Vaughan combina grandes casas hechas a medida en Woodbridge y los amplios lotes de Kleinburg con las urbanizaciones planificadas de Vellore Village, Patterson y Maple, además de las torres que crecen en el Vaughan Metropolitan Centre desde la llegada del metro. Las obras nuevas y las ampliaciones requieren avalúos para financiamiento de construcción y desembolsos progresivos, las entregas de condominios en preventa generan trabajo hipotecario, y las casas familiares de larga tenencia en Woodbridge y Thornhill motivan avalúos sucesorios o matrimoniales. Las zonas industriales de Concord suman encargos comerciales.",
   },
   {
-    slug: 'markham', name: "Markham", nameFr: "Markham", nameEs: "Markham", prov: "Ontario", provFr: "Ontario", provEs: "Ontario",
+    slug: 'markham', name: "Markham", nameFr: "Markham", nameEs: "Markham", prov: "Ontario", provFr: "Ontario", provEs: "Ontario", region: 'gta',
     blurb: "Unionville, Markham Village, Cornell, Berczy Village, Milliken and Thornhill — heritage homes, new freehold towns, retail condo units and office space along the Highway 404 corridor.",
     blurbFr: "Unionville, Markham Village, Cornell, Berczy Village, Milliken et Thornhill — maisons patrimoniales, maisons de ville neuves, locaux commerciaux en copropriété et bureaux le long du corridor de l'autoroute 404.",
     blurbEs: "Unionville, Markham Village, Cornell, Berczy Village, Milliken y Thornhill — casas patrimoniales, townhouses nuevos, locales comerciales en condominio y oficinas en el corredor de la autopista 404.",
@@ -273,7 +283,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "Markham abarca desde las calles patrimoniales de Unionville y Markham Village hasta las manzanas de nuevo urbanismo de Cornell, con callejones traseros, y los sectores de townhouses de Berczy Village, Wismer y Greensborough. El corredor tecnológico de las autopistas 404 y 407 sostiene oficinas, naves flexibles e industria en torno a Markham Centre y los antiguos terrenos de Buttonville. Las unidades comerciales y de oficinas en condominio son especialmente frecuentes aquí, y el parque más antiguo de Thornhill y Milliken genera demanda constante de avalúos sucesorios y de ganancias de capital.",
   },
   {
-    slug: 'richmond-hill', name: "Richmond Hill", nameFr: "Richmond Hill", nameEs: "Richmond Hill", prov: "Ontario", provFr: "Ontario", provEs: "Ontario",
+    slug: 'richmond-hill', name: "Richmond Hill", nameFr: "Richmond Hill", nameEs: "Richmond Hill", prov: "Ontario", provFr: "Ontario", provEs: "Ontario", region: 'gta',
     blurb: "From Mill Pond and Bayview Hill to Jefferson, Rouge Woods, Oak Ridges and the Yonge Street corridor, we cover detached homes, condos and moraine acreages.",
     blurbFr: "De Mill Pond et Bayview Hill à Jefferson, Rouge Woods, Oak Ridges et le corridor de la rue Yonge, nous couvrons maisons unifamiliales, condos et terrains de la moraine.",
     blurbEs: "De Mill Pond y Bayview Hill a Jefferson, Rouge Woods, Oak Ridges y el corredor de la calle Yonge, cubrimos casas independientes, condominios y terrenos de la morrena.",
@@ -282,7 +292,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "Richmond Hill combina sectores consolidados de lotes grandes, como Bayview Hill y la zona de Mill Pond, con urbanizaciones más recientes en Jefferson, Rouge Woods y los antiguos terrenos del Observatorio, además de parcelas rurales alrededor del lago Wilcox y Oak Ridges. Como buena parte del norte se asienta sobre la morrena de Oak Ridges, el tamaño del lote, los servicios y las restricciones de conservación inciden de forma real en el valor. La construcción en altura sobre la calle Yonge y las casas familiares de larga tenencia sostienen la demanda de avalúos de condominios, sucesorios y matrimoniales.",
   },
   {
-    slug: 'oakville', name: "Oakville", nameFr: "Oakville", nameEs: "Oakville", prov: "Ontario", provFr: "Ontario", provEs: "Ontario",
+    slug: 'oakville', name: "Oakville", nameFr: "Oakville", nameEs: "Oakville", prov: "Ontario", provFr: "Ontario", provEs: "Ontario", region: 'gta',
     blurb: "From Old Oakville and Bronte to Glen Abbey, Joshua Creek and the newer communities north of Dundas, we cover heritage homes, lakefront estates and condos across Halton.",
     blurbFr: "D'Old Oakville et de Bronte à Glen Abbey, Joshua Creek et les nouveaux quartiers au nord de Dundas, nous couvrons maisons patrimoniales, propriétés riveraines et condos dans la région de Halton.",
     blurbEs: "De Old Oakville y Bronte a Glen Abbey, Joshua Creek y los nuevos barrios al norte de Dundas, cubrimos casas patrimoniales, propiedades frente al lago y condominios en la región de Halton.",
@@ -291,7 +301,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "El inventario de Oakville es muy contrastado: casas centenarias y de posguerra en lotes amplios en Old Oakville y Bronte, reconstrucciones a medida y residencias frente al lago en Morrison y Eastlake, y viviendas familiares de los años setenta y ochenta en Glen Abbey y River Oaks. Al norte de Dundas, Glenorchy, Palermo y el Uptown Core siguen sumando casas de propiedad plena y condominios de mediana altura. Los avalúos aquí responden sobre todo a sucesiones de alto valor, ganancias de capital sobre lotes para reconstrucción, reubicación corporativa en el corredor QEW–403 y cierres de obra nueva.",
   },
   {
-    slug: 'burlington', name: "Burlington", nameFr: "Burlington", nameEs: "Burlington", prov: "Ontario", provFr: "Ontario", provEs: "Ontario",
+    slug: 'burlington', name: "Burlington", nameFr: "Burlington", nameEs: "Burlington", prov: "Ontario", provFr: "Ontario", provEs: "Ontario", region: 'gta',
     blurb: "Aldershot, Roseland, Tyandaga, Millcroft and Alton Village — we cover lakefront condos, mature bungalows and escarpment acreages out to rural Lowville and Kilbride.",
     blurbFr: "Aldershot, Roseland, Tyandaga, Millcroft et Alton Village — condos en bord de lac, bungalows anciens et terrains sur l'escarpement, jusqu'aux secteurs ruraux de Lowville et Kilbride.",
     blurbEs: "Aldershot, Roseland, Tyandaga, Millcroft y Alton Village — condominios frente al lago, bungalows antiguos y terrenos del escarpe, hasta las zonas rurales de Lowville y Kilbride.",
@@ -300,7 +310,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "Como el escarpe del Niágara y el Cinturón Verde limitan la expansión al norte de Dundas, el crecimiento de Burlington es sobre todo densificación: torres de condominios frente al lago en el centro, sobre la calle Brant y junto a las estaciones GO de Burlington y Aldershot. El inventario consolidado va de los bungalows de los años cincuenta en Roseland y Shoreacres a los desarrollos de los noventa y dos mil en Millcroft, Headon Forest y Alton Village. Los encargos suelen ser sucesiones y ventas de personas que reducen vivienda en el sur antiguo, además de terrenos y pequeñas granjas en Lowville y Kilbride.",
   },
   {
-    slug: 'oshawa', name: "Oshawa", nameFr: "Oshawa", nameEs: "Oshawa", prov: "Ontario", provFr: "Ontario", provEs: "Ontario",
+    slug: 'oshawa', name: "Oshawa", nameFr: "Oshawa", nameEs: "Oshawa", prov: "Ontario", provFr: "Ontario", provEs: "Ontario", region: 'durham-york',
     blurb: "From the O'Neill and Lakeview neighbourhoods to Windfields, Taunton and Samac near Ontario Tech, we appraise homes, student rentals and commercial property across Durham Region.",
     blurbFr: "Des quartiers O'Neill et Lakeview jusqu'à Windfields, Taunton et Samac, près d'Ontario Tech, nous évaluons maisons, logements étudiants et propriétés commerciales dans la région de Durham.",
     blurbEs: "De los barrios O'Neill y Lakeview a Windfields, Taunton y Samac, junto a Ontario Tech, evaluamos casas, viviendas estudiantiles y propiedades comerciales en la región de Durham.",
@@ -309,7 +319,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "Oshawa combina la vivienda obrera de los años cuarenta y cincuenta del centro, O'Neill y Lakeview con los desarrollos de rápido crecimiento al norte de Taunton — Windfields, Kedron y Samac — construidos desde la extensión de la autopista 407. Ontario Tech y Durham College sostienen una demanda constante de alquiler estudiantil, por lo que abundan las conversiones a dúplex y las viviendas con suite secundaria. La accesibilidad relativa dentro del Gran Toronto impulsa además compras de inversionistas, financiamiento para primeros compradores y refinanciamientos, junto con sucesiones en los barrios centrales más antiguos.",
   },
   {
-    slug: 'milton', name: "Milton", nameFr: "Milton", nameEs: "Milton", prov: "Ontario", provFr: "Ontario", provEs: "Ontario",
+    slug: 'milton', name: "Milton", nameFr: "Milton", nameEs: "Milton", prov: "Ontario", provFr: "Ontario", provEs: "Ontario", region: 'gta',
     blurb: "From Old Milton and Timberlea to newer Hawthorne Village, Ford and Cobban, we cover new-build freeholds, townhouses and escarpment acreages around Campbellville and Nassagaweya.",
     blurbFr: "D'Old Milton et Timberlea aux quartiers plus récents de Hawthorne Village, Ford et Cobban, nous couvrons maisons neuves, maisons en rangée et terrains sur l'escarpement vers Campbellville et Nassagaweya.",
     blurbEs: "De Old Milton y Timberlea a los barrios más nuevos de Hawthorne Village, Ford y Cobban, cubrimos casas nuevas, casas adosadas y terrenos del escarpe hacia Campbellville y Nassagaweya.",
@@ -318,7 +328,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "El inventario de Milton es inusualmente reciente: más allá del núcleo original, sectores como Hawthorne Village, Willmott, Scott y los nuevos desarrollos Ford y Cobban se construyeron después de 2001, de modo que predominan las casas adosadas de propiedad plena y las viviendas independientes en lotes compactos. Las casas de ladrillo más antiguas se concentran en Old Milton, en torno a las calles Main y Bronte. Esa composición orienta la demanda hacia cierres de obra nueva y cesiones de contratos de preventa, terrenos y granjas en Nassagaweya y Campbellville, y naves logísticas del corredor de la autopista 401.",
   },
   {
-    slug: 'guelph', name: "Guelph", nameFr: "Guelph", nameEs: "Guelph", prov: "Ontario", provFr: "Ontario", provEs: "Ontario",
+    slug: 'guelph', name: "Guelph", nameFr: "Guelph", nameEs: "Guelph", prov: "Ontario", provFr: "Ontario", provEs: "Ontario", region: 'waterloo-hamilton',
     blurb: "From the stone homes near Exhibition Park and the Ward to Westminster Woods, Kortright Hills and Village by the Arboretum, we cover houses, student rentals and commercial property.",
     blurbFr: "Des maisons de pierre près d'Exhibition Park et du quartier The Ward jusqu'à Westminster Woods, Kortright Hills et Village by the Arboretum : maisons, logements étudiants et immeubles commerciaux.",
     blurbEs: "De las casas de piedra cerca de Exhibition Park y The Ward hasta Westminster Woods, Kortright Hills y Village by the Arboretum: casas, viviendas estudiantiles y propiedades comerciales.",
@@ -327,7 +337,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "El núcleo antiguo de Guelph, en torno a Exhibition Park, The Ward y Old University, está dominado por casas centenarias de piedra caliza y ladrillo rojo, muchas convertidas en viviendas para estudiantes o apartamentos accesorios legales cerca de la Universidad de Guelph. Los barrios nuevos del sur, como Westminster Woods, Clairfields y Kortright Hills, generan avalúos de obra nueva y refinanciamiento, mientras que las sucesiones en las calles establecidas y el financiamiento de parcelas rurales en Puslinch y Guelph/Eramosa completan la demanda local.",
   },
   {
-    slug: 'cambridge', name: "Cambridge", nameFr: "Cambridge", nameEs: "Cambridge", prov: "Ontario", provFr: "Ontario", provEs: "Ontario",
+    slug: 'cambridge', name: "Cambridge", nameFr: "Cambridge", nameEs: "Cambridge", prov: "Ontario", provFr: "Ontario", provEs: "Ontario", region: 'waterloo-hamilton',
     blurb: "We cover all three of Cambridge's former towns — Galt, Preston and Hespeler — from West Galt's stone houses to Clemens Mills and the Highway 401 industrial corridor.",
     blurbFr: "Nous couvrons les trois anciennes villes de Cambridge — Galt, Preston et Hespeler — des maisons de pierre de West Galt jusqu'à Clemens Mills et au corridor industriel de l'autoroute 401.",
     blurbEs: "Cubrimos las tres antiguas ciudades de Cambridge — Galt, Preston y Hespeler — desde las casas de piedra de West Galt hasta Clemens Mills y el corredor industrial de la autopista 401.",
@@ -372,7 +382,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "Sherbrooke combina las casas victorianas y centenarias del barrio patrimonial del Vieux-Nord con un amplio parque de plex de alquiler que aloja a los estudiantes de la Université de Sherbrooke y de Bishop's University, en Lennoxville. Los nuevos fraccionamientos de casas unifamiliares se han extendido por Rock Forest y Deauville, mientras que el campo circundante de la Estrie aporta terrenos y chalets frente al lago. El financiamiento de inmuebles de renta, las ganancias de capital sobre residencias secundarias cerca de Magog y Orford y las sucesiones impulsan la demanda.",
   },
   {
-    slug: 'burnaby', name: "Burnaby", nameFr: "Burnaby", nameEs: "Burnaby", prov: "British Columbia", provFr: "Colombie-Britannique", provEs: "Columbia Británica",
+    slug: 'burnaby', name: "Burnaby", nameFr: "Burnaby", nameEs: "Burnaby", prov: "British Columbia", provFr: "Colombie-Britannique", provEs: "Columbia Británica", region: 'metro-vancouver',
     blurb: "From Metrotown and Brentwood to Burnaby Heights, Deer Lake and the SFU campus community, we cover condo towers, single-family homes and industrial property.",
     blurbFr: "De Metrotown et Brentwood aux Burnaby Heights, à Deer Lake et à la communauté universitaire de SFU, nous couvrons les tours de condos, les maisons unifamiliales et les propriétés industrielles.",
     blurbEs: "De Metrotown y Brentwood a Burnaby Heights, Deer Lake y la comunidad universitaria de SFU, cubrimos torres de condominios, casas unifamiliares y propiedades industriales.",
@@ -381,7 +391,7 @@ export const CITIES: CityInfo[] = [
     marketEs: "El valor inmobiliario de Burnaby se concentra en cuatro centros urbanos —Metrotown, Brentwood, Lougheed y Edmonds—, donde se siguen entregando torres de condominios junto a las líneas Expo y Millennium del SkyTrain. Fuera de ellos predominan los bungalows de posguerra con suites secundarias en Burnaby Heights y Capitol Hill, los lotes amplios de Deer Lake y el suelo industrial y de bodegas de Big Bend y Still Creek. Las entregas de obra nueva, la consolidación de lotes y los traslados corporativos generan buena parte de los avalúos.",
   },
   {
-    slug: 'richmond-bc', name: "Richmond", nameFr: "Richmond", nameEs: "Richmond", prov: "British Columbia", provFr: "Colombie-Britannique", provEs: "Columbia Británica",
+    slug: 'richmond-bc', name: "Richmond", nameFr: "Richmond", nameEs: "Richmond", prov: "British Columbia", provFr: "Colombie-Britannique", provEs: "Columbia Británica", region: 'metro-vancouver',
     blurb: "From Steveston and Terra Nova to the City Centre towers along No. 3 Road, we cover condos, custom homes, farmland and airport-area industrial property.",
     blurbFr: "De Steveston et Terra Nova aux tours du City Centre le long du chemin No. 3, nous couvrons les condos, les maisons sur mesure, les terres agricoles et l'industriel près de l'aéroport.",
     blurbEs: "De Steveston y Terra Nova a las torres del City Centre a lo largo de No. 3 Road, cubrimos condominios, casas a medida, tierras agrícolas e industrial junto al aeropuerto.",
@@ -389,6 +399,21 @@ export const CITIES: CityInfo[] = [
     marketFr: "Richmond occupe le delta du Fraser : l'offre de condos se concentre au City Centre et dans le Golden Village, le long du chemin No. 3 et de la ligne Canada, tandis que Steveston conserve son caractère patrimonial riverain et que Terra Nova, Seafair et Broadmoor voient leurs bungalows des années 1960 remplacés par de grandes maisons sur mesure. L'est de Richmond demeure en bonne partie une zone agricole protégée (Agricultural Land Reserve), et Sea Island ajoute des espaces industriels et de fret aérien liés à l'aéroport. Livraisons de préventes, parcelles agricoles et achats d'investisseurs soutiennent la demande d'évaluation.",
     marketEs: "Richmond se asienta sobre el delta del Fraser: la oferta de condominios se concentra en el City Centre y el Golden Village, a lo largo de No. 3 Road y la línea Canada, mientras Steveston conserva su carácter patrimonial junto al agua y Terra Nova, Seafair y Broadmoor sustituyen casas de una planta de los años sesenta por grandes viviendas a medida. El este de Richmond sigue siendo suelo agrícola protegido (Agricultural Land Reserve) y Sea Island suma naves industriales y de carga aérea junto al aeropuerto. Las entregas de preventa, las parcelas agrícolas y las compras de inversionistas sostienen la demanda de avalúos.",
   },
+];
+
+/**
+ * Every local SEO landing page (/appraisal/<slug>). Base cities come first so each
+ * region's anchor city (Ottawa, Toronto, Barrie…) leads its hub page.
+ */
+export const CITIES: CityInfo[] = [
+  ...BASE_CITIES,
+  ...OTTAWA_VALLEY_CITIES,
+  ...GTA_CITIES,
+  ...DURHAM_YORK_CITIES,
+  ...SIMCOE_CITIES,
+  ...EASTERN_ONTARIO_CITIES,
+  ...NORTHERN_ONTARIO_CITIES,
+  ...SOUTHERN_SASKATCHEWAN_CITIES,
 ];
 
 export const CITY_BY_SLUG: Record<string, CityInfo> =

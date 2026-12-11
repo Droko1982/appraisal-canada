@@ -12,6 +12,10 @@
   color: #fff;
   margin-bottom: 14px;
 }
+/* Breadcrumb trail (Home › Region › Town), shared by city and region pages. */
+.city-hero .crumbs { font-size: .92rem; color: #d7e3f4; margin-bottom: 16px; }
+.city-hero .crumbs a { color: #ffffff; text-decoration: underline; text-underline-offset: 3px; }
+.city-hero .crumbs span { margin: 0 4px; }
 .city-hero p { font-size: 1.15rem; color: #d7e3f4; margin: 0 auto 26px; max-width: 700px; }
 
 .city-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
@@ -80,6 +84,9 @@
   font-weight: 600; text-decoration: none; transition: background-color .2s ease;
 }
 .nearby-links a:hover { background: var(--navy); color: #fff; }
+.all-towns { text-align: center; margin: 20px 0 0; }
+.all-towns a { color: var(--gold-text); font-weight: 700; text-decoration: none; }
+.all-towns a:hover { text-decoration: underline; }
 
 @media (max-width: 768px) {
   .city-hero h1 { font-size: 1.7rem; }

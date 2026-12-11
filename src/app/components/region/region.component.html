@@ -1,0 +1,55 @@
+<section class="city-hero">
+  <div class="city-hero-inner">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a routerLink="/">{{ homeLabel() }}</a> <span aria-hidden="true">›</span> <span>{{ regionName() }}</span>
+    </nav>
+    <h1>{{ title() }}</h1>
+    <p>{{ subhead() }}</p>
+    <div class="city-actions">
+      <a routerLink="/contact" class="c-btn c-btn-gold">{{ L.t('hero_cta') }}</a>
+      <a [href]="L.whatsappUrl()" target="_blank" rel="noopener" class="c-btn c-btn-wa">
+        <i class="fab fa-whatsapp"></i> {{ L.t('wa_btn') }}
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="city-body">
+  <article class="city-card">
+    <h2 class="region-overview-title">{{ overviewTitle() }}</h2>
+    <p class="lead">{{ intro() }}</p>
+  </article>
+
+  <section class="city-block">
+    <h2>{{ townsTitle() }}</h2>
+    <div class="town-grid">
+      @for (c of towns(); track c.slug) {
+      <a class="town-card" [routerLink]="['/appraisal', c.slug]">
+        <h3>{{ townName(c) }}</h3>
+        <p>{{ townBlurb(c) }}</p>
+        <span class="town-more">{{ townLinkLabel(c) }} <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+      }
+    </div>
+    <p class="not-listed">{{ notListed() }}</p>
+  </section>
+
+  <section class="city-cta">
+    <h2>{{ ctaTitle() }}</h2>
+    <div class="city-actions">
+      <a routerLink="/contact" class="c-btn c-btn-gold">{{ L.t('hero_cta') }}</a>
+      <a [href]="L.whatsappUrl()" target="_blank" rel="noopener" class="c-btn c-btn-wa">
+        <i class="fab fa-whatsapp"></i> {{ L.t('wa_btn') }}
+      </a>
+    </div>
+  </section>
+
+  <section class="city-block">
+    <h2 class="nearby-title">{{ otherRegionsTitle() }}</h2>
+    <div class="nearby-links">
+      @for (r of otherRegions(); track r.slug) {
+      <a [routerLink]="['/areas', r.slug]">{{ regionName(r) }}</a>
+      }
+    </div>
+  </section>
+</div>

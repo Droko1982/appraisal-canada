@@ -4,6 +4,7 @@ import { ActivatedRoute, RouterLink } from '@angular/router';
 import { Title, Meta } from '@angular/platform-browser';
 import { LanguageService, Lang } from '../../services/language.service';
 import { CityInfo, CITIES, CITY_BY_SLUG } from '../../data/cities';
+import { RegionInfo, REGION_BY_SLUG } from '../../data/regions';
 
 /**
  * The appraisal types quoted through the form, declared on every city page so
@@ -166,9 +167,32 @@ export class CityComponent {
   nearby(): CityInfo[] {
     const here = this.city();
     const others = CITIES.filter(c => c.slug !== here.slug);
-    const sameProvince = others.filter(c => c.prov === here.prov);
+    // Same region first (the topical cluster the hub page anchors), then same province, then the rest.
+    const sameRegion = here.region ? others.filter(c => c.region === here.region) : [];
+    const sameProvince = others.filter(c => c.prov === here.prov && !sameRegion.includes(c));
     const elsewhere = others.filter(c => c.prov !== here.prov);
-    return [...sameProvince, ...elsewhere].slice(0, 8);
+    return [...sameRegion, ...sameProvince, ...elsewhere].slice(0, Math.max(10, sameRegion.length));
+  }
+  /** The regional hub this town belongs to, for the breadcrumb and the "all towns" link. */
+  region(): RegionInfo | undefined {
+    const r = this.city().region;
+    return r ? REGION_BY_SLUG[r] : undefined;
+  }
+  regionLabel(): string {
+    const r = this.region();
+    if (!r) { return ''; }
+    return this.l() === 'es' ? r.nameEs : this.l() === 'fr' ? r.nameFr : r.name;
+  }
+  allTownsLabel(): string {
+    const n = this.regionLabel();
+    switch (this.l()) {
+      case 'fr': return `Toutes les villes desservies — ${n}`;
+      case 'es': return `Todas las localidades que atendemos — ${n}`;
+      default: return `All towns we serve in ${n}`;
+    }
+  }
+  homeLabel(): string {
+    return this.l() === 'es' ? 'Inicio' : this.l() === 'fr' ? 'Accueil' : 'Home';
   }
   nearbyLabel(c: CityInfo): string {
     return this.l() === 'es' ? c.nameEs : this.l() === 'fr' ? c.nameFr : c.name;
@@ -226,7 +250,10 @@ export class CityComponent {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://appraisalcanada.ca/' },
-        { '@type': 'ListItem', position: 2, name: `Appraisal in ${this.city().name}`, item: url },
+        ...(this.region()
+          ? [{ '@type': 'ListItem', position: 2, name: this.region()!.name, item: `https://appraisalcanada.ca/areas/${this.region()!.slug}/` }]
+          : []),
+        { '@type': 'ListItem', position: this.region() ? 3 : 2, name: `Appraisal in ${this.city().name}`, item: url },
       ],
     });
     // Only the three questions this page actually renders (see the template) —

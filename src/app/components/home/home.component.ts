@@ -3,7 +3,8 @@ import { RouterLink, RouterModule } from '@angular/router';
 import { LanguageService } from '../../services/language.service';
 import { SeoService } from '../../services/seo.service';
 import { JsonLdService, faqPage } from '../../services/jsonld.service';
-import { CITIES } from '../../data/cities';
+import { CITIES, CityInfo } from '../../data/cities';
+import { REGIONS, RegionInfo, citiesInRegion } from '../../data/regions';
 
 @Component({
   selector: 'app-home',
@@ -16,7 +17,19 @@ export class HomeComponent {
   public L = inject(LanguageService);
   private seo = inject(SeoService);
   private jsonLd = inject(JsonLdService);
-  readonly cities = CITIES;
+  /** Towns grouped under their regional hub, then the remaining cities nationwide. */
+  readonly regionGroups: { region: RegionInfo; cities: CityInfo[] }[] =
+    REGIONS.map(region => ({ region, cities: citiesInRegion(region.slug) }));
+  readonly otherCities: CityInfo[] = CITIES.filter(c => !c.region);
+
+  name(x: { name: string; nameFr: string; nameEs: string }): string {
+    const l = this.L.lang();
+    return l === 'es' ? x.nameEs : l === 'fr' ? x.nameFr : x.name;
+  }
+  acrossCanada(): string {
+    const l = this.L.lang();
+    return l === 'es' ? 'En todo Canadá' : l === 'fr' ? 'Partout au Canada' : 'Across Canada';
+  }
 
   constructor() {
     effect(() => {
