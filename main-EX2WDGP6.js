@@ -1,0 +1,1 @@
+var o=["pointerdown","pointermove","touchstart","keydown","focusin","scroll"],r=!1;function t(){r||(r=!0,o.forEach(e=>removeEventListener(e,t)),import("./chunk-AFKGHF5R.js").catch(e=>console.error(e)))}/\/(contact|appraisers|evaluateurs)\/?$/.test(location.pathname)?t():o.forEach(e=>addEventListener(e,t,{passive:!0}));
