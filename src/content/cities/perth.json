@@ -1,0 +1,127 @@
+{
+  "slug": "perth",
+  "province": "ontario",
+  "region": "ottawa-valley",
+  "published": false,
+  "near": [
+    "smiths-falls",
+    "carleton-place",
+    "almonte",
+    "brockville",
+    "arnprior",
+    "kemptville"
+  ],
+  "en": {
+    "name": "Perth",
+    "blurb": "From the stone storefronts of Gore Street and Stewart Park to homes along the Tay River and cottages on Otty, Christie and Big Rideau lakes, we match owners around Perth with a designated appraiser.",
+    "market": "Perth's downtown is one of eastern Ontario's best-preserved stone streetscapes, and cut-stone homes and commercial blocks near the Tay River draw buyers who want a character that is hard to price from ordinary resales. Around the town, the market turns to water: the Tay Canal links Perth to the Rideau system, and Otty, Christie and Big Rideau lakes carry year-round homes and seasonal cottages, some with water access only. Cottage transfers within families and rural acreages on wells and septic systems are typical reasons to ask for a valuation here.",
+    "areas": [
+      "Gore Street",
+      "Stewart Park",
+      "Glen Tay",
+      "Balderson",
+      "Lanark",
+      "Maberly",
+      "Port Elmsley",
+      "Rideau Ferry",
+      "Otty Lake",
+      "Christie Lake",
+      "Big Rideau Lake",
+      "Tay Valley Township"
+    ],
+    "areasText": "Inside town, houses close to Stewart Park and Gore Street are judged on walkability and period fabric. Drummond/North Elmsley and Tay Valley, the townships wrapped around Perth, are a different proposition: private services, longer driveways and township road maintenance. Rideau Ferry and Big Rideau attract boaters who can reach the canal system. Otty and Christie have their own following among cottagers, and Balderson or Lanark village sales reflect small rural settlements more than lake life.",
+    "types": [
+      {
+        "t": "Stone and brick heritage houses",
+        "d": "Scottish masons left Perth with sandstone and limestone walls that need the right mortar. Repointing, roof condition, insulation and the quality of rear additions are examined closely. Comparables may come from Almonte, Merrickville or Smiths Falls when no similar stone house has sold in town."
+      },
+      {
+        "t": "Lake cottages",
+        "d": "Shoreline type, sun exposure, road access in winter, foundation and heating decide whether a building is truly four-season. For a water-access place, the appraiser also considers where owners park, dock and land materials on the mainland."
+      },
+      {
+        "t": "Farms and rural acreage",
+        "d": "Soil changes quickly between workable fields and Canadian Shield outcrop west of town. Cleared acres, bush, wetlands, fencing and usable barns are inventoried separately, since a hundred acres of rock and maple is not a hundred acres of cropland."
+      }
+    ],
+    "context": [
+      "Perth was laid out as a military settlement in 1816, and its grid, lots and early buildings still show it. The downtown is a heritage conservation district, so façades, signs and visible alterations are matters for the municipality as well as the owner. For an appraiser, designation is neither a bonus nor a penalty by default. The question is what informed buyers do with the restrictions, the upkeep and the prestige, and whether upper floors on Gore Street are finished, rented or empty.",
+      "The Tay River leaves Christie Lake, crosses town in two channels and carries on toward the Rideau. Low ground beside it can fall within areas regulated by the Rideau Valley Conservation Authority. Out in the townships, shallow soil over rock may force raised septic beds and complicate wells or basements. Perth has its own hospital site, schools and shops, so it functions as a service centre for a wide rural area, and buyers weigh the drive to town almost as seriously as the house."
+    ],
+    "faq": [
+      {
+        "q": "Our family cottage near Perth has no winter road. Can it still be appraised?",
+        "a": "Yes, although the visit is best planned for the open season. The appraiser needs to see the shore, the building and the route in. If a value is needed for a past date, summer photographs and old surveys can help reconstruct how the property stood then."
+      },
+      {
+        "q": "Does heritage designation lower the value of a stone house in Perth?",
+        "a": "It depends on the buyers for that house. Some avoid the approvals and specialized masonry; others come to Perth precisely for them. The appraiser examines sales of protected and unprotected period homes, plus the condition of the stonework, before deciding if any adjustment is justified."
+      },
+      {
+        "q": "I own a Gore Street building with a shop below and apartments above. What matters most?",
+        "a": "Leases, separate meters, fire separations and the state of the upper units. The appraiser usually studies income and comparable mixed-use sales together. An empty second floor is assessed on its realistic cost to finish, not as though tenants already lived there."
+      },
+      {
+        "q": "How are severed bush lots in Tay Valley compared?",
+        "a": "Driveway access, hydro distance, buildable ground, wetlands and frontage come first. An appraiser matches lots on those points instead of dividing price by acreage, because extra acres behind a swamp add far less than a dry, level site near a maintained road."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Perth",
+    "at": "à Perth",
+    "blurb": "Des façades de pierre de la rue Gore et du parc Stewart aux maisons longeant la rivière Tay et aux chalets des lacs Otty, Christie et Big Rideau, nous vous mettons en relation avec un évaluateur désigné à Perth et dans les environs.",
+    "market": "Le centre-ville de Perth compte parmi les ensembles de pierre les mieux conservés de l’Est ontarien, et ses maisons et immeubles commerciaux en pierre de taille, près de la rivière Tay, possèdent un cachet difficile à chiffrer à partir de reventes ordinaires. Autour de la ville, le marché se tourne vers l’eau : le canal Tay relie Perth au réseau Rideau, et les lacs Otty, Christie et Big Rideau accueillent maisons à l’année et chalets saisonniers, certains accessibles seulement par bateau. Transferts de chalets en famille et propriétés rurales sur puits et fosse septique comptent parmi les motifs d’évaluation typiques.",
+    "areas": [
+      "Rue Gore",
+      "Parc Stewart",
+      "Glen Tay",
+      "Balderson",
+      "Lanark",
+      "Maberly",
+      "Port Elmsley",
+      "Rideau Ferry",
+      "Lac Otty",
+      "Lac Christie",
+      "Lac Big Rideau",
+      "Canton de Tay Valley"
+    ],
+    "areasText": "En ville, les maisons proches du parc Stewart et de la rue Gore se jugent sur la marche à pied et l’intégrité d’époque. Drummond/North Elmsley et Tay Valley, les cantons qui entourent Perth, obéissent à une autre logique : services privés, longues entrées et entretien des chemins. Rideau Ferry et Big Rideau attirent les plaisanciers qui visent le réseau du canal. Otty et Christie ont leurs fidèles, tandis que les ventes de Balderson ou de Lanark reflètent plutôt de petits villages ruraux.",
+    "types": [
+      {
+        "t": "Maisons patrimoniales de pierre et de brique",
+        "d": "Les maçons écossais ont laissé à Perth des murs de grès et de calcaire qui exigent le bon mortier. Rejointoiement, toiture, isolation et qualité des ajouts arrière sont scrutés. Faute de vente semblable en ville, les comparables viennent parfois d’Almonte, de Merrickville ou de Smiths Falls."
+      },
+      {
+        "t": "Chalets au bord des lacs",
+        "d": "Type de rive, ensoleillement, accès routier l’hiver, fondation et chauffage déterminent si le bâtiment est vraiment habitable quatre saisons. Pour une propriété accessible par l’eau, l’évaluateur regarde aussi où l’on stationne, accoste et décharge les matériaux."
+      },
+      {
+        "t": "Fermes et terres rurales",
+        "d": "Le sol passe vite de champs cultivables aux affleurements du Bouclier canadien à l’ouest de la ville. Terres défrichées, boisés, milieux humides, clôtures et granges utilisables sont relevés séparément, car cent acres de roc et d’érables ne valent pas cent acres de culture."
+      }
+    ],
+    "context": [
+      "Perth a été tracée comme établissement militaire en 1816, et sa trame, ses lots et ses premiers bâtiments en témoignent encore. Le centre-ville forme un district de conservation du patrimoine : façades, enseignes et modifications visibles concernent donc la municipalité autant que le propriétaire. La désignation n’est en soi ni une prime ni une pénalité. Il faut voir comment des acheteurs avertis pèsent les contraintes, l’entretien et le prestige, et si les étages de la rue Gore sont aménagés, loués ou vides.",
+      "La rivière Tay quitte le lac Christie, traverse la ville en deux bras et poursuit vers la Rideau. Les terrains bas qui la bordent peuvent relever d’un secteur réglementé par l’office de protection de la nature de la vallée Rideau. Dans les cantons, un sol mince sur le roc oblige parfois à surélever le champ d’épuration et complique puits et sous-sols. Perth possède un hôpital, des écoles et des commerces; elle dessert un vaste arrière-pays, et la distance jusqu’à la ville compte presque autant que la maison."
+    ],
+    "faq": [
+      {
+        "q": "Notre chalet familial près de Perth n’a pas de chemin l’hiver. Peut-on quand même le faire évaluer?",
+        "a": "Oui, mais mieux vaut prévoir la visite à la belle saison. L’évaluateur doit voir la rive, le bâtiment et le trajet d’accès. S’il faut une valeur à une date passée, des photos d’été et d’anciens arpentages aident à reconstituer l’état des lieux."
+      },
+      {
+        "q": "La désignation patrimoniale fait-elle baisser la valeur d’une maison de pierre à Perth?",
+        "a": "Tout dépend des acheteurs visés. Certains fuient les autorisations et la maçonnerie spécialisée; d’autres viennent à Perth justement pour cela. L’évaluateur examine des ventes de maisons anciennes protégées et non protégées, ainsi que l’état de la pierre, avant de conclure à un ajustement."
+      },
+      {
+        "q": "Mon immeuble de la rue Gore a une boutique en bas et des logements en haut. Qu’est-ce qui compte le plus?",
+        "a": "Les baux, les compteurs séparés, la résistance au feu et l’état des logements. L’évaluateur étudie en général le revenu et les ventes d’immeubles mixtes de pair. Un étage vide s’analyse selon le coût réaliste de son aménagement, et non comme s’il était déjà loué."
+      },
+      {
+        "q": "Comment compare-t-on les lots boisés morcelés de Tay Valley?",
+        "a": "L’entrée, la distance du réseau électrique, le sol constructible, les milieux humides et la façade passent en premier. L’évaluateur apparie les lots sur ces points au lieu de diviser le prix par la superficie : des acres derrière un marécage ajoutent bien moins qu’un site sec près d’un chemin entretenu."
+      }
+    ]
+  }
+}

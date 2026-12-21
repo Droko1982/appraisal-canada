@@ -1,0 +1,137 @@
+{
+  "slug": "vaughan",
+  "province": "ontario",
+  "region": "gta",
+  "published": true,
+  "near": [
+    "richmond-hill",
+    "north-york",
+    "markham",
+    "brampton",
+    "etobicoke",
+    "aurora"
+  ],
+  "en": {
+    "name": "Vaughan",
+    "blurb": "Woodbridge, Maple, Kleinburg, Concord, Thornhill and the Vaughan Metropolitan Centre: independent appraisers for custom homes, estate lots, new condo units and employment land in southern York Region.",
+    "market": "Vaughan mixes large custom houses in Woodbridge and Kleinburg's estate lots with planned subdivisions in Vellore Village, Patterson and Maple, plus the high-rise cluster at the Vaughan Metropolitan Centre, linked to the subway since 2017. Custom builds and additions often call for progress-advance valuations, new condo closings bring lender work, and long-held houses in older Woodbridge and Thornhill are typical estate or matrimonial assignments.",
+    "areas": [
+      "Woodbridge",
+      "Islington Woods",
+      "Weston Downs",
+      "Sonoma Heights",
+      "Vellore Village",
+      "Maple",
+      "Kleinburg",
+      "Nashville",
+      "Concord",
+      "Patterson",
+      "Thornhill Woods",
+      "Beverley Glen",
+      "Vaughan Metropolitan Centre"
+    ],
+    "areasText": "Old Woodbridge has hillside streets and mid-century houses that share little with the brick executive homes of Weston Downs or Islington Woods a short drive away. In Kleinburg, the village core, the golf-course estates and the recent compact subdivisions west of it form three price tiers. Patterson and Thornhill Woods lean toward Richmond Hill for schools, shopping and commuting. East of Dufferin, the Thornhill side of Vaughan is best studied together with its Markham half across Yonge Street.",
+    "types": [
+      {
+        "t": "Large custom and semi-custom houses",
+        "d": "Second kitchens, cold rooms, stone exteriors, loggias and heated garages are frequent. Some of these features cost far more to install than a later buyer will pay. The appraiser separates useful quality from personal taste and measures the main floor area apart from the basement."
+      },
+      {
+        "t": "Homes under construction",
+        "d": "For a staged mortgage, the appraiser estimates value on completion and then reports the percentage finished at each visit. Signed plans, budget, permit and contracts are needed. Items paid for but not installed on site normally do not count as completed work."
+      },
+      {
+        "t": "Condos at the Metropolitan Centre",
+        "d": "Many towers were finished within a short period, so resales, assignments and investor rentals compete with one another. The report relies on closed transactions, states whether parking is included and is careful with builder price lists, which are not sales."
+      },
+      {
+        "t": "Concord and Highway 400 industrial",
+        "d": "The CN MacMillan Yard anchors a wide belt of manufacturing and distribution property. Unit size, loading, clear height and outside storage shape value. Older condominium bays used as showrooms or event spaces require a check of what zoning truly permits."
+      }
+    ],
+    "context": [
+      "Vaughan was a rural township of mill and crossroads villages, and four of them, Kleinburg-Nashville, Woodbridge, Maple and Thornhill, contain heritage conservation districts today. A listed or designated house may face a permit review for windows, cladding or an addition, and the lot may be worth more to someone who accepts those limits. Beyond the old cores, subdivision began in earnest late in the twentieth century. This leaves sharp transitions: a century farmhouse, a gas station and a row of new townhouses may share one intersection.",
+      "The Humber River and its east branch give Woodbridge and Kleinburg wooded valleys, table-land lots and, in the lower village, flood policies. Northern sections touch the Greenbelt and the Oak Ridges Moraine, so rural acreage cannot be priced as if urban services were around the corner. A new hospital near Major Mackenzie Drive and Jane Street has given Maple another employment node. Close by, Canada's Wonderland brings seasonal traffic and noise that a buyer on the nearest streets will notice, and an appraiser should too."
+    ],
+    "faq": [
+      {
+        "q": "My house cost more to build than nearby homes sell for. Will the appraisal reflect the cost?",
+        "a": "The cost approach may be included, but it is reconciled with what buyers pay. If the house exceeds the neighbourhood's normal size or finish, the difference appears as obsolescence. Detailed invoices still help, because they demonstrate quality that photographs cannot."
+      },
+      {
+        "q": "Can my unit at the Vaughan Metropolitan Centre be appraised before the building is registered?",
+        "a": "Usually, yes. The appraiser works from the purchase agreement, floor plan and an inspection if you have occupancy. The report explains that title is not yet registered and relies on completed sales in comparable towers near the subway."
+      },
+      {
+        "q": "Is Thornhill in Vaughan or Markham for appraisal purposes?",
+        "a": "Both. Yonge Street is the boundary, with Vaughan on the west and Markham on the east. The appraiser records the correct municipality for taxes and zoning, but may use sales from either side when the housing age, schools and lot sizes agree."
+      },
+      {
+        "q": "We have a few acres north of Kirby Road. How is future development treated?",
+        "a": "The starting point is what planning documents allow now. Greenbelt or moraine designation may rule out subdivision. Where a site is outside those limits, the appraiser studies timing, servicing and sales of similar land, without assuming that approval is certain."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Vaughan",
+    "at": "à Vaughan",
+    "blurb": "Woodbridge, Maple, Kleinburg, Concord, Thornhill et le Vaughan Metropolitan Centre : des évaluateurs indépendants pour maisons sur mesure, grands terrains, condos neufs et terrains d’emploi du sud de la région de York.",
+    "market": "Vaughan combine de grandes maisons sur mesure à Woodbridge et les vastes terrains de Kleinburg avec les lotissements planifiés de Vellore Village, Patterson et Maple, ainsi que les tours du Vaughan Metropolitan Centre, relié au métro depuis 2017. Les constructions et agrandissements appellent souvent des évaluations pour déboursés progressifs, les livraisons de condos alimentent les mandats hypothécaires, et les maisons détenues de longue date à Woodbridge et Thornhill donnent lieu à des dossiers successoraux ou matrimoniaux.",
+    "areas": [
+      "Woodbridge",
+      "Islington Woods",
+      "Weston Downs",
+      "Sonoma Heights",
+      "Vellore Village",
+      "Maple",
+      "Kleinburg",
+      "Nashville",
+      "Concord",
+      "Patterson",
+      "Thornhill Woods",
+      "Beverley Glen",
+      "Vaughan Metropolitan Centre"
+    ],
+    "areasText": "Le vieux Woodbridge a des rues en pente et des maisons du milieu du siècle qui ont peu en commun avec les grandes résidences de brique de Weston Downs ou d’Islington Woods. À Kleinburg, le noyau villageois, les domaines près du golf et les lotissements compacts plus à l’ouest forment trois gammes de prix. Patterson et Thornhill Woods regardent vers Richmond Hill pour les écoles et les commerces. À l’est de Dufferin, le côté Vaughan de Thornhill s’étudie avec sa moitié de Markham, au-delà de Yonge.",
+    "types": [
+      {
+        "t": "Grandes maisons sur mesure",
+        "d": "Deuxième cuisine, chambre froide, pierre, loggia et garage chauffé sont fréquents. Certains éléments coûtent bien plus à installer que ce qu’un acheteur paiera. L’évaluateur distingue la qualité utile du goût personnel et mesure les étages séparément du sous-sol."
+      },
+      {
+        "t": "Maisons en construction",
+        "d": "Pour un prêt par étapes, l’évaluateur estime la valeur à l’achèvement, puis le pourcentage réalisé à chaque visite. Il lui faut plans, budget, permis et contrats. Un matériau payé mais non posé sur le chantier n’est normalement pas compté comme travail terminé."
+      },
+      {
+        "t": "Condos du Metropolitan Centre",
+        "d": "Beaucoup de tours ont été livrées en peu de temps : reventes, cessions et locations d’investisseurs se font concurrence. Le rapport s’appuie sur des transactions conclues, précise si le stationnement est inclus et se méfie des listes de prix des promoteurs, qui ne sont pas des ventes."
+      },
+      {
+        "t": "Industriel de Concord et de la 400",
+        "d": "La gare de triage MacMillan du CN ancre une large zone de fabrication et de distribution. Taille, quais, hauteur libre et entreposage extérieur font la valeur. Un vieux local en copropriété transformé en salle d’exposition ou de réception exige de vérifier le zonage."
+      }
+    ],
+    "context": [
+      "Vaughan était un canton rural de moulins et de carrefours, et quatre de ses villages, Kleinburg-Nashville, Woodbridge, Maple et Thornhill, comptent aujourd’hui un district de conservation du patrimoine. Une maison inscrite ou désignée peut exiger une autorisation pour les fenêtres, le revêtement ou un agrandissement, et le lot intéresse surtout qui accepte ces limites. Hors des noyaux, l’urbanisation n’a vraiment commencé que tard au XXe siècle. Les transitions sont donc brusques : une ferme centenaire, une station-service et des rangées neuves peuvent partager un carrefour.",
+      "La Humber et sa branche est donnent à Woodbridge et à Kleinburg des vallons boisés, des plateaux et, dans le bas du village, des règles d’inondation. Le nord touche la Ceinture de verdure et la moraine d’Oak Ridges : une terre rurale ne s’y évalue pas comme si les services urbains étaient au coin de la rue. Un nouvel hôpital près de Major Mackenzie Drive et de Jane Street donne à Maple un autre pôle d’emploi. À côté, Canada’s Wonderland amène circulation et bruit saisonniers, que remarquera l’acheteur des rues voisines."
+    ],
+    "faq": [
+      {
+        "q": "Ma maison a coûté plus cher à bâtir que le prix de vente des voisines. L’évaluation en tiendra-t-elle compte?",
+        "a": "La méthode du coût peut figurer au rapport, mais elle est rapprochée de ce que paient les acheteurs. Si la maison dépasse la norme du quartier, l’écart apparaît comme désuétude. Des factures détaillées restent utiles pour démontrer une qualité invisible en photo."
+      },
+      {
+        "q": "Peut-on évaluer mon condo du Vaughan Metropolitan Centre avant l’enregistrement de l’immeuble?",
+        "a": "En général, oui. L’évaluateur utilise le contrat d’achat, le plan et une visite si vous occupez déjà les lieux. Le rapport indique que le titre n’est pas encore enregistré et s’appuie sur des ventes conclues dans des tours comparables proches du métro."
+      },
+      {
+        "q": "Pour l’évaluation, Thornhill relève-t-il de Vaughan ou de Markham?",
+        "a": "Des deux. La rue Yonge sert de limite : Vaughan à l’ouest, Markham à l’est. L’évaluateur consigne la bonne municipalité pour les taxes et le zonage, mais peut retenir des ventes des deux côtés quand l’âge des maisons, les écoles et les lots concordent."
+      },
+      {
+        "q": "Nous avons quelques acres au nord de Kirby Road. Comment traite-t-on un développement futur?",
+        "a": "On part de ce que permettent aujourd’hui les documents d’urbanisme. La Ceinture de verdure ou la moraine peut exclure tout lotissement. Hors de ces limites, l’évaluateur étudie l’échéance, les services et les ventes de terres semblables, sans tenir l’approbation pour acquise."
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "edmonton",
+  "province": "alberta",
+  "region": null,
+  "published": true,
+  "near": [
+    "calgary",
+    "saskatoon",
+    "kelowna",
+    "swift-current"
+  ],
+  "en": {
+    "name": "Edmonton",
+    "blurb": "Downtown, Old Strathcona and communities across the capital region of Alberta.",
+    "market": "Edmonton's valuation work spans wide ground: early twentieth-century homes in Glenora, Westmount and the Highlands, postwar bungalows on generous lots in Parkview and Ottewell, the infill duplexes and garden suites now joining them, and newer subdivisions in Windermere, Terwillegar and The Meadows. Downtown and Ice District condominiums rely on entirely different comparable evidence. Energy-sector transfers, secondary-suite conversions and acreages toward Leduc and Sherwood Park add financing, capital gains and relocation files.",
+    "areas": [
+      "Old Strathcona",
+      "Garneau",
+      "Glenora",
+      "Westmount",
+      "Highlands",
+      "Beverly",
+      "Jasper Place",
+      "Mill Woods",
+      "Windermere",
+      "Terwillegar",
+      "Blatchford",
+      "St. Albert",
+      "Sherwood Park",
+      "Spruce Grove"
+    ],
+    "areasText": "Strathcona, Beverly and Jasper Place all had their own councils once, and each left a distinct housing stock. Strathcona's grid holds walkable character streets near Whyte Avenue; Beverly keeps modest houses close to the river valley; Jasper Place is where many wide lots have been split for skinny homes. Mill Woods, laid out from the 1970s, mixes detached houses with townhouse complexes. St. Albert and Sherwood Park sit outside the city altogether and are compared mainly with themselves.",
+    "types": [
+      {
+        "t": "Mature-neighbourhood houses",
+        "d": "Age is only the starting point. Reports look at foundation movement, sewer line condition, wiring, window replacement and whether additions had permits. In Westmount or the Highlands, original woodwork and an intact facade can be an asset, provided the mechanical systems have kept pace."
+      },
+      {
+        "t": "Infill duplexes, rowhouses and garden suites",
+        "d": "Side-by-side units on a former single lot are now common around the university and in the west end. Each titled half is analysed with its own land share, garage and basement suite, using sales of similar age instead of the older house it replaced."
+      },
+      {
+        "t": "Downtown and bare-land condos",
+        "d": "From converted warehouses on 104 Street to townhouse sites in Mill Woods, the term condo covers very different things. The plan type matters, because the corporation may insure a whole building in one case and little beyond roads and landscaping in another."
+      },
+      {
+        "t": "Country residential parcels",
+        "d": "Strathcona, Parkland, Sturgeon and Leduc counties each have their own subdivision patterns. Trucked-in water and a cistern, a mound or field septic system, outbuildings and distance on gravel are checked individually, as two parcels of equal size can differ sharply in usefulness."
+      }
+    ],
+    "context": [
+      "The North Saskatchewan River valley cuts through the entire city and creates its most prized addresses, from Windsor Park to the edges of Riverbend. A lot at the top of the bank also raises questions about slope stability, setbacks and what can be rebuilt, so geotechnical reports are useful when they exist. Parts of the Beverly and Highlands area lie over old coal workings. Farther out, clay soils and hard winters explain why cracked basement walls come up so often in inspections.",
+      "Demand is anchored by the provincial government, the University of Alberta and its hospital district, and the industrial belt running through Nisku and Strathcona County's refineries. These do not move in step, so a relocation file in Leduc and a rental near Garneau answer to separate forces. Zoning was rewritten in 2024 to allow more homes on ordinary residential lots, and buyers now weigh that potential. LRT extensions and the redevelopment of the former downtown airport as Blatchford add further distinctions."
+    ],
+    "faq": [
+      {
+        "q": "Does a ravine lot in Edmonton always add value?",
+        "a": "Buyers like the privacy and the view, but the premium depends on usable yard, distance from the top of bank and any sign of erosion. The appraiser relies on paired sales in the same neighbourhood where possible and mentions restrictions that limit an addition or a new build."
+      },
+      {
+        "q": "There is a skinny home on each side of mine. Does that change my value?",
+        "a": "It may show that builders are active on your block, which supports land value for a wide lot. It can also mean less light and privacy for the existing house. Both effects are examined, using sales of lots and of lived-in homes on nearby streets."
+      },
+      {
+        "q": "Can the garden suite behind my house be counted in the appraisal?",
+        "a": "Yes, when it is a permitted dwelling. Its size, services, parking and rent are described separately from the main house. Because sales with garden suites are still less common than sales with basement suites, the report may also use the income it produces to test the result."
+      },
+      {
+        "q": "Our family home is on an acreage near Stony Plain. What will be inspected?",
+        "a": "Expect questions about the well or cistern, the septic system and its last service, the shop, fencing and any land rented to a farmer. Survey documents and pipeline or utility rights-of-way are helpful too, since an easement can remove part of the parcel from practical use."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Edmonton",
+    "at": "à Edmonton",
+    "blurb": "Le centre-ville, Old Strathcona et les communautés de la région de la capitale de l’Alberta.",
+    "market": "À Edmonton, l’évaluation immobilière couvre un éventail très large : maisons du début du XXe siècle à Glenora, Westmount et Highlands, bungalows d’après-guerre sur de grands terrains à Parkview et Ottewell, duplex de densification et pavillons-jardins qui s’y ajoutent, puis quartiers récents de Windermere, Terwillegar et The Meadows. Les copropriétés du centre-ville et de l’Ice District reposent sur des comparables tout autres. Mutations du secteur énergétique, logements secondaires et propriétés rurales vers Leduc et Sherwood Park amènent des dossiers de financement, de gain en capital et de relocalisation.",
+    "areas": [
+      "Old Strathcona",
+      "Garneau",
+      "Glenora",
+      "Westmount",
+      "Highlands",
+      "Beverly",
+      "Jasper Place",
+      "Mill Woods",
+      "Windermere",
+      "Terwillegar",
+      "Blatchford",
+      "St. Albert",
+      "Sherwood Park",
+      "Spruce Grove"
+    ],
+    "areasText": "Strathcona, Beverly et Jasper Place ont déjà eu leur propre conseil municipal, et chacune a laissé un parc distinct. Strathcona offre des rues anciennes et piétonnes près de l’avenue Whyte ; Beverly, des maisons modestes près de la vallée ; Jasper Place, de larges lots souvent divisés pour des maisons étroites. Mill Woods, aménagé à partir des années 1970, mêle maisons isolées et ensembles en rangée. St. Albert et Sherwood Park sont hors de la ville et se comparent surtout à eux-mêmes.",
+    "types": [
+      {
+        "t": "Maisons des quartiers matures",
+        "d": "L’âge n’est qu’un point de départ. On examine les mouvements de fondation, l’égout, le câblage, les fenêtres et les permis des agrandissements. À Westmount ou Highlands, des boiseries d’origine et une façade intacte peuvent être un atout, à condition que la mécanique ait suivi."
+      },
+      {
+        "t": "Duplex, rangées et pavillons-jardins",
+        "d": "Deux unités côte à côte sur un ancien lot simple sont devenues courantes près de l’université et dans l’ouest. Chaque moitié titrée s’analyse avec sa part de terrain, son garage et son logement au sous-sol, à partir de ventes du même âge."
+      },
+      {
+        "t": "Condos du centre et copropriétés de terrain",
+        "d": "Des entrepôts convertis de la 104e Rue aux maisons en rangée de Mill Woods, le mot condo recouvre des réalités très différentes. Le type de plan compte : le syndicat peut assurer tout l’immeuble dans un cas et à peine plus que les allées dans l’autre."
+      },
+      {
+        "t": "Résidences de campagne",
+        "d": "Les comtés de Strathcona, Parkland, Sturgeon et Leduc ont chacun leurs façons de lotir. Citerne remplie par camion, installation septique, dépendances et distance sur gravier se vérifient une à une, car deux terrains de même superficie peuvent offrir une utilité très inégale."
+      }
+    ],
+    "context": [
+      "La vallée de la rivière Saskatchewan Nord traverse toute la ville et crée ses adresses les plus recherchées, de Windsor Park aux abords de Riverbend. Un terrain en haut de talus soulève aussi des questions de stabilité, de marges de recul et de reconstruction ; un rapport géotechnique, s’il existe, est alors précieux. Une partie de Beverly et de Highlands repose sur d’anciennes galeries de charbon. Ailleurs, les sols argileux et les hivers rigoureux expliquent la fréquence des fissures dans les murs de sous-sol.",
+      "La demande s’appuie sur le gouvernement provincial, l’Université de l’Alberta et son pôle hospitalier, ainsi que sur la ceinture industrielle de Nisku et des raffineries de Strathcona County. Ces moteurs n’évoluent pas ensemble : une relocalisation à Leduc et un logement locatif près de Garneau obéissent à des forces distinctes. Le zonage, refondu en 2024, permet plus de logements sur un lot ordinaire, et les acheteurs en tiennent compte. Les prolongements du train léger et le redéveloppement de l’ancien aéroport, Blatchford, créent d’autres nuances."
+    ],
+    "faq": [
+      {
+        "q": "Un terrain en bordure de ravin vaut-il toujours plus cher à Edmonton?",
+        "a": "Les acheteurs aiment l’intimité et la vue, mais la prime dépend de la cour utilisable, de la distance du haut de talus et des signes d’érosion. L’évaluateur cherche des ventes jumelées dans le même quartier et mentionne les contraintes qui limitent un agrandissement ou une construction neuve."
+      },
+      {
+        "q": "Il y a une maison étroite neuve de chaque côté de la mienne. Quel effet?",
+        "a": "Cela peut indiquer que les constructeurs sont actifs dans votre rue, ce qui soutient la valeur d’un lot large. La maison existante peut par contre y perdre en lumière et en intimité. Les deux effets s’examinent à partir de ventes de terrains et de maisons habitées à proximité."
+      },
+      {
+        "q": "Mon pavillon-jardin compte-t-il dans l’évaluation?",
+        "a": "Oui, s’il s’agit d’un logement autorisé. Sa superficie, ses services, son stationnement et son loyer sont décrits à part de la maison. Comme les ventes de ce type restent moins courantes que celles avec logement au sous-sol, le rapport peut aussi s’appuyer sur le revenu pour valider le résultat."
+      },
+      {
+        "q": "Notre maison est sur un grand terrain près de Stony Plain. Que va-t-on inspecter?",
+        "a": "Attendez-vous à des questions sur le puits ou la citerne, l’installation septique et son dernier entretien, l’atelier, les clôtures et les terres louées à un agriculteur. Le certificat d’arpentage et les servitudes de pipeline sont utiles, car une servitude peut soustraire une partie du terrain à l’usage courant."
+      }
+    ]
+  }
+}

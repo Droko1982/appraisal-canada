@@ -1,0 +1,137 @@
+{
+  "slug": "north-york",
+  "province": "ontario",
+  "region": "gta",
+  "published": false,
+  "near": [
+    "toronto",
+    "vaughan",
+    "scarborough",
+    "richmond-hill",
+    "markham",
+    "etobicoke"
+  ],
+  "en": {
+    "name": "North York",
+    "blurb": "From Willowdale and the Yonge–Sheppard towers to Don Mills, Bayview Village, York Mills and Downsview, we help you find an independent appraiser for condos, custom homes and commercial property across North York.",
+    "market": "North York, the northern district of the City of Toronto, holds two very different markets side by side. Along Yonge Street between Sheppard and Finch, the North York Centre condo towers trade on subway access, floor plate and building age. A few blocks away, Willowdale's original bungalows on wide lots are giving way to large custom builds, so land value and rebuild potential often outweigh the existing house. Ravine lots in York Mills and estate properties near the Bridle Path each need their own comparable set.",
+    "areas": [
+      "Willowdale",
+      "Lansing",
+      "Newtonbrook",
+      "Bayview Village",
+      "York Mills",
+      "Hoggs Hollow",
+      "Don Mills",
+      "Flemingdon Park",
+      "Lawrence Manor",
+      "Bathurst Manor",
+      "Downsview",
+      "Humber Summit",
+      "Parkway Forest"
+    ],
+    "areasText": "East of Yonge, school catchments and subway stops pull buyers toward Willowdale East and Bayview Village. West of Bathurst, prices respond more to lot width, highway access and the condition of the postwar house. York Mills and Hoggs Hollow trade in a much thinner luxury market where one unusual sale can mislead. Flemingdon Park and Parkway Forest are mostly apartments. Humber Summit mixes bungalows with industrial streets, so noise and truck routes enter the comparison.",
+    "types": [
+      {
+        "t": "Custom homes on former bungalow lots",
+        "d": "Two new houses of the same size can differ in ceiling height, finishes, basement walkout and build quality. The appraiser needs plans, measured floor area and a list of upgrades, and has to avoid crediting an over-built house with money the street will not return."
+      },
+      {
+        "t": "Original postwar bungalows",
+        "d": "In Willowdale or Lansing the buyer may intend to demolish. Frontage, depth, grade, trees and what zoning allows become the main variables, and the best comparables may be other teardown sales instead of renovated bungalows on the same block."
+      },
+      {
+        "t": "Condo towers near Yonge and Sheppard",
+        "d": "Direct indoor subway access, unit exposure over Yonge Street and building age set prices apart. Large 1980s and 1990s suites offer space that newer towers lack, yet they often come with higher common expenses, so price per square foot alone is a poor guide."
+      },
+      {
+        "t": "Flex, office and light industrial",
+        "d": "Older single-storey units around Dufferin, Keele and Finch are judged on clear height, loading, power and yard space. Suburban offices near Consumers Road raise a different issue: vacancy, repositioning cost and whether the land has another probable use."
+      }
+    ],
+    "context": [
+      "North York was farmland and small crossroads villages until the building boom after the Second World War. Don Mills, laid out in the 1950s as a planned community with greenbelts, curving streets and a central shopping area, became a model for Canadian suburbs. Its modest modernist houses now sit on land that supports much larger ones. Elsewhere, small cottages, split-levels and slab apartment buildings went up side by side, which is why year built and lot plan belong near the top of any file.",
+      "The branches of the Don cross the district on the east and Black Creek on the west. Valley-edge homes in Hoggs Hollow or near the ravines can have slope, drainage and tree constraints that are invisible from the road. At Downsview, the end of airport operations opened a very large site to long-term redevelopment, and nearby owners sometimes ask whether future plans count today. York University's Keele campus also shapes the rental pattern, with houses near it divided into rooms or secondary units."
+    ],
+    "faq": [
+      {
+        "q": "Should I appraise my old Willowdale bungalow as a house or as a lot?",
+        "a": "The appraiser decides after studying highest and best use. If sales show builders outbidding families for similar sites, land value will lead. If the house is updated and the lot is ordinary, its livability may still set the price. The report explains which conclusion applies."
+      },
+      {
+        "q": "Is my condo worth more because the building connects to the subway?",
+        "a": "Often buyers do pay for it, but the effect has to be read from sales, not assumed. Comparing connected and unconnected towers around Sheppard–Yonge or Finch, with similar age and unit size, is the usual way to isolate it."
+      },
+      {
+        "q": "We are separating and own a custom house near Bayview. What should we gather?",
+        "a": "Architectural drawings, the building permit, occupancy date, a list of finishes and any survey are the most useful. High-end homes have few close matches, so good documents help the appraiser support size and quality adjustments that both sides can follow."
+      },
+      {
+        "q": "Do redevelopment plans near Downsview change what my home is worth now?",
+        "a": "Only to the extent that buyers already act on them. An appraiser can note approved plans and look for their influence in recent transactions, but a value based on a project that has not been built, or on zoning not yet granted, needs clear assumptions."
+      }
+    ]
+  },
+  "fr": {
+    "name": "North York",
+    "at": "à North York",
+    "blurb": "De Willowdale et des tours Yonge–Sheppard à Don Mills, Bayview Village, York Mills et Downsview, nous vous aidons à trouver un évaluateur indépendant pour un condo, une maison sur mesure ou un immeuble commercial à North York.",
+    "market": "North York, le secteur nord de la Ville de Toronto, réunit deux marchés très différents. Le long de la rue Yonge, entre Sheppard et Finch, les tours de North York Centre s’évaluent selon l’accès au métro, la superficie et l’âge de l’immeuble. À quelques rues de là, les bungalows d’origine de Willowdale cèdent la place à de grandes maisons sur mesure : la valeur du terrain l’emporte souvent sur celle du bâtiment. Les ravins de York Mills et les propriétés près du Bridle Path exigent leurs propres comparables.",
+    "areas": [
+      "Willowdale",
+      "Lansing",
+      "Newtonbrook",
+      "Bayview Village",
+      "York Mills",
+      "Hoggs Hollow",
+      "Don Mills",
+      "Flemingdon Park",
+      "Lawrence Manor",
+      "Bathurst Manor",
+      "Downsview",
+      "Humber Summit",
+      "Parkway Forest"
+    ],
+    "areasText": "À l’est de Yonge, les bassins scolaires et le métro attirent les acheteurs vers Willowdale Est et Bayview Village. À l’ouest de Bathurst, les prix suivent plutôt la largeur du terrain, l’accès autoroutier et l’état de la maison d’après-guerre. York Mills et Hoggs Hollow forment un marché de luxe étroit, où une seule vente atypique peut induire en erreur. Flemingdon Park et Parkway Forest comptent surtout des appartements. Humber Summit mêle bungalows et rues industrielles.",
+    "types": [
+      {
+        "t": "Maisons sur mesure sur d’anciens lots de bungalows",
+        "d": "Deux maisons neuves de même superficie peuvent différer par la hauteur des plafonds, les finitions ou la qualité de construction. Il faut les plans, une superficie mesurée et la liste des améliorations, sans créditer un excès que la rue ne rembourserait pas."
+      },
+      {
+        "t": "Bungalows d’après-guerre d’origine",
+        "d": "À Willowdale ou à Lansing, l’acheteur prévoit parfois de démolir. Façade, profondeur, dénivelé, arbres et zonage deviennent les variables principales, et les ventes d’autres maisons à démolir sont parfois de meilleurs comparables que les bungalows rénovés du même îlot."
+      },
+      {
+        "t": "Tours de condos près de Yonge et Sheppard",
+        "d": "L’accès intérieur au métro, l’orientation et l’âge de l’immeuble créent les écarts. Les grands logements des années 1980 et 1990 offrent un espace rare dans les tours neuves, mais souvent avec des charges plus élevées : le prix au pied carré ne suffit pas."
+      },
+      {
+        "t": "Bureaux et industriel léger",
+        "d": "Autour de Dufferin, Keele et Finch, les vieux locaux d’un étage se jugent à la hauteur libre, au quai, à la puissance électrique et à la cour. Près de Consumers Road, les bureaux posent plutôt la question de l’inoccupation, de la remise à niveau et d’un autre usage du terrain."
+      }
+    ],
+    "context": [
+      "North York est resté un territoire de fermes et de petits villages jusqu’à l’essor de l’après-guerre. Don Mills, dessiné dans les années 1950 comme une communauté planifiée avec bandes vertes, rues courbes et centre commercial, a servi de modèle aux banlieues canadiennes. Ses maisons modernistes modestes occupent des lots qui en accueilleraient de bien plus grandes. Ailleurs, petites maisons, demi-niveaux et barres d’appartements ont poussé côte à côte : l’année de construction et le plan de lot sont donc des données de départ.",
+      "Les branches du Don traversent le secteur à l’est, et le ruisseau Black Creek à l’ouest. À Hoggs Hollow ou au bord des ravins, la pente, le drainage et les arbres protégés imposent des limites qu’on ne voit pas de la rue. À Downsview, la fin des activités de l’aéroport a ouvert un très vaste site à un réaménagement à long terme, et des voisins demandent si ces projets comptent déjà. Le campus Keele de l’Université York influence aussi la location, avec des maisons divisées en chambres ou en logements accessoires."
+    ],
+    "faq": [
+      {
+        "q": "Mon vieux bungalow de Willowdale s’évalue-t-il comme une maison ou comme un terrain?",
+        "a": "L’évaluateur tranche après l’analyse de l’usage le meilleur et le plus profitable. Si les constructeurs surenchérissent pour des lots semblables, le terrain domine. Si la maison est à jour et le lot ordinaire, son confort peut encore fixer le prix."
+      },
+      {
+        "q": "Mon condo vaut-il plus parce que la tour communique avec le métro?",
+        "a": "Les acheteurs paient souvent cet avantage, mais il doit se lire dans les ventes. On l’isole en comparant des tours reliées et non reliées autour de Sheppard–Yonge ou de Finch, d’âge semblable et avec des logements de même taille."
+      },
+      {
+        "q": "Nous nous séparons et possédons une maison sur mesure près de Bayview. Que préparer?",
+        "a": "Les plans d’architecte, le permis, la date d’occupation, la liste des finitions et le plan d’arpentage s’il existe. Ces maisons ont peu d’équivalents : de bons documents aident l’évaluateur à appuyer des ajustements que les deux parties peuvent suivre."
+      },
+      {
+        "q": "Les projets autour de Downsview modifient-ils déjà la valeur de ma maison?",
+        "a": "Seulement si les acheteurs en tiennent déjà compte. L’évaluateur peut signaler les plans approuvés et chercher leur effet dans les transactions récentes. Une valeur fondée sur un projet non bâti ou un zonage non accordé exige des hypothèses clairement énoncées."
+      }
+    ]
+  }
+}

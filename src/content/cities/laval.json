@@ -1,0 +1,139 @@
+{
+  "slug": "laval",
+  "province": "quebec",
+  "region": null,
+  "published": true,
+  "near": [
+    "montreal",
+    "longueuil",
+    "hawkesbury",
+    "sherbrooke",
+    "gatineau",
+    "ottawa"
+  ],
+  "en": {
+    "name": "Laval",
+    "blurb": "Chomedey to Sainte-Rose, Vimont to Sainte-Dorothée: homes, condos and commercial property just north of Montréal.",
+    "market": "Built on Île Jésus from fourteen former municipalities, Laval still reads as a set of distinct villages: riverside heritage housing in Old Sainte-Rose, bungalow streets through Vimont and Auteuil, and dense towers clustered around the Montmorency métro station and Carrefour Laval. A protected agricultural zone survives in Sainte-Dorothée and Saint-François, where greenhouses and farmland are valued under provincial land-use rules rather than as development sites.",
+    "areas": [
+      "Chomedey",
+      "Sainte-Rose",
+      "Vimont",
+      "Auteuil",
+      "Fabreville",
+      "Laval-des-Rapides",
+      "Pont-Viau",
+      "Duvernay",
+      "Saint-Vincent-de-Paul",
+      "Saint-François",
+      "Sainte-Dorothée",
+      "Laval-Ouest",
+      "Laval-sur-le-Lac",
+      "Îles-Laval"
+    ],
+    "areasText": "In the south, Pont-Viau, Laval-des-Rapides and Chomedey filled in near the bridges, and small rental buildings, duplexes and condos are plentiful. Northward, Fabreville and Auteuil move more to the rhythm of the single-family house. Duvernay has settled bungalow streets as well as newer projects. At the western tip, Laval-sur-le-Lac is a world of its own, with large lots and a golf club, whereas Laval-Ouest still has summer cottages turned into year-round homes.",
+    "types": [
+      {
+        "t": "Bungalows and split-levels",
+        "d": "Many date from the 1950s to the 1970s and have been updated in stages. Finished basement, separate entrance, windows, rear addition: the task is to tell apart what genuinely improves the way the house works from what simply reflects the owner's taste."
+      },
+      {
+        "t": "Condos near the métro",
+        "d": "Around Montmorency, De La Concorde and Cartier stations, recent towers rub shoulders with brick walk-ups. The walk to the platform, parking, storage locker, traffic noise and competition from new units still being sold by developers all enter the comparison."
+      },
+      {
+        "t": "Riverside properties",
+        "d": "Shorelines on the Rivière des Mille Îles and Rivière des Prairies are very uneven: dock or no dock, water depth, retaining wall, past high water. Next-door neighbours may call for different sales if one house has been raised and the other has not."
+      },
+      {
+        "t": "Industrial and office space",
+        "d": "Along Autoroutes 13, 15 and 440, industrial condos and warehouses are judged on clear height, loading docks, proportion of office space and leases in force. Close to Carrefour Laval, exposure and customer traffic take over as the main considerations."
+      }
+    ],
+    "context": [
+      "A city surrounded by water inevitably inherits the question of floods. Those of 2017 and 2019 affected the Îles-Laval in particular, along with low-lying streets in the west of the island. A current certificate of location, the lot's flood elevation and a description of protective work answer the first thing a lender will ask. Inland, the issues change: drainage, Hydro-Québec easements, or an overpass or rail line close to the back fence.",
+      "The 1965 merger gathered villages, resort spots and market-garden land under a single name. Traces remain easy to see: the old cores of Sainte-Rose and Saint-Vincent-de-Paul, summer cottages by the banks, farm roads at both ends of the island. A citywide average therefore says little about any particular property. The métro's arrival in 2007 added a layer of density in the south, and reliance on a handful of bridges means buyers look closely at where a house sits relative to the crossings."
+    ],
+    "faq": [
+      {
+        "q": "My basement in Vimont has a suite for my mother. Does it add value?",
+        "a": "That depends on what is authorized and what another household could do with it. A compliant intergenerational suite with its own entrance and bathroom appeals to some buyers; one built without a permit will more likely be treated as finished basement space. The municipal permit is the first document to provide."
+      },
+      {
+        "q": "Water got into my house in 2019. Do I need to tell the appraiser?",
+        "a": "Yes, in detail: how high it came, rooms affected, repairs, backwater valve, raised foundation or new drain. A flood in the past does not condemn a property, but it guides which sales are chosen. An omission discovered later by the lender or buyer would do more harm to the report's credibility."
+      },
+      {
+        "q": "Why is the City's roll value different from an individual appraisal?",
+        "a": "The municipal assessment roll handles thousands of buildings at once, using a common reference date and often no recent visit. An appraiser working for you inspects the house, sees the new kitchen or the tired roof, and picks sales close to the date you care about."
+      },
+      {
+        "q": "A developer is interested in my land in Saint-François. Is it worth building-lot value?",
+        "a": "Nothing justifies assuming so. The starting point is the use legally permitted today: if the parcel is zoned agricultural, the search is for farmland with similar soil, drainage and road frontage. Any hope of rezoning has to be demonstrated, not taken for granted."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Laval",
+    "at": "à Laval",
+    "blurb": "De Chomedey à Sainte-Rose, de Vimont à Sainte-Dorothée : maisons, condos et propriétés commerciales juste au nord de Montréal.",
+    "market": "Constituée sur l’île Jésus à partir de quatorze anciennes municipalités, Laval se lit encore comme une série de villages distincts : maisons patrimoniales en bordure de rivière au Vieux-Sainte-Rose, rues de bungalows à Vimont et Auteuil, et tours d’habitation regroupées autour de la station de métro Montmorency et du Carrefour Laval. Une zone agricole protégée subsiste à Sainte-Dorothée et à Saint-François, où serres et terres cultivées sont évaluées selon le zonage agricole provincial plutôt que comme terrains à développer.",
+    "areas": [
+      "Chomedey",
+      "Sainte-Rose",
+      "Vimont",
+      "Auteuil",
+      "Fabreville",
+      "Laval-des-Rapides",
+      "Pont-Viau",
+      "Duvernay",
+      "Saint-Vincent-de-Paul",
+      "Saint-François",
+      "Sainte-Dorothée",
+      "Laval-Ouest",
+      "Laval-sur-le-Lac",
+      "Îles-Laval"
+    ],
+    "areasText": "Au sud, Pont-Viau, Laval-des-Rapides et Chomedey se sont densifiés près des ponts : petits immeubles locatifs, duplex et condos y sont nombreux. Au nord, Fabreville et Auteuil vivent davantage au rythme de l’unifamiliale. Duvernay réunit des bungalows établis et des projets plus récents. À l’ouest, Laval-sur-le-Lac forme un monde à part, avec ses grands terrains et son club de golf, alors que Laval-Ouest conserve d’anciens chalets devenus résidences permanentes.",
+    "types": [
+      {
+        "t": "Bungalows et maisons à paliers",
+        "d": "Beaucoup datent des années 1950 à 1970 et ont été rénovés par étapes. Sous-sol fini, entrée distincte, fenêtres, agrandissement arrière : il s’agit de séparer ce qui améliore vraiment l’usage de ce qui relève du goût personnel du propriétaire."
+      },
+      {
+        "t": "Condos près du métro",
+        "d": "Autour des stations Montmorency, De La Concorde et Cartier, des tours récentes côtoient des immeubles de brique sans ascenseur. Trajet à pied, stationnement, casier, bruit routier et concurrence des unités neuves offertes par les promoteurs entrent dans la comparaison."
+      },
+      {
+        "t": "Propriétés riveraines",
+        "d": "Les rives de la rivière des Mille Îles et de la rivière des Prairies sont très inégales : quai possible ou non, profondeur d’eau, mur de soutènement, historique de crue. Deux voisines peuvent s’appuyer sur des ventes différentes si l’une est surélevée et l’autre pas."
+      },
+      {
+        "t": "Industriel et bureaux",
+        "d": "Le long des autoroutes 13, 15 et 440, condos industriels et entrepôts se jugent à la hauteur libre, aux quais de chargement, à la proportion de bureaux et aux baux en vigueur. Aux abords du Carrefour Laval, visibilité et achalandage prennent le dessus."
+      }
+    ],
+    "context": [
+      "Une ville entourée d’eau hérite forcément de la question des crues. Celles de 2017 et de 2019 ont touché notamment les Îles-Laval et des rues basses de l’ouest de l’île. Un certificat de localisation à jour, la cote inondable du terrain et la description des travaux de protection permettent de répondre à la première interrogation d’un prêteur. À l’intérieur des terres, les enjeux changent : drainage, servitudes d’Hydro-Québec, proximité d’un viaduc ou d’une voie ferrée.",
+      "La fusion de 1965 a rassemblé des villages, des lieux de villégiature et des terres maraîchères sous un seul nom. Les traces en restent visibles : noyaux anciens de Sainte-Rose et de Saint-Vincent-de-Paul, chalets d’été près des berges, rangs agricoles aux deux extrémités de l’île. Une moyenne lavalloise dit donc peu de chose d’une propriété précise. L’arrivée du métro en 2007 a ajouté une couche de densité au sud, et la dépendance à quelques ponts fait de la position par rapport aux traversées un critère que les acheteurs regardent de près."
+    ],
+    "faq": [
+      {
+        "q": "Mon sous-sol à Vimont comprend un logement pour ma mère. Est-ce que cela ajoute de la valeur?",
+        "a": "Cela dépend de ce qui est autorisé et de ce qu’un autre ménage pourrait en faire. Un logement intergénérationnel conforme, avec entrée et salle de bain, attire certains acheteurs ; un aménagement sans permis sera plutôt traité comme un sous-sol fini. Le permis municipal est la première pièce à fournir."
+      },
+      {
+        "q": "L’eau est entrée chez moi en 2019. Dois-je en parler à l’évaluateur?",
+        "a": "Oui, et avec des détails : hauteur atteinte, pièces touchées, réparations, clapet, surélévation ou nouveau drain. Le passé inondé ne condamne pas une propriété, mais il oriente le choix des ventes. Une omission découverte plus tard par le prêteur ou l’acheteur nuirait davantage à la crédibilité du rapport."
+      },
+      {
+        "q": "Pourquoi ma valeur au rôle de la Ville diffère-t-elle d’une évaluation individuelle?",
+        "a": "Le rôle d’évaluation municipale traite des milliers d’immeubles à la fois, selon une date de référence commune et souvent sans visite récente. L’évaluateur mandaté inspecte votre maison, constate la cuisine refaite ou le toit fatigué, puis choisit des ventes proches de la date qui vous intéresse."
+      },
+      {
+        "q": "Un promoteur s’intéresse à ma terre de Saint-François. Vaut-elle le prix d’un terrain à bâtir?",
+        "a": "Rien ne permet de le présumer. L’évaluateur part de l’usage légalement permis aujourd’hui : si le lot est en zone agricole, il cherche des ventes de terres comparables par leur sol, leur drainage et leur façade. Un espoir de changement de zonage doit être démontré, pas supposé."
+      }
+    ]
+  }
+}

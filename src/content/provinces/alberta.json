@@ -1,0 +1,22 @@
+{
+  "slug": "alberta",
+  "en": {
+    "name": "Alberta",
+    "at": "in Alberta",
+    "intro": "Inner-city infill, large suburban communities, acreages and energy-linked industrial property each follow their own market. Start with your city.",
+    "note": "Alberta municipalities assess most property at market value for taxation, using a July 1 valuation date set by provincial legislation and the physical condition of the property at the end of that year. By the time a tax notice arrives the figure is already dated, and it comes from mass appraisal rather than an inspection of your home. For a mortgage, a separation or an estate, the appraiser works from the property itself and from an effective date that suits the file. A Real Property Report, if you have one, is worth having ready."
+  },
+  "fr": {
+    "name": "Alberta",
+    "at": "en Alberta",
+    "intro": "Densification des quartiers centraux, grandes banlieues planifiées, acreages et immeubles industriels liés à l’énergie : chacun suit son propre marché. Commencez par votre ville.",
+    "note": "Les municipalités albertaines évaluent la plupart des propriétés à leur valeur marchande aux fins de l’impôt foncier, selon une date d’évaluation fixée au 1er juillet par la législation provinciale et l’état physique de la propriété à la fin de la même année. Lorsque l’avis arrive, le montant est donc déjà daté, et il provient d’une évaluation de masse plutôt que d’une visite de votre maison. Pour un prêt, une séparation ou une succession, l’évaluateur part de la propriété elle-même et d’une date de référence adaptée au dossier. Si vous avez un Real Property Report (plan d’arpentage), gardez-le à portée de main."
+  },
+  "sources": [
+    {
+      "en": "City of Calgary, property assessment FAQ",
+      "fr": "Ville de Calgary, questions sur l’évaluation foncière (en anglais)",
+      "url": "https://www.calgary.ca/property-owners/assessment/faq.html"
+    }
+  ]
+}

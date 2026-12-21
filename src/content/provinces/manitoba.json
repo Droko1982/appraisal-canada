@@ -1,0 +1,22 @@
+{
+  "slug": "manitoba",
+  "en": {
+    "name": "Manitoba",
+    "at": "in Manitoba",
+    "intro": "Winnipeg dominates the market, with character neighbourhoods and new suburbs a short drive apart. Start with your city.",
+    "note": "Property in Manitoba is reassessed for taxation every two years, and each reassessment is tied to a reference date set in law. The assessed value is what the property might reasonably have been expected to sell for on that date, between a willing seller and a willing buyer. The province itself points out that it may differ from an actual selling price. For a refinance, a separation or an estate, the date that counts is the one your file requires, and only an appraisal can be prepared as of that date."
+  },
+  "fr": {
+    "name": "Manitoba",
+    "at": "au Manitoba",
+    "intro": "Winnipeg domine le marché, avec des quartiers anciens et de nouvelles banlieues à quelques minutes les uns des autres. Commencez par votre ville.",
+    "note": "Au Manitoba, les propriétés sont réévaluées tous les deux ans aux fins de l’impôt foncier, chaque fois selon une date de référence prévue par la loi. La valeur établie correspond au prix auquel on aurait raisonnablement pu s’attendre à cette date, entre un vendeur et un acheteur consentants. La province précise elle-même qu’elle peut différer d’un prix de vente réel. Pour un refinancement, une séparation ou une succession, la date qui compte est celle qu’exige votre dossier, et seule une évaluation peut être préparée à cette date."
+  },
+  "sources": [
+    {
+      "en": "Government of Manitoba, assessment FAQ",
+      "fr": "Gouvernement du Manitoba, questions sur l’évaluation (en anglais)",
+      "url": "https://www.gov.mb.ca/mao/public/faqs.aspx"
+    }
+  ]
+}

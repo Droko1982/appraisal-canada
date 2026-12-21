@@ -1,0 +1,28 @@
+{
+  "slug": "nova-scotia",
+  "slugFr": "nouvelle-ecosse",
+  "en": {
+    "name": "Nova Scotia",
+    "at": "in Nova Scotia",
+    "intro": "Peninsula Halifax, suburban Dartmouth and Bedford, and coastal homes on wells and septic systems are three different markets. Start with your city.",
+    "note": "Property Valuation Services Corporation (PVSC) assesses every property in Nova Scotia at market value as of January 1 of the year before the roll. Many homes also benefit from the Capped Assessment Program, which limits how much the taxable assessment can rise each year. The capped figure on a notice can therefore be well below market value, and should not be mistaken for it when a home is refinanced, divided between spouses or transferred in an estate."
+  },
+  "fr": {
+    "name": "Nouvelle-Écosse",
+    "at": "en Nouvelle-Écosse",
+    "intro": "La péninsule d’Halifax, les banlieues de Dartmouth et de Bedford et les maisons côtières sur puits et fosse septique forment trois marchés distincts. Commencez par votre ville.",
+    "note": "En Nouvelle-Écosse, la Property Valuation Services Corporation (PVSC) établit la valeur marchande de chaque propriété au 1er janvier de l’année précédant le rôle. Beaucoup de maisons profitent en plus du Capped Assessment Program, qui limite la hausse annuelle de l’évaluation imposable. Le montant plafonné inscrit sur l’avis peut donc être nettement inférieur à la valeur marchande. Il ne faut pas les confondre lorsqu’une maison est refinancée, partagée entre conjoints ou transmise par succession."
+  },
+  "sources": [
+    {
+      "en": "PVSC, assessment cycle",
+      "fr": "PVSC, cycle d’évaluation (en anglais)",
+      "url": "https://www.pvsc.ca/understand-your-assessment/assessment-cycle"
+    },
+    {
+      "en": "PVSC, Capped Assessment Program",
+      "fr": "PVSC, programme de plafonnement (en anglais)",
+      "url": "https://pvsc.ca/understand-your-assessment/capped-assessment-program"
+    }
+  ]
+}

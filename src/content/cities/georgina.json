@@ -1,0 +1,127 @@
+{
+  "slug": "georgina",
+  "province": "ontario",
+  "region": "durham-york",
+  "published": false,
+  "near": [
+    "innisfil",
+    "newmarket",
+    "bradford-west-gwillimbury",
+    "brock",
+    "aurora",
+    "barrie"
+  ],
+  "en": {
+    "name": "Georgina",
+    "blurb": "Keswick, Sutton, Jackson's Point, Pefferlaw and Udora, on and behind the south shore of Lake Simcoe. Georgina owners are matched with independent appraisers for waterfront homes, cottages, rural lots and commercial property.",
+    "market": "Georgina, the northernmost municipality in York Region, stretches along the south shore of Lake Simcoe, and much of its housing began as summer cottages. Many of those in Keswick, Jackson's Point and along the shoreline roads have since been winterized or rebuilt, so appraisals often hinge on construction quality, year-round access, and whether the property is on municipal services or a well and septic system. Shoreline additions and rebuilds are subject to the Lake Simcoe Protection Plan, which can limit what an owner may build. Keswick's newer subdivisions near Highway 404 serve commuters, Sutton and Pefferlaw keep a small-village character, and Sibbald Point Provincial Park anchors the eastern shore.",
+    "areas": [
+      "Keswick",
+      "Sutton",
+      "Jackson's Point",
+      "Pefferlaw",
+      "Udora",
+      "Roches Point",
+      "Island Grove",
+      "Willow Beach",
+      "Virginia",
+      "Belhaven",
+      "Baldwin",
+      "Ravenshoe"
+    ],
+    "areasText": "Keswick is really two markets, the former cottage grid by Cook's Bay and the planned neighbourhoods inland. Roches Point and Island Grove have some of the oldest and largest lake estates, while Willow Beach and Jackson's Point mix small converted cottages with new builds. Sutton has a historic high street. Pefferlaw and Udora follow rivers and woodland, and Belhaven, Baldwin and Ravenshoe are mostly farm and acreage country.",
+    "types": [
+      {
+        "t": "Direct and indirect waterfront",
+        "d": "Along Lake Drive, a public road can separate the house from its dock. The appraiser confirms who owns or may use the shore strip, because direct frontage, a lot across the road and deeded beach-association access are three different products."
+      },
+      {
+        "t": "Converted cottages",
+        "d": "Evidence of a proper conversion includes a frost-protected foundation, insulation, permanent heating and legal plumbing. Low ceilings, patchwork additions and shared lanes remain visible to buyers, however attractive the finishes, and are handled in the choice of comparables."
+      },
+      {
+        "t": "Keswick commuter homes",
+        "d": "Detached houses and townhouses near the 404 have ample sales. Lot width, walkout to a pond, finished basement and school or highway proximity do most of the work, with little need to go beyond Keswick for support."
+      }
+    ],
+    "context": [
+      "Municipal water and sewers reach Keswick, Sutton and the built-up shore between them, but not every road or hamlet. A service connection is one of the first facts to establish, since a neighbour only a few doors away may still depend on a well and holding tank. The Lake Simcoe Region Conservation Authority regulates the shoreline and rivers such as the Maskinonge, Black and Pefferlaw, and low land near their mouths can be flood-prone or wet for part of the year.",
+      "Shoreline ownership deserves special care here. The Town has been working through a plan for the strip along Lake Drive that would let eligible owners across the road acquire surplus shore land, and individual parcels may be at different stages. On Georgina Island and nearby Snake Island, cottages stand on leased land of the Chippewas of Georgina Island First Nation, so the length and terms of the lease weigh on value. Resort property around Jackson's Point and large woodlots inland complete an unusually varied municipality."
+    ],
+    "faq": [
+      {
+        "q": "My house is across Lake Drive from the water. Am I appraised as waterfront?",
+        "a": "Not automatically. The appraiser will want to see title documents, surveys and any agreement with the Town for the lakeside strip. Sales of other homes in the same position are the strongest guide, since buyers distinguish clearly between owning the shore and merely having used it for years."
+      },
+      {
+        "q": "We insulated our Willow Beach cottage ourselves. Will it count as year-round?",
+        "a": "That depends on what can be verified. Heating type, foundation, water-line depth, permits and winter road maintenance all matter. If the work was never inspected, the report should say so, and comparables may include both seasonal and four-season properties to bracket the answer."
+      },
+      {
+        "q": "Does a leasehold cottage on Georgina Island need a different kind of appraisal?",
+        "a": "Yes, because you hold a right to occupy the lot and not the land itself. Remaining term, rent reviews, transfer conditions and ferry or boat access come first. Freehold sales on the mainland are poor substitutes, and lenders may have their own requirements."
+      },
+      {
+        "q": "How are acreages near Pefferlaw and Udora compared?",
+        "a": "By usable ground, privacy and services more than by total size. Part of the parcel may be managed forest, river flat or wetland. Similar holdings in Brock, Uxbridge and East Gwillimbury often supplement local evidence, with attention to travel time and the quality of outbuildings."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Georgina",
+    "at": "à Georgina",
+    "blurb": "Keswick, Sutton, Jackson’s Point, Pefferlaw et Udora, sur la rive sud du lac Simcoe et derrière elle : les propriétaires de Georgina y trouvent un évaluateur indépendant pour maison riveraine, chalet, terrain rural ou commerce.",
+    "market": "Georgina, la municipalité la plus au nord de la région de York, s’étire le long de la rive sud du lac Simcoe, et une bonne partie de ses maisons étaient au départ des chalets d’été. Beaucoup de ceux de Keswick, de Jackson’s Point et des chemins riverains ont été isolés ou reconstruits : l’évaluation dépend donc souvent de la qualité de construction, de l’accès à l’année et du raccordement aux services municipaux ou à un puits et une fosse septique. Les travaux en rive sont soumis au Plan de protection du lac Simcoe, qui peut limiter ce qu’un propriétaire peut bâtir. Les quartiers récents de Keswick, près de l’autoroute 404, accueillent des navetteurs, Sutton et Pefferlaw gardent un air de village, et le parc provincial Sibbald Point marque la rive est.",
+    "areas": [
+      "Keswick",
+      "Sutton",
+      "Jackson’s Point",
+      "Pefferlaw",
+      "Udora",
+      "Roches Point",
+      "Island Grove",
+      "Willow Beach",
+      "Virginia",
+      "Belhaven",
+      "Baldwin",
+      "Ravenshoe"
+    ],
+    "areasText": "Keswick forme en fait deux marchés, l’ancienne trame de chalets près de la baie Cook et les quartiers planifiés plus loin du lac. Roches Point et Island Grove comptent de vieux et grands domaines riverains, alors que Willow Beach et Jackson’s Point mêlent petits chalets convertis et maisons neuves. Sutton a une rue principale historique. Pefferlaw et Udora suivent rivières et forêts, et Belhaven, Baldwin et Ravenshoe sont surtout agricoles.",
+    "types": [
+      {
+        "t": "Riverain direct ou indirect",
+        "d": "Le long de Lake Drive, un chemin public peut séparer la maison de son quai. L’évaluateur confirme qui possède ou peut utiliser la bande de rive, car la façade directe, le lot d’en face et l’accès par une association de plage sont trois produits différents."
+      },
+      {
+        "t": "Chalets convertis",
+        "d": "Une vraie conversion se reconnaît à ses fondations à l’abri du gel, à l’isolation, au chauffage permanent et à une plomberie conforme. Plafonds bas, rallonges disparates et ruelles partagées restent visibles pour l’acheteur, malgré de belles finitions."
+      },
+      {
+        "t": "Maisons de navetteurs à Keswick",
+        "d": "Près de la 404, les ventes de maisons individuelles et en rangée abondent. Largeur du lot, étang à l’arrière, sous-sol fini et proximité des écoles ou de l’autoroute expliquent les écarts, sans qu’il faille sortir de Keswick."
+      }
+    ],
+    "context": [
+      "L’aqueduc et les égouts desservent Keswick, Sutton et la rive bâtie qui les relie, mais pas tous les chemins ni tous les hameaux. Le raccordement est l’un des premiers faits à établir, car un voisin tout proche peut encore dépendre d’un puits et d’un réservoir de rétention. L’Office de protection de la nature de la région du lac Simcoe réglemente la rive et des rivières comme la Maskinonge, la Black et la Pefferlaw, dont les embouchures basses peuvent être inondables ou humides une partie de l’année.",
+      "La propriété de la rive demande ici une attention spéciale. La Ville mène un plan qui permettrait aux propriétaires admissibles d’en face d’acquérir des terrains riverains excédentaires le long de Lake Drive, et chaque parcelle peut en être à une étape différente. Sur l’île Georgina et l’île Snake, les chalets reposent sur des terres louées de la Première Nation des Chippewas de Georgina Island : la durée et les conditions du bail pèsent alors sur la valeur. Lieux de villégiature à Jackson’s Point et grands boisés de l’intérieur complètent ce portrait très varié."
+    ],
+    "faq": [
+      {
+        "q": "Ma maison est de l’autre côté de Lake Drive. Est-elle évaluée comme riveraine?",
+        "a": "Pas d’office. L’évaluateur voudra voir les titres, les plans d’arpentage et toute entente avec la Ville sur la bande riveraine. Les ventes de maisons dans la même situation sont le meilleur guide, car les acheteurs distinguent bien posséder la rive et l’avoir simplement utilisée pendant des années."
+      },
+      {
+        "q": "Nous avons isolé nous-mêmes notre chalet de Willow Beach. Compte-t-il comme habitable à l’année?",
+        "a": "Cela dépend de ce qui peut être vérifié : chauffage, fondations, profondeur de la conduite d’eau, permis et déneigement du chemin. Si les travaux n’ont jamais été inspectés, le rapport devrait le dire, et les comparables pourront inclure des propriétés saisonnières et quatre saisons."
+      },
+      {
+        "q": "Un chalet à bail sur l’île Georgina exige-t-il une autre forme d’évaluation?",
+        "a": "Oui, puisque vous détenez un droit d’occupation et non le sol. Durée restante, révision du loyer, conditions de cession et accès par traversier ou bateau passent en premier. Les ventes en pleine propriété sur la terre ferme les remplacent mal, et le prêteur peut avoir ses propres exigences."
+      },
+      {
+        "q": "Comment compare-t-on les grands terrains près de Pefferlaw et d’Udora?",
+        "a": "Par le terrain utilisable, l’intimité et les services plus que par la superficie totale. Une partie peut être en forêt aménagée, en plaine de rivière ou en milieu humide. Des propriétés de Brock, d’Uxbridge et d’East Gwillimbury complètent souvent les ventes locales."
+      }
+    ]
+  }
+}

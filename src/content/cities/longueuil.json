@@ -1,0 +1,133 @@
+{
+  "slug": "longueuil",
+  "province": "quebec",
+  "region": null,
+  "published": true,
+  "near": [
+    "montreal",
+    "laval",
+    "sherbrooke",
+    "hawkesbury",
+    "gatineau",
+    "quebec-city"
+  ],
+  "en": {
+    "name": "Longueuil",
+    "blurb": "From Vieux-Longueuil and Greenfield Park to Saint-Hubert and Taschereau Boulevard: plexes, condos, houses and commercial property on Montréal's South Shore.",
+    "market": "Longueuil has a great many post-war bungalows, owner-occupied duplexes and triplexes in Vieux-Longueuil, and condo towers clustered around the Longueuil–Université-de-Sherbrooke métro station. Saint-Hubert mixes 1960s subdivisions with the aerospace employment zone around the airport, while Greenfield Park, English-speaking by tradition, remains mostly a detached-home community. Plex refinancing, estates and the division of property between spouses are among the common reasons for an appraisal.",
+    "areas": [
+      "Vieux-Longueuil",
+      "Saint-Hubert",
+      "Greenfield Park",
+      "LeMoyne",
+      "Saint-Lambert",
+      "Brossard",
+      "Boucherville",
+      "Saint-Bruno-de-Montarville",
+      "La Prairie",
+      "Candiac",
+      "Chambly"
+    ],
+    "areasText": "Longueuil has three boroughs, but buyers often shop the entire urban area. Saint-Lambert, with its leafy streets and pre-war houses, does not draw the same clientele as Brossard, known for condos and large retail. Boucherville and Saint-Bruno-de-Montarville are chiefly single-family towns, one on the river and the other at the foot of its mountain. Tiny, dense LeMoyne feels closer to a Montréal plex district.",
+    "types": [
+      {
+        "t": "Post-war bungalows",
+        "d": "The model looks uniform; the condition is not. A heaved garage slab, cracks, drainage, a rebuilt basement or an added storey can put distance between twin bungalows in Saint-Hubert. The appraiser also asks whether a pyrite test has been done and what it concluded."
+      },
+      {
+        "t": "Duplexes and triplexes",
+        "d": "The owner living on the ground floor is a classic figure here. Income from the upper units, a basement apartment, usable yard and separate meters are recorded, then set against other South Shore plexes before anyone looks across to Montréal."
+      },
+      {
+        "t": "Condos by the métro",
+        "d": "River and skyline views, indoor access to the station, a pool, parking: a tower's amenities also push up its common fees. The analysis balances those advantages against the age of the building and the major repairs still to come."
+      },
+      {
+        "t": "Commercial and industrial",
+        "d": "Taschereau Boulevard lives by the car, so frontage, access and parking are decisive. In the airport district, attention turns to electrical capacity, clear height and how readily a building designed for a specialized use could be leased to someone else."
+      }
+    ],
+    "context": [
+      "Pyrite is the word every South Shore owner eventually hears. In some of the fill placed under concrete slabs in this region, the mineral has caused swelling that cracks basement and garage floors. A test result, proof of corrective work and a simple lack of information do not carry the same weight with a buyer. The appraiser makes no diagnosis, but reports the documents obtained and looks for sales in which the situation was comparable.",
+      "Municipal history explains the patchwork of streets. The former Ville Jacques-Cartier, merged with Longueuil in 1969, grew quickly, with many houses built by the people who lived in them; buildings altered several times over can still be found. Minutes away, the old core beside Saint-Antoine-de-Padoue co-cathedral keeps its nineteenth-century homes. The Jacques-Cartier Bridge, the métro and the Université de Sherbrooke campus pull density toward the river, while Saint-Hubert retains wetlands and farm fields."
+    ],
+    "faq": [
+      {
+        "q": "I have never had a pyrite test. Can the appraisal still go ahead?",
+        "a": "Yes. The report will say that no test was supplied and describe what can be seen, such as a domed slab or shifted partitions. Depending on the purpose, the client or lender may ask for testing, which is carried out by a laboratory and not by the appraiser."
+      },
+      {
+        "q": "Should my Vieux-Longueuil triplex be compared with Montréal ones?",
+        "a": "Only as a last resort. Rents, parking, lot size and buyer profile all change on the other side of the bridge. Properly adjusted sales from LeMoyne or Saint-Lambert generally describe your market better than a triplex in Rosemont, however closely it resembles yours."
+      },
+      {
+        "q": "My condo is right beside the métro. Could that advantage be counted twice?",
+        "a": "It should not be. When the sales come from the same tower or the building next door, transit access is already in their price. An adjustment comes into play only if a chosen sale is farther out, for instance at a distance that means taking a bus."
+      },
+      {
+        "q": "We are separating and own a house in Saint-Hubert. Can one report serve both of us?",
+        "a": "It can if you retain the appraiser jointly and settle on the valuation date. Each of you then receives the same information and may point out renovations or defects. Where you disagree, your legal advisers can tell you whether two separate appraisals would be wiser."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Longueuil",
+    "at": "à Longueuil",
+    "blurb": "Du Vieux-Longueuil et de Greenfield Park à Saint-Hubert et au boulevard Taschereau : plex, condos, maisons et propriétés commerciales de la Rive-Sud de Montréal.",
+    "market": "On trouve à Longueuil beaucoup de bungalows d’après-guerre, des duplex et triplex occupés par leurs propriétaires dans le Vieux-Longueuil, et des tours de condos regroupées autour de la station de métro Longueuil–Université-de-Sherbrooke. Saint-Hubert combine des quartiers des années 1960 et le pôle aérospatial de l’aéroport, tandis que Greenfield Park, de tradition anglophone, reste surtout un milieu de maisons unifamiliales. Refinancement de plex, successions et partages entre conjoints comptent parmi les motifs d’évaluation courants.",
+    "areas": [
+      "Vieux-Longueuil",
+      "Saint-Hubert",
+      "Greenfield Park",
+      "LeMoyne",
+      "Saint-Lambert",
+      "Brossard",
+      "Boucherville",
+      "Saint-Bruno-de-Montarville",
+      "La Prairie",
+      "Candiac",
+      "Chambly"
+    ],
+    "areasText": "Longueuil compte trois arrondissements, mais les acheteurs magasinent souvent dans toute l’agglomération. Saint-Lambert, avec ses rues arborées et ses maisons d’avant-guerre, n’attire pas la même clientèle que Brossard, marquée par les condos et les grands commerces. Boucherville et Saint-Bruno-de-Montarville sont surtout des villes d’unifamiliales, l’une au bord du fleuve, l’autre au pied de sa montagne. LeMoyne, minuscule et dense, ressemble davantage à un quartier de plex montréalais.",
+    "types": [
+      {
+        "t": "Bungalows d’après-guerre",
+        "d": "Le modèle paraît uniforme, l’état ne l’est pas. Dalle de garage soulevée, fissures, drain, sous-sol refait ou ajout d’un étage peuvent éloigner deux bungalows jumeaux de Saint-Hubert. L’évaluateur demande aussi si un test de pyrite a été effectué et ce qu’il a conclu."
+      },
+      {
+        "t": "Duplex et triplex",
+        "d": "Le propriétaire occupant du rez-de-chaussée est ici une figure classique. Revenus des étages, logement au sous-sol, cour utilisable et séparation des compteurs sont relevés, puis comparés à des plex de la Rive-Sud avant de regarder vers Montréal."
+      },
+      {
+        "t": "Condos près du métro",
+        "d": "Vue sur le fleuve et le centre-ville, accès intérieur à la station, piscine, stationnement : les services d’une tour gonflent aussi les frais communs. L’analyse met en balance ces avantages, l’âge du bâtiment et les réfections à prévoir."
+      },
+      {
+        "t": "Commercial et industriel",
+        "d": "Le boulevard Taschereau vit de l’automobile : façade, accès et stationnement y sont déterminants. Dans le secteur de l’aéroport, on regarde plutôt la puissance électrique, la hauteur libre et la facilité de relouer un bâtiment conçu pour un usage spécialisé."
+      }
+    ],
+    "context": [
+      "La pyrite est le mot que tout propriétaire de la Rive-Sud finit par entendre. Dans une partie des remblais posés sous les dalles de béton de la région, ce minéral a provoqué un gonflement qui fissure les planchers de sous-sol et de garage. Un résultat de test, une attestation de travaux correctifs et une simple absence d’information n’ont pas le même poids devant un acheteur. L’évaluateur ne pose aucun diagnostic ; il rapporte les documents obtenus et cherche des ventes où la situation était comparable.",
+      "L’histoire municipale explique la mosaïque des rues. L’ancienne Ville Jacques-Cartier, fusionnée à Longueuil en 1969, s’est développée rapidement, avec bien des maisons construites par leurs occupants ; on y trouve encore des bâtiments remaniés plusieurs fois. À quelques minutes de là, le noyau ancien voisin de la cocathédrale Saint-Antoine-de-Padoue conserve des demeures du XIXe siècle. Le pont Jacques-Cartier, le métro et le campus de l’Université de Sherbrooke tirent la densité vers le fleuve, alors que Saint-Hubert garde des milieux humides et des terres agricoles."
+    ],
+    "faq": [
+      {
+        "q": "Je n’ai jamais fait tester la pyrite. L’évaluation est-elle possible quand même?",
+        "a": "Oui. Le rapport indiquera qu’aucun test n’a été fourni et décrira ce qui est visible, par exemple une dalle bombée ou des cloisons déplacées. Selon le but du mandat, le client ou son prêteur pourra demander un test, réalisé par un laboratoire et non par l’évaluateur."
+      },
+      {
+        "q": "Faut-il comparer mon triplex du Vieux-Longueuil à ceux de Montréal?",
+        "a": "En dernier recours seulement. Les loyers, le stationnement, la taille des terrains et le profil des acheteurs changent en traversant le pont. Des ventes à LeMoyne ou à Saint-Lambert, bien ajustées, décrivent généralement mieux votre marché qu’un triplex de Rosemont, même très ressemblant."
+      },
+      {
+        "q": "Mon condo est juste à côté du métro. Cet avantage risque-t-il d’être compté deux fois?",
+        "a": "Il ne devrait pas l’être. Quand les ventes proviennent de la même tour ou d’un immeuble voisin, la proximité du métro est déjà dans leur prix. Un ajustement n’intervient que si une vente retenue se trouve plus loin, par exemple à une distance qui exige l’autobus."
+      },
+      {
+        "q": "Nous nous séparons et la maison est à Saint-Hubert. Un seul rapport peut-il servir aux deux?",
+        "a": "C’est possible si vous mandatez l’évaluateur ensemble et convenez de la date de valeur. Chacun reçoit alors la même information et peut signaler des travaux ou des défauts. En cas de désaccord, vos conseillers juridiques vous diront si deux évaluations distinctes sont préférables."
+      }
+    ]
+  }
+}

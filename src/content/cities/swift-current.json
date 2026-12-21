@@ -1,0 +1,126 @@
+{
+  "slug": "swift-current",
+  "province": "saskatchewan",
+  "region": "southern-saskatchewan",
+  "published": false,
+  "near": [
+    "moose-jaw",
+    "saskatoon",
+    "regina",
+    "weyburn",
+    "estevan"
+  ],
+  "en": {
+    "name": "Swift Current",
+    "blurb": "Swift Current's downtown, residential areas on both sides of Swift Current Creek and the Trans-Canada commercial strip, out to ranch land and cabins at Lac Pelletier: homes, commercial and agricultural property.",
+    "market": "Swift Current is the main hub of southwest Saskatchewan, a region of large grain farms, cattle ranches and oil and gas activity, so a single appraiser's week can mix a bungalow in town with a section of pasture and a highway commercial lot. The Trans-Canada runs along the city's edge, and the hotels, truck services and dealerships there are valued largely on traffic and income. Swift Current Creek winds through the residential areas, where older homes near downtown contrast with newer construction on the outskirts. Federal agricultural research, regional health care and farm succession planning keep valuation work varied even when energy prices swing.",
+    "areas": [
+      "Downtown",
+      "North Hill",
+      "Waldeck",
+      "Herbert",
+      "Wymark",
+      "Neidpath",
+      "Stewart Valley",
+      "Success",
+      "Cabri",
+      "Gull Lake",
+      "Shaunavon",
+      "Lac Pelletier"
+    ],
+    "areasText": "The creek, the railway and a series of hills divide the city into pockets, so two homes a short walk apart may face entirely different outlooks. Downtown lots are compact and close to services; North Hill has a wide mix of housing, including apartments. Beyond the limits, Wymark and Neidpath belong to an old Mennonite farming district, Herbert and Waldeck line the highway to the east, and Gull Lake and Shaunavon are ranch and oil towns with thin sales records.",
+    "types": [
+      {
+        "t": "Wartime and mid-century homes",
+        "d": "Small one-and-a-half-storey houses and compact bungalows are common near the centre. The appraiser checks headroom, additions, insulation and the condition of the lot itself, since a newer double garage may add as much appeal as a renovated kitchen."
+      },
+      {
+        "t": "Ranches and native pasture",
+        "d": "Grass is measured by the cattle it can carry, not only by area. Stock water, cross-fencing, leased Crown grazing, corrals and winter access need separate review, because the deeded land and the lease are distinct interests."
+      },
+      {
+        "t": "Trans-Canada commercial property",
+        "d": "Motels, service stations and equipment dealers along the service roads depend on easy access from both directions. Reports look at room or bay counts, lease structure, underground tanks and whether an older building could serve another tenant."
+      }
+    ],
+    "context": [
+      "This is dry, open country at the foot of the slopes leading to the Cypress Hills. Water therefore ranks high in every rural inspection: dugouts, wells, pipelines and, in places along the creek, irrigated hay flats. Reid Lake, held back by the Duncairn Dam upstream, regulates part of the flow, yet low ground beside the channel still deserves a flood check. Wind turbines, pump jacks and pipeline easements also appear on titles, and annual surface payments should be disclosed instead of left for a buyer to discover.",
+      "Distance defines the city's role. Medicine Hat, Moose Jaw and Saskatoon are all far enough away that shoppers, patients and college students from across the southwest come here instead. For the same reason, replacement sales cannot simply be borrowed from another centre without adjustment. The local hospital, the research station, schools and manufacturers balance the energy cycle, and retired farm couples moving into town sustain interest in single-level houses and condominiums with little maintenance."
+    ],
+    "faq": [
+      {
+        "q": "I receive rent for a well site or wind turbine. Is that part of the land value?",
+        "a": "It may contribute, provided the agreement passes to the next owner. Send the contract, payment schedule and a map of the area taken out of use. The appraiser weighs the income against lost acres, access roads and future reclamation, using sales with similar installations if any exist."
+      },
+      {
+        "q": "Can the appraisal include our grazing lease as well as deeded land?",
+        "a": "The two have to be identified separately. Deeded quarters can be sold on their own terms, whereas a lease follows the rules of whoever granted it. The report states which acres are owned, which are leased and what assumption is made about the lease on a sale."
+      },
+      {
+        "q": "We are leaving the farm and buying in town. Which should be appraised first?",
+        "a": "Start with the one tied to a decision or a deadline, usually the farm if family members are taking over. The yard can be split out from the fields if needed. A town house or condo is a separate, simpler assignment, with evidence drawn from Swift Current itself."
+      },
+      {
+        "q": "Do cabins at Lac Pelletier sell often enough to be valued?",
+        "a": "Sales are few, though not absent. The appraiser looks back over several seasons and considers shoreline, valley slope, tenure, winter access and overall quality. If local evidence runs short, cottages at another southern Saskatchewan lake can help, with the reasons for choosing it set out in writing."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Swift Current",
+    "at": "à Swift Current",
+    "blurb": "Le centre-ville de Swift Current, les quartiers des deux côtés du ruisseau et la bande commerciale de la Transcanadienne, jusqu’aux ranchs et aux chalets du lac Pelletier : maisons, commercial et agricole.",
+    "market": "Swift Current est le principal pôle du sud-ouest de la Saskatchewan, une région de grandes fermes céréalières, de ranchs et d’activité pétrolière et gazière ; la semaine d’un évaluateur peut donc combiner un bungalow en ville, une section de pâturage et un terrain commercial en bordure de route. Les hôtels, relais routiers et concessionnaires qui bordent la Transcanadienne s’évaluent surtout selon l’achalandage et le revenu. Le ruisseau serpente entre les quartiers, où les maisons anciennes du centre contrastent avec les constructions récentes en périphérie. Recherche agricole fédérale, santé régionale et relève agricole gardent les mandats variés même quand les prix de l’énergie fluctuent.",
+    "areas": [
+      "Centre-ville",
+      "North Hill",
+      "Waldeck",
+      "Herbert",
+      "Wymark",
+      "Neidpath",
+      "Stewart Valley",
+      "Success",
+      "Cabri",
+      "Gull Lake",
+      "Shaunavon",
+      "lac Pelletier"
+    ],
+    "areasText": "Le ruisseau, la voie ferrée et une suite de collines découpent la ville en îlots ; deux maisons voisines peuvent donc avoir des vues tout à fait différentes. Au centre, les lots sont petits et proches des services ; North Hill mêle plusieurs types d’habitations, dont des appartements. Hors de la ville, Wymark et Neidpath appartiennent à un ancien district agricole mennonite, Herbert et Waldeck longent la route vers l’est, et Gull Lake et Shaunavon sont des villes d’élevage et de pétrole où les ventes sont rares.",
+    "types": [
+      {
+        "t": "Maisons du milieu du siècle",
+        "d": "Petites maisons d’un étage et demi et bungalows compacts sont courants près du centre. On vérifie la hauteur du sous-sol, les agrandissements, l’isolation et l’état du terrain ; un garage double récent peut plaire autant qu’une cuisine rénovée."
+      },
+      {
+        "t": "Ranchs et pâturages naturels",
+        "d": "L’herbe se mesure au bétail qu’elle peut nourrir, pas seulement en superficie. Points d’eau, clôtures intérieures, pâturages publics loués, enclos et accès hivernal s’examinent à part, car la terre titrée et le bail sont des droits distincts."
+      },
+      {
+        "t": "Commerces de la Transcanadienne",
+        "d": "Motels, stations-service et concessionnaires des voies de desserte dépendent d’un accès facile dans les deux sens. On étudie le nombre de chambres ou de baies, les baux, les réservoirs souterrains et la possibilité de reconvertir un vieux bâtiment."
+      }
+    ],
+    "context": [
+      "C’est un pays sec et ouvert, au pied des pentes qui mènent aux collines du Cyprès. L’eau occupe donc une place de choix dans toute visite rurale : mares-réservoirs, puits, conduites et, par endroits le long du ruisseau, prairies de fauche irriguées. Le lac Reid, retenu en amont par le barrage Duncairn, régularise une partie du débit, mais les terrains bas près du lit méritent une vérification. Éoliennes, chevalets de pompage et servitudes de pipeline figurent aussi au titre ; les paiements annuels de surface doivent être déclarés.",
+      "La distance définit le rôle de la ville. Medicine Hat, Moose Jaw et Saskatoon sont assez loin pour que clients, patients et étudiants de tout le sud-ouest viennent plutôt ici. Pour la même raison, on ne peut emprunter les ventes d’un autre centre sans les ajuster. L’hôpital, la station de recherche, les écoles et des fabricants équilibrent le cycle énergétique, et les couples d’agriculteurs retraités qui s’installent en ville soutiennent l’intérêt pour les maisons de plain-pied et les condos faciles d’entretien."
+    ],
+    "faq": [
+      {
+        "q": "Je reçois un loyer pour un puits ou une éolienne. Fait-il partie de la valeur?",
+        "a": "Il peut y contribuer si l’entente passe au prochain propriétaire. Transmettez le contrat, le calendrier des paiements et un plan de la surface soustraite. On met ce revenu en balance avec les acres perdues, les chemins d’accès et la remise en état future, à l’aide de ventes semblables s’il y en a."
+      },
+      {
+        "q": "L’évaluation peut-elle inclure notre bail de pâturage et nos terres titrées?",
+        "a": "Il faut les distinguer. Les quarts titrés se vendent librement, alors que le bail suit les règles de l’organisme qui l’a accordé. Le rapport précise quelles acres sont possédées, lesquelles sont louées et quelle hypothèse est retenue pour le bail en cas de vente."
+      },
+      {
+        "q": "Nous quittons la ferme pour la ville. Que faire évaluer en premier?",
+        "a": "Commencez par ce qui touche une décision ou une échéance, souvent la ferme si la famille prend la relève. La cour peut être séparée des champs au besoin. Une maison ou un condo en ville est un mandat distinct et plus simple, avec des preuves tirées de Swift Current même."
+      },
+      {
+        "q": "Se vend-il assez de chalets au lac Pelletier pour en établir la valeur?",
+        "a": "Les ventes sont peu nombreuses, mais il y en a. On remonte sur plusieurs saisons en tenant compte de la rive, de la pente, de la tenure, de l’accès hivernal et de la qualité. À défaut, des chalets d’un autre lac du sud de la province peuvent aider, si ce choix est justifié par écrit."
+      }
+    ]
+  }
+}

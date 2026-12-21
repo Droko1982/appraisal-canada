@@ -1,0 +1,22 @@
+{
+  "slug": "ontario",
+  "en": {
+    "name": "Ontario",
+    "at": "in Ontario",
+    "intro": "Toronto condos, Ottawa Valley stone houses, Niagara vineyards and northern camps have little in common when it comes to value. Start with your city.",
+    "note": "The assessed value on an Ontario property tax notice comes from the Municipal Property Assessment Corporation (MPAC). The last province-wide update used a valuation date of January 1, 2016, so the figure describes what the property would have sold for on that day, not what it is worth now. That is why lenders, lawyers and executors ask for an appraisal with its own effective date: today’s for a refinance, or a past one for a separation or an estate."
+  },
+  "fr": {
+    "name": "Ontario",
+    "at": "en Ontario",
+    "intro": "Un condo de Toronto, une maison de pierre de la vallée de l’Outaouais, un vignoble du Niagara et un chalet du Nord n’ont pas grand-chose en commun sur le plan de la valeur. Commencez par votre ville.",
+    "note": "En Ontario, la valeur inscrite sur l’avis d’impôt foncier est établie par la Société d’évaluation foncière des municipalités (SEFM, ou MPAC en anglais). La dernière mise à jour provinciale repose sur une date d’évaluation fixée au 1er janvier 2016 : le montant indique ce que la propriété se serait vendue ce jour-là, pas ce qu’elle vaut aujourd’hui. C’est pourquoi les prêteurs, les avocats et les liquidateurs demandent une évaluation avec sa propre date de référence, actuelle pour un refinancement ou passée pour une séparation ou une succession."
+  },
+  "sources": [
+    {
+      "en": "MPAC, Fact Sheet",
+      "fr": "SEFM (MPAC), feuillet d’information (en anglais)",
+      "url": "https://mpac.ca/en/News/FactSheet/MPACFactSheet"
+    }
+  ]
+}

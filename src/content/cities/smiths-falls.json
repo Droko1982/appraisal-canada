@@ -1,0 +1,124 @@
+{
+  "slug": "smiths-falls",
+  "province": "ontario",
+  "region": "ottawa-valley",
+  "published": false,
+  "near": [
+    "perth",
+    "carleton-place",
+    "kemptville",
+    "almonte",
+    "brockville",
+    "prescott",
+    "manotick"
+  ],
+  "en": {
+    "name": "Smiths Falls",
+    "blurb": "From the Rideau Canal locks and Beckwith Street downtown to older brick homes, rental duplexes and rural lots in the surrounding townships, we match Smiths Falls owners with a designated appraiser.",
+    "market": "The Rideau Canal runs straight through Smiths Falls, and the town's locks, railway heritage and late-nineteenth-century brick housing set it apart from the newer commuter towns closer to Ottawa. Duplexes and converted houses are a familiar purchase here, and in those files rental income and the condition of older mechanical systems drive the value. Large former industrial and institutional sites have changed hands over the years, so commercial and land assignments vary widely. Canal lots and the townships nearby add rural and waterfront valuations.",
+    "areas": [
+      "Beckwith Street",
+      "Montague",
+      "Merrickville",
+      "Lombardy",
+      "Port Elmsley",
+      "Rideau Ferry",
+      "Numogate",
+      "Jasper",
+      "Toledo",
+      "Rideau Lakes Township"
+    ],
+    "areasText": "Montague Township borders the town to the north and east with rural lots, small farms and hobby workshops. Merrickville, downstream on the canal, is a tourist village of stone buildings with its own buyers. Lombardy, Port Elmsley and Rideau Ferry pull attention southwest toward the lakes. Numogate, Jasper and Toledo provide quieter rural sales. An address that says Smiths Falls may belong to any of these townships, with different services and taxes.",
+    "types": [
+      {
+        "t": "Duplexes and converted houses",
+        "d": "Many big brick houses were divided long ago. The appraiser counts legal units, inspects exits and electrical panels, and reads who pays heat. Actual rents are compared with local market rents so that an old lease does not define the whole property."
+      },
+      {
+        "t": "Railway-era family homes",
+        "d": "Two-storey brick and frame houses near the tracks and downtown share a period but not a condition. Knob-and-tube remnants, stone basements and enclosed porches are typical discoveries. Good renovations stand out, as does work left half finished."
+      },
+      {
+        "t": "Large industrial or institutional buildings",
+        "d": "A plant or former institution is valued through ceiling heights, divisibility, environmental reports, surplus land and what it could realistically become. Local sales rarely suffice, so evidence is drawn from other eastern Ontario towns with similar inventories."
+      }
+    ],
+    "context": [
+      "Three lock stations lie within Smiths Falls, and Parks Canada property lines the water through town. That gives the public generous access but also means that a yard near the canal may not reach the water at all. A survey settles it. Levels are managed, yet low land by the Rideau can still be regulated, and older houses close to the basin deserve questions about basements, drainage and earlier seepage.",
+      "Smiths Falls was a railway junction before it was anything else, and freight still moves through. Track noise, crossings and older workers' streets influence block-by-block comparisons. The town is separated from Lanark County for municipal purposes, though it shares a hospital organization with Perth. Its best-known factory made Hershey chocolate, later became a cannabis facility and was then bought back by the chocolate maker, a reminder that single-employer sites are hard to price from one moment of enthusiasm or gloom."
+    ],
+    "faq": [
+      {
+        "q": "My triplex in Smiths Falls was once a single house. Which method applies?",
+        "a": "Buyers of small rental buildings compare both sale prices and net income, so the appraiser generally considers each. Bring leases, utility bills, insurance, repair costs and anything confirming that three units are allowed. If one is not recognized, it may be valued differently."
+      },
+      {
+        "q": "Does a house beside the locks count as waterfront?",
+        "a": "Only if your ownership and use support that description. Often a strip of federal land lies between the lawn and the canal. View, foot traffic and summer activity can still influence buyers, but they are not the same as a private dock."
+      },
+      {
+        "q": "Trains pass behind our street. Will the report mention it?",
+        "a": "Yes, a visible or audible railway is part of the location. The appraiser looks for sales on similarly exposed streets and, if possible, compares them with quieter blocks nearby. In a railway town, many buyers expect some train noise, so the market response has to be observed."
+      },
+      {
+        "q": "I am choosing between Smiths Falls and Perth sales for my brick house. Which are better?",
+        "a": "Smiths Falls sales come first because they reflect the same municipal taxes, streets and buyers. Perth's heritage core draws a somewhat different clientele. A Perth house may still help if it closely matches the construction, provided the location adjustment is explained."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Smiths Falls",
+    "at": "à Smiths Falls",
+    "blurb": "Des écluses du canal Rideau et du centre-ville de la rue Beckwith aux maisons de brique anciennes, aux duplex locatifs et aux terrains ruraux des cantons voisins, nous mettons les propriétaires de Smiths Falls en relation avec un évaluateur désigné.",
+    "market": "Le canal Rideau traverse Smiths Falls de part en part, et ses écluses, son héritage ferroviaire et ses maisons de brique de la fin du XIXe siècle distinguent la ville des localités de navetteurs plus proches d’Ottawa. Les duplex et les maisons converties y sont un achat courant, et dans ces dossiers le revenu locatif et l’état des systèmes mécaniques anciens déterminent la valeur. D’importants sites industriels et institutionnels ont changé de mains au fil des ans, si bien que les mandats commerciaux et de terrains varient beaucoup. Les lots du canal et des cantons voisins ajoutent des évaluations rurales et riveraines.",
+    "areas": [
+      "Rue Beckwith",
+      "Montague",
+      "Merrickville",
+      "Lombardy",
+      "Port Elmsley",
+      "Rideau Ferry",
+      "Numogate",
+      "Jasper",
+      "Toledo",
+      "Canton de Rideau Lakes"
+    ],
+    "areasText": "Le canton de Montague borde la ville au nord et à l’est avec ses lots ruraux, ses petites fermes et ses ateliers. Merrickville, en aval sur le canal, est un village touristique en pierre qui a sa propre clientèle. Lombardy, Port Elmsley et Rideau Ferry tournent le regard vers les lacs, au sud-ouest. Numogate, Jasper et Toledo offrent des ventes rurales plus tranquilles. Une adresse postale de Smiths Falls peut relever de l’un ou l’autre de ces cantons, avec d’autres services et d’autres taxes.",
+    "types": [
+      {
+        "t": "Duplex et maisons converties",
+        "d": "Bien des grandes maisons de brique ont été divisées il y a longtemps. L’évaluateur compte les logements reconnus, inspecte issues et panneaux électriques et vérifie qui paie le chauffage. Les loyers réels sont confrontés au marché local pour qu’un vieux bail ne définisse pas tout l’immeuble."
+      },
+      {
+        "t": "Maisons familiales de l’ère du chemin de fer",
+        "d": "Les maisons à deux étages près des voies et du centre partagent une époque, pas un état. Vieux filage, sous-sol de pierre et galerie fermée sont des découvertes typiques. Une bonne rénovation se remarque, tout comme des travaux laissés en plan."
+      },
+      {
+        "t": "Grands bâtiments industriels ou institutionnels",
+        "d": "Une usine ou un ancien établissement s’évalue selon la hauteur libre, la divisibilité, les études environnementales, le terrain excédentaire et une réutilisation réaliste. Les ventes locales suffisent rarement; on puise donc dans d’autres villes de l’Est ontarien au parc semblable."
+      }
+    ],
+    "context": [
+      "Smiths Falls compte trois postes d’éclusage, et les terrains de Parcs Canada longent l’eau à travers la ville. Le public en profite, mais une cour voisine du canal n’atteint pas forcément la rive : le plan d’arpentage tranche. Les niveaux sont régularisés, pourtant les terrains bas près de la Rideau peuvent rester réglementés, et les maisons anciennes proches du bassin appellent des questions sur le sous-sol, le drainage et les infiltrations passées.",
+      "Smiths Falls a d’abord été un nœud ferroviaire, et les trains de marchandises y passent toujours. Bruit des voies, passages à niveau et vieilles rues ouvrières influencent les comparaisons d’un pâté de maisons à l’autre. La ville est administrativement séparée du comté de Lanark, mais partage une organisation hospitalière avec Perth. Son usine la plus connue a fabriqué le chocolat Hershey, est devenue une installation de cannabis, puis a été rachetée par le chocolatier : un site à employeur unique s’évalue mal à partir d’un seul moment d’enthousiasme ou de morosité."
+    ],
+    "faq": [
+      {
+        "q": "Mon triplex de Smiths Falls était une maison unifamiliale. Quelle méthode s’applique?",
+        "a": "Les acheteurs de petits immeubles locatifs comparent prix de vente et revenu net; l’évaluateur examine donc généralement les deux. Apportez baux, factures de services, assurance, réparations et tout document confirmant que trois logements sont permis. Un logement non reconnu peut être traité autrement."
+      },
+      {
+        "q": "Une maison voisine des écluses est-elle considérée comme riveraine?",
+        "a": "Seulement si le titre et l’usage le justifient. Une bande de terrain fédéral sépare souvent la pelouse du canal. La vue, les promeneurs et l’animation estivale peuvent influencer les acheteurs, mais cela n’équivaut pas à un quai privé."
+      },
+      {
+        "q": "Des trains passent derrière notre rue. Le rapport en parlera-t-il?",
+        "a": "Oui, une voie ferrée visible ou audible fait partie de l’emplacement. L’évaluateur cherche des ventes dans des rues exposées de la même façon et, si possible, les compare à des secteurs plus calmes. Dans une ville ferroviaire, beaucoup d’acheteurs s’y attendent : il faut observer leur réaction."
+      },
+      {
+        "q": "Pour ma maison de brique, faut-il préférer des ventes de Smiths Falls ou de Perth?",
+        "a": "Celles de Smiths Falls passent en premier, car elles reflètent les mêmes taxes, les mêmes rues et les mêmes acheteurs. Le noyau patrimonial de Perth attire une clientèle un peu différente. Une maison de Perth peut servir si sa construction concorde, à condition d’expliquer l’ajustement d’emplacement."
+      }
+    ]
+  }
+}

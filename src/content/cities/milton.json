@@ -1,0 +1,139 @@
+{
+  "slug": "milton",
+  "province": "ontario",
+  "region": "gta",
+  "published": true,
+  "near": [
+    "oakville",
+    "burlington",
+    "mississauga",
+    "brampton",
+    "guelph",
+    "hamilton"
+  ],
+  "en": {
+    "name": "Milton",
+    "blurb": "From Old Milton and Timberlea to Hawthorne Village, Ford and Cobban, we find independent appraisers for freehold homes, townhouses, rural acreages near Campbellville and Nassagaweya, and industrial space.",
+    "market": "Milton's housing stock is unusually young. Beyond the original core and the late twentieth-century streets around Timberlea, districts such as Hawthorne Village, Willmott, Scott, Ford and Cobban were built from the early 2000s onward, giving the town many freehold townhouses and detached homes on compact lots. Older brick houses sit in Old Milton around Main and Bronte streets. Escarpment acreages, farms and warehouse space along Highway 401 fall outside that pattern.",
+    "areas": [
+      "Old Milton",
+      "Dorset Park",
+      "Timberlea",
+      "Bronte Meadows",
+      "Hawthorne Village",
+      "Willmott",
+      "Harrison",
+      "Scott",
+      "Coates",
+      "Ford",
+      "Cobban",
+      "Campbellville",
+      "Moffat",
+      "Brookville"
+    ],
+    "areasText": "For a house in Coates or Willmott, the evidence may lie on the next crescent. Scott and Harrison stand closer to the escarpment, and that view has a following. Dorset Park and Timberlea give more yard for the same family. Old Milton has verandas, additions and uneven lot lines. Once the address reads Campbellville, Moffat or Brookville, the comparison changes completely: privacy, soil, a workshop or horse facilities may count for more than finished rooms.",
+    "types": [
+      {
+        "t": "New-build and nearly new homes",
+        "d": "The contract price may include upgrades, incentives and a closing date set long before occupancy. An appraiser looks at resales completed near the valuation date and lists what was actually installed. Unsold builder inventory nearby can compete directly with an owner trying to refinance."
+      },
+      {
+        "t": "Freehold and back-to-back townhouses",
+        "d": "A few features decide the match: end-unit light, a real backyard, tandem or double parking, finished basement and direct garage entry. Back-to-back plans with only a balcony should be compared with their own kind. The appraiser also checks for a private-road fee."
+      },
+      {
+        "t": "Rural houses and hobby farms",
+        "d": "North and west of town, a private well and septic system are normal. Flow, treatment equipment, bed location and barn condition need documentation. The appraiser studies how much land is open, level and accessible, since a large wooded parcel may have only one sensible building site."
+      },
+      {
+        "t": "Warehouse and employment land",
+        "d": "Highway 401 interchanges support distribution buildings and serviced industrial lots. Trailer courts, door ratio, ceiling clearance and expansion room are compared across Milton, Mississauga and Halton Hills. Raw land also requires a hard look at zoning, drainage and the timing of services."
+      }
+    ],
+    "context": [
+      "For most of its life Milton was a small mill and county town beneath the escarpment. New water and sewer capacity opened the surrounding farmland at the start of this century, and whole neighbourhoods arrived within a few years of each other. That gives appraisers excellent data on common models but little history for older or unusual homes. It also means roofs, furnaces and windows on one street can reach the end of their service life together, so a home that has already replaced them may stand out.",
+      "Rattlesnake Point, Kelso and the cliffs of the Niagara Escarpment frame the west side. Views and trails help define the location, but escarpment, Greenbelt and Conservation Halton controls limit what can be built in much of the countryside. Sixteen Mile Creek passes through the old centre, where flood mapping is worth consulting. In the south, the CN logistics hub under construction divides opinion: employers look forward to freight access, while residents along the approach roads think about trucks and noise."
+    ],
+    "faq": [
+      {
+        "q": "My Milton closing is coming up and values have changed since I signed. What will the lender's appraiser use?",
+        "a": "Market evidence near the effective date, not only the builder agreement. The appraiser reviews completed resales, similar new homes and included upgrades. If the result differs from the contract, ask your lender to explain its process and check that floor area, lot and extras were recorded correctly."
+      },
+      {
+        "q": "Is an escarpment view worth the same in Scott and in Nassagaweya?",
+        "a": "Not necessarily. In a subdivision, the view distinguishes one lot from many similar houses. In the countryside it comes bundled with acreage, privacy and building limits. Each setting needs its own paired sales instead of a standard percentage carried across town."
+      },
+      {
+        "q": "We own a horse property near Campbellville. Should the arena be valued separately?",
+        "a": "It is described separately but judged by what it contributes to the whole. A buyer without horses may assign it little value. The appraiser considers condition, permits, footing, stalls and paddocks, then looks for equestrian sales across northern Halton, Guelph or Hamilton."
+      },
+      {
+        "q": "Are assignment sales useful evidence for a new house in Ford or Cobban?",
+        "a": "They can provide context, but terms are complicated. A quoted figure may combine the original contract, a payment to the first buyer, credits and occupancy costs. An appraiser normally gives more weight to a verified closing where the property and price are clearly documented."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Milton",
+    "at": "à Milton",
+    "blurb": "D’Old Milton et Timberlea à Hawthorne Village, Ford et Cobban, nous trouvons des évaluateurs indépendants pour maisons en propriété franche, rangées, terrains ruraux de Campbellville et de Nassagaweya et locaux industriels.",
+    "market": "Le parc immobilier de Milton est particulièrement récent. Au-delà du noyau d’origine et des rues de la fin du XXe siècle autour de Timberlea, des secteurs comme Hawthorne Village, Willmott, Scott, Ford et Cobban ont été construits à partir du début des années 2000 : on y trouve beaucoup de rangées en propriété franche et de maisons isolées sur de petits lots. Les maisons de brique anciennes se concentrent dans Old Milton. Terrains de l’escarpement, fermes et entrepôts près de l’autoroute 401 échappent à ce modèle.",
+    "areas": [
+      "Old Milton",
+      "Dorset Park",
+      "Timberlea",
+      "Bronte Meadows",
+      "Hawthorne Village",
+      "Willmott",
+      "Harrison",
+      "Scott",
+      "Coates",
+      "Ford",
+      "Cobban",
+      "Campbellville",
+      "Moffat",
+      "Brookville"
+    ],
+    "areasText": "Pour une maison de Coates ou de Willmott, la preuve se trouve parfois sur le croissant voisin. Scott et Harrison sont plus près de l’escarpement, et cette vue a ses adeptes. Dorset Park et Timberlea donnent plus de cour à la même famille. Old Milton se reconnaît à ses galeries et à ses lots irréguliers. Dès que l’adresse indique Campbellville, Moffat ou Brookville, tout change : intimité, sol, atelier ou installations équestres comptent parfois plus que les pièces finies.",
+    "types": [
+      {
+        "t": "Maisons neuves ou presque",
+        "d": "Le prix au contrat peut inclure options, rabais et une clôture fixée bien avant l’occupation. L’évaluateur cherche des reventes proches de la date visée et note ce qui a vraiment été installé. Les maisons invendues du constructeur concurrencent directement un propriétaire qui refinance."
+      },
+      {
+        "t": "Maisons en rangée franches et dos à dos",
+        "d": "Quelques éléments font le bon comparable : lumière d’une unité de coin, vraie cour, stationnement en tandem ou double, sous-sol fini, accès au garage. Une maison dos à dos avec simple balcon se compare à ses semblables. On vérifie aussi l’existence de frais de chemin privé."
+      },
+      {
+        "t": "Maisons rurales et fermettes",
+        "d": "Au nord et à l’ouest, puits et installation septique sont la norme. Débit, traitement de l’eau, champ d’épuration et état de la grange doivent être documentés. Une vaste parcelle boisée n’offre parfois qu’un seul bon site à bâtir : la part plane et accessible se mesure."
+      },
+      {
+        "t": "Entrepôts et terrains d’emploi",
+        "d": "Les échangeurs de la 401 soutiennent des centres de distribution et des lots industriels desservis. Cour à remorques, nombre de portes, hauteur libre et possibilité d’agrandir se comparent entre Milton, Mississauga et Halton Hills. Un terrain brut exige d’examiner zonage, drainage et arrivée des services."
+      }
+    ],
+    "context": [
+      "Pendant presque toute son histoire, Milton fut un petit chef-lieu de comté et une ville de moulin au pied de l’escarpement. L’arrivée de nouvelles capacités d’aqueduc et d’égout a ouvert les fermes voisines au début du siècle, et des quartiers entiers ont surgi à quelques années d’intervalle. Les données abondent donc pour les modèles courants, mais manquent pour les maisons anciennes ou atypiques. Sur une même rue, toitures et chaudières vieillissent aussi ensemble : la maison qui les a déjà remplacées peut se démarquer.",
+      "Rattlesnake Point, Kelso et les falaises de l’escarpement du Niagara bordent l’ouest. Vues et sentiers caractérisent le lieu, mais les règles de l’escarpement, de la Ceinture de verdure et de Conservation Halton limitent la construction dans une bonne partie de la campagne. Le ruisseau Sixteen Mile traverse le vieux centre, où la carte des inondations mérite un coup d’œil. Au sud, le pôle logistique du CN, en construction, divise les opinions : les employeurs y voient un accès au fret, les riverains pensent aux camions et au bruit."
+    ],
+    "faq": [
+      {
+        "q": "Le marché a changé avant ma clôture à Milton. Que regardera l’évaluateur du prêteur?",
+        "a": "Les preuves de marché proches de la date de l’évaluation, et pas seulement le contrat du constructeur : reventes conclues, maisons neuves semblables, options incluses. Si le résultat diffère du contrat, demandez au prêteur d’expliquer sa démarche et vérifiez que superficie, lot et options sont exacts."
+      },
+      {
+        "q": "Une vue sur l’escarpement vaut-elle autant dans Scott qu’à Nassagaweya?",
+        "a": "Pas forcément. Dans un lotissement, elle distingue un lot parmi bien des maisons semblables. À la campagne, elle vient avec la superficie, l’intimité et des limites de construction. Chaque milieu demande ses propres ventes jumelées."
+      },
+      {
+        "q": "Nous avons une propriété équestre près de Campbellville. Le manège s’évalue-t-il à part?",
+        "a": "Il est décrit à part, mais jugé selon ce qu’il apporte à l’ensemble. Un acheteur sans chevaux lui donnera peu de valeur. On examine état, permis, sol, stalles et enclos, puis des ventes équestres du nord de Halton, de Guelph ou de Hamilton."
+      },
+      {
+        "q": "Les cessions de contrat sont-elles de bonnes preuves pour une maison neuve de Ford ou de Cobban?",
+        "a": "Elles donnent un contexte, mais leurs modalités sont complexes. Le montant annoncé peut réunir contrat initial, paiement au premier acheteur, crédits et frais d’occupation. On accorde normalement plus de poids à une vente conclue et vérifiée, dont l’objet et le prix sont bien documentés."
+      }
+    ]
+  }
+}

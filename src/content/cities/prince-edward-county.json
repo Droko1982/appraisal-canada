@@ -1,0 +1,135 @@
+{
+  "slug": "prince-edward-county",
+  "province": "ontario",
+  "region": "eastern-ontario",
+  "published": false,
+  "near": [
+    "belleville",
+    "kingston",
+    "clarington",
+    "oshawa"
+  ],
+  "en": {
+    "name": "Prince Edward County",
+    "blurb": "Picton, Wellington, Bloomfield, Consecon, Milford and the shoreline near Sandbanks: we match Prince Edward County owners with a designated appraiser for waterfront homes, heritage farmhouses, vineyards and village property.",
+    "market": "Prince Edward County is almost an island, wrapped by Lake Ontario and the Bay of Quinte, and its shoreline ranges from open-lake frontage near Sandbanks Provincial Park to sheltered bay lots facing the mainland. Inland, nineteenth-century farmhouses, converted barns and village homes in Picton, Wellington and Bloomfield appeal to second-home buyers from Toronto and Ottawa. Limestone soils support a recognized wine region, so vineyard and agricultural land valuations arise too. Licensing rules for short-term rentals, shallow wells, septic systems and scarce comparable sales all call for careful local research.",
+    "areas": [
+      "Picton",
+      "Wellington",
+      "Bloomfield",
+      "Consecon",
+      "Milford",
+      "Cherry Valley",
+      "Hillier",
+      "Ameliasburgh",
+      "Rossmore",
+      "Demorestville",
+      "Waupoos",
+      "Black River",
+      "Carrying Place"
+    ],
+    "areasText": "Picton supplies schools, shops and the widest choice of town houses. Wellington has a lakefront main street and an established adult community. Hillier is at the heart of many vineyards. Rossmore and Ameliasburgh look toward Belleville and suit people crossing the Bay Bridge for work. Waupoos and Black River feel remote and scenic, while Consecon and Carrying Place meet the west side of the bay. Neither a village cottage nor an open-lake house should be averaged into one County-wide figure.",
+    "types": [
+      {
+        "t": "Lake and bay frontage",
+        "d": "Wave exposure, bluff erosion, beach, dockage and winter access decide what kind of waterfront is being sold. A sheltered inlet can be useful for a small boat but offer little view. The appraiser matches the experience of the shore, not merely metres of frontage."
+      },
+      {
+        "t": "Farmhouses and converted barns",
+        "d": "Beautiful finishes sometimes hide a simple question: is the space legally habitable all year? Insulation, structure, septic capacity and permits are checked along with acreage. A venue-style barn may have a much narrower buyer pool than a well-kept farmhouse."
+      },
+      {
+        "t": "Vineyards and wineries",
+        "d": "Vine age, soils, trellising, frost exposure, water and buildings are considered apart from bottled inventory and the business name. An appraiser must know whether the request covers land and improvements only, or an operating enterprise needing other expertise."
+      },
+      {
+        "t": "Homes on leased land",
+        "d": "At Wellington on the Lake, some houses stand on leased lots while others are freehold. Monthly charges, transfer terms and control of the land must be read before choosing sales. Outwardly similar bungalows can represent different property interests."
+      }
+    ],
+    "context": [
+      "The island plateau is limestone, often under only a thin layer of soil. In a dry summer, a dug or shallow well may struggle; elsewhere, bedrock dictates the design of a septic bed. Picton and Wellington have municipal services, but a mailing address in either place is not proof that a house is connected. Along the open lake, erosion and high water deserve photographs from more than one season. Quinte Conservation is a source for shoreline mapping.",
+      "Travel shapes demand in uneven ways. Bridges connect Rossmore and the west, and the Glenora ferry carries Highway 33 toward Kingston, while a farm beyond Milford still involves a long drive on local roads. The former Camp Picton, now being reused as Base31, adds events and development interest above town. Appraisers have to separate enduring location benefits from holiday enthusiasm: what looks irresistible on a July weekend must also work, or not, for its likely buyer in February."
+    ],
+    "faq": [
+      {
+        "q": "Does a short-term rental licence increase the appraised value of my County home?",
+        "a": "It may interest some buyers, yet the appraiser cannot assume that every licence or income stream passes to them. Provide the municipal documents, bookings and expenses. Sales of similar homes are reviewed alongside legitimate rental evidence, with furniture and business income treated separately."
+      },
+      {
+        "q": "Is my Lake Ontario lot comparable with one on the Bay of Quinte?",
+        "a": "Only after significant differences are addressed. The lake can bring broad sunsets, waves and erosion; the bay may offer calmer docking or weeds. Buyers choose for different reasons. Two sales on the same type of shore usually say more than a closer lot on the opposite side."
+      },
+      {
+        "q": "How will the appraiser handle a few acres of vines beside our house?",
+        "a": "First by finding whether the planting is a hobby or a workable commercial block. Yield records, varieties, equipment and leases help explain it. Vines that require professional care may add attraction for one household and responsibility for another, so replacement cost alone is not persuasive."
+      },
+      {
+        "q": "We only use the house on weekends. Will it be compared with vacation properties?",
+        "a": "Your occupancy does not decide the category. If typical buyers could live there full-time, year-round homes remain relevant. A seasonal building or water-access place requires a different set. The appraiser documents heat, road maintenance, water supply and local demand to make that choice."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Comté de Prince Edward",
+    "at": "dans le comté de Prince Edward",
+    "blurb": "Picton, Wellington, Bloomfield, Consecon, Milford et le littoral près de Sandbanks : nous mettons les propriétaires du comté de Prince Edward en relation avec un évaluateur désigné pour rives, fermes patrimoniales, vignobles et villages.",
+    "market": "Le comté de Prince Edward est presque une île, entouré par le lac Ontario et la baie de Quinte, et son littoral va de la façade ouverte sur le lac près du parc provincial Sandbanks aux lots abrités de la baie face à la terre ferme. À l’intérieur, les maisons de ferme du XIXe siècle, les granges converties et les maisons de Picton, Wellington et Bloomfield plaisent aux acheteurs de résidences secondaires de Toronto et d’Ottawa. Les sols calcaires soutiennent une région viticole reconnue, d’où des évaluations de vignobles et de terres agricoles. Permis de location de courte durée, puits peu profonds et rareté des ventes comparables exigent une recherche locale attentive.",
+    "areas": [
+      "Picton",
+      "Wellington",
+      "Bloomfield",
+      "Consecon",
+      "Milford",
+      "Cherry Valley",
+      "Hillier",
+      "Ameliasburgh",
+      "Rossmore",
+      "Demorestville",
+      "Waupoos",
+      "Black River",
+      "Carrying Place"
+    ],
+    "areasText": "Picton réunit écoles, commerces et le plus grand choix de maisons en ville. Wellington possède une rue principale près du lac et une communauté pour adultes bien établie. Hillier est au cœur de nombreux vignobles. Rossmore et Ameliasburgh regardent vers Belleville et conviennent à ceux qui franchissent le pont pour travailler. Waupoos et Black River sont isolés et pittoresques; Consecon et Carrying Place touchent l’ouest de la baie.",
+    "types": [
+      {
+        "t": "Façades sur le lac et la baie",
+        "d": "Exposition aux vagues, érosion du talus, plage, quai et accès hivernal définissent le type de rive vendu. Une anse abritée peut servir à un petit bateau tout en offrant peu de vue. L’évaluateur apparie l’expérience de la rive, et pas seulement les mètres de façade."
+      },
+      {
+        "t": "Maisons de ferme et granges converties",
+        "d": "De belles finitions cachent parfois une question simple : l’espace est-il légalement habitable à l’année? Isolation, structure, capacité septique et permis se vérifient avec la superficie. Une grange aménagée pour des réceptions vise souvent bien moins d’acheteurs qu’une maison de ferme soignée."
+      },
+      {
+        "t": "Vignobles et établissements vinicoles",
+        "d": "L’âge des vignes, les sols, le palissage, le gel, l’eau et les bâtiments s’analysent à part des bouteilles en stock et de la marque. L’évaluateur doit savoir si la demande vise seulement les immeubles ou une entreprise en activité, qui requiert une autre expertise."
+      },
+      {
+        "t": "Maisons sur terrain loué",
+        "d": "À Wellington on the Lake, certaines maisons occupent un lot loué, d’autres sont en pleine propriété. Frais mensuels et conditions de cession se lisent avant de choisir les ventes. Des bungalows semblables en apparence peuvent représenter des droits différents."
+      }
+    ],
+    "context": [
+      "Le plateau de l’île est calcaire, souvent sous une mince couche de terre. Lors d’un été sec, un puits de surface peut peiner; ailleurs, le roc dicte la conception du champ d’épuration. Picton et Wellington ont des services municipaux, mais une adresse postale dans l’un de ces lieux ne prouve pas que la maison y est raccordée. Sur le lac ouvert, l’érosion et les hautes eaux justifient des photos de plus d’une saison. Quinte Conservation est une source de cartes du littoral.",
+      "Les déplacements influent sur la demande de façon inégale. Des ponts relient Rossmore et l’ouest, le traversier de Glenora prolonge la route 33 vers Kingston, mais une ferme au-delà de Milford reste éloignée. L’ancien Camp Picton, réutilisé sous le nom de Base31, amène des événements et de l’intérêt immobilier au-dessus de la ville. L’évaluateur sépare les atouts durables de l’enthousiasme des vacances : ce qui séduit un samedi de juillet doit aussi convenir, ou non, à l’acheteur probable en février."
+    ],
+    "faq": [
+      {
+        "q": "Un permis de location de courte durée augmente-t-il la valeur de ma maison du comté?",
+        "a": "Il peut intéresser certains acheteurs, mais l’évaluateur ne peut présumer que tout permis ou revenu leur sera transmis. Fournissez les documents municipaux, les réservations et les dépenses. Les ventes de maisons semblables sont examinées avec les loyers justifiés; les meubles sont traités à part."
+      },
+      {
+        "q": "Mon lot sur le lac Ontario est-il comparable à un lot de la baie de Quinte?",
+        "a": "Seulement après avoir traité d’importantes différences. Le lac apporte horizons, vagues et érosion; la baie offre parfois un amarrage plus calme, ou des algues. Deux ventes sur le même type de rive en disent plus qu’un lot proche du côté opposé."
+      },
+      {
+        "q": "Comment traite-t-on quelques acres de vigne à côté de notre maison?",
+        "a": "On détermine d’abord s’il s’agit d’un loisir ou d’une parcelle commercialement exploitable. Registres de rendement et baux l’expliquent. Des vignes qui exigent des soins professionnels séduisent un ménage et en rebutent un autre : le coût de plantation ne suffit donc pas."
+      },
+      {
+        "q": "Nous n’habitons la maison que la fin de semaine. La comparera-t-on à des propriétés de vacances?",
+        "a": "Votre occupation ne fixe pas la catégorie. Si des acheteurs types pouvaient y vivre à temps plein, les maisons à l’année restent pertinentes. Un bâtiment saisonnier ou accessible par l’eau exige d’autres ventes. Chauffage, entretien du chemin et approvisionnement en eau guident ce choix."
+      }
+    ]
+  }
+}

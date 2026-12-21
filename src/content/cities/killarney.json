@@ -1,0 +1,126 @@
+{
+  "slug": "killarney",
+  "province": "ontario",
+  "region": "northern-ontario",
+  "published": false,
+  "near": [
+    "manitoulin-island",
+    "sudbury",
+    "north-bay",
+    "the-blue-mountains",
+    "wasaga-beach",
+    "orillia",
+    "barrie"
+  ],
+  "en": {
+    "name": "Killarney",
+    "blurb": "Killarney village at the end of Highway 637, Georgian Bay shoreline and island lots, and inland lakes bordering Killarney Provincial Park — cottages, water-access property and year-round homes.",
+    "market": "Killarney is one of the harder places in Ontario to value property, simply because so little of it sells. Much of the stock is seasonal: cottages on Georgian Bay islands and inlets reachable only by boat, and a smaller number of road-access homes in the village where Highway 637 ends. With few recent sales, appraisers widen their search to comparable water-access markets and adjust carefully for exposure, dock and shoreline quality, winter access, and the condition of private wells, septic systems and power supply.",
+    "areas": [
+      "Killarney village",
+      "Killarney Channel",
+      "George Island",
+      "Killarney Bay",
+      "Collins Inlet",
+      "Philip Edward Island",
+      "Beaverstone Bay",
+      "Baie Fine",
+      "Tyson Lake",
+      "Hartley Bay",
+      "Bigwood"
+    ],
+    "areasText": "The village, the outer shore and the inland lakes are three separate markets sharing one municipal name. In the village, a house can be reached by car and is close to the harbour and the few local shops. Along Collins Inlet or Beaverstone Bay, the marina and the crossing become part of ownership. Tyson Lake is an inland setting with its own access arrangements, while Hartley Bay and Bigwood look toward the French River and Highway 69, a considerable drive from the harbour.",
+    "types": [
+      {
+        "t": "Water-access cottages",
+        "d": "Ownership includes logistics: mainland parking, boat storage, a sheltered landing and moving materials by barge. The appraiser examines the building, then considers how weather and distance affect repairs, emergency access and the short period when construction crews can work comfortably."
+      },
+      {
+        "t": "Village houses",
+        "d": "Harbour proximity may be attractive, but even here lots are irregular and services need confirming. A modest year-round home could appeal to a resident, a lodge worker or a visitor seeking a base. Insulation, parking, foundation and business activity next door are material details."
+      },
+      {
+        "t": "Vacant shoreline and islands",
+        "d": "Acreage alone says little when bedrock, thin soil or exposure leaves few building sites. Survey boundaries, permitted uses, a feasible septic location, environmental constraints and a dependable landing point deserve attention. Beautiful open rock can be difficult and costly to develop."
+      }
+    ],
+    "context": [
+      "Highway 637 only linked the village to the provincial road network in 1962; before that, the harbour was the main front door. The old channel settlement still faces the water, sheltered by George Island. Today's municipality is far larger than visitors expect, reaching from the white quartzite La Cloche hills to the waterways around the French River. Large blocks are provincial park or Crown land, which protects the setting but also reduces the amount of private property available for comparison.",
+      "Weather decides the calendar. Fall gales, freeze-up and spring breakup can interrupt access to islands, and unsafe ice is no substitute for a road. Most services lie in the village, with larger hospitals and suppliers in Sudbury. Outside serviced pockets, lake intakes, wells, septic systems, solar panels and generators must be documented instead of assumed. The Point Grondine lands east of the village belong to Wiikwemkoong and should not be treated as ordinary private or municipal land."
+    ],
+    "faq": [
+      {
+        "q": "Our cottage is on an island. How will the inspection be arranged?",
+        "a": "Settle the boat, landing point, weather plan and return trip before choosing a date. The appraiser also needs safe access to the cabin, bunkhouse, boathouse and septic area. A summer visit is usually easier; if the season has closed, limits on inspection must be disclosed."
+      },
+      {
+        "q": "There has been no recent sale on our bay. Can a credible value still be produced?",
+        "a": "Yes, but the search has to be transparent. Older local transactions, inland Killarney sales and other Georgian Bay water-access properties can each contribute something. The report should explain differences in travel, shoreline, services and date instead of implying that any one sale is a twin."
+      },
+      {
+        "q": "Does being beside the provincial park guarantee privacy?",
+        "a": "It may preserve views and limit private construction, yet it does not promise solitude. Canoe routes, trails, anchorages and visitor traffic can pass nearby. Map the actual boundary and public access, then judge whether purchasers pay for that particular park edge."
+      },
+      {
+        "q": "What papers should I find for an old family camp near Killarney?",
+        "a": "Look for the survey, deed, marina arrangement, septic approval, building permits and insurance schedule. Add a sketch identifying which structures are yours and photographs from different seasons. If any dock, road or building crosses Crown or neighbouring land, provide the authorization as well."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Killarney",
+    "at": "à Killarney",
+    "blurb": "Le village de Killarney au bout de la route 637, les rives et les îles de la baie Georgienne et les lacs intérieurs aux abords du parc provincial Killarney — chalets, propriétés accessibles par l’eau et maisons à l’année.",
+    "market": "Killarney est l’un des endroits de l’Ontario où il est le plus difficile d’évaluer une propriété, tout simplement parce que très peu s’y vendent. Une grande partie du parc est saisonnière : chalets sur les îles et dans les anses de la baie Georgienne accessibles uniquement par bateau, et un nombre plus restreint de maisons accessibles par la route dans le village, là où se termine la route 637. Faute de ventes récentes, l’évaluateur élargit sa recherche à d’autres marchés accessibles par l’eau et ajuste soigneusement pour l’exposition, le quai, la rive, l’accès hivernal et l’état du puits, de la fosse septique et de l’alimentation électrique.",
+    "areas": [
+      "Village de Killarney",
+      "Chenal de Killarney",
+      "Île George",
+      "Baie Killarney",
+      "Collins Inlet",
+      "Île Philip Edward",
+      "Baie Beaverstone",
+      "Baie Fine",
+      "Lac Tyson",
+      "Hartley Bay",
+      "Bigwood"
+    ],
+    "areasText": "Le village, la rive extérieure et les lacs intérieurs forment trois marchés distincts sous un même nom municipal. Au village, on arrive en voiture, près du port et des quelques commerces. À Collins Inlet ou dans la baie Beaverstone, la marina et la traversée font partie de la vie de propriétaire. Le lac Tyson, à l’intérieur, a ses propres modalités d’accès, tandis que Hartley Bay et Bigwood regardent vers la rivière des Français et la route 69, à bonne distance du port.",
+    "types": [
+      {
+        "t": "Chalets accessibles par l’eau",
+        "d": "Être propriétaire, c’est aussi gérer la logistique : stationnement sur le continent, remisage du bateau, débarcadère abrité, matériaux livrés par barge. Après le bâtiment, l’évaluateur considère l’effet de la météo et de la distance sur les réparations, les urgences et la courte saison de construction."
+      },
+      {
+        "t": "Maisons du village",
+        "d": "La proximité du port peut plaire, mais les lots sont irréguliers et les services restent à confirmer. Une maison modeste habitable à l’année peut convenir à un résident, à un employé d’auberge ou à un visiteur cherchant un pied-à-terre. Isolation, stationnement, fondation et commerces voisins comptent."
+      },
+      {
+        "t": "Rives et îles vacantes",
+        "d": "La superficie dit peu de chose si le roc, le sol mince ou le vent laissent peu d’endroits constructibles. Limites arpentées, usages permis, emplacement septique réalisable, contraintes environnementales et point d’accostage fiable méritent l’attention. Une belle dalle nue peut coûter cher à aménager."
+      }
+    ],
+    "context": [
+      "La route 637 n’a relié le village au réseau provincial qu’en 1962; auparavant, on arrivait surtout par le port. L’ancien établissement fait encore face au chenal, à l’abri de l’île George. La municipalité actuelle est bien plus vaste qu’on le croit, des collines de quartzite blanc de La Cloche aux voies d’eau de la rivière des Français. De grands secteurs sont en parc provincial ou en terres de la Couronne, ce qui protège le paysage, mais réduit le nombre de propriétés privées à comparer.",
+      "La météo fixe le calendrier. Coups de vent d’automne, gel et débâcle peuvent couper l’accès aux îles, et une glace incertaine ne remplace pas une route. L’essentiel des services se trouve au village, les grands hôpitaux et fournisseurs à Sudbury. Hors des secteurs desservis, prises d’eau au lac, puits, installations septiques, panneaux solaires et génératrices doivent être documentés. Les terres de Point Grondine, à l’est du village, appartiennent à Wiikwemkoong et ne se traitent pas comme des terres privées ou municipales ordinaires."
+    ],
+    "faq": [
+      {
+        "q": "Notre chalet est sur une île. Comment organiser la visite?",
+        "a": "Réglez le bateau, le débarcadère, le plan en cas de mauvais temps et le retour avant de choisir la date. L’évaluateur doit aussi voir en sécurité le chalet, le pavillon d’invités, l’abri à bateau et l’installation septique. L’été est plus simple; hors saison, toute limite de l’inspection doit être déclarée."
+      },
+      {
+        "q": "Aucune vente récente dans notre baie. Peut-on établir une valeur crédible?",
+        "a": "Oui, si la démarche est transparente. D’anciennes ventes locales, des ventes sur les lacs intérieurs et d’autres propriétés de la baie Georgienne accessibles par l’eau peuvent chacune contribuer. Le rapport doit expliquer les écarts de trajet, de rive, de services et de date, sans prétendre qu’une vente est une jumelle."
+      },
+      {
+        "q": "Le voisinage du parc provincial garantit-il l’intimité?",
+        "a": "Il peut protéger la vue et limiter la construction privée, mais ne promet pas la solitude. Circuits de canot, sentiers, mouillages et visiteurs passent parfois tout près. Il faut situer la limite réelle et les accès publics, puis voir si les acheteurs paient pour cette bordure précise."
+      },
+      {
+        "q": "Quels papiers chercher pour un vieux camp familial près de Killarney?",
+        "a": "Retrouvez le plan d’arpentage, l’acte, l’entente avec la marina, l’approbation septique, les permis et la liste des biens assurés. Ajoutez un croquis de vos bâtiments et des photos de diverses saisons. Si un quai, un chemin ou un bâtiment empiète sur la Couronne ou un voisin, joignez l’autorisation."
+      }
+    ]
+  }
+}

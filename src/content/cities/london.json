@@ -1,0 +1,130 @@
+{
+  "slug": "london",
+  "province": "ontario",
+  "region": null,
+  "published": true,
+  "near": [
+    "cambridge",
+    "kitchener-waterloo",
+    "guelph",
+    "hamilton",
+    "windsor"
+  ],
+  "en": {
+    "name": "London",
+    "blurb": "Old North, Byron, Masonville and surrounding Middlesex County: residential, farm and commercial appraisals.",
+    "market": "Student rentals shape a large part of London's market: houses near Western and Fanshawe converted to multi-bedroom tenancies, valued partly on rental income rather than owner-occupied comparables. Elsewhere the city divides between Wortley Village and Old South heritage stock, postwar bungalows and later split-levels in Oakridge and Westmount, and new builds pushing north into Hyde Park and Sunningdale. Farmland around Ilderton, Komoka and Thorndale adds land appraisal work across Middlesex County.",
+    "areas": [
+      "Old North",
+      "Wortley Village",
+      "Old South",
+      "Woodfield",
+      "Old East Village",
+      "Blackfriars",
+      "Byron",
+      "Oakridge",
+      "Masonville",
+      "Hyde Park",
+      "White Oaks",
+      "Argyle",
+      "Lambeth",
+      "Komoka"
+    ],
+    "areasText": "London's old streets sit close to the forks of the Thames, and age drops off as you move outward. Woodfield and Old North carry large brick houses; Blackfriars and Old East Village have modest cottages, many in the pale local brick. Argyle and White Oaks are mainly practical postwar and 1970s housing, whereas Byron keeps a village core beside the river. Lambeth, annexed in the 1990s, and Komoka, outside city limits, blend older lots with large new homes.",
+    "types": [
+      {
+        "t": "Heritage houses",
+        "d": "In Old South or Woodfield, original trim, porches and stained glass can add appeal, and exterior changes may need heritage approval. An appraiser weighs restoration quality against ageing mechanical systems, and compares within the same district before looking anywhere else."
+      },
+      {
+        "t": "Houses rented to students",
+        "d": "Around Western's gates and near Fanshawe College, extra bedrooms carved from dining rooms or basements bring in rent but may put off families. Rental licensing, egress, parking and lease terms are checked so that rooms on paper match rooms a landlord may actually let."
+      },
+      {
+        "t": "Subdivision homes and townhouses",
+        "d": "North and southwest London have street after street of near-identical models, plus condominium townhouses. Differences come from lot depth, walk-out basements, builder upgrades and monthly condo fees. Purchases direct from a builder are examined for incentives and unfinished items."
+      }
+    ],
+    "context": [
+      "Several heritage conservation districts protect the inner city, among them Wortley Village–Old South, East and West Woodfield, Bishop Hellmuth, Old East and Blackfriars/Petersville. The rules differ from one plan to the next, so the district matters as much as the build date. Large employers cluster too: Western University and University Hospital in the north end, Victoria Hospital in the southeast. Demand for apartments, condos and rental houses follows those campuses and the bus routes linking them.",
+      "Water has marked the low ground. A severe flood in 1937 left its memory west of the forks, where the West London Dyke now shelters homes, and the Upper Thames River Conservation Authority regulates land beside the river and its creeks. Outside the city, Middlesex is serious farm country with tile-drained cash-crop fields. There, a valuation turns on workable acres, soil class, drainage records and barns, and a rural house may stand on a lot severed years ago with its own well and septic bed."
+    ],
+    "faq": [
+      {
+        "q": "I inherited a house near Western that is leased to five students. What information should I gather?",
+        "a": "Collect the lease, rent payments, utility arrangements, the rental licence and any permits for basement work. The appraiser also needs access to every bedroom. These details show whether the income is sustainable and whether the likely purchaser is an investor or someone planning to live there."
+      },
+      {
+        "q": "Is being behind the West London Dyke a problem for an appraisal?",
+        "a": "It is something to disclose and study, not a verdict. Mapping by the conservation authority, the elevation of the house and past water damage are reviewed. Sales on the same protected streets give the best reading of how buyers price the river, the parkland and the remaining risk."
+      },
+      {
+        "q": "How is a small yellow-brick cottage in Old East Village valued?",
+        "a": "By looking at what similar cottages have sold for, then at size, foundation, rear additions and updates. Because these houses are compact, one added bathroom or a poor addition can shift the picture noticeably. Zoning on the main corridors may introduce another possible use that needs testing."
+      },
+      {
+        "q": "Our farmhouse near Thorndale has fifty acres rented to a neighbour. Is it one value or two?",
+        "a": "The report normally gives one market value for the whole property, but the reasoning may separate the land, the residence and the outbuildings. The cropping agreement, field drainage and any constraint on splitting the parcel all influence how a buyer would see it."
+      }
+    ]
+  },
+  "fr": {
+    "name": "London",
+    "at": "à London",
+    "blurb": "Old North, Byron, Masonville et le comté de Middlesex : évaluations résidentielles, agricoles et commerciales.",
+    "market": "Les logements étudiants pèsent lourd dans le marché de London : les maisons près de Western et de Fanshawe converties en locations à plusieurs chambres s’évaluent en partie selon le revenu locatif plutôt que d’après des comparables occupés par leur propriétaire. Ailleurs, la ville se partage entre le patrimoine de Wortley Village et d’Old South, les bungalows d’après-guerre et les maisons à paliers plus récentes d’Oakridge et de Westmount, et les quartiers neufs de Hyde Park et de Sunningdale. Les terres agricoles d’Ilderton, de Komoka et de Thorndale ajoutent des mandats dans le comté de Middlesex.",
+    "areas": [
+      "Old North",
+      "Wortley Village",
+      "Old South",
+      "Woodfield",
+      "Old East Village",
+      "Blackfriars",
+      "Byron",
+      "Oakridge",
+      "Masonville",
+      "Hyde Park",
+      "White Oaks",
+      "Argyle",
+      "Lambeth",
+      "Komoka"
+    ],
+    "areasText": "Les vieilles rues de London se trouvent près de la fourche de la Thames, et le bâti rajeunit à mesure qu’on s’en éloigne. Woodfield et Old North alignent de grandes maisons de brique; Blackfriars et Old East Village, de modestes cottages, souvent en brique pâle de la région. Argyle et White Oaks regroupent surtout des habitations pratiques d’après-guerre et des années 1970, alors que Byron garde un cœur de village au bord de la rivière. Lambeth, annexé dans les années 1990, et Komoka, hors des limites, mêlent lots anciens et grandes maisons neuves.",
+    "types": [
+      {
+        "t": "Maisons patrimoniales",
+        "d": "À Old South ou Woodfield, boiseries d’origine, galeries et vitraux ajoutent du cachet, et les travaux extérieurs peuvent exiger une approbation patrimoniale. L’évaluateur met en balance la qualité de la restauration et l’âge des systèmes mécaniques, et compare d’abord à l’intérieur du même district."
+      },
+      {
+        "t": "Maisons louées à des étudiants",
+        "d": "Aux portes de Western et près du Collège Fanshawe, des chambres gagnées sur la salle à manger ou le sous-sol rapportent un loyer, mais peuvent rebuter les familles. Permis de location, issues, stationnement et baux sont vérifiés pour que les chambres annoncées correspondent à celles qu’on peut réellement louer."
+      },
+      {
+        "t": "Maisons de lotissement et en rangée",
+        "d": "Le nord et le sud-ouest comptent des rues entières de modèles presque identiques, ainsi que des maisons en rangée en copropriété. Les écarts tiennent à la profondeur du terrain, au sous-sol avec sortie sur la cour, aux options du constructeur et aux frais de condo. Pour un achat direct du constructeur, on examine les rabais et les travaux inachevés."
+      }
+    ],
+    "context": [
+      "Plusieurs districts de conservation du patrimoine protègent les quartiers centraux, dont Wortley Village–Old South, East et West Woodfield, Bishop Hellmuth, Old East et Blackfriars/Petersville. Les règles changent d’un plan à l’autre : le district compte donc autant que l’année de construction. Les grands employeurs se regroupent aussi, l’Université Western et l’hôpital universitaire au nord, l’hôpital Victoria au sud-est. La demande de logements suit ces campus et les autobus qui les relient.",
+      "L’eau a marqué les terres basses. À l’ouest de la fourche, inondée en 1937, la digue West London protège maintenant les maisons, et l’office de protection de la nature du cours supérieur de la Thames encadre les terrains en bordure de la rivière et de ses affluents. Hors de la ville, Middlesex est un vrai pays de grandes cultures aux champs drainés. La valeur y dépend des acres cultivables, de la classe de sol, du drainage et des granges; une maison rurale peut aussi occuper un lot détaché, avec puits et champ d’épuration."
+    ],
+    "faq": [
+      {
+        "q": "J’ai hérité d’une maison près de Western louée à cinq étudiants. Quels renseignements dois-je réunir?",
+        "a": "Rassemblez le bail, les loyers perçus, le partage des services publics, le permis de location et les permis visant le sous-sol. L’évaluateur doit aussi voir chaque chambre. Ces éléments montrent si le revenu est durable et si l’acheteur probable serait un investisseur ou un futur occupant."
+      },
+      {
+        "q": "Le fait d’être derrière la digue West London pose-t-il problème?",
+        "a": "C’est un élément à déclarer et à étudier, pas un verdict. On consulte la cartographie de l’office de protection de la nature, l’élévation de la maison et les dégâts d’eau passés. Les ventes des mêmes rues protégées montrent le mieux comment les acheteurs pondèrent la rivière, le parc et le risque résiduel."
+      },
+      {
+        "q": "Comment évalue-t-on un petit cottage de brique jaune d’Old East Village?",
+        "a": "On part du prix de vente de cottages semblables, puis on regarde la superficie, les fondations, les rallonges arrière et les mises à niveau. Dans une maison aussi compacte, une salle de bain ajoutée ou une rallonge mal faite change sensiblement le portrait. Le zonage des grandes artères peut aussi ouvrir un autre usage, à vérifier."
+      },
+      {
+        "q": "Notre maison de ferme près de Thorndale a cinquante acres louées à un voisin. Une valeur ou deux?",
+        "a": "Le rapport donne normalement une seule valeur pour l’ensemble, mais le raisonnement peut distinguer la terre, la résidence et les bâtiments. L’entente de culture, le drainage des champs et toute contrainte au morcellement influencent le regard d’un acheteur."
+      }
+    ]
+  }
+}

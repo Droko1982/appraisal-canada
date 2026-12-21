@@ -1,0 +1,134 @@
+{
+  "slug": "the-blue-mountains",
+  "province": "ontario",
+  "region": "simcoe",
+  "published": false,
+  "near": [
+    "wasaga-beach",
+    "essa",
+    "barrie",
+    "orillia",
+    "new-tecumseth"
+  ],
+  "en": {
+    "name": "The Blue Mountains",
+    "blurb": "Thornbury, Clarksburg, Craigleith, Blue Mountain Village and the Beaver Valley: get introduced to an independent appraiser for a ski chalet, Georgian Bay waterfront, resort condo, orchard or rural estate in The Blue Mountains.",
+    "market": "Just over the Simcoe line in Grey County, The Blue Mountains belongs to the same south Georgian Bay market as Collingwood and Wasaga Beach, but its values follow the ski hills and the shoreline. Chalets near Blue Mountain Resort and the private ski clubs along the Niagara Escarpment, condo and condo-hotel units in the Village, and Georgian Bay waterfront in Craigleith and Thornbury each need their own comparables. Inland, apple orchards and rural estates in the Beaver Valley around Clarksburg add agricultural and acreage files. Short-term accommodation licensing and rental-pool rules frequently factor into the valuation of recreational property.",
+    "areas": [
+      "Thornbury",
+      "Clarksburg",
+      "Craigleith",
+      "Blue Mountain Village",
+      "Camperdown",
+      "Lora Bay",
+      "Swiss Meadows",
+      "Castle Glen",
+      "Heathcote",
+      "Ravenna",
+      "Red Wing",
+      "Kolapore"
+    ],
+    "areasText": "Craigleith and Camperdown lie between bay and slopes, so a single street can offer both a lift view and a beach walk. Swiss Meadows and Castle Glen sit up on the escarpment, with steeper winter driving. Thornbury is a walkable harbour town, Lora Bay a golf community to its west, and Clarksburg a small artisan village on the Beaver River. Heathcote, Ravenna, Red Wing and Kolapore are farm and forest country.",
+    "types": [
+      {
+        "t": "Village condos and hotel suites",
+        "d": "Two suites with the same plan can differ because of rental-program participation, furnishing packages, village association fees and limits on personal use. The appraiser needs the management agreement as well as the status certificate to know what is really being sold."
+      },
+      {
+        "t": "Ski chalets",
+        "d": "Older A-frames and club-side chalets compete with large contemporary houses. Bunk rooms, mudrooms and ski storage count here in ways they would not in a city, and the walk to a lift is measured in minutes with boots on."
+      },
+      {
+        "t": "Georgian Bay shoreline",
+        "d": "Shale ledges at Craigleith, cobble beaches and changing lake levels mean that swimming, docking and erosion vary from lot to lot. Highway 26 noise and the Georgian Trail behind the house may also enter the analysis."
+      },
+      {
+        "t": "Orchards and escarpment land",
+        "d": "Apple varieties, tree density, frost drainage and packing facilities are specific to this fruit belt near the bay. Parcels higher up may be controlled by Niagara Escarpment policies that leave few options beyond the current use."
+      }
+    ],
+    "context": [
+      "The municipality joined the former Town of Thornbury with Collingwood Township, a source of confusion, since the Town of Collingwood is a separate place next door. Two economies overlap: a harbour community of year-round residents, and a resort district whose population swells on winter weekends and in summer. Sales are therefore sorted by use before location, because a full-time household, a skiing family with a city home and an investor in nightly rentals look at different things.",
+      "Terrain rules much of what can be built. The Niagara Escarpment Plan covers the slopes, and development there may need a permit from the Niagara Escarpment Commission as well as municipal approval. The Beaver River watershed is regulated by the Grey Sauble Conservation Authority. Steep lots raise driveway, drainage and foundation questions, while older chalet areas may rely on private systems. Buyers often see the property first under snow, so an appraiser asks what lies beneath: grading, septic location and shoreline limits."
+    ],
+    "faq": [
+      {
+        "q": "Does a short-term accommodation licence add value to my chalet?",
+        "a": "It might, if buyers in that pocket are paying for the right to rent for stays under thirty days. The appraiser checks whether the licence and zoning would allow a new owner to continue, and does not assume a transfer. Sales with and without rental use provide the proof."
+      },
+      {
+        "q": "My Village condo is in a rental program. Is it valued on income or on sales?",
+        "a": "Both can inform the result, though resales of similar suites usually carry the most weight. Annual statements show gross revenue, management share and owner's use. The appraiser separates furniture and any business element from the real estate if the assignment calls for it."
+      },
+      {
+        "q": "Are Collingwood comparables acceptable for Craigleith?",
+        "a": "Often, since the two adjoin and share lifts, trails and services. Differences in taxes, fees, rental rules and distance to the hill have to be addressed. For waterfront or slope-side property, going west to Thornbury or Lora Bay can be the better choice."
+      },
+      {
+        "q": "We inherited an orchard outside Clarksburg. Who should value it?",
+        "a": "Ask for an appraiser with agricultural experience in Grey County fruit land. Age of plantings, contracts with a packer, cold storage and worker housing need specialized review. The farmhouse may interest weekend buyers, so the report should explain which use supports the highest value."
+      }
+    ]
+  },
+  "fr": {
+    "name": "The Blue Mountains",
+    "at": "à The Blue Mountains",
+    "blurb": "Thornbury, Clarksburg, Craigleith, Blue Mountain Village et la vallée de la Beaver : trouvez un évaluateur indépendant pour un chalet de ski, une rive de la baie Georgienne, un condo de villégiature, un verger ou un domaine à The Blue Mountains.",
+    "market": "Juste au-delà de la limite du comté de Simcoe, dans le comté de Grey, The Blue Mountains fait partie du même marché du sud de la baie Georgienne que Collingwood et Wasaga Beach, mais ses valeurs suivent les pentes de ski et la rive. Les chalets près de Blue Mountain Resort et des clubs privés de l’escarpement du Niagara, les condos et condos-hôtels du Village et la rive de Craigleith et de Thornbury exigent chacun leurs propres comparables. À l’intérieur, les vergers de pommes et les domaines de la vallée de la Beaver ajoutent des mandats agricoles. Les permis d’hébergement de courte durée et les programmes de location pèsent souvent dans l’évaluation des propriétés récréatives.",
+    "areas": [
+      "Thornbury",
+      "Clarksburg",
+      "Craigleith",
+      "Blue Mountain Village",
+      "Camperdown",
+      "Lora Bay",
+      "Swiss Meadows",
+      "Castle Glen",
+      "Heathcote",
+      "Ravenna",
+      "Red Wing",
+      "Kolapore"
+    ],
+    "areasText": "Craigleith et Camperdown s’étirent entre la baie et les pentes : une même rue peut offrir la vue des remontées et la plage à pied. Swiss Meadows et Castle Glen sont perchés sur l’escarpement, avec une conduite d’hiver plus exigeante. Thornbury est une ville portuaire où l’on marche, Lora Bay une communauté de golf, et Clarksburg un petit village d’artisans sur la Beaver. Heathcote, Ravenna, Red Wing et Kolapore sont en pays de fermes et de forêts.",
+    "types": [
+      {
+        "t": "Condos du Village et suites hôtelières",
+        "d": "Deux suites au plan identique peuvent différer par le programme de location, le mobilier, les frais de l’association du village et les limites d’usage personnel. Le contrat de gestion est donc aussi nécessaire que le certificat d’information."
+      },
+      {
+        "t": "Chalets de ski",
+        "d": "De vieux chalets en A côtoient de grandes maisons contemporaines près des clubs. Dortoirs, vestibules et rangement pour skis comptent ici comme nulle part en ville, et la distance de la remontée se mesure en minutes, bottes aux pieds."
+      },
+      {
+        "t": "Rive de la baie Georgienne",
+        "d": "Dalles de schiste à Craigleith, plages de galets et niveaux d’eau changeants font varier baignade, amarrage et érosion d’un lot à l’autre. Le bruit de la route 26 et le sentier Georgian à l’arrière peuvent aussi entrer en jeu."
+      },
+      {
+        "t": "Vergers et terres de l’escarpement",
+        "d": "Variétés de pommes, densité des arbres, écoulement de l’air froid et installations d’emballage sont propres à cette ceinture fruitière. Plus haut, les politiques de l’escarpement laissent parfois peu d’options au-delà de l’usage actuel."
+      }
+    ],
+    "context": [
+      "La municipalité a réuni l’ancienne ville de Thornbury et le canton de Collingwood, ce qui sème la confusion, car la ville de Collingwood est une voisine distincte. Deux économies se superposent : un milieu portuaire habité à l’année et un secteur de villégiature qui se remplit les fins de semaine d’hiver et l’été. On classe donc les ventes selon l’usage avant l’emplacement, puisqu’un ménage permanent, une famille de skieurs et un investisseur en location à la nuitée ne regardent pas les mêmes choses.",
+      "Le relief dicte une bonne part de ce qui peut se bâtir. Le Plan de l’escarpement du Niagara couvre les pentes, et un projet peut y exiger un permis de la Commission de l’escarpement en plus de l’accord municipal. Le bassin de la rivière Beaver est réglementé par l’office de protection de la nature Grey Sauble. Les lots escarpés soulèvent des questions d’allée, de drainage et de fondations. Bien des acheteurs découvrent la propriété sous la neige : il faut donc demander ce qu’elle cache, du nivellement à la fosse septique."
+    ],
+    "faq": [
+      {
+        "q": "Un permis d’hébergement de courte durée ajoute-t-il de la valeur à mon chalet?",
+        "a": "Peut-être, si les acheteurs du secteur paient pour pouvoir louer moins de trente jours. On vérifie si le permis et le zonage permettraient à un nouveau propriétaire de continuer, sans présumer du transfert. Des ventes avec et sans usage locatif en donnent la preuve."
+      },
+      {
+        "q": "Mon condo du Village est dans un programme de location. Regarde-t-on le revenu ou les ventes?",
+        "a": "Les deux peuvent éclairer le résultat, mais les reventes de suites semblables pèsent en général davantage. Les relevés annuels montrent les recettes, la part du gestionnaire et votre usage. Au besoin, l’évaluateur sépare de l’immeuble le mobilier et tout élément d’entreprise."
+      },
+      {
+        "q": "Des comparables de Collingwood sont-ils acceptables pour Craigleith?",
+        "a": "Souvent, puisque les deux se touchent et partagent pentes, sentiers et services. Il faut traiter les écarts de taxes, de frais, de règles de location et de distance des pistes. Pour une rive ou un bord de piste, regarder vers Thornbury ou Lora Bay peut être préférable."
+      },
+      {
+        "q": "Nous avons hérité d’un verger près de Clarksburg. À qui en confier l’évaluation?",
+        "a": "Demandez un évaluateur qui connaît les terres fruitières du comté de Grey. Âge des plantations, contrats d’emballage, entrepôt froid et logement des travailleurs exigent un examen spécialisé. La maison peut plaire à des acheteurs de fin de semaine : le rapport devrait dire quel usage soutient la valeur la plus élevée."
+      }
+    ]
+  }
+}

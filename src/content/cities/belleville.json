@@ -1,0 +1,134 @@
+{
+  "slug": "belleville",
+  "province": "ontario",
+  "region": "eastern-ontario",
+  "published": false,
+  "near": [
+    "prince-edward-county",
+    "kingston",
+    "clarington",
+    "oshawa",
+    "perth"
+  ],
+  "en": {
+    "name": "Belleville",
+    "blurb": "From Old East Hill and the Bay of Quinte waterfront to the west-end subdivisions and rural Thurlow, we match Belleville owners with a designated appraiser for homes, farms, multi-unit buildings and commercial property.",
+    "market": "Belleville straddles the Moira River where it meets the Bay of Quinte, and its submarkets follow that geography: nineteenth-century brick homes in historic Old East Hill, bayfront properties along the shoreline, and subdivisions in the west and north ends. Rural Thurlow, folded into the city by amalgamation, adds farms and country lots on wells and septic. Nearby CFB Trenton brings military relocation files, and Loyalist College supports rental housing. Small apartment buildings and downtown Front Street commercial space make the appraisal work more varied than a glance at the listings suggests.",
+    "areas": [
+      "Old East Hill",
+      "West Hill",
+      "Downtown District",
+      "Stanley Park",
+      "Canniff Mills",
+      "Settlers Ridge",
+      "Cannifton",
+      "Corbyville",
+      "Foxboro",
+      "Plainfield",
+      "Thurlow",
+      "Point Anne"
+    ],
+    "areasText": "Old East Hill trades on large period houses close to downtown, whereas West Hill has a broader spread of sizes and conditions. Canniff Mills, Stanley Park and Settlers Ridge offer newer family streets where builder, phase and lot backing separate one house from the next. Cannifton and Corbyville keep traces of river villages. Foxboro and Plainfield sit in former Thurlow, where drilled wells, workshops and road frontage replace sidewalks as the points of comparison.",
+    "types": [
+      {
+        "t": "Large brick houses",
+        "d": "Turrets, porches and tall rooms attract attention, but the appraiser looks behind them for heating zones, wiring, plaster and basement moisture. A house divided into suites is reviewed for permits and exits. Bridge Street East mansions are not automatic comparables for smaller Old East Hill homes."
+      },
+      {
+        "t": "Detached homes near the 401",
+        "d": "Raised bungalows and two-storey models are common in newer sections. Finished lower levels vary widely because grade and window size differ. Purchasers working at the base or in Quinte West often compare several towns, so location adjustments need local proof."
+      },
+      {
+        "t": "Low-rise apartments",
+        "d": "Rent rolls, vacancy, parking, laundry and capital repairs set the discussion. Proximity to Loyalist College can widen the pool of tenants, but a student rental beside campus is not the same as a stable family building downtown."
+      },
+      {
+        "t": "Country property in Thurlow",
+        "d": "Fields, limestone close to grade, road access and outbuildings vary from one concession to the next. The appraiser identifies the useful land first and does not let a scenic but wet corner stand in for a buildable acre."
+      }
+    ],
+    "context": [
+      "The Moira can rise quickly, and ice has caused problems in its lower stretch. Downtown and Cannifton owners may therefore be asked about flooding, retaining walls or past basement work. Quinte Conservation maps regulated areas along the river and bay. A house slightly uphill can have a very different history from its neighbour, which is why the appraiser compares exact elevation and exposure instead of labelling an entire postal code as risky.",
+      "Belleville serves as a shopping, court and hospital centre for communities around the Bay of Quinte. Food processing, consumer goods and other manufacturing support employment close to Highway 401, while the bridge south leads directly to Prince Edward County. That does not make County prices interchangeable with city ones. Cottage buyers, military families, factory staff and downsizers may all view property in the same week, but they rarely want the same street or accept the same compromises."
+    ],
+    "faq": [
+      {
+        "q": "I received a military posting from Trenton. What should I tell the appraiser?",
+        "a": "Share the relocation contact, occupancy dates, renovations and documents required by the file. Explain whether the report is for a sale, purchase or another purpose. The property is still compared with relevant Belleville resales; the posting itself does not create a special market value."
+      },
+      {
+        "q": "Can Prince Edward County sales support a Belleville waterfront value?",
+        "a": "Sometimes, when bay exposure and house type match. The appraiser must still account for the bridge, municipal services, distance to shops and the County's vacation appeal. Another Belleville or Quinte West shoreline sale may tell a clearer story, even if its finishes differ."
+      },
+      {
+        "q": "My basement was wet during a Moira River flood. Will one event define the house?",
+        "a": "No single event should define it, but it must be disclosed to the appraiser. Dates, depth, repairs, drainage work and any later high-water season give context. The report can then separate a repaired incident from continuing exposure that buyers would notice."
+      },
+      {
+        "q": "Is a farm in Thurlow compared with city houses?",
+        "a": "Its residence may be described using rural homes, but land and farm buildings need agricultural or acreage evidence. The appraiser considers which part gives the property its strongest use. Being inside city limits does not turn a barn and fields into a suburban lot."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Belleville",
+    "at": "à Belleville",
+    "blurb": "Du quartier Old East Hill et du bord de la baie de Quinte aux lotissements de l’ouest et à la campagne de Thurlow, nous mettons les propriétaires de Belleville en relation avec un évaluateur désigné : maisons, fermes, immeubles à logements et propriétés commerciales.",
+    "market": "Belleville s’étend de part et d’autre de la rivière Moira, à son embouchure dans la baie de Quinte, et ses sous-marchés suivent cette géographie : maisons en brique du XIXe siècle dans le quartier historique d’Old East Hill, propriétés riveraines le long de la baie et lotissements à l’ouest et au nord. L’ancien canton rural de Thurlow, intégré à la ville par fusion, ajoute des fermes et des terrains avec puits et fosse septique. La BFC Trenton, toute proche, amène des dossiers de réinstallation militaire, et le Collège Loyalist soutient la location. Petits immeubles à logements et commerces de la rue Front complètent le portrait.",
+    "areas": [
+      "Old East Hill",
+      "West Hill",
+      "Centre-ville",
+      "Stanley Park",
+      "Canniff Mills",
+      "Settlers Ridge",
+      "Cannifton",
+      "Corbyville",
+      "Foxboro",
+      "Plainfield",
+      "Thurlow",
+      "Point Anne"
+    ],
+    "areasText": "Old East Hill se distingue par ses grandes maisons d’époque proches du centre, alors que West Hill présente un éventail plus large de tailles et d’états. Canniff Mills, Stanley Park et Settlers Ridge offrent des rues familiales plus récentes où le constructeur, la phase et la vue arrière distinguent les maisons. Cannifton et Corbyville gardent des traces de villages riverains. À Foxboro et Plainfield, dans l’ancien Thurlow, puits forés, ateliers et façade sur le chemin remplacent les trottoirs comme points de comparaison.",
+    "types": [
+      {
+        "t": "Grandes maisons de brique",
+        "d": "Tourelles, galeries et pièces hautes attirent l’œil, mais l’évaluateur regarde derrière : zones de chauffage, filage, plâtre et humidité du sous-sol. Une maison divisée en logements est examinée pour ses permis et ses issues. Les demeures de la rue Bridge Est forment une catégorie à part."
+      },
+      {
+        "t": "Maisons individuelles près de la 401",
+        "d": "Bungalows surélevés et modèles à deux étages dominent les secteurs récents. Les niveaux inférieurs finis varient beaucoup selon la pente et la taille des fenêtres. Les acheteurs qui travaillent à la base comparent souvent plusieurs villes."
+      },
+      {
+        "t": "Petits immeubles à logements",
+        "d": "Liste des loyers, inoccupation, stationnement, buanderie et réparations majeures cadrent l’analyse. La proximité du Collège Loyalist élargit parfois le bassin de locataires, mais une location étudiante près du campus n’est pas un immeuble familial stable du centre-ville."
+      },
+      {
+        "t": "Propriétés de campagne à Thurlow",
+        "d": "Champs, calcaire affleurant, accès routier et dépendances changent d’une concession à l’autre. L’évaluateur repère d’abord la terre utile et ne laisse pas un coin pittoresque mais détrempé passer pour un terrain où l’on pourrait réellement construire."
+      }
+    ],
+    "context": [
+      "La Moira peut monter vite, et les glaces ont causé des ennuis dans son cours inférieur. On peut donc interroger les propriétaires du centre-ville et de Cannifton sur les inondations, les murs de soutènement ou les travaux de sous-sol. Quinte Conservation cartographie les secteurs réglementés de la rivière et de la baie. Une maison un peu plus haute peut avoir une tout autre histoire que sa voisine; l’évaluateur compare donc l’élévation et l’exposition exactes.",
+      "Belleville est un centre commercial, judiciaire et hospitalier pour les localités de la baie de Quinte. L’agroalimentaire, les biens de consommation et d’autres fabricants soutiennent l’emploi près de la 401, tandis que le pont vers le sud mène directement au comté de Prince Edward. Les prix du comté ne sont pas pour autant interchangeables avec ceux de la ville. Amateurs de chalets, familles militaires, employés d’usine et retraités veulent rarement la même rue."
+    ],
+    "faq": [
+      {
+        "q": "Je suis muté depuis la base de Trenton. Que dois-je dire à l’évaluateur?",
+        "a": "Transmettez le contact de réinstallation, les dates d’occupation, les rénovations et les documents exigés au dossier. Précisez si le rapport sert à une vente, à un achat ou à autre chose. La propriété se compare toujours aux reventes pertinentes de Belleville; la mutation ne crée pas de valeur marchande particulière."
+      },
+      {
+        "q": "Des ventes du comté de Prince Edward peuvent-elles appuyer la valeur d’une rive à Belleville?",
+        "a": "Parfois, si l’exposition sur la baie et le type de maison concordent. Il faut toutefois tenir compte du pont, des services municipaux, de la distance des commerces et de l’attrait touristique du comté. Une autre rive de Belleville ou de Quinte West peut être plus parlante."
+      },
+      {
+        "q": "Mon sous-sol a pris l’eau lors d’une crue de la Moira. Un seul épisode définit-il la maison?",
+        "a": "Non, mais il faut en informer l’évaluateur. Dates, hauteur d’eau, réparations, drainage et comportement lors d’une crue ultérieure donnent le contexte. Le rapport peut ainsi séparer un incident réglé d’une exposition persistante que les acheteurs remarqueraient."
+      },
+      {
+        "q": "Une ferme de Thurlow se compare-t-elle à des maisons de la ville?",
+        "a": "La résidence peut être comparée à des maisons rurales, mais la terre et les bâtiments exigent des ventes agricoles ou de grandes superficies. L’évaluateur cherche quelle partie fonde le meilleur usage. Être en ville ne transforme pas des champs en lot de banlieue."
+      }
+    ]
+  }
+}

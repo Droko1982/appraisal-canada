@@ -1,0 +1,137 @@
+{
+  "slug": "scarborough",
+  "province": "ontario",
+  "region": "gta",
+  "published": false,
+  "near": [
+    "north-york",
+    "pickering",
+    "markham",
+    "toronto",
+    "ajax",
+    "richmond-hill"
+  ],
+  "en": {
+    "name": "Scarborough",
+    "blurb": "From the Scarborough Bluffs, Cliffside and Guildwood to Agincourt, Malvern, Highland Creek and the Rouge, we connect you with an independent appraiser for houses, townhouse condos and industrial property.",
+    "market": "Scarborough, Toronto's eastern district, has some of the city's most varied lots. Homes near the Bluffs in Cliffside, Cliffcrest and Guildwood can carry lake views but also erosion setbacks and conservation-authority rules that a careful appraisal has to weigh. Further north, Agincourt, Wexford and Dorset Park are dominated by bungalows and split-level houses, while Malvern and the northeast hold many condominium townhouse complexes whose fees and reserve funds affect value. Rouge National Urban Park borders the eastern edge.",
+    "areas": [
+      "Birch Cliff",
+      "Cliffside",
+      "Cliffcrest",
+      "Guildwood",
+      "West Hill",
+      "Highland Creek",
+      "Port Union",
+      "West Rouge",
+      "Malvern",
+      "Agincourt",
+      "Wexford",
+      "Dorset Park",
+      "Milliken"
+    ],
+    "areasText": "South of Kingston Road, a few houses separate a bluff-top view from an ordinary interior lot, and the gap in value can be wide. Guildwood keeps the winding streets and low, horizontal houses of its late-1950s plan. Agincourt and Milliken draw buyers who care about schools, plazas and GO access. West Rouge and Port Union feel closer to Pickering than to downtown, so an appraiser may reasonably look across the municipal line for support.",
+    "types": [
+      {
+        "t": "Bluff-top and lakeside houses",
+        "d": "Table land is what counts, not the lot area on paper. The appraiser considers the distance from the house to the edge, any geotechnical report, shoreline protection and whether an addition or replacement house would be allowed, then compares with sales facing the same limits."
+      },
+      {
+        "t": "Bungalows, backsplits and side-splits",
+        "d": "Split-level plans hide floor area on several half-storeys, so careful measurement prevents errors. Separate side entrances make basement units common; ceiling height, windows and permits decide whether that space is treated as a suite, a finished basement or merely storage."
+      },
+      {
+        "t": "Condominium townhouses",
+        "d": "Complexes in Malvern, L'Amoreaux and West Hill vary in who maintains roofs, windows and garages. Two similar units may carry unequal monthly costs for that reason. Visitor parking, playgrounds and recent common-element repairs also show up in what buyers offer."
+      },
+      {
+        "t": "Plazas and older industrial units",
+        "d": "Along the Golden Mile, Warden and Midland, low-rise retail and factory buildings sit on deep sites. The appraiser reviews leases, ceiling height, shipping doors and possible contamination, and tests whether the current use or a denser future one supports the price."
+      }
+    ],
+    "context": [
+      "Most of Scarborough was built quickly between the 1950s and the 1980s, on former farm concessions divided by wide arterial roads. Inside each block, houses by a single builder can be very alike, which helps comparison; across an arterial, the era and lot size may change at once. The former municipality covers a very large area, from the lake to Steeles Avenue. A commute, a view or a school that matters in Cliffcrest means little in Milliken, so distance between comparables deserves a second look.",
+      "Water and valleys set many of the limits. The Bluffs are an actively eroding shoreline, while Highland Creek and the Rouge River run through deep wooded valleys regulated by the Toronto and Region Conservation Authority. Homes on the rim may enjoy permanent green space behind them, with restrictions on pools, decks and additions. Transit is a second theme: the aging Line 3 has closed and the Line 2 subway extension is being built toward Sheppard Avenue, leaving some streets with construction now and expected access later."
+    ],
+    "faq": [
+      {
+        "q": "How does erosion affect the appraisal of a home on the Bluffs?",
+        "a": "The appraiser asks how much stable land is left behind the house and what has been studied or built to protect it. An engineer's report is valuable here. Sales of other bluff properties with comparable setbacks give better evidence than lake-view homes set safely inland."
+      },
+      {
+        "q": "Is a basement apartment near the U of T Scarborough campus counted in the value?",
+        "a": "It can be, provided the unit is lawful or its status is made clear. Student demand supports rent in Highland Creek and Morningside, yet a typical buyer may still see the property as a family house. The appraiser weighs both views and explains the choice."
+      },
+      {
+        "q": "Can sales from Pickering or Markham be used for my Scarborough house?",
+        "a": "Sometimes. West Rouge has clear ties with nearby Pickering, and Milliken straddles the Markham boundary at Steeles. Tax rates, services and school boards differ, so the appraiser should justify each choice and prefer a local sale when a good one exists."
+      },
+      {
+        "q": "What documents help with a condo townhouse in Malvern?",
+        "a": "Have the latest fee statement, the status certificate if one was ordered, and notes about windows, roof or balcony work paid by the corporation. A parking space description helps too. These show whether low fees reflect efficiency or repairs that are still to come."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Scarborough",
+    "at": "à Scarborough",
+    "blurb": "Des falaises de Scarborough, de Cliffside et de Guildwood à Agincourt, Malvern, Highland Creek et la Rouge, nous vous mettons en relation avec un évaluateur indépendant pour une maison, un condo en rangée ou une propriété industrielle.",
+    "market": "Scarborough, le secteur est de Toronto, offre certains des terrains les plus variés de la ville. Près des falaises, à Cliffside, Cliffcrest et Guildwood, la vue sur le lac s’accompagne de marges de recul liées à l’érosion. Plus au nord, Agincourt, Wexford et Dorset Park sont dominés par les bungalows et les maisons à paliers, tandis que Malvern et le nord-est comptent de nombreuses maisons en rangée en copropriété dont les frais et le fonds de prévoyance influent sur la valeur. Le parc urbain national de la Rouge borde l’est.",
+    "areas": [
+      "Birch Cliff",
+      "Cliffside",
+      "Cliffcrest",
+      "Guildwood",
+      "West Hill",
+      "Highland Creek",
+      "Port Union",
+      "West Rouge",
+      "Malvern",
+      "Agincourt",
+      "Wexford",
+      "Dorset Park",
+      "Milliken"
+    ],
+    "areasText": "Au sud de Kingston Road, quelques maisons à peine séparent une vue sur le lac d’un lot intérieur ordinaire, et l’écart de valeur peut être grand. Guildwood garde les rues sinueuses et les maisons basses de son plan de la fin des années 1950. Agincourt et Milliken attirent des acheteurs sensibles aux écoles, aux commerces et au train GO. West Rouge et Port Union ressemblent davantage à Pickering qu’au centre-ville : regarder au-delà de la limite municipale peut se défendre.",
+    "types": [
+      {
+        "t": "Maisons au bord des falaises et du lac",
+        "d": "C’est le plateau stable qui compte, non la superficie au plan. L’évaluateur considère la distance entre la maison et le bord, les études géotechniques, la protection de la rive et la possibilité d’agrandir ou de reconstruire, puis des ventes soumises aux mêmes limites."
+      },
+      {
+        "t": "Bungalows et maisons à paliers",
+        "d": "Les demi-étages dissimulent de la superficie : un mesurage soigné évite les erreurs. L’entrée latérale favorise les logements au sous-sol ; hauteur de plafond, fenêtres et permis déterminent si l’espace compte comme logement, sous-sol fini ou simple rangement."
+      },
+      {
+        "t": "Maisons en rangée en copropriété",
+        "d": "Dans les ensembles de Malvern, L’Amoreaux et West Hill, l’entretien du toit, des fenêtres et du garage n’incombe pas toujours à la même partie. Deux logements semblables peuvent donc avoir des charges inégales. Stationnement des visiteurs et réparations récentes influencent aussi les offres."
+      },
+      {
+        "t": "Centres commerciaux et vieux locaux industriels",
+        "d": "Le long du Golden Mile, de Warden et de Midland, commerces et usines de faible hauteur occupent des sites profonds. L’évaluateur étudie baux, hauteur libre, portes d’expédition et contamination possible, puis vérifie si l’usage actuel ou une densité future soutient le prix."
+      }
+    ],
+    "context": [
+      "L’essentiel de Scarborough s’est bâti rapidement entre les années 1950 et 1980, sur d’anciennes concessions agricoles découpées par de larges artères. Dans un même îlot, les maisons d’un constructeur se ressemblent, ce qui facilite la comparaison ; de l’autre côté de l’artère, l’époque et la taille des lots peuvent changer d’un coup. L’ancienne municipalité est très étendue, du lac à l’avenue Steeles. Une vue ou une école qui compte à Cliffcrest importe peu à Milliken : la distance entre les comparables mérite un second regard.",
+      "L’eau et les vallées fixent bien des limites. Les falaises sont une rive en érosion active, tandis que Highland Creek et la rivière Rouge coulent dans de profondes vallées boisées que réglemente l’office de protection de la nature de Toronto et de la région. En bordure, on profite d’un boisé permanent, mais piscines, terrasses et agrandissements sont encadrés. Le transport est l’autre thème : la ligne 3 a fermé et le prolongement de la ligne 2 se construit vers l’avenue Sheppard, avec des chantiers aujourd’hui et un accès attendu plus tard."
+    ],
+    "faq": [
+      {
+        "q": "Quel effet l’érosion a-t-elle sur l’évaluation d’une maison des falaises?",
+        "a": "L’évaluateur cherche à savoir combien de terrain stable subsiste à l’arrière et quels ouvrages ou études existent. Un rapport d’ingénieur aide. D’autres propriétés de falaise ayant un recul comparable éclairent mieux la valeur qu’une maison avec vue située à l’abri, plus au nord."
+      },
+      {
+        "q": "Un logement au sous-sol près du campus de Scarborough compte-t-il dans la valeur?",
+        "a": "Oui, si son statut est légal ou du moins clairement établi. La demande étudiante soutient les loyers à Highland Creek et Morningside, mais l’acheteur type y voit parfois une maison familiale. L’évaluateur pèse les deux lectures et motive son choix."
+      },
+      {
+        "q": "Des ventes de Pickering ou de Markham peuvent-elles servir pour ma maison?",
+        "a": "Parfois. West Rouge a des liens évidents avec Pickering, et Milliken chevauche la limite de Markham à Steeles. Comme les taxes, les services et les conseils scolaires diffèrent, chaque choix doit être justifié, et une bonne vente locale reste préférable."
+      },
+      {
+        "q": "Quels papiers réunir pour un condo en rangée à Malvern?",
+        "a": "Le dernier relevé de frais, le certificat d’information s’il existe, la description du stationnement et vos notes sur les travaux de toiture ou de fenêtres. On voit ainsi si des frais bas tiennent à une bonne gestion ou à des réparations à venir."
+      }
+    ]
+  }
+}

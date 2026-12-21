@@ -1,0 +1,28 @@
+{
+  "slug": "new-brunswick",
+  "slugFr": "nouveau-brunswick",
+  "en": {
+    "name": "New Brunswick",
+    "at": "in New Brunswick",
+    "intro": "Bilingual cities, small multi-unit buildings and rural property along the rivers and the coast. Start with your city.",
+    "note": "New Brunswick assesses real property at its “real and true value”, which the province explains as market value, and mails the notices each January. The value used for taxation is not always that market value: for eligible properties, the province froze it for 2026 even where market value was higher. When a lender, a court or an executor needs to know what a property is worth on a given day, the answer has to come from an appraisal of that property, not from the tax notice."
+  },
+  "fr": {
+    "name": "Nouveau-Brunswick",
+    "at": "au Nouveau-Brunswick",
+    "intro": "Des villes bilingues, de petits immeubles à logements et des propriétés rurales le long des rivières et de la côte. Commencez par votre ville.",
+    "note": "Le Nouveau-Brunswick évalue les biens réels à leur « valeur réelle et exacte », que la province assimile à la valeur marchande, et envoie les avis chaque mois de janvier. La valeur retenue pour l’impôt n’est pas toujours cette valeur marchande : pour les propriétés admissibles, la province l’a gelée en 2026 même lorsque la valeur marchande était plus élevée. Quand un prêteur, un tribunal ou un exécuteur testamentaire doit savoir ce que vaut une propriété à une date précise, la réponse doit venir d’une évaluation de cette propriété, et non de l’avis d’impôt."
+  },
+  "sources": [
+    {
+      "en": "Service New Brunswick, how property is valued",
+      "fr": "Service Nouveau-Brunswick, établissement de la valeur (en anglais)",
+      "url": "https://www2.snb.ca/content/snb/en/sites/property-assessment/understanding/valued.html"
+    },
+    {
+      "en": "Service New Brunswick, assessment freeze FAQ",
+      "fr": "Service Nouveau-Brunswick, gel des évaluations (en anglais)",
+      "url": "https://www2.snb.ca/content/snb/en/sites/property-assessment/freeze-faq.html"
+    }
+  ]
+}

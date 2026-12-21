@@ -1,0 +1,124 @@
+{
+  "slug": "brockville",
+  "province": "ontario",
+  "region": "eastern-ontario",
+  "published": false,
+  "near": [
+    "prescott",
+    "smiths-falls",
+    "kingston",
+    "kemptville",
+    "perth"
+  ],
+  "en": {
+    "name": "Brockville",
+    "blurb": "From the Victorian homes of King Street East and the St. Lawrence waterfront to the north-end subdivisions and the Leeds and Grenville countryside, we match Brockville owners with a designated appraiser.",
+    "market": "Brockville sits at the eastern gateway to the Thousand Islands, and its riverfront stands apart from the rest of the market: stone and brick mansions facing the St. Lawrence, along with waterfront estates stretching west toward the islands. Behind them, the downtown blocks around Courthouse Square mix heritage storefronts with upper-floor apartments, and the north end holds postwar and newer family housing close to Highway 401. Manufacturers along that corridor, a hospital and river living each bring a different kind of buyer, and a different reason to order an appraisal.",
+    "areas": [
+      "Courthouse Square",
+      "King Street East",
+      "Blockhouse Island",
+      "North end",
+      "Butternut Bay",
+      "Elizabethtown-Kitley",
+      "Lyn",
+      "Tincap",
+      "Mallorytown",
+      "Rockport",
+      "Athens"
+    ],
+    "areasText": "King Street East carries the grandest houses, some later divided or used for institutions. Around Blockhouse Island, condominium buildings give downsizers a river address without a lawn. North-end streets are more uniform and easier to compare. Butternut Bay and the shore beyond belong to Elizabethtown-Kitley, where private services return. Lyn and Tincap are close-in villages, while Mallorytown, Rockport and Athens reach into Thousand Islands and lake country with distinctly smaller buyer pools.",
+    "types": [
+      {
+        "t": "River mansions and estates",
+        "d": "Scale is only the beginning. Slate or metal roofs, stonework, boathouses, guest quarters and grounds have maintenance consequences. When a sale of equal stature cannot be found locally, Kingston and Gananoque may be examined, with a frank discussion of what does not match."
+      },
+      {
+        "t": "Waterfront condominiums",
+        "d": "Floor height, balcony depth, dock rights, indoor parking and balcony repairs separate units that share an entrance. An appraiser checks whether a boat slip is owned, leased or simply available, because the wording changes what is actually being appraised."
+      },
+      {
+        "t": "North-end family houses",
+        "d": "Bungalows, split-levels and later two-storey homes appeal to local workers as well as arrivals from larger cities. Comparable streets are plentiful. The useful work lies in documenting renovations, basement height and noise from Highway 401."
+      }
+    ],
+    "context": [
+      "Brockville's limestone and granite setting rises from the river, giving some streets a view over rooftops and others a steep driveway. The old railway tunnel under downtown is now a visitor attraction, and Fulford Place shows how wealth once lined King Street East. Such landmarks help explain location, yet they should not colour the estimate for an ordinary house nearby. The Cataraqui Region Conservation Authority is the contact for regulated shoreline and creek land in the area.",
+      "The city lies roughly between Kingston and Cornwall, with passenger trains stopping on the Toronto, Ottawa and Montreal lines. Some buyers arrive for retirement by the water; others work at local plants, the hospital or the St. Lawrence College campus. An appraiser should not assume the first group sets prices everywhere. On an inland street, a family needing three bedrooms may be the typical purchaser, and the river may be little more than a pleasant walk on Sunday."
+    ],
+    "faq": [
+      {
+        "q": "Can an island cottage near Brockville be appraised like a mainland home?",
+        "a": "Not directly. Boat access, dock condition, electricity, wastewater, insurance and mainland parking all affect who can buy it. The appraiser looks for other island transactions, possibly farther up the Thousand Islands, and plans the inspection around weather and transport."
+      },
+      {
+        "q": "Our Victorian house was divided into four flats. Is it a mansion or an apartment building?",
+        "a": "The answer depends on permitted use and the likely buyer. The appraiser considers the current rents, cost of returning it to one household and demand for each form. Fire safety records and floor plans are particularly helpful for a house that has changed more than once."
+      },
+      {
+        "q": "Is a slip at a Brockville condo included in the value?",
+        "a": "It must be verified. Some rights attach to a unit, while others are leased or assigned by a corporation or marina. Send the documents before the inspection. The report can then state whether the slip is part of the property or excluded."
+      },
+      {
+        "q": "My property has a Brockville mailing address but is in Elizabethtown-Kitley. Does that matter?",
+        "a": "Yes. Municipal taxes, zoning, water and sewer arrangements may differ from those inside the city. An appraiser will check the assessment roll and compare rural houses with similar services. The mailing address alone is never enough to choose the right market."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Brockville",
+    "at": "à Brockville",
+    "blurb": "Des maisons victoriennes de la rue King Est et du bord du Saint-Laurent aux quartiers du nord et à la campagne de Leeds et Grenville, nous mettons les propriétaires de Brockville en relation avec un évaluateur désigné.",
+    "market": "Brockville marque la porte est des Mille-Îles, et sa façade fluviale se distingue du reste du marché : demeures de pierre et de brique face au Saint-Laurent et propriétés riveraines qui s’étirent vers l’ouest en direction des îles. Derrière elles, les rues du centre-ville autour du Courthouse Square mêlent devantures patrimoniales et logements aux étages, tandis que le nord regroupe des maisons familiales d’après-guerre et plus récentes près de l’autoroute 401. Les fabricants de ce corridor, l’hôpital et la vie au bord du fleuve amènent chacun un type d’acheteur et une raison différente de demander une évaluation.",
+    "areas": [
+      "Courthouse Square",
+      "Rue King Est",
+      "Blockhouse Island",
+      "Secteur nord",
+      "Butternut Bay",
+      "Elizabethtown-Kitley",
+      "Lyn",
+      "Tincap",
+      "Mallorytown",
+      "Rockport",
+      "Athens"
+    ],
+    "areasText": "La rue King Est aligne les maisons les plus imposantes, dont certaines ont été divisées ou occupées par des établissements. Près de Blockhouse Island, des immeubles en copropriété offrent une adresse au bord du fleuve sans pelouse à tondre. Les rues du nord, plus homogènes, se comparent aisément. Butternut Bay et la rive au-delà relèvent d’Elizabethtown-Kitley, où reviennent les services privés. Lyn et Tincap sont des villages proches; Mallorytown, Rockport et Athens s’ouvrent sur les Mille-Îles et les lacs.",
+    "types": [
+      {
+        "t": "Demeures et domaines du fleuve",
+        "d": "La taille n’est qu’un début. Toiture d’ardoise ou de métal, pierre, abri à bateaux, logement d’invités et vastes jardins ont un coût d’entretien. Faute de vente de même envergure sur place, on peut examiner Kingston et Gananoque, en disant franchement ce qui ne concorde pas."
+      },
+      {
+        "t": "Condos au bord de l’eau",
+        "d": "Étage, profondeur du balcon, droit de quai, stationnement intérieur et réparations communes séparent des unités qui partagent la même entrée. L’évaluateur vérifie si la place de bateau est possédée, louée ou simplement offerte, car le libellé change ce qui est évalué."
+      },
+      {
+        "t": "Maisons familiales du nord",
+        "d": "Bungalows, maisons à paliers et modèles à deux étages plaisent aux travailleurs locaux comme aux arrivants de plus grandes villes. Les rues comparables ne manquent pas. L’essentiel du travail consiste à documenter les rénovations, la hauteur du sous-sol et le bruit de la 401."
+      }
+    ],
+    "context": [
+      "Le roc de Brockville s’élève depuis le fleuve et donne à certaines rues une vue par-dessus les toits, à d’autres une entrée escarpée. L’ancien tunnel ferroviaire sous le centre-ville est devenu une attraction, et Fulford Place rappelle la fortune qui bordait jadis la rue King Est. Ces repères expliquent l’emplacement, mais ne doivent pas colorer l’estimation d’une maison ordinaire à proximité. L’office de protection de la nature de la région de Cataraqui est l’interlocuteur pour les rives et les ruisseaux réglementés du secteur.",
+      "La ville se situe à peu près entre Kingston et Cornwall, et des trains de voyageurs s’y arrêtent sur les axes de Toronto, d’Ottawa et de Montréal. Certains acheteurs viennent prendre leur retraite près de l’eau; d’autres travaillent dans les usines, à l’hôpital ou au campus du Collège St. Lawrence. Il ne faut pas supposer que les premiers fixent les prix partout. Dans une rue intérieure, l’acheteur type peut être une famille qui cherche trois chambres, pour qui le fleuve est surtout une promenade du dimanche."
+    ],
+    "faq": [
+      {
+        "q": "Un chalet insulaire près de Brockville s’évalue-t-il comme une maison sur la terre ferme?",
+        "a": "Pas directement. Accès par bateau, état du quai, électricité, eaux usées, assurance et stationnement sur la rive déterminent qui peut l’acheter. L’évaluateur cherche d’autres ventes insulaires, parfois plus loin dans les Mille-Îles, et planifie la visite selon la météo et le transport."
+      },
+      {
+        "q": "Notre maison victorienne compte quatre logements. Est-ce une demeure ou un immeuble locatif?",
+        "a": "Cela dépend de l’usage permis et de l’acheteur probable. L’évaluateur examine les loyers, le coût d’un retour à un seul ménage et la demande pour chaque formule. Les dossiers de sécurité incendie et les plans aident beaucoup quand une maison a changé plus d’une fois."
+      },
+      {
+        "q": "La place de bateau d’un condo de Brockville est-elle comprise dans la valeur?",
+        "a": "Il faut le vérifier. Certains droits suivent l’unité, d’autres sont loués ou attribués par l’association condominiale ou la marina. Envoyez les documents avant la visite. Le rapport pourra alors dire si la place fait partie de la propriété ou en est exclue."
+      },
+      {
+        "q": "Mon adresse postale indique Brockville, mais je suis à Elizabethtown-Kitley. Est-ce important?",
+        "a": "Oui. Taxes municipales, zonage, aqueduc et égouts peuvent différer de ceux de la ville. L’évaluateur consulte le rôle d’évaluation et compare des maisons rurales aux services semblables. L’adresse postale ne suffit jamais à choisir le bon marché."
+      }
+    ]
+  }
+}

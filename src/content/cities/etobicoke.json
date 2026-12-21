@@ -1,0 +1,137 @@
+{
+  "slug": "etobicoke",
+  "province": "ontario",
+  "region": "gta",
+  "published": false,
+  "near": [
+    "mississauga",
+    "toronto",
+    "north-york",
+    "vaughan",
+    "brampton",
+    "oakville"
+  ],
+  "en": {
+    "name": "Etobicoke",
+    "blurb": "From Humber Bay Shores, Mimico and Long Branch to The Kingsway, Islington Village and Rexdale, we find an independent appraiser for your condo, ravine home, rental building or industrial property in Etobicoke.",
+    "market": "Etobicoke runs from Lake Ontario to Steeles Avenue on Toronto's west side, and its value drivers change at almost every major road. The waterfront is split between the Humber Bay Shores condo cluster and the smaller lakeshore villages of Mimico, New Toronto and Long Branch. Inland, The Kingsway, Humber Valley Village and Princess-Rosethorn feature mature-tree streets and ravine lots along the Humber River and Mimico Creek. North of Highway 401, Rexdale and Thistletown hold more modest postwar housing, with industrial buildings near Highway 427 and Pearson airport.",
+    "areas": [
+      "Humber Bay Shores",
+      "Mimico",
+      "New Toronto",
+      "Long Branch",
+      "Alderwood",
+      "The Queensway",
+      "The Kingsway",
+      "Islington Village",
+      "Markland Wood",
+      "Princess-Rosethorn",
+      "Richview",
+      "Thistletown",
+      "Rexdale"
+    ],
+    "areasText": "The Kingsway trades on stone and brick character houses, walkable Bloor Street shops and the subway; replacing one with a plain new build does not always gain value. Alderwood and Long Branch have been reworked lot by lot, so an untouched bungalow may stand beside two tall narrow houses. Markland Wood wraps around a golf course at the Mississauga edge. Thistletown and Rexdale are judged on practical things: number of bedrooms, parking, basement income and road noise.",
+    "types": [
+      {
+        "t": "Lakefront condo towers",
+        "d": "At Humber Bay Shores, a clear water view, a partial one and a Gardiner-facing exposure are three separate products. The appraiser compares within the same stack where possible and notes amenity-heavy fees, short distances between towers and how residents actually reach transit."
+      },
+      {
+        "t": "Pre-war and mid-century detached homes",
+        "d": "Kingsway-area houses often have leaded glass, plaster and slate alongside dated services. Buyers reward sympathetic additions. The appraiser separates original character from deferred maintenance and checks for heritage status before treating a house as a candidate for replacement."
+      },
+      {
+        "t": "Small apartment buildings and multiplexes",
+        "d": "The Lake Shore Boulevard strip has many mid-century walk-ups. Valuation follows the rent roll, turnover, heating arrangement and capital repairs. Lot depth and nearby mid-rise approvals may hint at redevelopment, which calls for separate analysis instead of an optimistic guess."
+      },
+      {
+        "t": "Warehouses near Pearson",
+        "d": "Truck courts, clear height, door count and quick access to Highways 427, 401 and 409 drive demand. An older building with low ceilings can still sell well on land and location, so the appraiser looks at site coverage and outside storage rights with care."
+      }
+    ],
+    "context": [
+      "Mimico, New Toronto and Long Branch were separate lakeshore municipalities before joining the Borough of Etobicoke in 1967, and each grew around railway yards, factories or summer cottages. That origin explains small irregular lots, back lanes and corner stores with flats above. Farther north, farm fields became subdivisions after the war. Humber Bay Shores is more recent again, on land once lined with motels. An appraiser who knows which of these stories applies will pick better comparables than a radius search can.",
+      "Hurricane Hazel in 1954 destroyed homes along the Humber, and much of the valley floor has since been kept as parkland. Lots near the river, Mimico Creek or Etobicoke Creek still need a check of regulated limits, slope and past basement water. Under the approach paths of Pearson, aircraft noise is part of daily life in parts of Rexdale and Markland Wood. Its effect should be measured with sales under the same path, not guessed from a map."
+    ],
+    "faq": [
+      {
+        "q": "How are severed lots in Long Branch and Alderwood compared?",
+        "a": "A narrow infill house is best matched with other infill, and a wide untouched lot with sales that builders actually bought. The appraiser will not assume that a severance would be approved unless there is a decision or strong evidence from very similar sites."
+      },
+      {
+        "q": "Does aircraft noise reduce the value of a Rexdale home?",
+        "a": "It may, but neighbours are usually exposed to the same thing, so good local comparables already include it. The issue arises when a sale from a quieter area is used. Then the appraiser must look for an adjustment supported by paired or grouped sales."
+      },
+      {
+        "q": "I am the executor of a Kingsway house that has not been updated. Should I renovate first?",
+        "a": "An appraisal for the estate reflects the property as it was at the relevant date, so work done now does not change that. For a sale decision, you can ask for an as-is value and a second opinion of value assuming specific improvements."
+      },
+      {
+        "q": "Which view does the appraiser record for a condo by the lake?",
+        "a": "The one visible from your own rooms and balcony on inspection day, with a note of any approved tower that may interrupt it. Marketing descriptions are not enough. Photos from the main living area are normally kept in the working file."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Etobicoke",
+    "at": "à Etobicoke",
+    "blurb": "De Humber Bay Shores, Mimico et Long Branch à The Kingsway, Islington Village et Rexdale, nous trouvons un évaluateur indépendant pour votre condo, maison de ravin, immeuble locatif ou propriété industrielle d’Etobicoke.",
+    "market": "Etobicoke s’étend du lac Ontario à l’avenue Steeles, dans l’ouest de Toronto, et les facteurs de valeur y changent presque à chaque grande artère. Au bord du lac, les tours de Humber Bay Shores voisinent les anciens villages de Mimico, New Toronto et Long Branch. Plus loin, The Kingsway, Humber Valley Village et Princess-Rosethorn offrent des arbres matures et des terrains de ravin près de la rivière Humber et du ruisseau Mimico. Au nord de la 401, Rexdale et Thistletown comptent des maisons d’après-guerre plus modestes et des bâtiments industriels près de Pearson.",
+    "areas": [
+      "Humber Bay Shores",
+      "Mimico",
+      "New Toronto",
+      "Long Branch",
+      "Alderwood",
+      "The Queensway",
+      "The Kingsway",
+      "Islington Village",
+      "Markland Wood",
+      "Princess-Rosethorn",
+      "Richview",
+      "Thistletown",
+      "Rexdale"
+    ],
+    "areasText": "The Kingsway se distingue par ses maisons de pierre et de brique, les commerces de la rue Bloor et le métro ; les remplacer par du neuf banal n’ajoute pas toujours de valeur. Alderwood et Long Branch se transforment lot par lot : un bungalow intact peut voisiner deux hautes maisons étroites. Markland Wood entoure un golf à la limite de Mississauga. À Thistletown et à Rexdale, on juge le concret : chambres, stationnement, revenu du sous-sol, bruit routier.",
+    "types": [
+      {
+        "t": "Tours de condos au bord du lac",
+        "d": "À Humber Bay Shores, vue dégagée sur l’eau, vue partielle et façade sur l’autoroute Gardiner sont trois produits distincts. L’évaluateur compare de préférence dans la même colonne de logements et note les frais liés aux services, la proximité des tours et l’accès réel au transport."
+      },
+      {
+        "t": "Maisons isolées d’avant-guerre et du milieu du siècle",
+        "d": "Près de The Kingsway, vitraux, plâtre et ardoise côtoient souvent une mécanique vieillie. Les agrandissements respectueux sont récompensés. Il faut séparer le cachet de l’entretien reporté et vérifier le statut patrimonial avant d’y voir une maison à remplacer."
+      },
+      {
+        "t": "Petits immeubles locatifs et multiplex",
+        "d": "Le boulevard Lake Shore aligne de nombreux immeubles sans ascenseur du milieu du siècle. On examine loyers, roulement, mode de chauffage et grosses réparations. La profondeur du lot et les projets approuvés à côté peuvent suggérer un réaménagement, à analyser séparément."
+      },
+      {
+        "t": "Entrepôts près de Pearson",
+        "d": "Aire de manœuvre, hauteur libre, nombre de portes et accès rapide aux autoroutes 427, 401 et 409 guident la demande. Un vieux bâtiment bas peut bien se vendre grâce au terrain : le coefficient d’occupation et le droit d’entreposage extérieur méritent un examen attentif."
+      }
+    ],
+    "context": [
+      "Mimico, New Toronto et Long Branch étaient des municipalités riveraines distinctes avant de joindre l’arrondissement d’Etobicoke en 1967 ; chacune avait grandi autour de gares de triage, d’usines ou de chalets d’été. D’où ces petits lots irréguliers, ces ruelles et ces commerces de coin avec logement à l’étage. Plus au nord, les champs sont devenus des lotissements après la guerre. Humber Bay Shores, plus récent, occupe d’anciens terrains de motels. Savoir laquelle de ces histoires s’applique donne de meilleurs comparables qu’une recherche par rayon.",
+      "En 1954, l’ouragan Hazel a détruit des maisons le long de la Humber, et une grande partie du fond de la vallée est depuis restée en parc. Près de la rivière, du ruisseau Mimico ou du ruisseau Etobicoke, il faut encore vérifier les limites réglementées, la pente et les antécédents d’eau au sous-sol. Sous les couloirs d’approche de Pearson, le bruit des avions fait partie du quotidien dans certaines parties de Rexdale et de Markland Wood. Son effet se mesure avec des ventes situées sous le même couloir, pas à l’œil sur une carte."
+    ],
+    "faq": [
+      {
+        "q": "Comment compare-t-on les lots divisés de Long Branch et d’Alderwood?",
+        "a": "Une maison étroite récente se compare à d’autres du même genre, et un large lot intact aux ventes conclues avec des constructeurs. L’évaluateur ne présume pas qu’un morcellement serait accordé, sauf décision déjà rendue ou preuve solide tirée de sites très semblables."
+      },
+      {
+        "q": "Le bruit des avions fait-il baisser la valeur d’une maison à Rexdale?",
+        "a": "C’est possible, mais les voisins y sont exposés aussi : de bons comparables locaux en tiennent déjà compte. La difficulté surgit quand on emprunte une vente à un secteur plus calme. L’ajustement doit alors s’appuyer sur des ventes jumelées ou regroupées."
+      },
+      {
+        "q": "J’administre la succession d’une maison de The Kingsway jamais rénovée. Faut-il faire des travaux?",
+        "a": "L’évaluation successorale reflète la propriété telle qu’elle était à la date visée ; des travaux faits maintenant n’y changent rien. Pour décider d’une vente, vous pouvez demander la valeur en l’état et une seconde valeur qui suppose des améliorations précises."
+      },
+      {
+        "q": "Quelle vue l’évaluateur retient-il pour un condo riverain?",
+        "a": "Celle qu’on a réellement de vos pièces et de votre balcon le jour de la visite, avec mention de toute tour approuvée susceptible de la couper. Le texte d’une annonce ne suffit pas. Des photos prises du séjour sont normalement versées au dossier de travail."
+      }
+    ]
+  }
+}

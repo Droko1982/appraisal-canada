@@ -1,0 +1,138 @@
+{
+  "slug": "burnaby",
+  "province": "british-columbia",
+  "region": "metro-vancouver",
+  "published": true,
+  "near": [
+    "vancouver",
+    "richmond-bc",
+    "surrey",
+    "victoria",
+    "kelowna"
+  ],
+  "en": {
+    "name": "Burnaby",
+    "blurb": "From Metrotown and Brentwood to Burnaby Heights, Deer Lake and the SFU campus community: condo towers, single-family homes and industrial property.",
+    "market": "Burnaby is organized around four town centres (Metrotown, Brentwood, Lougheed and Edmonds) where highrise condo towers line the Expo and Millennium SkyTrain routes. Away from them the stock shifts to post-war bungalows with secondary suites in Burnaby Heights and Capitol Hill, larger estate lots around Deer Lake, and the industrial and warehouse land of Big Bend and Still Creek. New-build closings, land assemblies and relocation files drive much of the appraisal work.",
+    "areas": [
+      "Metrotown",
+      "Maywood",
+      "Brentwood",
+      "Lougheed",
+      "Edmonds",
+      "Burnaby Heights",
+      "Capitol Hill",
+      "Deer Lake",
+      "Buckingham Heights",
+      "Government Road",
+      "South Slope",
+      "Montecito",
+      "UniverCity",
+      "Big Bend"
+    ],
+    "areasText": "Burnaby has no single downtown, so neighbourhoods answer to different centres. Metrotown and Brentwood are priced by tower, while the Heights trades on its Hastings Street shops and North Shore mountain views. South Slope descends toward the Fraser with sun and long outlooks. Government Road and Buckingham offer big, leafy lots that rarely resemble one another. UniverCity, on top of the mountain, is a compact campus neighbourhood with its own tenure, its own weather and a separate buyer pool.",
+    "types": [
+      {
+        "t": "New highrise condos",
+        "d": "When dozens of units in one tower reach completion together, the contract signed at presale can sit well above or below the market on closing day. The appraiser looks for resales in finished buildings nearby and strips out incentives, upgrades and developer credits."
+      },
+      {
+        "t": "Older strata and rental walk-ups",
+        "d": "Maywood and Edmonds still have three-storey frame buildings from the 1960s and 1970s. As apartments they are valued on rents and upkeep; as sites near SkyTrain they may draw redevelopment interest, which brings tenant obligations and planning policy into the discussion."
+      },
+      {
+        "t": "Detached homes",
+        "d": "A Capitol Hill bungalow, a 1980s house in Montecito and a new build in Buckingham have little in common beyond the city name. Slope, lane, view corridors, suite authorization and remaining life of the building steer the selection of comparables."
+      },
+      {
+        "t": "Industrial property",
+        "d": "Still Creek is central and tightly held; Big Bend has larger, newer warehouses beside farmland and the river. Loading, ceiling height, office share and soil conditions are reviewed, along with past uses that might call for environmental reports."
+      }
+    ],
+    "context": [
+      "The land itself varies more than visitors expect. Burnaby Mountain and Capitol Hill are steep and can see snow while the lowlands get rain. Around Burnaby Lake, Still Creek and Big Bend, peat and soft soils complicate foundations, so an older house on level ground is not automatically the safer comparable. On the north side, petroleum facilities along Burrard Inlet and on the mountain slope are part of the setting, and proximity to them is something buyers notice and appraisers describe.",
+      "Simon Fraser University and BCIT generate steady rental demand, and film studios and head offices add to the tenant mix. SkyTrain is the thread connecting it all: a walk of a few minutes to a station carries a measurable difference for condos, but much less for a view house on Capitol Hill. City plans allow great height in the town centres and gentler change on ordinary streets, where new rules have opened the door to several homes per lot."
+    ],
+    "faq": [
+      {
+        "q": "I bought a presale in Brentwood and it is about to complete. Will the appraisal match my contract?",
+        "a": "Not necessarily. The lender wants market value near closing, whereas your price was set when you signed. The appraiser compares recent resales and assignments in similar buildings and looks at your exact unit. Bring the disclosure package, floor plan and list of upgrades."
+      },
+      {
+        "q": "What is different about buying or selling at UniverCity?",
+        "a": "The homes stand on land held through a long prepaid lease connected with Simon Fraser University, not on freehold land. Remaining term, resale conditions and the lender's position are checked, and sales within the community carry more weight than condos at the foot of the mountain."
+      },
+      {
+        "q": "Does being near the tank farm or refinery reduce my home's value?",
+        "a": "The appraiser cannot assume a figure. The method is to compare sales close to those facilities with similar houses farther away, then see whether buyers actually paid a difference. Views, noise, odour and traffic are noted separately, since several influences can overlap on the north side."
+      },
+      {
+        "q": "My bungalow is near a SkyTrain station. Is it a teardown?",
+        "a": "Perhaps, but proximity alone does not settle it. Lot dimensions, the community plan, neighbouring parcels and servicing determine what is realistic. If a builder would pay more than a family, the report explains why land value governs and leaves the house little or no contribution."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Burnaby",
+    "at": "à Burnaby",
+    "blurb": "De Metrotown et Brentwood aux Burnaby Heights, à Deer Lake et au quartier universitaire de SFU : tours de condos, maisons unifamiliales et propriétés industrielles.",
+    "market": "Burnaby s’organise autour de quatre pôles urbains (Metrotown, Brentwood, Lougheed et Edmonds) où les tours de condos bordent les lignes de SkyTrain Expo et Millennium. Ailleurs, le parc se compose de bungalows d’après-guerre avec logements accessoires dans Burnaby Heights et Capitol Hill, de grands terrains autour de Deer Lake, et des terrains industriels et d’entreposage de Big Bend et de Still Creek. Les livraisons de constructions neuves, les regroupements de terrains et les dossiers de relocalisation alimentent une bonne part des mandats.",
+    "areas": [
+      "Metrotown",
+      "Maywood",
+      "Brentwood",
+      "Lougheed",
+      "Edmonds",
+      "Burnaby Heights",
+      "Capitol Hill",
+      "Deer Lake",
+      "Buckingham Heights",
+      "Government Road",
+      "South Slope",
+      "Montecito",
+      "UniverCity",
+      "Big Bend"
+    ],
+    "areasText": "Burnaby n’a pas de centre-ville unique ; chaque quartier dépend d’un pôle différent. À Metrotown et Brentwood, on compare tour par tour, alors que les Heights misent sur les commerces de la rue Hastings et la vue sur les montagnes. South Slope descend vers le Fraser, au soleil. Government Road et Buckingham offrent de grands terrains boisés, tous différents. UniverCity, au sommet de la montagne, est un quartier de campus compact, avec sa propre tenure, son climat et ses acheteurs.",
+    "types": [
+      {
+        "t": "Condos neufs en tour",
+        "d": "Quand des dizaines d’unités d’une même tour sont livrées ensemble, le prix fixé à la prévente peut se trouver nettement au-dessus ou au-dessous du marché. L’évaluateur cherche des reventes dans des immeubles terminés et retire incitatifs, options et crédits du promoteur."
+      },
+      {
+        "t": "Petits immeubles plus anciens",
+        "d": "Maywood et Edmonds comptent encore des immeubles de bois de trois étages des années 1960 et 1970. Comme logements, ils s’évaluent selon les loyers et l’entretien ; comme sites près du SkyTrain, ils intéressent des promoteurs, ce qui amène les obligations envers les locataires et l’urbanisme."
+      },
+      {
+        "t": "Maisons isolées",
+        "d": "Un bungalow de Capitol Hill, une maison des années 1980 à Montecito et une construction neuve à Buckingham n’ont guère que la ville en commun. Pente, ruelle, percées visuelles, logement autorisé et durée de vie restante orientent le choix des comparables."
+      },
+      {
+        "t": "Propriétés industrielles",
+        "d": "Still Creek est central et change rarement de mains ; Big Bend a des entrepôts plus grands et plus récents, entre champs et fleuve. On examine les quais, la hauteur libre, la part de bureaux, les sols et les usages passés qui pourraient exiger une étude environnementale."
+      }
+    ],
+    "context": [
+      "Le terrain varie plus qu’on ne le croit. Burnaby Mountain et Capitol Hill sont abrupts et peuvent recevoir de la neige pendant qu’il pleut en bas. Autour de Burnaby Lake, de Still Creek et de Big Bend, la tourbe et les sols mous compliquent les fondations ; une vieille maison sur terrain plat n’est donc pas forcément le comparable le plus sûr. Au nord, les installations pétrolières du bras de mer Burrard et du flanc de la montagne font partie du décor ; les acheteurs les remarquent et l’évaluateur les décrit.",
+      "L’Université Simon Fraser et le BCIT créent une demande locative soutenue, à laquelle s’ajoutent studios de cinéma et sièges sociaux. Le SkyTrain relie le tout : quelques minutes de marche jusqu’à une station font une différence mesurable pour un condo, beaucoup moins pour une maison avec vue à Capitol Hill. Les plans municipaux permettent de grandes hauteurs dans les quatre pôles et une évolution plus douce ailleurs, où de nouvelles règles ouvrent la porte à plusieurs logements par terrain."
+    ],
+    "faq": [
+      {
+        "q": "Mon condo acheté en prévente à Brentwood sera bientôt livré. L’évaluation égalera-t-elle mon contrat?",
+        "a": "Pas nécessairement. Le prêteur veut la valeur marchande près de la clôture, alors que votre prix date de la signature. L’évaluateur compare des reventes et cessions récentes dans des immeubles semblables et regarde votre unité précise. Apportez les documents de divulgation, le plan et la liste des options."
+      },
+      {
+        "q": "Qu’est-ce qui distingue une propriété à UniverCity?",
+        "a": "Les logements sont bâtis sur un terrain détenu au moyen d’un long bail prépayé lié à l’Université Simon Fraser, et non en pleine propriété. On vérifie la durée restante, les conditions de revente et la position du prêteur ; les ventes du quartier pèsent plus que celles des condos au pied de la montagne."
+      },
+      {
+        "q": "La proximité des réservoirs ou de la raffinerie fait-elle baisser la valeur?",
+        "a": "On ne peut pas supposer un chiffre. La méthode consiste à comparer des ventes voisines de ces installations à des maisons semblables plus éloignées, puis à voir si les acheteurs ont vraiment payé un écart. Vue, bruit, odeurs et circulation sont notés à part, car plusieurs influences se superposent au nord."
+      },
+      {
+        "q": "Mon bungalow est près d’une station. Est-ce une maison à démolir?",
+        "a": "Peut-être, mais la proximité ne règle pas tout. Les dimensions du lot, le plan de quartier, les terrains voisins et les services déterminent ce qui est réaliste. Si un constructeur paierait davantage qu’une famille, le rapport explique pourquoi le terrain l’emporte et laisse peu de contribution à la maison."
+      }
+    ]
+  }
+}

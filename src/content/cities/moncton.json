@@ -1,0 +1,132 @@
+{
+  "slug": "moncton",
+  "province": "new-brunswick",
+  "region": null,
+  "published": true,
+  "near": [
+    "halifax",
+    "quebec-city",
+    "sherbrooke"
+  ],
+  "en": {
+    "name": "Moncton",
+    "blurb": "Moncton, Dieppe and Riverview, plus the surrounding countryside and coast of southeastern New Brunswick.",
+    "market": "Appraisal work around Moncton follows a bilingual, three-community geography: older centre-town and Old West End homes, the subdivisions of largely francophone Dieppe, and Riverview's quieter detached streets across the Petitcodiac. Small multi-unit buildings, duplexes, triplexes and converted houses need income-based support. Buyers relocating from Ontario, transport and distribution employers around Caledonia Industrial Park, and rural properties toward Shediac and Salisbury complete the picture.",
+    "areas": [
+      "Old West End",
+      "Sunny Brae",
+      "Lewisville",
+      "Parkton",
+      "Moncton North",
+      "Magnetic Hill",
+      "Dieppe",
+      "Riverview",
+      "Shediac",
+      "Memramcook",
+      "Salisbury",
+      "Irishtown"
+    ],
+    "areasText": "Three municipalities share one labour market, yet each keeps its own planning rules and tax rate. The Old West End is known for tall trees and early twentieth-century houses; Sunny Brae and Parkton have more modest dwellings, many with a rental unit. Moncton North and much of Dieppe are recent, so builder and model matter. Riverview climbs a wooded slope on the south bank. Beyond them, Memramcook and Irishtown shift the discussion to acreage.",
+    "types": [
+      {
+        "t": "Side-by-side semis",
+        "d": "Rows of semi-detached houses are a signature of the newer north end. Because neighbouring halves are close to interchangeable, the analysis turns on garage or no garage, finished lower level, mini-split heat pumps and whether an in-law suite was built with a permit."
+      },
+      {
+        "t": "Converted houses and small multiples",
+        "d": "Near downtown and the hospitals, big old homes have often been cut into apartments. Unit count, fire separation, separate power meters and who pays for heat need confirming on site, since a listing may describe five units where the municipality recognizes four."
+      },
+      {
+        "t": "Mini-homes",
+        "d": "Common throughout the region, a mini-home may stand on its own lot or on rented ground in a park. The distinction is fundamental: in a park, pad rent, community rules and the possibility of moving the unit enter the analysis, and land is not part of what is valued."
+      },
+      {
+        "t": "Coastal cottages",
+        "d": "Around Shediac and Cap-Pelé, some cottages are winterized and others close in October. Distance to the bank, erosion, elevation, shared beach access and private lanes all count, as does the condition of a well or septic system used only part of the year."
+      }
+    ],
+    "context": [
+      "The Petitcodiac, with its tidal bore and wide mud banks, is more than a postcard. Marshland and low ground along the river and its tributaries can bring wet basements, building restrictions or questions about elevation, while streets a short climb away have none of those concerns. Local soils are often heavy, so sump pumps and drainage work deserve a mention during the visit. On the Northumberland coast, recent storms have made buyers attentive to how far a cottage sits from the edge.",
+      "Rail shaped the city, then gave way to trucking, warehousing, health care, call centres and education. Two hospitals and the Université de Moncton keep rental housing in demand around them, whereas the industrial parks near the airport and the Trans-Canada are assessed on loading, yard space and highway access. English and French coexist in deeds, leases and conversation. Mention which language the final report should be in when you make the request, especially if a lawyer or lender will be reading it."
+    ],
+    "faq": [
+      {
+        "q": "Can sales in Riverview support the value of a house in Dieppe?",
+        "a": "Sometimes, though they are rarely the first choice. The river crossing, school language, tax rate and age of the subdivision all influence who is buying. An appraiser will exhaust similar Dieppe sales, then widen the search and explain in writing how each difference was handled."
+      },
+      {
+        "q": "I am buying a fourplex near the Université de Moncton from another province. What will be examined?",
+        "a": "Leases, a recent income statement, utility bills and any furnished-room arrangements, followed by the building itself. Student turnover is considered along with summer vacancy. If you cannot attend, name someone who can open every unit; an apartment that was not seen has to be disclosed as such."
+      },
+      {
+        "q": "Does a home on a leased pad in a park get appraised differently from one on its own land?",
+        "a": "Yes. With leased land, the comparison relies on other homes in parks, and the lease terms are attached to the file. Age, width, roof, skirting and the date of installation carry weight. Provide the serial number and the park agreement before the inspection if possible."
+      },
+      {
+        "q": "My cottage near Shediac loses a bit of shoreline every year. How is that handled?",
+        "a": "With evidence. A survey plan, dated photos and invoices for armour stone show how much usable land remains. The appraiser compares the property with coastal sales facing a similar risk rather than with sheltered lots, and notes whether relocating the building farther back would be feasible."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Moncton",
+    "at": "à Moncton",
+    "blurb": "Moncton, Dieppe et Riverview, ainsi que la campagne et la côte du sud-est du Nouveau-Brunswick.",
+    "market": "À Moncton, l’évaluation suit une géographie bilingue à trois pôles : les maisons anciennes du centre et du Old West End, les lotissements de Dieppe, en majorité francophone, et les rues plus tranquilles de Riverview, de l’autre côté de la Petitcodiac. Les petits immeubles, duplex, triplex et maisons converties exigent une analyse par le revenu. Acheteurs venus de l’Ontario, entreprises de transport et de distribution du parc industriel Caledonia et propriétés rurales vers Shediac et Salisbury complètent le tableau.",
+    "areas": [
+      "Old West End",
+      "Sunny Brae",
+      "Lewisville",
+      "Parkton",
+      "Moncton-Nord",
+      "Magnetic Hill",
+      "Dieppe",
+      "Riverview",
+      "Shediac",
+      "Memramcook",
+      "Salisbury",
+      "Irishtown"
+    ],
+    "areasText": "Trois municipalités partagent un même bassin d’emploi, mais chacune garde ses règles d’urbanisme et son taux de taxe. Le Old West End est connu pour ses grands arbres et ses maisons du début du XXe siècle ; Sunny Brae et Parkton ont des habitations plus modestes, souvent avec un logement locatif. Moncton-Nord et une bonne partie de Dieppe sont récents : le constructeur et le modèle comptent. Riverview grimpe un coteau boisé sur la rive sud. Plus loin, Memramcook et Irishtown font parler d’acres.",
+    "types": [
+      {
+        "t": "Maisons jumelées",
+        "d": "Les rangs de jumelés sont une signature du nord de la ville. Comme les moitiés voisines sont presque interchangeables, tout se joue sur le garage, le niveau inférieur fini, les thermopompes murales et l’existence d’un permis pour le logement accessoire."
+      },
+      {
+        "t": "Maisons converties et petits immeubles",
+        "d": "Près du centre-ville et des hôpitaux, de grandes maisons ont souvent été découpées en appartements. Nombre d’unités, séparation coupe-feu, compteurs distincts et responsabilité du chauffage se confirment sur place, car une annonce peut parler de cinq logements là où la municipalité en reconnaît quatre."
+      },
+      {
+        "t": "Mini-maisons",
+        "d": "Répandue dans la région, la mini-maison peut reposer sur son propre lot ou sur un emplacement loué dans un parc. La distinction est fondamentale : dans un parc, le loyer du terrain, les règles de la communauté et la possibilité de déplacer l’unité entrent en ligne de compte, et le sol n’est pas évalué."
+      },
+      {
+        "t": "Chalets de la côte",
+        "d": "Autour de Shediac et de Cap-Pelé, certains chalets sont isolés pour l’hiver et d’autres ferment en octobre. Distance du talus, érosion, élévation, accès commun à la plage et chemins privés comptent tous, comme l’état d’un puits ou d’une fosse septique utilisés une partie de l’année."
+      }
+    ],
+    "context": [
+      "La Petitcodiac, avec son mascaret et ses larges berges de vase, est plus qu’une carte postale. Les marais et les terrains bas qui longent la rivière et ses affluents peuvent amener des sous-sols humides ou des restrictions de construction, alors que des rues un peu plus hautes n’ont aucun de ces soucis. Les sols sont souvent lourds : signalez pompe de puisard et travaux de drainage. Sur la côte, les tempêtes récentes ont rendu les acheteurs attentifs à la distance entre le chalet et le bord.",
+      "Le chemin de fer a formé la ville, puis a cédé la place au camionnage, à l’entreposage, à la santé, aux centres d’appels et à l’enseignement. Deux hôpitaux et l’Université de Moncton soutiennent la location aux alentours, tandis que les parcs industriels proches de l’aéroport et de la Transcanadienne se jugent sur le chargement, la cour et l’accès routier. Français et anglais se côtoient dans les actes et les baux. Précisez dès la demande la langue du rapport final, surtout si un avocat ou un prêteur doit le lire."
+    ],
+    "faq": [
+      {
+        "q": "Des ventes à Riverview peuvent-elles appuyer la valeur d’une maison de Dieppe?",
+        "a": "Parfois, mais elles sont rarement le premier choix. La traversée de la rivière, la langue des écoles, le taux de taxe et l’âge du lotissement influencent le type d’acheteur. L’évaluateur épuise d’abord les ventes semblables à Dieppe, puis élargit la recherche en justifiant chaque écart."
+      },
+      {
+        "q": "J’achète un quadruplex près de l’Université de Moncton depuis une autre province. Qu’examinera-t-on?",
+        "a": "Les baux, un état récent des revenus, les factures de services et toute location de chambres meublées, puis l’immeuble lui-même. Le roulement étudiant et l’inoccupation estivale sont considérés. Si vous êtes absent, désignez quelqu’un qui ouvrira chaque logement ; un appartement non visité doit être déclaré comme tel."
+      },
+      {
+        "q": "Une maison sur terrain loué dans un parc s’évalue-t-elle autrement que sur son propre lot?",
+        "a": "Oui. Quand le terrain est loué, la comparaison repose sur d’autres maisons situées dans des parcs, et les conditions du bail sont versées au dossier. Âge, largeur, toiture, jupe et date d’installation ont du poids. Fournissez si possible le numéro de série et l’entente avec le parc avant la visite."
+      },
+      {
+        "q": "Mon chalet près de Shediac perd un peu de rivage chaque année. Comment en tient-on compte?",
+        "a": "Avec des preuves. Un plan d’arpentage, des photos datées et des factures d’enrochement montrent ce qu’il reste de terrain utilisable. L’évaluateur compare la propriété à des ventes côtières exposées au même risque plutôt qu’à des lots abrités, et note si le bâtiment pourrait être reculé."
+      }
+    ]
+  }
+}

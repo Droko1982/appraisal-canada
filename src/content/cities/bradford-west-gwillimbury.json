@@ -1,0 +1,131 @@
+{
+  "slug": "bradford-west-gwillimbury",
+  "province": "ontario",
+  "region": "simcoe",
+  "published": false,
+  "near": [
+    "newmarket",
+    "innisfil",
+    "new-tecumseth",
+    "aurora",
+    "georgina",
+    "barrie"
+  ],
+  "en": {
+    "name": "Bradford West Gwillimbury",
+    "blurb": "Bradford, Bond Head and the Holland Marsh. Whether it is a new-build townhouse, an older in-town home, a vegetable farm or an acreage, request an independent appraiser for property in Bradford West Gwillimbury.",
+    "market": "Bradford West Gwillimbury sits at the southern gate of Simcoe County, close enough to York Region that its GO station and Highway 400 access shape buyer demand. Most recent growth is tract-built detached and townhouse subdivisions around the edges of town, valued against a deep pool of near-identical sales, while the older core around Holland Street and the hamlet of Bond Head call for more judgment. The Holland Marsh, with its drained organic soils and intensive vegetable growing protected by the Greenbelt, makes farmland valuation here unlike anywhere else nearby. The Bradford Bypass, a highway linking the 400 and the 404, adds questions about access and land value.",
+    "areas": [
+      "Downtown Bradford",
+      "Summerlyn Village",
+      "Bond Head",
+      "Holland Marsh",
+      "Newton Robinson",
+      "Coulson's Hill",
+      "Dunkerron",
+      "Ansnorveldt",
+      "Holland Landing",
+      "Gilford"
+    ],
+    "areasText": "Bradford proper climbs from the Holland River and the train station up to newer plateaus such as Summerlyn Village, so views, slopes and walkout basements differ by street. Bond Head and Newton Robinson are small rural centres on the west side. Dunkerron and Coulson's Hill sit among upland farms. Ansnorveldt, in King, and Holland Landing, in East Gwillimbury, are across the municipal line yet compete for some of the same buyers.",
+    "types": [
+      {
+        "t": "Recent subdivision houses",
+        "d": "When several identical models sell in a season, small things decide: a premium lot, a separate basement entrance, a wider driveway. The appraiser also asks whether each comparable was resold by an owner or closed by the builder."
+      },
+      {
+        "t": "Older in-town homes",
+        "d": "Around Holland Street and Barrie Street, frame and brick houses often sit on lots larger than new ones. Zoning for extra units, slope stability and tired mechanical systems can matter as much as the finished rooms."
+      },
+      {
+        "t": "Marsh farms",
+        "d": "Black organic soil is measured by its remaining depth, since it settles and wears away over the years. Drainage pumps, canals, irrigation, washing and storage buildings and worker housing are examined, and upland acreage should not be used as if it were equivalent."
+      },
+      {
+        "t": "Upland farms and rural houses",
+        "d": "North and west of town, mineral soil supports grain and livestock. A house on two acres there attracts trades and families from York Region, so shop size, driveway surface and travel time to the 400 receive attention."
+      }
+    ],
+    "context": [
+      "The Marsh was once wetland, diked and drained in the 1920s with canals that still circle it. Families of Dutch and other European origin settled the small plots, and vegetable growing remains its economy. Hurricane Hazel submerged the area in 1954. For a valuation this history has practical consequences: parcels can be narrow, water control is shared, and houses on the soft ground may have moved or been set on special foundations.",
+      "Above the river flats, the town behaves like a northern extension of York Region. Commuters weigh the Barrie GO line against the 400, and buyers who cannot find a fit farther south look here for a newer house. The Lake Simcoe Region Conservation Authority regulates the Holland River and tributaries on the east and south, while the west drains toward the Nottawasaga. Preliminary work on the bypass makes it wise to check whether a rural parcel lies near the future corridor."
+    ],
+    "faq": [
+      {
+        "q": "My farm is in the Holland Marsh. Is it valued like other cropland?",
+        "a": "No. Muck soil sales form their own small category, and proof usually comes from other parcels inside the diked area, on either the Bradford or the King side. Depth of organic soil, drainage charges, cold storage and access to a packing line need to be described."
+      },
+      {
+        "q": "We bought new in Summerlyn. Are builder prices accepted as comparables?",
+        "a": "They may be considered with care. A builder price can contain incentives, decor credits or upgrades unavailable to later purchasers. Appraisers generally give more weight to arm's-length resales of the same model, and use builder sales to confirm the range."
+      },
+      {
+        "q": "How is the Bradford Bypass handled in an appraisal?",
+        "a": "As a factor to investigate and not as a guaranteed gain or loss. The appraiser notes the published route, distance from your property and what recent purchasers nearby actually paid. If land is being taken by a public authority, that calls for a specialized assignment."
+      },
+      {
+        "q": "Can Newmarket sales support a value in Bradford?",
+        "a": "They can offer a check, particularly for townhouses of similar age. Still, York Region has different taxes, schools and transit, and many buyers see the county line as meaningful. Bradford's own market is active enough that local transactions should carry the main argument."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Bradford West Gwillimbury",
+    "at": "à Bradford West Gwillimbury",
+    "blurb": "Bradford, Bond Head et le marais Holland. Maison en rangée neuve, vieille maison du centre, ferme maraîchère ou grand terrain : demandez un évaluateur indépendant pour votre propriété de Bradford West Gwillimbury.",
+    "market": "Bradford West Gwillimbury marque l’entrée sud du comté de Simcoe, assez près de la région de York pour que sa gare GO et l’accès à l’autoroute 400 orientent la demande. La croissance récente se compose surtout de lotissements en bordure de la ville, évalués à partir d’un large bassin de ventes presque identiques, tandis que le vieux centre autour de la rue Holland et le hameau de Bond Head demandent plus de jugement. Le marais Holland, avec ses sols organiques drainés et sa culture maraîchère protégée par la ceinture de verdure, rend l’évaluation agricole unique dans la région. La voie de contournement de Bradford, qui doit relier la 400 à la 404, soulève aussi des questions d’accès et de valeur foncière.",
+    "areas": [
+      "Centre-ville de Bradford",
+      "Summerlyn Village",
+      "Bond Head",
+      "Marais Holland",
+      "Newton Robinson",
+      "Coulson’s Hill",
+      "Dunkerron",
+      "Ansnorveldt",
+      "Holland Landing",
+      "Gilford"
+    ],
+    "areasText": "Bradford monte de la rivière Holland et de la gare vers des plateaux plus récents comme Summerlyn Village : vues, pentes et sous-sols de plain-pied varient donc selon la rue. Bond Head et Newton Robinson sont de petits centres ruraux de l’ouest. Dunkerron et Coulson’s Hill se trouvent parmi les fermes des hauteurs. Ansnorveldt, à King, et Holland Landing, à East Gwillimbury, attirent une partie des mêmes acheteurs malgré la limite municipale.",
+    "types": [
+      {
+        "t": "Maisons de lotissement récentes",
+        "d": "Quand plusieurs modèles identiques se vendent la même saison, les détails tranchent : terrain à prime, entrée distincte au sous-sol, allée plus large. On demande aussi si le comparable vient d’un propriétaire ou du constructeur."
+      },
+      {
+        "t": "Vieilles maisons du centre",
+        "d": "Autour des rues Holland et Barrie, les maisons de bois et de brique occupent souvent des lots plus grands que le neuf. Zonage pour logements additionnels, stabilité de la pente et systèmes fatigués peuvent compter autant que les pièces finies."
+      },
+      {
+        "t": "Fermes du marais",
+        "d": "La terre noire se juge à l’épaisseur qui reste, car elle s’affaisse et s’use avec les années. Pompes, canaux, irrigation, bâtiments de lavage et d’entreposage et logements de travailleurs sont examinés. Une terre haute n’est pas un équivalent."
+      },
+      {
+        "t": "Fermes hautes et maisons rurales",
+        "d": "Au nord et à l’ouest, le sol minéral porte céréales et bétail. Une maison sur deux acres y attire artisans et familles de la région de York, d’où l’attention portée à l’atelier, à l’allée et au temps de route jusqu’à la 400."
+      }
+    ],
+    "context": [
+      "Le marais était autrefois un milieu humide, endigué et asséché dans les années 1920 par des canaux qui l’entourent encore. Des familles d’origine néerlandaise et européenne se sont établies sur de petites parcelles, et les légumes en demeurent l’économie. L’ouragan Hazel a submergé le secteur en 1954. Les conséquences sont concrètes : lots étroits, gestion commune de l’eau et maisons qui ont parfois bougé sur ce sol mou ou reposent sur des fondations spéciales.",
+      "Au-dessus de la plaine, la ville se comporte comme un prolongement nord de la région de York. Les navetteurs comparent la ligne GO de Barrie et la 400, et des acheteurs qui ne trouvent pas plus au sud cherchent ici une maison récente. L’office de protection du lac Simcoe réglemente la rivière Holland et ses affluents à l’est et au sud, alors que l’ouest s’écoule vers la Nottawasaga. Avec les travaux préparatoires de la voie de contournement, il est prudent de vérifier si un terrain rural se trouve près du futur tracé."
+    ],
+    "faq": [
+      {
+        "q": "Ma ferme est dans le marais Holland. S’évalue-t-elle comme une autre terre?",
+        "a": "Non. Les ventes de terre noire forment une petite catégorie à part, et les preuves viennent en général d’autres parcelles à l’intérieur des digues, du côté de Bradford ou de King. Il faut décrire l’épaisseur du sol organique, les frais de drainage, l’entrepôt froid et l’accès à une ligne d’emballage."
+      },
+      {
+        "q": "Nous avons acheté du neuf à Summerlyn. Les prix du constructeur servent-ils de comparables?",
+        "a": "Avec prudence. Ils peuvent contenir des rabais, des crédits de décoration ou des options que les acheteurs suivants n’auront pas. On accorde en général plus de poids aux reventes entre parties indépendantes du même modèle, le prix du constructeur servant à confirmer la fourchette."
+      },
+      {
+        "q": "Comment tient-on compte de la voie de contournement de Bradford?",
+        "a": "Comme d’un facteur à étudier, et non d’un gain ou d’une perte assurés. On note le tracé publié, la distance de votre propriété et ce que les acheteurs voisins ont réellement payé. Si une autorité publique prend une partie du terrain, il faut un mandat spécialisé."
+      },
+      {
+        "q": "Les ventes de Newmarket peuvent-elles appuyer une valeur à Bradford?",
+        "a": "Elles peuvent servir de vérification, surtout pour des maisons en rangée du même âge. La région de York a toutefois d’autres taxes, écoles et transports, et la limite du comté compte pour bien des acheteurs. Le marché de Bradford est assez actif pour porter l’essentiel de l’argument."
+      }
+    ]
+  }
+}

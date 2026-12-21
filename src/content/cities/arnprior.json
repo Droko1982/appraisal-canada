@@ -1,0 +1,137 @@
+{
+  "slug": "arnprior",
+  "province": "ontario",
+  "region": "ottawa-valley",
+  "published": false,
+  "near": [
+    "almonte",
+    "carleton-place",
+    "ottawa",
+    "nepean",
+    "perth",
+    "gatineau"
+  ],
+  "en": {
+    "name": "Arnprior",
+    "blurb": "From the downtown along John and Elgin streets to Ottawa River and Madawaska River waterfront and the newer subdivisions on the town's edges, we match Arnprior owners with a designated appraiser.",
+    "market": "Arnprior grew up as a lumber town where the Madawaska River meets the Ottawa River, and its older streets still carry brick and frame houses from that era near the old-growth pines of Gillies Grove. Today its position in eastern Renfrew County, linked to Kanata by Highway 417, brings commuters to newer subdivisions. Waterfront on both rivers is a separate market from inland lots, manufacturing employers create industrial and commercial assignments, and rural acreages in neighbouring McNab/Braeside round out the area.",
+    "areas": [
+      "Downtown Arnprior",
+      "Gillies Grove",
+      "Braeside",
+      "McNab/Braeside",
+      "Sand Point",
+      "White Lake",
+      "Burnstown",
+      "Waba",
+      "Galetta",
+      "Kinburn",
+      "Fitzroy Harbour",
+      "Pakenham",
+      "Renfrew"
+    ],
+    "areasText": "Braeside and Sand Point look onto the Ottawa River, while White Lake is a cottage community with its own rhythm. Burnstown is a small, artistic Madawaska village where few houses come up. Galetta, Kinburn and Fitzroy Harbour lie on the Ottawa side of the boundary, so taxes, road services and planning rules differ even if the countryside looks the same. Renfrew, farther up the valley, helps when evidence for an older in-town house is short.",
+    "types": [
+      {
+        "t": "Newer subdivision homes",
+        "d": "Buyers comparing Arnprior with Kanata or Stittsville look at finished space, garage and lot depth. The appraiser stays with local resales first, since a price from inside Ottawa builds in a shorter commute and different municipal services."
+      },
+      {
+        "t": "Century houses near downtown",
+        "d": "Expect balloon framing, stone foundations, later additions and mixed wiring behind attractive brick. Inspection focuses on what has actually been replaced. A freshly painted interior over original plumbing should not be aligned with a fully renovated house around the corner."
+      },
+      {
+        "t": "River frontage",
+        "d": "The Ottawa widens into Chats Lake here, with wind, views and shallow bays. The Madawaska is narrower and shaped by the generating station upstream. Bank stability, water depth and high-water history are therefore checked river by river."
+      },
+      {
+        "t": "Industrial and highway commercial",
+        "d": "Clear height, power supply, yard space and access to the 417 interchanges matter to local manufacturers and contractors. With few sales in town, the search often extends to Carleton Place, Renfrew and Ottawa's western industrial parks."
+      }
+    ],
+    "context": [
+      "Two regulated rivers meet at Arnprior. The Madawaska was dammed for hydroelectricity on the edge of town in the 1970s, creating a headpond, and the Ottawa rises with spring runoff from an enormous basin. Sensitive marine clay is present in the lower valley, and slopes above water deserve a careful look. Owners who hold engineering letters, shoreline permits or photographs of the 2019 high water give the appraiser something firmer than neighbourhood memory.",
+      "Arnprior is a town in its own right, not an Ottawa suburb, with a regional hospital, schools, a museum in its landmark stone post office and employers in aerospace and other manufacturing. That mix means two kinds of buyer meet in the same listings: people who work locally and people who drive east each morning. When McNab/Braeside is included, private wells, septic systems and gravel roads join the picture. An appraisal must state which pool of buyers the subject truly belongs to."
+    ],
+    "faq": [
+      {
+        "q": "Will the appraiser use Kanata sales for my Arnprior house?",
+        "a": "Only as a last resort, and with an explanation. Kanata buyers pay for a different commute, transit and employment base. Resales in Arnprior itself, followed by Carleton Place or Renfrew, normally describe your market better, even when they are a little older."
+      },
+      {
+        "q": "My lot faces the Madawaska headpond. Is that ordinary riverfront?",
+        "a": "Not entirely. Water levels respond to power generation, and rights along the shore may be affected by documents registered on title. Provide your survey and any agreement or easement. The appraiser can then compare your frontage with similar controlled water, not with a natural lake."
+      },
+      {
+        "q": "Do buyers care about being beside Gillies Grove?",
+        "a": "Many appreciate the old pines and trails, yet the effect has to be measured. Shade, falling limbs, privacy and parking near the entrances all play a part. Sales backing onto the grove can be set against similar houses a few streets away."
+      },
+      {
+        "q": "We are settling an estate with a farmhouse in McNab/Braeside. What will be inspected?",
+        "a": "House, barns, sheds, well, septic, fields and bush. Tell the appraiser which rooms are closed off, whether land is rented to a neighbour and what equipment stays. The date for which the value is needed should be settled before the inspection."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Arnprior",
+    "at": "à Arnprior",
+    "blurb": "Du centre-ville des rues John et Elgin aux rives de la rivière des Outaouais et de la Madawaska, jusqu’aux lotissements récents en périphérie, nous mettons les propriétaires d’Arnprior en relation avec un évaluateur désigné.",
+    "market": "Arnprior s’est développée comme ville forestière, au confluent de la Madawaska et de la rivière des Outaouais, et ses rues anciennes conservent des maisons de brique et de bois de cette époque, non loin des vieux pins de Gillies Grove. Aujourd’hui, sa situation dans l’est du comté de Renfrew, reliée à Kanata par l’autoroute 417, amène des navetteurs dans les nouveaux lotissements. Les rives des deux rivières forment un marché distinct des lots intérieurs, les fabricants donnent lieu à des mandats industriels et commerciaux, et les propriétés rurales de McNab/Braeside complètent le portrait.",
+    "areas": [
+      "Centre-ville d’Arnprior",
+      "Gillies Grove",
+      "Braeside",
+      "McNab/Braeside",
+      "Sand Point",
+      "White Lake",
+      "Burnstown",
+      "Waba",
+      "Galetta",
+      "Kinburn",
+      "Fitzroy Harbour",
+      "Pakenham",
+      "Renfrew"
+    ],
+    "areasText": "Braeside et Sand Point donnent sur la rivière des Outaouais, alors que White Lake est un milieu de villégiature au rythme bien à lui. Burnstown est un petit village d’artistes sur la Madawaska où peu de maisons s’offrent. Galetta, Kinburn et Fitzroy Harbour se trouvent du côté d’Ottawa : taxes, voirie et urbanisme y diffèrent même si le paysage se ressemble. Plus haut dans la vallée, Renfrew dépanne quand les données manquent pour une maison ancienne en ville.",
+    "types": [
+      {
+        "t": "Maisons des lotissements récents",
+        "d": "Les acheteurs qui hésitent entre Arnprior et Kanata ou Stittsville regardent la surface finie, le garage et la profondeur du lot. L’évaluateur s’en tient d’abord aux reventes locales : un prix observé à Ottawa intègre un trajet plus court et d’autres services municipaux."
+      },
+      {
+        "t": "Maisons centenaires près du centre",
+        "d": "Derrière une belle brique, on trouve charpente ancienne, fondation de pierre, ajouts successifs et électricité d’époques diverses. L’inspection vise ce qui a réellement été remplacé. Une peinture fraîche sur une plomberie d’origine ne place pas la maison au rang d’une rénovation complète."
+      },
+      {
+        "t": "Propriétés riveraines",
+        "d": "Ici, l’Outaouais s’élargit pour former le lac des Chats, avec du vent, des panoramas et des baies peu profondes. La Madawaska, plus étroite, dépend de la centrale en amont. Stabilité des berges, profondeur et crues passées se vérifient donc rivière par rivière."
+      },
+      {
+        "t": "Industriel et commercial routier",
+        "d": "Hauteur libre, puissance électrique, cour extérieure et accès aux échangeurs de la 417 importent aux fabricants et aux entrepreneurs. Les ventes étant rares en ville, la recherche s’étend souvent à Carleton Place, à Renfrew et aux parcs industriels de l’ouest d’Ottawa."
+      }
+    ],
+    "context": [
+      "Deux rivières aménagées se rencontrent à Arnprior. La Madawaska a été harnachée à la limite de la ville dans les années 1970, ce qui a créé un bief en amont, et l’Outaouais gonfle au printemps sous l’apport d’un immense bassin. L’argile marine sensible est présente dans la basse vallée, et les pentes dominant l’eau méritent un examen soigné. Avis d’ingénieur, permis de rive ou photos de la crue de 2019 donnent à l’évaluateur une base plus solide que les souvenirs du voisinage.",
+      "Arnprior est une ville à part entière et non une banlieue d’Ottawa, avec un hôpital régional, des écoles, un musée dans son ancien bureau de poste en pierre et des employeurs du secteur aérospatial et manufacturier. Deux clientèles se croisent donc devant les mêmes annonces : ceux qui travaillent sur place et ceux qui prennent la route vers l’est chaque matin. Dès qu’on inclut McNab/Braeside s’ajoutent puits, fosses septiques et chemins de gravier. Le rapport doit dire à quel bassin d’acheteurs appartient la propriété."
+    ],
+    "faq": [
+      {
+        "q": "Utilisera-t-on des ventes de Kanata pour ma maison d’Arnprior?",
+        "a": "En dernier recours seulement, avec explication. À Kanata, on paie pour un autre trajet, le transport en commun et un bassin d’emplois différent. Les reventes d’Arnprior, puis celles de Carleton Place ou de Renfrew, décrivent mieux votre marché, même si elles datent un peu plus."
+      },
+      {
+        "q": "Mon terrain donne sur le bief de la Madawaska. Est-ce une rive ordinaire?",
+        "a": "Pas tout à fait. Le niveau suit la production d’électricité, et des documents inscrits au titre peuvent toucher les droits sur la rive. Fournissez le plan d’arpentage et toute servitude. L’évaluateur pourra comparer votre façade à d’autres plans d’eau régularisés plutôt qu’à un lac naturel."
+      },
+      {
+        "q": "Habiter à côté de Gillies Grove plaît-il aux acheteurs?",
+        "a": "Beaucoup apprécient les vieux pins et les sentiers, mais l’effet doit se mesurer. Ombre, branches qui tombent, intimité et stationnement près des entrées jouent tous un rôle. On peut confronter les ventes adossées au boisé à celles de maisons semblables quelques rues plus loin."
+      },
+      {
+        "q": "Nous réglons une succession avec une maison de ferme à McNab/Braeside. Que va-t-on inspecter?",
+        "a": "La maison, les granges, les remises, le puits, la fosse septique, les champs et le boisé. Indiquez les pièces condamnées, les terres louées à un voisin et l’équipement qui reste. La date à laquelle la valeur doit être établie se fixe avant l’inspection."
+      }
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "slug": "sudbury",
+  "province": "ontario",
+  "region": "northern-ontario",
+  "published": false,
+  "near": [
+    "killarney",
+    "manitoulin-island",
+    "north-bay",
+    "the-blue-mountains",
+    "wasaga-beach",
+    "orillia",
+    "barrie"
+  ],
+  "en": {
+    "name": "Sudbury",
+    "blurb": "From the South End and Minnow Lake to New Sudbury, Valley East, Lively and Chelmsford: homes, lakefront property, camps and commercial buildings across Greater Sudbury.",
+    "market": "Nickel built Greater Sudbury, and the housing still reflects it: former company houses in Copper Cliff and Coniston, older worker housing in the Flour Mill, storey-and-a-halfs in Gatchell, and newer subdivisions spreading through Valley East and the South End. With hundreds of lakes inside city limits, Ramsey Lake frontage, a seasonal camp on a remote lake and a bungalow on the flat valley soils of Hanmer each call for different comparables, along with checks on well, septic and road access.",
+    "areas": [
+      "South End",
+      "Minnow Lake",
+      "New Sudbury",
+      "Flour Mill",
+      "Donovan",
+      "Gatchell",
+      "Copper Cliff",
+      "Lively",
+      "Chelmsford",
+      "Azilda",
+      "Val Caron",
+      "Hanmer",
+      "Garson",
+      "Coniston"
+    ],
+    "areasText": "Greater Sudbury is a constellation rather than a single suburbanizing city. The South End is hilly and close to lakes, the hospital and the university. New Sudbury and Minnow Lake offer conventional streets with shopping nearby. Chelmsford, Azilda, Val Caron and Hanmer have open ground and many francophone households, while Lively, Garson and Coniston began around mines or smelting. Rock, commuting distance and municipal services change so much between them that a citywide average explains very little.",
+    "types": [
+      {
+        "t": "Company-town houses",
+        "d": "Homes in Copper Cliff or Coniston may share an original plan but not the same porch, foundation, insulation or later addition. The appraiser traces those changes and considers how buyers weigh established streets, compact rooms and proximity to an operating industrial complex."
+      },
+      {
+        "t": "Lakefront homes and camps",
+        "d": "On an urban lake, a house may enjoy municipal services and daily road maintenance; a camp farther out may rely on a private lane, holding tank and seasonal power. Swimming depth, exposure, wetlands and legal access are recorded before square footage is compared."
+      },
+      {
+        "t": "Bungalows on rock or valley soil",
+        "d": "South End lots can feature exposed bedrock, split foundations and costly excavation, whereas the Valley is flatter with larger yards. Basement height, water management and a heated garage often matter more to local households than decorative finishes, so the inspection covers them carefully."
+      },
+      {
+        "t": "Mining supply and mixed-use buildings",
+        "d": "Shops serving the mining sector may combine heavy power, cranes, outdoor storage and offices. Their appeal can be narrow. A retail or apartment building downtown answers to different tenants, even when both investors describe their asset simply as commercial real estate."
+      }
+    ],
+    "context": [
+      "The 2001 amalgamation joined Sudbury with communities including Rayside-Balfour, Valley East, Walden, Nickel Centre, Capreol and Onaping Falls. A Greater Sudbury address may therefore mean a downtown apartment, an old railway town or a rural lot beyond city water. Bedrock influences roads, basements and servicing costs, while Conservation Sudbury regulates development around many shorelines, streams and flood-prone areas. Mineral rights can also be held separately from the surface, making the title description more than a formality.",
+      "Decades of land reclamation have greened slopes once stripped by logging and smelter emissions, though mining remains fundamental to employment. Health Sciences North, Laurentian University, Cambrian College and Collège Boréal provide other anchors and serve a region much larger than the city. That mix creates distinct demand from health workers, students, tradespeople and people moving in from smaller northern towns. It also means one mine's announcement should not be converted automatically into an adjustment for every home."
+    ],
+    "faq": [
+      {
+        "q": "What makes Ramsey Lake frontage different from frontage on another Sudbury lake?",
+        "a": "Ramsey is surrounded by urban neighbourhoods and major institutions, so convenience and scarcity can weigh heavily. Another lake may offer privacy or better boating at a longer commute. The comparison must reconcile water quality, shoreline, services and road access without treating all waterfront as interchangeable."
+      },
+      {
+        "q": "Can our camp be appraised if the road is not plowed in winter?",
+        "a": "Yes, but access, inspection date and utilities need planning. A visit before freeze-up may reveal the shoreline and septic area better. Provide the private-road agreement, any Crown permission, and photographs showing features that snow or ice could hide."
+      },
+      {
+        "q": "My Copper Cliff house has a new kitchen but an old foundation. Which matters more?",
+        "a": "Both affect the buyer's calculation. A bright kitchen can help the home sell; cracks, seepage or limited headroom can reduce that advantage. The appraiser weighs overall condition and looks for renovated sales that carry the same structural constraints, not just matching countertops."
+      },
+      {
+        "q": "Are French-speaking areas of the Valley valued separately?",
+        "a": "Language is not an adjustment. Buyers may care about a French-language school, parish or familiar community, and that preference appears in local transactions. The appraiser still measures observable differences such as lot, house, servicing and commute, using recent evidence from Valley East and similar communities."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Grand Sudbury",
+    "at": "dans le Grand Sudbury",
+    "blurb": "Du South End et de Minnow Lake au Nouveau Sudbury, à la Vallée-Est, à Lively et à Chelmsford : maisons, propriétés riveraines, camps et immeubles commerciaux dans tout le Grand Sudbury.",
+    "market": "Le nickel a façonné le Grand Sudbury et le parc immobilier en porte encore la trace : anciennes maisons de compagnie à Copper Cliff et Coniston, vieux logements ouvriers au Moulin-à-Fleur, maisons d’un étage et demi à Gatchell et lotissements récents dans la Vallée-Est et le South End. Parmi des centaines de lacs, une façade sur le lac Ramsey, un camp saisonnier éloigné et un bungalow sur les sols plats de Hanmer exigent chacun des comparables distincts, sans oublier le puits, la fosse septique et l’accès routier.",
+    "areas": [
+      "South End",
+      "Minnow Lake",
+      "Nouveau Sudbury",
+      "Moulin-à-Fleur",
+      "Donovan",
+      "Gatchell",
+      "Copper Cliff",
+      "Lively",
+      "Chelmsford",
+      "Azilda",
+      "Val Caron",
+      "Hanmer",
+      "Garson",
+      "Coniston"
+    ],
+    "areasText": "Le Grand Sudbury forme une constellation plutôt qu’une ville entourée de banlieues uniformes. Le South End est accidenté et proche des lacs, de l’hôpital et de l’université. Le Nouveau Sudbury et Minnow Lake offrent des rues classiques près des commerces. Chelmsford, Azilda, Val Caron et Hanmer ont des terrains dégagés et de nombreux foyers francophones; Lively, Garson et Coniston sont nés des mines. Le roc, les trajets et les services varient trop pour s’en remettre à une moyenne municipale.",
+    "types": [
+      {
+        "t": "Maisons de ville minière",
+        "d": "À Copper Cliff ou à Coniston, des maisons partagent parfois un même plan d’origine, mais pas la galerie, la fondation, l’isolation ou la rallonge. L’évaluateur retrace ces changements et considère l’attrait des rues établies face aux pièces compactes et au voisinage d’installations industrielles."
+      },
+      {
+        "t": "Maisons riveraines et camps",
+        "d": "Sur un lac urbain, une maison peut avoir les services municipaux et une rue entretenue; plus loin, un camp dépend parfois d’un chemin privé, d’un réservoir et d’une électricité saisonnière. Profondeur de baignade, exposition, milieux humides et accès légal passent avant la comparaison des superficies."
+      },
+      {
+        "t": "Bungalows sur roc ou dans la vallée",
+        "d": "Au South End, roc apparent, fondations à niveaux et excavation coûteuse sont possibles; la Vallée est plus plate, avec de grandes cours. Hauteur du sous-sol, gestion de l’eau et garage chauffé comptent souvent plus pour les ménages que les finitions décoratives."
+      },
+      {
+        "t": "Fournisseurs miniers et immeubles mixtes",
+        "d": "Un atelier du secteur minier peut réunir forte alimentation électrique, pont roulant, entreposage extérieur et bureaux, pour un nombre restreint d’acheteurs. Au centre-ville, un immeuble de commerces ou de logements répond à d’autres locataires, même si les deux sont dits commerciaux."
+      }
+    ],
+    "context": [
+      "La fusion de 2001 a réuni Sudbury et des communautés comme Rayside-Balfour, la Vallée-Est, Walden, Nickel Centre, Capreol et Onaping Falls. Une adresse du Grand Sudbury peut donc être un appartement du centre, une ville ferroviaire ou un lot rural sans aqueduc. Le roc influe sur les routes, les sous-sols et le coût des services, tandis que Conservation Sudbury encadre les travaux près de nombreuses rives et zones inondables. Les droits miniers peuvent être séparés de la surface : lisez bien la description du titre.",
+      "Des décennies de restauration ont reverdi des collines dénudées par la coupe et les émissions des fonderies, mais les mines demeurent essentielles à l’emploi. Horizon Santé-Nord, l’Université Laurentienne, le Collège Cambrian et le Collège Boréal servent aussi une région bien plus vaste que la ville. Personnel de santé, étudiants et gens de métier créent des demandes distinctes. L’annonce d’une seule mine ne doit donc pas devenir un ajustement automatique pour chaque maison."
+    ],
+    "faq": [
+      {
+        "q": "En quoi une rive du lac Ramsey diffère-t-elle de celle d’un autre lac de Sudbury?",
+        "a": "Des quartiers urbains et de grandes institutions entourent le Ramsey; commodité et rareté peuvent donc peser lourd. Un autre lac offre parfois plus d’intimité, au prix d’un trajet plus long. Il faut concilier qualité de l’eau, rive, services et accès, sans tenir toutes les propriétés riveraines pour interchangeables."
+      },
+      {
+        "q": "Peut-on évaluer notre camp si le chemin n’est pas déneigé l’hiver?",
+        "a": "Oui, mais l’accès, la date de visite et les services se planifient. Avant le gel, on voit mieux la rive et l’emplacement septique. Fournissez l’entente du chemin privé, toute autorisation visant les terres de la Couronne et des photos des éléments que la neige pourrait cacher."
+      },
+      {
+        "q": "Ma maison de Copper Cliff a une cuisine neuve, mais une vieille fondation. Qu’est-ce qui compte le plus?",
+        "a": "Les deux entrent dans le calcul de l’acheteur. Une belle cuisine aide à vendre; fissures, infiltrations ou plafond bas au sous-sol en réduisent l’avantage. L’évaluateur cherche des maisons rénovées ayant les mêmes contraintes structurales, pas seulement des comptoirs semblables."
+      },
+      {
+        "q": "Les secteurs francophones de la Vallée sont-ils évalués à part?",
+        "a": "La langue ne fait pas l’objet d’un ajustement. Des acheteurs peuvent tenir à une école française, à une paroisse ou à leur communauté, et cette préférence se lit dans les ventes. On mesure les écarts observables, terrain, maison, services et trajet, avec des ventes de la Vallée-Est et de milieux semblables."
+      }
+    ]
+  }
+}

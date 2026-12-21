@@ -1,0 +1,131 @@
+{
+  "slug": "aurora",
+  "province": "ontario",
+  "region": "gta",
+  "published": false,
+  "near": [
+    "newmarket",
+    "richmond-hill",
+    "bradford-west-gwillimbury",
+    "markham",
+    "vaughan",
+    "georgina"
+  ],
+  "en": {
+    "name": "Aurora",
+    "blurb": "From Yonge and Wellington and the heritage streets of Old Aurora to Bayview Wellington, Aurora Highlands and the estate lots on the moraine, we match owners with an independent appraiser in Aurora.",
+    "market": "Aurora is a York Region town whose older core, including the heritage conservation district northeast of downtown, holds Victorian and early twentieth-century homes where heritage review and restoration costs shape value. Postwar streets surround the centre, followed by later subdivisions such as Aurora Highlands and Bayview Wellington. The south sits on the Oak Ridges Moraine, so larger estate lots there carry planning restrictions that limit severance and expansion.",
+    "areas": [
+      "Old Aurora",
+      "Aurora Heights",
+      "Regency Acres",
+      "Aurora Highlands",
+      "Aurora Estates",
+      "Hills of St. Andrew",
+      "Aurora Grove",
+      "Bayview Wellington",
+      "Oak Ridges",
+      "King City"
+    ],
+    "areasText": "Three or four decades can separate two houses that are a ten-minute walk apart. Regency Acres and Aurora Heights offer postwar lots with room for additions, and some owners have replaced the original house. Aurora Highlands and Hills of St. Andrew are leafier and more uniform. East of Bayview, houses are newer and yards smaller. Aurora Estates belongs to a thin luxury market in which King City or Oak Ridges may supply a better match than the rest of town.",
+    "types": [
+      {
+        "t": "Heritage homes near downtown",
+        "d": "A Victorian house on Catherine Avenue or a nearby street is judged on authenticity as well as comfort. The appraiser asks about foundation work, insulation, wiring and approvals for past additions, then compares it with other old-core sales in York Region if Aurora offers too few."
+      },
+      {
+        "t": "Postwar houses in established streets",
+        "d": "Split-levels, bungalows and modest two-storeys were often altered by successive owners. A second-floor addition without matching systems below can leave an uneven result. Local rules on the size of replacement houses are also relevant when a buyer is thinking of rebuilding."
+      },
+      {
+        "t": "Executive and estate properties",
+        "d": "Pools, finished lower levels, three-car garages and landscaped acreage are typical in the south end. The appraiser verifies whether water and sewer are municipal or private and avoids valuing every luxury feature separately when the market prices the property as one package."
+      },
+      {
+        "t": "Main street and business park space",
+        "d": "Yonge Street storefronts with apartments above depend on lease quality, parking behind the building and upkeep of old walls. Newer offices and flex units toward Leslie Street and Highway 404 are compared by access, ceiling height and tenant improvements."
+      }
+    ],
+    "context": [
+      "The town developed around the meeting of Yonge and Wellington Streets, and the railway gave it factories and workers' houses in the nineteenth century. The GO station still occupies that corridor just east of downtown. Being able to walk to a train is a clear attraction for some buyers, though homes nearest the tracks also hear them. Magna International's head office and private schools such as St. Andrew's College add a steady circle of families and employers who look for larger houses, sometimes on a relocation schedule.",
+      "Aurora straddles a height of land. Streams in the south drain toward Lake Ontario, while the Holland River's east branch carries water north to Lake Simcoe, so two conservation authorities have jurisdiction in different parts of town. Creek corridors, wetlands and wooded slopes break up the street pattern and create many premium backyards. They also mean that two lots of equal area may offer very different usable space. A survey and the regulated-area map are worth checking before assuming that a pool or garage would fit."
+    ],
+    "faq": [
+      {
+        "q": "My home is in the Northeast Old Aurora heritage district. Which sales are fair to use?",
+        "a": "The first choice is another house within the district or on a similar older street. If none is recent, Newmarket, Unionville or other historic cores may help, provided the appraiser explains differences in location, lot and heritage controls. New subdivision sales are a poor substitute."
+      },
+      {
+        "q": "Does having a private septic system change the value of an Aurora estate lot?",
+        "a": "It can. Buyers will ask about age, capacity, location and room for a replacement bed. The effect is measured against similar unserviced properties. Pumping records and the original permit give the appraiser something firmer than a verbal description."
+      },
+      {
+        "q": "We enlarged our Regency Acres bungalow. How is that addition reflected?",
+        "a": "Finished area counts, but layout and integration count as well. The appraiser checks that heating, roofline and floor levels work together, then studies sales of expanded houses in postwar Aurora. Closed permits and drawings help confirm which square footage is above grade."
+      },
+      {
+        "q": "Is walking distance to the GO station a premium or a drawback?",
+        "a": "Both are possible on the same street. Convenience appeals to commuters, while train noise, traffic and parking pressure may bother others. A careful comparison uses sales at different distances from the station with similar age and lot width."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Aurora",
+    "at": "à Aurora",
+    "blurb": "Du carrefour Yonge et Wellington et des rues patrimoniales du Vieux-Aurora à Bayview Wellington, Aurora Highlands et aux grands terrains de la moraine, nous jumelons les propriétaires à un évaluateur indépendant.",
+    "market": "Aurora, ville de la région de York, conserve un noyau ancien, dont le district de conservation du patrimoine au nord-est du centre-ville, où l’encadrement patrimonial et les coûts de restauration influent sur la valeur de maisons victoriennes ou du début du XXe siècle. Des rues d’après-guerre entourent le centre, suivies de lotissements plus tardifs comme Aurora Highlands et Bayview Wellington. Le sud se trouve sur la moraine d’Oak Ridges : morcellement et agrandissement des grands terrains y sont limités.",
+    "areas": [
+      "Old Aurora",
+      "Aurora Heights",
+      "Regency Acres",
+      "Aurora Highlands",
+      "Aurora Estates",
+      "Hills of St. Andrew",
+      "Aurora Grove",
+      "Bayview Wellington",
+      "Oak Ridges",
+      "King City"
+    ],
+    "areasText": "Trois ou quatre décennies peuvent séparer deux maisons situées à dix minutes de marche. Regency Acres et Aurora Heights offrent des lots d’après-guerre propices aux agrandissements, et certains propriétaires y ont remplacé la maison d’origine. Aurora Highlands et Hills of St. Andrew sont plus boisés et plus homogènes. À l’est de Bayview, les maisons sont plus récentes et les cours plus petites. Aurora Estates relève d’un marché de luxe étroit : King City ou Oak Ridges y fournit parfois un meilleur comparable.",
+    "types": [
+      {
+        "t": "Maisons patrimoniales près du centre",
+        "d": "Une maison victorienne de Catherine Avenue ou d’une rue voisine se juge à son authenticité autant qu’à son confort. L’évaluateur s’informe des fondations, de l’isolation, du câblage et des ajouts autorisés, puis cherche ailleurs dans la région de York si Aurora offre trop peu de ventes."
+      },
+      {
+        "t": "Maisons d’après-guerre des rues établies",
+        "d": "Demi-niveaux, bungalows et maisons à étage modestes ont souvent été modifiés par plusieurs propriétaires. Un étage ajouté sans mise à niveau de la mécanique donne un résultat inégal. Les règles locales sur la taille des maisons de remplacement comptent aussi pour qui songe à reconstruire."
+      },
+      {
+        "t": "Résidences cossues et domaines",
+        "d": "Piscine, rez-de-jardin aménagé, garage triple et grand terrain paysager sont courants au sud. L’évaluateur vérifie si l’eau et l’égout sont municipaux ou privés et évite d’additionner chaque élément de luxe quand le marché achète un ensemble."
+      },
+      {
+        "t": "Rue principale et parcs d’affaires",
+        "d": "Les commerces de la rue Yonge avec logements à l’étage dépendent des baux, du stationnement arrière et de l’état des vieux murs. Vers Leslie Street et l’autoroute 404, bureaux et locaux récents se comparent selon l’accès, la hauteur libre et les aménagements."
+      }
+    ],
+    "context": [
+      "La ville s’est formée au croisement des rues Yonge et Wellington, et le chemin de fer lui a donné usines et maisons ouvrières au XIXe siècle. La gare GO occupe toujours ce corridor, juste à l’est du centre. Pouvoir marcher jusqu’au train plaît à bien des acheteurs, même si les maisons les plus proches l’entendent aussi. Le siège social de Magna International et des écoles privées comme St. Andrew’s College attirent familles et employeurs à la recherche de grandes maisons, parfois avec un calendrier de réinstallation.",
+      "Aurora chevauche une ligne de partage des eaux. Au sud, les ruisseaux descendent vers le lac Ontario ; la branche est de la rivière Holland coule au nord vers le lac Simcoe. Deux offices de protection de la nature interviennent donc dans la ville. Ruisseaux, milieux humides et pentes boisées interrompent la trame des rues et créent des cours recherchées. Deux lots de même superficie peuvent cependant offrir un espace utile très différent. Consultez le plan d’arpentage et la carte des zones réglementées avant de présumer qu’une piscine ou un garage y entrerait."
+    ],
+    "faq": [
+      {
+        "q": "Ma maison est dans le district patrimonial du nord-est du Vieux-Aurora. Quelles ventes sont équitables?",
+        "a": "D’abord une autre maison du district ou d’une rue ancienne semblable. À défaut, Newmarket, Unionville ou un autre noyau historique peut servir, si l’évaluateur explique les écarts de lieu, de lot et de règles patrimoniales. Une vente dans un lotissement neuf remplace mal ces références."
+      },
+      {
+        "q": "Une installation septique change-t-elle la valeur d’un grand terrain d’Aurora?",
+        "a": "Elle le peut. Les acheteurs demanderont l’âge, la capacité, l’emplacement et l’espace pour un champ de remplacement. L’effet se mesure auprès de propriétés sans égout municipal. Factures de vidange et permis d’origine valent mieux qu’une description verbale."
+      },
+      {
+        "q": "Nous avons agrandi notre bungalow de Regency Acres. Comment en tient-on compte?",
+        "a": "La superficie finie compte, mais l’intégration aussi. L’évaluateur vérifie que chauffage, toiture et niveaux forment un tout cohérent, puis étudie des ventes de maisons agrandies du même âge. Permis fermés et plans confirment quelle surface se trouve hors sol."
+      },
+      {
+        "q": "Vivre à distance de marche de la gare GO, est-ce un avantage ou un inconvénient?",
+        "a": "Les deux sont possibles dans la même rue. Le train séduit les navetteurs, tandis que le bruit, la circulation et le stationnement en gênent d’autres. On compare des ventes à diverses distances de la gare, avec un âge et une largeur de lot semblables."
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "sherbrooke",
+  "province": "quebec",
+  "region": null,
+  "published": true,
+  "near": [
+    "longueuil",
+    "montreal",
+    "laval",
+    "quebec-city"
+  ],
+  "en": {
+    "name": "Sherbrooke",
+    "blurb": "From the Vieux-Nord and Fleurimont to Rock Forest, Deauville and Lennoxville: homes, student plexes and commercial property in the heart of the Eastern Townships.",
+    "market": "Sherbrooke pairs the Victorian and century homes of the Vieux-Nord with a large stock of rental plexes housing students of the Université de Sherbrooke and of Bishop's University in Lennoxville. Detached subdivisions have spread through Rock Forest and Deauville, while the surrounding Estrie countryside adds acreages, hobby farms and lakefront chalets. Income-property financing, second homes around Magog and Orford, and estate files are among the usual reasons for an appraisal.",
+    "areas": [
+      "Vieux-Nord",
+      "Downtown",
+      "Fleurimont",
+      "Lennoxville",
+      "Rock Forest",
+      "Saint-Élie-d'Orford",
+      "Deauville",
+      "Bromptonville",
+      "Ascot",
+      "Ascot Corner",
+      "North Hatley",
+      "Waterville",
+      "Magog",
+      "Orford"
+    ],
+    "areasText": "The Saint-François River cuts the city in two, and the 2002 mergers added several neighbouring municipalities to it. Fleurimont, on the east bank, brings together bungalow streets and a large university hospital. Bromptonville keeps the look of a small paper-mill town. In Saint-Élie-d'Orford, subdivision gives way quickly to forest. North Hatley, Magog and Orford follow resort logic instead, so their sales help in Sherbrooke only for properties of the same kind.",
+    "types": [
+      {
+        "t": "Student plexes",
+        "d": "An apartment rented by the room earns differently from a family unit. The appraiser asks who signs the leases, what is included, how many months are occupied and whether the bedroom count is compliant, then converts that revenue to what an ordinary owner could achieve."
+      },
+      {
+        "t": "Vieux-Nord houses",
+        "d": "Turrets, covered verandas, brick and grand staircases give the district its charm. They also bring heating and upkeep, and sometimes a long-ago division into offices or flats, which must be confirmed before choosing between residential sales and income-property sales."
+      },
+      {
+        "t": "Detached homes in the west end",
+        "d": "In Rock Forest and Deauville, newer houses are compared by model, garage, basement finish and municipal services. Near Lac Magog, access to the water creates a separate category, whether it means a private shoreline or merely a right of way."
+      },
+      {
+        "t": "Hobby farms and woodland",
+        "d": "Around Waterville and Bromptonville, a barn, fencing, sugar bush and pasture come with the house. Each component is described on its own, since a country buyer will not necessarily pay for farm buildings that are going to stand unused."
+      }
+    ],
+    "context": [
+      "Terrain is the first thing to record. Sherbrooke is built on hills, and an address may mean an open view, a garage that cannot be reached in freezing rain or a basement that walks out to the garden. Lower down, the Saint-François River periodically leaves its banks downtown and in Lennoxville, where the Massawippi flows into it. Flood maps and the true floor level are therefore consulted before relying on a sale farther up the slope.",
+      "The industrial past left another signature. The Magog River gorge powered textile mills; around it remain workers' housing, converted buildings and commercial streets in the midst of change. In Lennoxville, Anglo-American influence shows in the architecture as much as in the language neighbours speak. The academic calendar matters as well, because a building visited in July, half empty between sessions, is not showing its usual face, and the rent roll has to fill in the rest."
+    ],
+    "faq": [
+      {
+        "q": "My building near the university is rented room by room. Which income will be used?",
+        "a": "Income a reasonable buyer could sustain. The appraiser starts with your leases, removes whatever relates to furniture, internet or included electricity, allows for slow months and compares the result with apartments rented whole. Records covering a full year are better than a single September."
+      },
+      {
+        "q": "I have a chalet near Orford and a house in Sherbrooke. Do I need two reports?",
+        "a": "Generally, yes: each property has its own market and deserves its own sales. You can still submit both in one request, with the same valuation date if appropriate. Mention the year you bought the chalet and any additions, which will be useful to your accountant."
+      },
+      {
+        "q": "Can an old Vieux-Nord house that became an office be valued as a residence?",
+        "a": "Only if returning it to residential use is allowed and makes financial sense. The property's worth as offices, as a home or as a mixed project is compared, with an estimate of the conversion work involved. A missing kitchen, paved yard and added partitions all weigh in that thinking."
+      },
+      {
+        "q": "My house in Saint-Élie-d'Orford is on a well. Does that complicate things?",
+        "a": "It is nothing unusual on the edge of the city. Have a water analysis, the year of the septic installation and proof of pumping on hand. Comparables will be chosen from properties without municipal water and sewer, or adjusted if a useful sale happens to be connected to city services."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Sherbrooke",
+    "at": "à Sherbrooke",
+    "blurb": "Du Vieux-Nord et de Fleurimont à Rock Forest, Deauville et Lennoxville : maisons, plex étudiants et propriétés commerciales au cœur des Cantons-de-l’Est.",
+    "market": "Sherbrooke marie les maisons victoriennes et centenaires du Vieux-Nord à un vaste parc de plex locatifs où logent des étudiants de l’Université de Sherbrooke et de l’Université Bishop’s, à Lennoxville. Des quartiers de maisons unifamiliales se sont développés à Rock Forest et à Deauville, tandis que la campagne estrienne environnante ajoute terrains, fermettes et chalets au bord de l’eau. Financement d’immeubles à revenus, résidences secondaires du côté de Magog et d’Orford et règlements de succession comptent parmi les motifs d’évaluation.",
+    "areas": [
+      "Vieux-Nord",
+      "Centre-ville",
+      "Fleurimont",
+      "Lennoxville",
+      "Rock Forest",
+      "Saint-Élie-d’Orford",
+      "Deauville",
+      "Bromptonville",
+      "Ascot",
+      "Ascot Corner",
+      "North Hatley",
+      "Waterville",
+      "Magog",
+      "Orford"
+    ],
+    "areasText": "La rivière Saint-François coupe la ville en deux, et les fusions de 2002 y ont ajouté plusieurs municipalités voisines. Fleurimont, sur la rive est, réunit des rues de bungalows et un grand hôpital universitaire. Bromptonville garde son allure de petite ville papetière. À Saint-Élie-d’Orford, on passe vite du lotissement au boisé. North Hatley, Magog et Orford obéissent plutôt à la villégiature : leurs ventes ne servent à Sherbrooke que pour des propriétés du même genre.",
+    "types": [
+      {
+        "t": "Plex étudiants",
+        "d": "Un logement loué à la chambre rapporte autrement qu’un cinq et demie familial. L’évaluateur demande qui signe les baux, ce qui est inclus, combien de mois sont loués et si le nombre de chambres est conforme, puis ramène ces revenus à ceux qu’obtiendrait un propriétaire ordinaire."
+      },
+      {
+        "t": "Maisons du Vieux-Nord",
+        "d": "Tourelles, galeries couvertes, brique et escaliers d’apparat font le charme du secteur. Ils entraînent aussi du chauffage, de l’entretien et parfois une division ancienne en bureaux ou en logements, qu’il faut confirmer avant de choisir entre ventes résidentielles et immeubles à revenus."
+      },
+      {
+        "t": "Unifamiliales de l’ouest",
+        "d": "À Rock Forest et à Deauville, les maisons récentes se comparent par modèle, garage, finition du sous-sol et services municipaux. Près du lac Magog, l’accès à l’eau crée une catégorie à part, qu’il s’agisse d’une rive privée ou d’un simple droit de passage."
+      },
+      {
+        "t": "Fermettes et terres boisées",
+        "d": "Autour de Waterville et de Bromptonville, grange, clôtures, érablière et prairie s’ajoutent à la maison. Chaque composante est décrite séparément, car un acheteur de campagne ne paie pas forcément pour des bâtiments agricoles qu’il n’utilisera pas."
+      }
+    ],
+    "context": [
+      "Le relief est le premier relevé à faire. Sherbrooke est bâtie sur des collines, et une adresse peut signifier une vue dégagée, un garage inaccessible par verglas ou un sous-sol qui s’ouvre de plain-pied sur le jardin. En contrebas, la rivière Saint-François sort périodiquement de son lit au centre-ville et à Lennoxville, où elle reçoit la rivière Massawippi. Les cartes de zones inondables et le niveau réel du plancher sont donc consultés avant de retenir une vente située plus haut dans la côte.",
+      "Le passé industriel a laissé une autre signature. Les gorges de la rivière Magog alimentaient des usines textiles ; autour d’elles subsistent des logements ouvriers, des bâtiments reconvertis et des rues commerciales en transformation. À Lennoxville, l’influence anglo-américaine se lit dans l’architecture autant que dans la langue des voisins. L’évaluateur doit aussi tenir compte du calendrier universitaire, car un immeuble visité en juillet, à moitié vide entre deux sessions, ne présente pas son visage habituel ; le registre des baux complète le portrait."
+    ],
+    "faq": [
+      {
+        "q": "Mon immeuble près de l’Université est loué chambre par chambre. Quels revenus seront retenus?",
+        "a": "Ceux qu’un acheteur raisonnable pourrait maintenir. L’évaluateur part de vos baux, retire ce qui concerne les meubles, Internet ou l’électricité fournie, tient compte des mois creux et compare avec des logements loués en entier. Des relevés sur une année complète valent mieux qu’un seul mois de septembre."
+      },
+      {
+        "q": "J’ai un chalet près d’Orford et une maison à Sherbrooke. Faut-il deux rapports?",
+        "a": "En général, oui : chaque immeuble possède son propre marché et mérite ses propres ventes. Vous pouvez toutefois présenter les deux dans une même demande, avec la même date de valeur s’il y a lieu. Mentionnez l’année d’achat du chalet et ses agrandissements, qui seront utiles à votre comptable."
+      },
+      {
+        "q": "Une ancienne maison du Vieux-Nord devenue bureau peut-elle être évaluée comme résidence?",
+        "a": "Seulement si le retour à l’habitation est permis et financièrement logique. On compare ce que vaut l’immeuble comme bureau, comme résidence ou comme projet mixte, en estimant l’ampleur des travaux de reconversion. Cuisine disparue, cour asphaltée et cloisons ajoutées pèsent dans cette réflexion."
+      },
+      {
+        "q": "Ma maison à Saint-Élie-d’Orford a un puits. Cela complique-t-il l’évaluation?",
+        "a": "Rien d’inhabituel en périphérie de la ville. Ayez sous la main une analyse d’eau, l’année de l’installation septique et la preuve des vidanges. Les comparables seront choisis parmi des propriétés sans aqueduc ni égout, ou bien ajustés si une vente intéressante est raccordée aux services municipaux."
+      }
+    ]
+  }
+}

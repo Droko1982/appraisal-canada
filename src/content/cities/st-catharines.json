@@ -1,0 +1,139 @@
+{
+  "slug": "st-catharines",
+  "province": "ontario",
+  "region": null,
+  "published": true,
+  "near": [
+    "niagara-falls",
+    "hamilton",
+    "burlington",
+    "oakville",
+    "mississauga",
+    "toronto"
+  ],
+  "en": {
+    "name": "St. Catharines",
+    "blurb": "Port Dalhousie, Old Glenridge, Facer Street, Merritton and the Grantham subdivisions: houses, student rentals near Brock and commercial property in St. Catharines.",
+    "market": "Century homes in the Yates Street heritage district and Old Glenridge sit minutes from 1950s and 1960s bungalows in Grantham, Fairview and the Facer Street area. Brock University drives interest in duplexes and student rentals toward the escarpment, while condo redevelopment in Port Dalhousie and downtown attracts downsizers; vineyard and tender-fruit parcels toward Lincoln and Niagara-on-the-Lake call for agricultural experience.",
+    "areas": [
+      "Port Dalhousie",
+      "Port Weller",
+      "Lakeport",
+      "Grantham",
+      "Facer",
+      "Downtown",
+      "Yates Street",
+      "Old Glenridge",
+      "Western Hill",
+      "Merritton",
+      "Power Glen",
+      "Secord Woods",
+      "Thorold",
+      "Lincoln"
+    ],
+    "areasText": "Four Welland canals have left their mark on this city, from harbour walls at Port Dalhousie to the working ship channel by Port Weller. North of the QEW, Lakeport and Grantham are largely postwar family areas reaching toward Lake Ontario. Old Glenridge and Yates Street look over Twelve Mile Creek. Merritton, once a separate paper-mill town, has smaller lots near the escarpment, and Western Hill is modest and hilly. Thorold and Lincoln are neighbours, not city districts, with their own servicing and planning.",
+    "types": [
+      {
+        "t": "Lakeside and harbour homes",
+        "d": "Port Dalhousie mixes former summer cottages, houses converted for all seasons and newer condominiums. A lake view, a walk to the beach and legal shoreline ownership are three different attributes. Bank stability, insulation and tight parking may offset the charm on a small lot."
+      },
+      {
+        "t": "Student houses near Brock",
+        "d": "Glenridge, the south end and neighbouring Thorold serve students travelling to the campus. Appraisers note bedroom size, second kitchens, bus access, lease expiry and wear, along with whether the arrangement is recognized by the municipality. A tidy family home beside one can have a different purchaser altogether."
+      },
+      {
+        "t": "Postwar houses in the north end",
+        "d": "Solid bungalows and storey-and-a-halfs in Grantham look consistent from the road. Additions, basement moisture, original services and kitchen layouts separate them. Deep yards may suggest an additional dwelling, but frontage and municipal requirements decide whether that prospect deserves any weight."
+      },
+      {
+        "t": "Vineyard and orchard property",
+        "d": "Vines, tile drainage, frost exposure and grape contracts are part of a farm valuation; a winery building or tasting room adds another layer. The appraiser distinguishes productive plantings from bare acreage and from residential features, using farm sales rather than a price per suburban lot."
+      }
+    ],
+    "context": [
+      "Grantham Township, Merritton and Port Dalhousie joined St. Catharines in 1961, so the municipal map still contains several older centres. Heritage conservation districts cover Yates Street, Queen Street, Port Dalhousie and Power Glen. Shops at the harbour, former mill buildings in Merritton and houses overlooking Twelve Mile Creek face separate design questions. The arts venues and Brock's downtown campus also support the core, where apartments above stores and small office conversions compete for space.",
+      "The city lies between Lake Ontario and the Niagara Escarpment, with ravines cutting through built-up streets. Lakeshore bluffs can erode, creek slopes can limit rear additions, and the Niagara Peninsula Conservation Authority has a role near these hazards. West and east of town, protected fruit land restricts suburban expansion, although farms may contain houses, wineries or roadside shops. Industry has changed since the peak years of auto and paper production, leaving some sites that require care over contamination and future use."
+    ],
+    "faq": [
+      {
+        "q": "Is a former cottage in Port Dalhousie appraised like a year-round house?",
+        "a": "It depends on what has been changed. Foundations, insulation, heating, water lines and permits show whether it now functions in winter. Even then, low ceilings or a tiny lot can set it apart from purpose-built housing, so converted cottages nearby are the first comparisons to seek."
+      },
+      {
+        "q": "My father's Grantham bungalow has not been renovated since the 1960s. Should we fix it first?",
+        "a": "Not before asking what the appraisal is for. An estate or other retrospective file normally looks at condition on the relevant date. Leave the house safe and accessible, provide receipts for later work and let the report recognize original finishes rather than hiding them with a quick makeover."
+      },
+      {
+        "q": "Could my deep lot be divided, and would that change the appraisal?",
+        "a": "Depth is not enough. Frontage, services, zoning, trees and access must support a lawful new parcel. If severance is only a possibility, the appraiser may discuss it with appropriate caution; an approved lot is different from a sketch prepared by an owner."
+      },
+      {
+        "q": "Why would a vineyard near St. Catharines need someone who knows farm property?",
+        "a": "Grape variety, vine age, disease, soil warmth and buyer contracts affect how the land performs. House data cannot answer those questions. A winery also combines land, special buildings, inventory and brand, so the scope must separate real estate from what belongs to the business."
+      }
+    ]
+  },
+  "fr": {
+    "name": "St. Catharines",
+    "at": "à St. Catharines",
+    "blurb": "Port Dalhousie, Old Glenridge, la rue Facer, Merritton et les quartiers de Grantham : maisons, logements étudiants près de Brock et immeubles commerciaux à St. Catharines.",
+    "market": "Les maisons centenaires du district patrimonial de la rue Yates et d’Old Glenridge côtoient les bungalows des années 1950 et 1960 de Grantham, de Fairview et du secteur de la rue Facer. L’Université Brock soutient la demande de logements étudiants du côté de l’escarpement, tandis que les condos de Port Dalhousie et du centre-ville attirent ceux qui réduisent leur superficie; les vignobles et vergers vers Lincoln et Niagara-on-the-Lake exigent une expérience du secteur agricole.",
+    "areas": [
+      "Port Dalhousie",
+      "Port Weller",
+      "Lakeport",
+      "Grantham",
+      "Facer",
+      "Centre-ville",
+      "Rue Yates",
+      "Old Glenridge",
+      "Western Hill",
+      "Merritton",
+      "Power Glen",
+      "Secord Woods",
+      "Thorold",
+      "Lincoln"
+    ],
+    "areasText": "Quatre canaux Welland ont marqué la ville, des murs du port à Port Dalhousie au chenal maritime actif de Port Weller. Au nord de la QEW, Lakeport et Grantham sont surtout des quartiers familiaux d’après-guerre tournés vers le lac Ontario. Old Glenridge et la rue Yates dominent Twelve Mile Creek. Merritton, ancienne ville papetière, a des lots plus petits près de l’escarpement; Western Hill est modeste et vallonné. Thorold et Lincoln sont des voisines, non des quartiers, avec leurs propres services et leur urbanisme.",
+    "types": [
+      {
+        "t": "Maisons du lac et du port",
+        "d": "Port Dalhousie mêle anciens chalets d’été, maisons converties à l’année et condos récents. Voir le lac, marcher jusqu’à la plage et posséder la rive sont trois choses différentes. Stabilité du talus, isolation et stationnement serré peuvent atténuer le charme d’un petit lot."
+      },
+      {
+        "t": "Maisons étudiantes près de Brock",
+        "d": "Glenridge, le sud et la ville voisine de Thorold logent les étudiants du campus. L’évaluateur note taille des chambres, deuxième cuisine, autobus, fin des baux et usure, et vérifie si la municipalité reconnaît l’aménagement. La maison familiale voisine peut viser un tout autre acheteur."
+      },
+      {
+        "t": "Maisons d’après-guerre du nord",
+        "d": "Vus de la rue, les bungalows et maisons d’un étage et demi de Grantham se ressemblent. Rallonges, humidité, services d’origine et plan de cuisine les départagent. Une cour profonde peut suggérer un logement supplémentaire, mais la façade et les exigences municipales décident du poids à lui donner."
+      },
+      {
+        "t": "Vignobles et vergers",
+        "d": "Vignes, drainage, gel et contrats de raisin font partie de l’évaluation; un chai ou une salle de dégustation ajoute une dimension. On distingue les plantations productives de la terre nue et des éléments résidentiels, d’après des ventes agricoles et non le prix d’un lot de banlieue."
+      }
+    ],
+    "context": [
+      "Le canton de Grantham, Merritton et Port Dalhousie ont rejoint St. Catharines en 1961 : la carte municipale compte donc encore plusieurs vieux centres. Des districts de conservation couvrent les rues Yates et Queen, Port Dalhousie et Power Glen. Commerces du port, anciennes usines de Merritton et maisons au-dessus de Twelve Mile Creek posent des questions de design distinctes. Les salles de spectacle et le campus de Brock au centre-ville soutiennent aussi le noyau, où logements à l’étage et petits bureaux convertis se disputent l’espace.",
+      "La ville s’étire entre le lac Ontario et l’escarpement du Niagara, et des ravins entaillent les rues bâties. Les falaises du lac peuvent s’éroder, les pentes des ruisseaux limiter une rallonge, et l’office de protection de la nature de la péninsule du Niagara intervient près de ces risques. À l’ouest et à l’est, les terres fruitières protégées freinent l’étalement, même si une ferme peut comprendre maison, chai ou comptoir de vente. L’automobile et le papier ont reculé, laissant des sites où contamination et usage futur demandent de la prudence."
+    ],
+    "faq": [
+      {
+        "q": "Un ancien chalet de Port Dalhousie s’évalue-t-il comme une maison à l’année?",
+        "a": "Tout dépend des transformations. Fondations, isolation, chauffage, conduites d’eau et permis montrent s’il est habitable l’hiver. Même là, un plafond bas ou un lot minuscule peut le distinguer d’une maison conçue pour l’année : on cherche donc d’abord d’autres chalets convertis à proximité."
+      },
+      {
+        "q": "Le bungalow de mon père à Grantham n’a pas changé depuis les années 1960. Faut-il le rénover d’abord?",
+        "a": "Pas avant d’avoir précisé le but de l’évaluation. Un dossier de succession ou rétrospectif s’attache normalement à l’état à la date pertinente. Gardez la maison sûre et accessible, fournissez les factures des travaux postérieurs et laissez le rapport constater les finitions d’origine."
+      },
+      {
+        "q": "Mon lot profond pourrait-il être divisé, et l’évaluation en serait-elle changée?",
+        "a": "La profondeur ne suffit pas. Façade, services, zonage, arbres et accès doivent permettre une nouvelle parcelle conforme. Si le morcellement n’est qu’une possibilité, l’évaluateur en parle avec prudence; un lot approuvé est bien autre chose qu’un croquis préparé par le propriétaire."
+      },
+      {
+        "q": "Pourquoi un vignoble près de St. Catharines exige-t-il une expérience agricole?",
+        "a": "Cépage, âge des vignes, maladies, chaleur du sol et contrats influent sur le rendement de la terre. Les données sur les maisons n’y répondent pas. Un domaine viticole réunit aussi terrain, bâtiments spécialisés, stocks et marque : le mandat doit séparer l’immeuble de ce qui appartient à l’entreprise."
+      }
+    ]
+  }
+}

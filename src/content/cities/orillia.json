@@ -1,0 +1,132 @@
+{
+  "slug": "orillia",
+  "province": "ontario",
+  "region": "simcoe",
+  "published": false,
+  "near": [
+    "barrie",
+    "brock",
+    "innisfil",
+    "georgina",
+    "wasaga-beach"
+  ],
+  "en": {
+    "name": "Orillia",
+    "blurb": "From downtown Mississaga Street and the Couchiching waterfront to the Atherley Narrows and the rural edges along Highways 11 and 12, find an independent appraiser for a home, cottage, land or business property in Orillia.",
+    "market": "Orillia sits on the narrows between Lake Couchiching and Lake Simcoe, so water frontage, exposure and boat access drive value as much as square footage. Brick Victorian and Edwardian homes in the blocks around downtown, wartime and postwar bungalows further out, and newer subdivisions in the west end each need separate comparables. The Ontario Provincial Police general headquarters, the Lakehead and Georgian College campuses and nearby Casino Rama support local employment, while retirees moving up from the GTA are part of the buyer mix. Long-held family cottages add estate questions of their own.",
+    "areas": [
+      "Downtown Orillia",
+      "Couchiching Point",
+      "Orchard Point",
+      "Westridge",
+      "Atherley",
+      "Uptergrove",
+      "Cumberland Beach",
+      "Marchmont",
+      "Warminster",
+      "Bass Lake",
+      "Rama"
+    ],
+    "areasText": "Inside the city, Couchiching Point and Orchard Point are the established lake addresses, the first on canals and open water, the second on Lake Simcoe by the Narrows. Westridge supplies recent subdivision sales. Outside it, Atherley and Uptergrove belong to Ramara, Cumberland Beach and Marchmont to Severn, and Warminster and Bass Lake to Oro-Medonte, each with its own planning rules. Rama is First Nation land, where ownership works differently.",
+    "types": [
+      {
+        "t": "Lake and canal homes",
+        "d": "Two lakes mean two behaviours. Simcoe is larger and rougher, Couchiching shallower and sheltered. Depth at the dock, bridge clearance toward open water, shore walls and flood history are recorded for each lot before its house is compared with others."
+      },
+      {
+        "t": "Century houses in the core",
+        "d": "Streets near the opera house include generous brick homes, some converted to flats or offices. Expect scrutiny of knob-and-tube remnants, stone basements, roof condition and whether original woodwork survived earlier renovations."
+      },
+      {
+        "t": "Bungalows and smaller postwar homes",
+        "d": "These suit both first purchases and retirement moves. One-level living, garage access and laundry on the main floor weigh in their favour, while an unfinished basement or electric baseboard heat may pull a sale the other way."
+      },
+      {
+        "t": "Rentals and small apartment buildings",
+        "d": "Demand comes from students, health workers and casino staff. The appraiser reviews actual against market rents, vacancy, who pays utilities and the state of common systems, with sales from Barrie or Midland used cautiously."
+      }
+    ],
+    "context": [
+      "The Narrows have been a gathering and fishing place for thousands of years, and the ancient fish weirs at Atherley are a national historic site. Today the same channel carries Trent-Severn boat traffic between the lakes. For property nearby, that activity is an attraction and also a source of wake and noise. Shoreline archaeology, wetlands and flood elevations may limit excavation, so plans to rebuild a cottage as a large house need checking with the municipality early.",
+      "Manufacturing once dominated: Tudhope built carriages and cars here, and former factory parcels in the older part of town still raise questions about soil and reuse. Orillia is now a service centre, governed separately from Simcoe County, with a regional hospital, two post-secondary campuses and a lively main street. Winter brings snow belts and ice, which explains why roof structure, insulation and road clearing appear so often in reports on homes that began as summer places."
+    ],
+    "faq": [
+      {
+        "q": "Is a home on Lake Couchiching worth more than one on Simcoe?",
+        "a": "There is no fixed rule. Some buyers want warm, shallow water for children and others want open sailing. Appraisers look for sales on the same lake and in the same bay first, crossing to the other side only when frontage, exposure and house quality are truly alike."
+      },
+      {
+        "q": "Our cottage has been in the family since the 1950s. What will the executor need?",
+        "a": "A survey, deed, any road or dock agreements and the list of improvements with rough dates are a good start. The appraiser will also ask how it looked on the date of death. Old photographs are surprisingly useful when a kitchen or bunkie was changed later."
+      },
+      {
+        "q": "Can Atherley or Cumberland Beach sales be used for a house in the city?",
+        "a": "They can if the setting is similar, as with two canal homes. The appraiser must still consider that those places are in other municipalities, perhaps without city water, sewers or transit, and that taxes and permitted uses may differ from Orillia's."
+      },
+      {
+        "q": "I rent a triplex near downtown. Which value approach applies?",
+        "a": "Income and direct comparison are normally both considered. Prepare a rent roll, leases, utility bills and any fire inspection letter. Where one unit is owner-occupied, the report estimates what it could reasonably rent for and treats that figure separately from collected rents."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Orillia",
+    "at": "à Orillia",
+    "blurb": "De la rue Mississaga et du bord du lac Couchiching aux Narrows d’Atherley et aux secteurs ruraux le long des routes 11 et 12, trouvez un évaluateur indépendant pour une maison, un chalet, un terrain ou un commerce à Orillia.",
+    "market": "Orillia occupe l’étranglement entre les lacs Couchiching et Simcoe : la façade sur l’eau, l’orientation et l’accès pour bateau y pèsent autant que la superficie. Les maisons victoriennes et édouardiennes en brique autour du centre-ville, les bungalows de guerre et d’après-guerre un peu plus loin et les lotissements récents de l’ouest exigent chacun leurs propres comparables. Le quartier général de la Police provinciale de l’Ontario, les campus de Lakehead et du Collège Georgian et le Casino Rama tout proche soutiennent l’emploi, tandis que des retraités du Grand Toronto font partie des acheteurs. Les chalets gardés longtemps en famille posent leurs propres questions de succession.",
+    "areas": [
+      "Centre-ville d’Orillia",
+      "Couchiching Point",
+      "Orchard Point",
+      "Westridge",
+      "Atherley",
+      "Uptergrove",
+      "Cumberland Beach",
+      "Marchmont",
+      "Warminster",
+      "Bass Lake",
+      "Rama"
+    ],
+    "areasText": "En ville, Couchiching Point et Orchard Point sont les adresses lacustres établies, la première sur canaux et eau libre, la seconde sur le lac Simcoe près des Narrows. Westridge fournit des ventes de lotissement récentes. À l’extérieur, Atherley et Uptergrove relèvent de Ramara, Cumberland Beach et Marchmont de Severn, Warminster et Bass Lake d’Oro-Medonte, avec chacun ses règles d’urbanisme. Rama est une terre de Première Nation, où la propriété fonctionne autrement.",
+    "types": [
+      {
+        "t": "Maisons sur lac ou canal",
+        "d": "Deux lacs, deux comportements. Le Simcoe est plus vaste et agité, le Couchiching plus calme et peu profond. Profondeur au quai, dégagement sous les ponts, murs de rive et inondations passées sont notés avant de comparer la maison."
+      },
+      {
+        "t": "Maisons centenaires du centre",
+        "d": "Près de l’opéra, on trouve de belles maisons de brique, parfois converties en logements ou en bureaux. On surveille les restes de vieux câblage, les sous-sols de pierre, la toiture et les boiseries qui ont survécu aux rénovations."
+      },
+      {
+        "t": "Bungalows et petites maisons d’après-guerre",
+        "d": "Elles conviennent au premier achat comme à la retraite. La vie de plain-pied, le garage et la buanderie au rez-de-chaussée jouent en leur faveur, alors qu’un sous-sol brut ou des plinthes électriques peuvent tirer dans l’autre sens."
+      },
+      {
+        "t": "Plex et petits immeubles locatifs",
+        "d": "La demande vient des étudiants, du personnel de santé et des employés du casino. On compare loyers réels et loyers du marché, inoccupation, services publics et état des systèmes communs, avec prudence pour les ventes de Barrie ou de Midland."
+      }
+    ],
+    "context": [
+      "Les Narrows sont un lieu de rassemblement et de pêche depuis des milliers d’années, et les anciennes fascines à poissons d’Atherley forment un lieu historique national. Le même chenal voit aujourd’hui passer les bateaux de la voie Trent-Severn. Pour une propriété voisine, c’est un attrait, mais aussi une source de vagues et de bruit. Archéologie, milieux humides et niveaux de crue peuvent limiter l’excavation : un projet de reconstruction se vérifie tôt auprès de la municipalité.",
+      "L’industrie a longtemps dominé : Tudhope y fabriquait des voitures à cheval puis des automobiles, et d’anciens terrains d’usine soulèvent encore des questions de sol et de réemploi. Orillia est maintenant un centre de services, administré séparément du comté de Simcoe, avec un hôpital régional, deux campus et une rue principale animée. La neige et la glace expliquent pourquoi la charpente du toit, l’isolation et le déneigement reviennent si souvent dans les rapports sur d’anciennes maisons d’été."
+    ],
+    "faq": [
+      {
+        "q": "Une maison au bord du Couchiching vaut-elle plus qu’au bord du Simcoe?",
+        "a": "Il n’y a pas de règle fixe. Certains veulent une eau chaude et peu profonde pour les enfants, d’autres la grande voile. On cherche d’abord des ventes sur le même lac et dans la même baie, et l’on ne traverse que si la façade, l’orientation et la qualité se ressemblent vraiment."
+      },
+      {
+        "q": "Notre chalet est dans la famille depuis les années 1950. Que devra fournir l’exécuteur?",
+        "a": "Le plan d’arpentage, l’acte, les ententes de chemin ou de quai et la liste des améliorations avec leurs dates approximatives. On demandera aussi l’état des lieux au jour du décès. De vieilles photos aident beaucoup lorsqu’une cuisine ou un pavillon d’invités a changé par la suite."
+      },
+      {
+        "q": "Les ventes d’Atherley ou de Cumberland Beach valent-elles pour une maison en ville?",
+        "a": "Oui si le cadre est semblable, comme pour deux maisons sur canal. Il faut toutefois considérer que ces endroits relèvent d’autres municipalités, parfois sans aqueduc, égouts ni transport en commun, et que les taxes et les usages permis peuvent différer de ceux d’Orillia."
+      },
+      {
+        "q": "Je loue un triplex près du centre. Quelle méthode s’applique?",
+        "a": "On considère normalement le revenu et la comparaison directe. Préparez la liste des loyers, les baux, les factures de services et toute lettre d’inspection incendie. Si vous occupez un logement, le rapport en estime le loyer raisonnable et le distingue des loyers perçus."
+      }
+    ]
+  }
+}

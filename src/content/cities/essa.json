@@ -1,0 +1,118 @@
+{
+  "slug": "essa",
+  "province": "ontario",
+  "region": "simcoe",
+  "published": false,
+  "near": [
+    "barrie",
+    "innisfil",
+    "new-tecumseth",
+    "wasaga-beach",
+    "bradford-west-gwillimbury"
+  ],
+  "en": {
+    "name": "Essa",
+    "blurb": "Angus, Baxter, Thornton, Utopia and the countryside next to CFB Borden. Military families, farmers and long-time owners in Essa Township can request an independent appraiser for a house, acreage or farm.",
+    "market": "Essa Township's market is tied closely to Canadian Forces Base Borden, which sits on its western edge: posting season brings a wave of moves as military families buy and sell in Angus. Angus itself has grown from an older village core into blocks of newer detached homes and townhouses off County Road 90, while Thornton and Baxter remain small communities surrounded by working farms. Much of the township is rural, with homes on private wells and septic systems and parcels bordering the Nottawasaga River, so outbuildings, acreage and services need careful attention when comparable sales are thin.",
+    "areas": [
+      "Angus",
+      "Baxter",
+      "Thornton",
+      "Utopia",
+      "Ivy",
+      "Colwell",
+      "Egbert",
+      "Borden"
+    ],
+    "areasText": "Nearly all of the township's urban-style housing is in Angus, on the way from Barrie to the base. Thornton, on the Innisfil side, trades more like a commuter village thanks to Highway 400 nearby. Ivy, Colwell, Utopia and Egbert amount to handfuls of houses in farm country, and Baxter sits near the river. Borden's own military housing is federally managed and does not produce ordinary market sales.",
+    "types": [
+      {
+        "t": "Angus subdivision homes",
+        "d": "Many are similar two-storeys from a few building phases, frequently resold after a short ownership. That gives a clean trail of prices. Fencing, decks, finished basements and wear left by successive tenants separate one address from the next."
+      },
+      {
+        "t": "Country houses on acreage",
+        "d": "An appraiser walks the outbuildings, notes whether trees are plantation or natural bush and asks about the well's flow. Sandy ground drains nicely for septic beds in some places, while river-bottom land can stay wet well into spring."
+      },
+      {
+        "t": "Farms",
+        "d": "Fields toward Baxter, Egbert and the Alliston side share the light soils favoured for potatoes and vegetables. Irrigation, storage and land leased from neighbours need to be separated from what is included in the title being valued."
+      }
+    ],
+    "context": [
+      "Military life sets a rhythm. Members posted to Borden often have limited time to find a house, and those leaving may sell on a fixed schedule or rent the home out. An appraiser therefore looks at how long comparables were exposed and whether a sale was hurried. Training at the base can also be heard in parts of the township, something local buyers know about and newcomers should be told, even where its influence on price proves negligible.",
+      "Angus lies where the Pine River meets the Nottawasaga, so flood mapping is a real consideration near the banks. The Nottawasaga Valley Conservation Authority, whose offices are at the Tiffin Centre near Utopia, administers permits in regulated areas. A tornado in June 2014 tore roofs from houses in one Angus subdivision, and repaired homes should have invoices or permits on file. Municipal water and sewers stop at the edge of the built-up villages, and beyond that every property looks after itself."
+    ],
+    "faq": [
+      {
+        "q": "We have been posted out of Borden. What should be ready for an appraisal in Angus?",
+        "a": "Your purchase papers, a list of improvements and the date you must report are helpful. If a relocation program is involved, mention whose instructions the appraiser has to follow, because the client, the format and the intended use may be set by that program."
+      },
+      {
+        "q": "Our house was rebuilt after the 2014 storm. Is that a drawback?",
+        "a": "Not necessarily. Newer roofing, trusses and windows can be an advantage when the work was inspected. The report would describe the repair and rely on current condition. Missing paperwork is what raises questions, so ask the township for the closed permit if you no longer have it."
+      },
+      {
+        "q": "Are Barrie sales suitable for Thornton?",
+        "a": "Thornton has larger lots and village surroundings, so Barrie's southern subdivisions are only a partial match. Cookstown, Stroud and other small places along the 400 are generally closer in spirit. City sales may help set an upper or lower limit."
+      },
+      {
+        "q": "How is a house on ten acres near Utopia valued?",
+        "a": "As a whole first, because that is how buyers see it. Then the analysis tests how much the extra land really adds past the homesite. Woods under a management plan, a barn still in use, or a severed corner lot next door would each deserve a comment."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Essa",
+    "at": "à Essa",
+    "blurb": "Angus, Baxter, Thornton, Utopia et la campagne voisine de la BFC Borden. Familles militaires, agriculteurs et propriétaires de longue date du canton d’Essa peuvent demander un évaluateur indépendant pour une maison, un grand terrain ou une ferme.",
+    "market": "Le marché du canton d’Essa est étroitement lié à la Base des Forces canadiennes Borden, située à sa limite ouest : la saison des affectations amène une vague de déménagements, les familles militaires achetant et vendant à Angus. Angus est passé d’un vieux noyau villageois à des quartiers de maisons récentes près de la route de comté 90, alors que Thornton et Baxter demeurent de petites localités entourées de fermes. Une grande partie du canton est rurale, avec puits et fosses septiques privés et des terrains bordant la rivière Nottawasaga : bâtiments secondaires, superficie et services exigent une attention particulière quand les ventes comparables sont rares.",
+    "areas": [
+      "Angus",
+      "Baxter",
+      "Thornton",
+      "Utopia",
+      "Ivy",
+      "Colwell",
+      "Egbert",
+      "Borden"
+    ],
+    "areasText": "Presque toutes les maisons de type urbain se trouvent à Angus, entre Barrie et la base. Thornton, du côté d’Innisfil, se comporte plutôt comme un village de navetteurs grâce à la 400 toute proche. Ivy, Colwell, Utopia et Egbert se résument à quelques maisons en pays agricole, et Baxter se trouve près de la rivière. Les logements militaires de Borden sont gérés par le fédéral et ne génèrent pas de ventes ordinaires.",
+    "types": [
+      {
+        "t": "Maisons de lotissement à Angus",
+        "d": "Beaucoup sont des maisons à étage issues de quelques phases de construction, souvent revendues après peu d’années. Les prix laissent ainsi une trace nette. Clôture, terrasse, sous-sol fini et usure laissée par des locataires distinguent une adresse d’une autre."
+      },
+      {
+        "t": "Maisons de campagne",
+        "d": "L’évaluateur fait le tour des dépendances, note si le boisé est planté ou naturel et s’informe du débit du puits. Le sol sablonneux convient bien aux champs d’épuration à certains endroits, mais les basses terres de la rivière restent mouillées tard au printemps."
+      },
+      {
+        "t": "Fermes",
+        "d": "Vers Baxter, Egbert et Alliston, on trouve les sols légers recherchés pour la pomme de terre et les légumes. Irrigation, entreposage et terres louées aux voisins doivent être distingués de ce que couvre le titre évalué."
+      }
+    ],
+    "context": [
+      "La vie militaire donne le rythme. Les membres affectés à Borden ont souvent peu de temps pour trouver une maison, et ceux qui partent vendent à date fixe ou louent. On vérifie donc la durée d’exposition des comparables et si la vente était pressée. L’entraînement s’entend aussi dans certaines parties du canton, ce que les gens du coin savent et que les nouveaux venus devraient apprendre, même quand l’effet sur les prix se révèle négligeable.",
+      "Angus se trouve au confluent des rivières Pine et Nottawasaga, et la cartographie des inondations compte vraiment près des berges. L’Office de protection de la nature de la vallée de la Nottawasaga, installé au centre Tiffin près d’Utopia, délivre les permis dans les zones réglementées. En juin 2014, une tornade a arraché des toits dans un quartier d’Angus : les maisons réparées devraient avoir factures ou permis au dossier. L’aqueduc et les égouts s’arrêtent à la limite des villages, et au-delà chaque propriété se débrouille seule."
+    ],
+    "faq": [
+      {
+        "q": "Nous quittons Borden pour une autre affectation. Que préparer pour l’évaluation à Angus?",
+        "a": "Vos documents d’achat, la liste des améliorations et votre date d’arrivée au nouveau poste. Si un programme de réinstallation intervient, dites quelles consignes l’évaluateur doit suivre, car ce programme peut fixer le client, le format et l’usage prévu du rapport."
+      },
+      {
+        "q": "Notre maison a été refaite après la tempête de 2014. Est-ce un désavantage?",
+        "a": "Pas forcément. Une toiture, des fermes de toit et des fenêtres plus récentes peuvent être un atout si les travaux ont été inspectés. Le rapport décrit la réparation et se fonde sur l’état actuel. C’est l’absence de documents qui inquiète : demandez au canton une copie du permis fermé."
+      },
+      {
+        "q": "Les ventes de Barrie conviennent-elles à Thornton?",
+        "a": "Thornton offre de plus grands lots et un cadre villageois, si bien que les quartiers du sud de Barrie n’y correspondent qu’en partie. Cookstown, Stroud et d’autres petites localités le long de la 400 s’en rapprochent davantage. Les ventes urbaines peuvent servir de borne supérieure ou inférieure."
+      },
+      {
+        "q": "Comment évalue-t-on une maison sur dix acres près d’Utopia?",
+        "a": "D’abord comme un tout, puisque les acheteurs la voient ainsi. On vérifie ensuite ce que la terre excédentaire ajoute vraiment au-delà de l’emplacement de la maison. Un boisé sous plan de gestion, une grange encore utilisée ou un lot détaché juste à côté méritent chacun un commentaire."
+      }
+    ]
+  }
+}

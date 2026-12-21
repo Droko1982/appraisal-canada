@@ -1,0 +1,23 @@
+{
+  "slug": "newfoundland-and-labrador",
+  "slugFr": "terre-neuve-et-labrador",
+  "en": {
+    "name": "Newfoundland and Labrador",
+    "at": "in Newfoundland and Labrador",
+    "intro": "Downtown row houses, post-war suburbs and exposed coastal property near the capital. Start with your city.",
+    "note": "The City of St. John’s runs its own assessment division, while the Municipal Assessment Agency serves other municipalities in the province. Notices are tied to a base date: for the city’s 2026 and 2027 notices it is January 1, 2024. The city states plainly that the figure is what the property was worth on the base date, not what it is worth today. An appraisal for a loan, a separation or an estate is prepared as of the date that file requires."
+  },
+  "fr": {
+    "name": "Terre-Neuve-et-Labrador",
+    "at": "à Terre-Neuve-et-Labrador",
+    "intro": "Maisons en rangée du centre-ville, banlieues d’après-guerre et propriétés côtières exposées près de la capitale. Commencez par votre ville.",
+    "note": "La Ville de Saint-Jean possède son propre service d’évaluation, tandis que la Municipal Assessment Agency dessert d’autres municipalités de la province. Les avis reposent sur une date de base : pour ceux de 2026 et de 2027 de la Ville, c’est le 1er janvier 2024. La Ville le dit clairement : le montant correspond à la valeur à la date de base, et non à la valeur actuelle. Une évaluation pour un prêt, une séparation ou une succession est préparée à la date qu’exige le dossier."
+  },
+  "sources": [
+    {
+      "en": "City of St. John’s, property assessments",
+      "fr": "Ville de Saint-Jean, évaluations foncières (en anglais)",
+      "url": "https://www.stjohns.ca/en/living-in-st-johns/assessment.aspx"
+    }
+  ]
+}

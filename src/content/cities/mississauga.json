@@ -1,0 +1,139 @@
+{
+  "slug": "mississauga",
+  "province": "ontario",
+  "region": "gta",
+  "published": true,
+  "near": [
+    "etobicoke",
+    "brampton",
+    "oakville",
+    "milton",
+    "toronto",
+    "burlington"
+  ],
+  "en": {
+    "name": "Mississauga",
+    "blurb": "Port Credit, Streetsville, Meadowvale, Malton and City Centre: independent appraisers for houses, condos, small plazas and industrial units across Mississauga.",
+    "market": "Mississauga pairs a dense employment base with suburbia built in distinct waves: 1950s bungalows in Applewood Acres, the large planned communities of Erin Mills and Meadowvale from the 1970s onward, high-rises clustered around Square One, and older lots in Clarkson, Lorne Park and Mineola where teardowns and custom rebuilds are common. Warehouse and multi-tenant industrial space near Pearson forms a commercial market of its own.",
+    "areas": [
+      "Port Credit",
+      "Lakeview",
+      "Mineola",
+      "Lorne Park",
+      "Clarkson",
+      "Cooksville",
+      "City Centre",
+      "Applewood",
+      "Erindale",
+      "Erin Mills",
+      "Streetsville",
+      "Meadowvale Village",
+      "Churchill Meadows",
+      "Malton"
+    ],
+    "areasText": "The QEW is a useful dividing line. South of it, lots are older, wider and often valued for what could replace the house. North of it, planned neighbourhoods offer many near-identical models, which makes paired comparisons easier. Streetsville and Port Credit keep walkable village main streets. Malton stands apart beside the airport, with small wartime and postwar homes. Churchill Meadows is newer and denser, so a few feet of frontage can matter more than an extra bathroom.",
+    "types": [
+      {
+        "t": "City Centre and Hurontario condos",
+        "d": "Towers around Square One range from 1980s buildings with large suites to slim new projects with compact ones. The appraiser compares within the same generation, checks parking ownership, and reviews what fees cover, since older buildings sometimes include heat, hydro or cable."
+      },
+      {
+        "t": "South Mississauga rebuild lots",
+        "d": "In Lorne Park and Mineola, tree cover, grade, frontage and lot-coverage rules influence what a builder can pay. A mature house in good order may compete with that price, so the report usually looks at both the family buyer and the builder."
+      },
+      {
+        "t": "Semis, links and condo townhouses",
+        "d": "Erin Mills and Meadowvale contain freehold semis, linked homes joined only below ground and townhouses under condominium ownership. They can look alike from the curb. Title, monthly fees and who repairs the exterior must be settled before choosing comparables."
+      },
+      {
+        "t": "Industrial condos and small warehouses",
+        "d": "Around Dixie, Tomken and the airport, units are bought by trades, distributors and investors. Truck-level or drive-in loading, office finish, clear height and permitted uses such as automotive repair explain most price differences between bays of similar area."
+      }
+    ],
+    "context": [
+      "The city was formed in 1974 from the Town of Mississauga together with Port Credit and Streetsville, and there is no single historic downtown. Instead, several old villages were absorbed by modern subdivisions. Meadowvale Village, protected in 1980 as the first heritage conservation district in Ontario, shows how a cluster of modest nineteenth-century houses can follow rules that do not apply one street away. An appraiser working there has to look for sales with similar heritage limits, even if they lie in another village.",
+      "The Credit River valley crosses the city from north to south, while Cooksville Creek has a history of flooding after intense storms. Credit Valley Conservation regulates land along both. Owners should mention any water entry, backwater valve or drainage work, because buyers now ask. The University of Toronto's Mississauga campus supports rentals around Erindale. Along Hurontario Street, the light rail project has meant long construction and new high-density plans, which affect storefronts differently from the residential streets behind them."
+    ],
+    "faq": [
+      {
+        "q": "Is a linked house in Erin Mills appraised as detached or semi-detached?",
+        "a": "The report describes the actual connection, usually a shared footing below grade, and then looks at how local buyers respond. Many treat a link home almost like a detached one, but lot width and side-yard access may keep it in a separate bracket."
+      },
+      {
+        "q": "Our Lorne Park house is likely to be torn down. Does its condition still matter?",
+        "a": "Less than usual, but it is still inspected. Demolition cost, fuel tanks, protected trees and the possibility of renting it before construction all enter the land analysis. If renovated houses nearby sell above lot value, condition becomes important again."
+      },
+      {
+        "q": "Can I use the price my neighbour got on another floor in Square One?",
+        "a": "It is a good starting point when the unit has the same plan. The appraiser will confirm the sale date, parking, locker, exposure and renovation level. A corner suite or one with a long balcony may need a noticeable adjustment even in the same building."
+      },
+      {
+        "q": "What should I prepare for the valuation of a small industrial unit near Pearson?",
+        "a": "Provide the lease if it is occupied, a floor plan with office and shop areas, electrical service details, the condominium fee statement and any environmental report. Permitted-use wording from the condominium documents or zoning is also useful, especially for vehicle-related businesses."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Mississauga",
+    "at": "à Mississauga",
+    "blurb": "Port Credit, Streetsville, Meadowvale, Malton et City Centre : des évaluateurs indépendants pour les maisons, les condos, les petits centres commerciaux et les locaux industriels de Mississauga.",
+    "market": "Mississauga combine un vaste bassin d’emplois et des banlieues construites par vagues : bungalows des années 1950 à Applewood Acres, grandes communautés planifiées d’Erin Mills et de Meadowvale à partir des années 1970, tours autour de Square One, et lots plus anciens à Clarkson, Lorne Park et Mineola, où la démolition-reconstruction sur mesure est courante. Les entrepôts et les locaux industriels près de l’aéroport Pearson forment un marché commercial à part.",
+    "areas": [
+      "Port Credit",
+      "Lakeview",
+      "Mineola",
+      "Lorne Park",
+      "Clarkson",
+      "Cooksville",
+      "City Centre",
+      "Applewood",
+      "Erindale",
+      "Erin Mills",
+      "Streetsville",
+      "Meadowvale Village",
+      "Churchill Meadows",
+      "Malton"
+    ],
+    "areasText": "L’autoroute QEW trace une frontière utile. Au sud, les lots sont plus anciens, plus larges et souvent recherchés pour ce qui pourrait remplacer la maison. Au nord, les quartiers planifiés répètent les mêmes modèles, ce qui facilite la comparaison par paires. Streetsville et Port Credit gardent une rue principale animée. Malton, collé à l’aéroport, réunit de petites maisons de guerre et d’après-guerre. À Churchill Meadows, plus récent et plus dense, quelques pieds de façade comptent parfois davantage qu’une salle de bain.",
+    "types": [
+      {
+        "t": "Condos de City Centre et de Hurontario",
+        "d": "Autour de Square One, on passe d’immeubles des années 1980 aux grands logements à des tours élancées aux plans compacts. On compare dans la même génération, on vérifie à qui appartient le stationnement et ce que couvrent les frais, qui incluent parfois chauffage ou électricité."
+      },
+      {
+        "t": "Lots à reconstruire du sud de la ville",
+        "d": "À Lorne Park et à Mineola, les arbres, la pente, la façade et le coefficient d’occupation limitent ce qu’un constructeur peut payer. Une maison bien tenue rivalise parfois avec ce prix : le rapport considère donc l’acheteur familial et le constructeur."
+      },
+      {
+        "t": "Jumelés, maisons liées et rangées en copropriété",
+        "d": "Erin Mills et Meadowvale comptent des jumelés en propriété franche, des maisons reliées seulement sous terre et des rangées en copropriété. Vues de la rue, elles se confondent. Il faut établir le titre, les frais et la responsabilité de l’extérieur avant de choisir les comparables."
+      },
+      {
+        "t": "Condos industriels et petits entrepôts",
+        "d": "Près de Dixie, de Tomken et de l’aéroport, artisans, distributeurs et investisseurs achètent ces locaux. Quai ou porte au sol, portion de bureaux, hauteur libre et usages permis, comme la réparation automobile, expliquent l’essentiel des écarts à superficie égale."
+      }
+    ],
+    "context": [
+      "La ville est née en 1974 de la réunion du Town of Mississauga, de Port Credit et de Streetsville ; elle n’a pas de centre historique unique, mais plusieurs vieux villages absorbés par les lotissements. Meadowvale Village, protégé en 1980 comme premier district de conservation du patrimoine en Ontario, montre qu’un groupe de modestes maisons du XIXe siècle peut suivre des règles qui ne valent plus une rue plus loin. L’évaluateur doit alors chercher des ventes soumises à des limites patrimoniales semblables, quitte à regarder un autre village.",
+      "La vallée de la rivière Credit traverse la ville du nord au sud, et le ruisseau Cooksville a déjà débordé lors d’orages violents. L’office Credit Valley Conservation réglemente les terrains qui les bordent. Signalez toute infiltration, tout clapet antiretour ou tout travail de drainage : les acheteurs posent la question. Le campus de l’Université de Toronto à Mississauga soutient la location près d’Erindale. Sur Hurontario, le projet de train léger a entraîné un long chantier et de nouveaux projets denses, dont l’effet diffère entre les commerces et les rues résidentielles voisines."
+    ],
+    "faq": [
+      {
+        "q": "Une maison liée d’Erin Mills est-elle évaluée comme une maison isolée ou un jumelé?",
+        "a": "Le rapport décrit le lien réel, généralement une semelle commune sous terre, puis observe la réaction des acheteurs du secteur. Beaucoup la traitent presque comme une maison isolée, mais la largeur du lot et l’accès latéral peuvent la maintenir dans une catégorie à part."
+      },
+      {
+        "q": "Notre maison de Lorne Park sera sans doute démolie. Son état compte-t-il encore?",
+        "a": "Moins qu’ailleurs, mais elle est visitée quand même. Coût de démolition, réservoir de mazout, arbres protégés et location possible avant le chantier entrent dans l’analyse du terrain. Si les maisons rénovées voisines se vendent plus cher que les lots, l’état redevient important."
+      },
+      {
+        "q": "Le prix obtenu par un voisin d’étage à Square One peut-il servir au mien?",
+        "a": "C’est un bon départ si le plan est identique. L’évaluateur confirmera la date, le stationnement, le casier, l’orientation et le degré de rénovation. Un logement de coin ou un long balcon peut justifier un ajustement sensible dans le même immeuble."
+      },
+      {
+        "q": "Que préparer pour un petit local industriel près de Pearson?",
+        "a": "Le bail s’il est occupé, un plan indiquant bureaux et atelier, les détails de l’alimentation électrique, le relevé des frais de copropriété et tout rapport environnemental. Le libellé des usages permis est également utile, surtout pour une entreprise liée aux véhicules."
+      }
+    ]
+  }
+}

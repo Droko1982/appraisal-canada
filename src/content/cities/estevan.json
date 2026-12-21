@@ -1,0 +1,127 @@
+{
+  "slug": "estevan",
+  "province": "saskatchewan",
+  "region": "southern-saskatchewan",
+  "published": false,
+  "near": [
+    "weyburn",
+    "regina",
+    "moose-jaw",
+    "yorkton",
+    "swift-current",
+    "winnipeg"
+  ],
+  "en": {
+    "name": "Estevan",
+    "blurb": "Estevan's established streets and boom-era subdivisions, industrial and oilfield-service yards, and acreages along the Souris River near Woodlawn Regional Park: residential, commercial, industrial and farm property near the U.S. border.",
+    "market": "Energy shapes Estevan's market more directly than almost anywhere else in the province. Coal mining and the Boundary Dam and Shand power stations have long anchored local employment, and the Bakken oil play brought waves of new subdivisions, rental demand and oilfield-service yards on the edge of town. Those cycles leave a market where similar homes can have sold at very different points in a boom or a slowdown, so time adjustments matter, and diverging federal and provincial plans for coal-fired power add uncertainty that an appraiser has to weigh carefully. Industrial shops and yards, farmland near the U.S. border and acreages in the Souris River valley also generate steady requests.",
+    "areas": [
+      "Pleasantdale",
+      "Hillside",
+      "Westview",
+      "Dominion Heights",
+      "Bienfait",
+      "Roche Percée",
+      "Macoun",
+      "Hitchcock",
+      "Torquay",
+      "Lampman",
+      "North Portal",
+      "Boundary Dam Reservoir"
+    ],
+    "areasText": "Pleasantdale, Hillside and Westview are long-settled residential districts with schools and mature yards. Dominion Heights belongs to the later wave, with multi-unit buildings among its houses. Bienfait, a coal-mining town minutes to the east, gives buyers a small-town option, and Roche Percée sits low in the valley where flood history cannot be ignored. Lampman and Torquay follow oil and farming. North Portal is defined by its border crossing and the trucks that pass through it.",
+    "types": [
+      {
+        "t": "Homes from different booms",
+        "d": "Construction came in bursts, so houses fall into recognizable groups by period. Within each one the appraiser checks workmanship, basement development, garage size and how quickly competing listings were absorbed, since an oversupplied street can hold back even a well-finished property."
+      },
+      {
+        "t": "Rental apartments and duplexes",
+        "d": "Income may have been earned from crews on short contracts. A stabilized figure requires several years of rent rolls, realistic vacancy and normal expenses. Furnishings, utilities and corporate leases are separated from the real estate."
+      },
+      {
+        "t": "Oilfield and industrial yards",
+        "d": "Fenced gravel, drive-through bays, wash facilities, overhead cranes and highway exposure define the class. Environmental history is essential. When few local yards have sold, evidence may come from Weyburn or other service centres in the Williston Basin on the Canadian side."
+      }
+    ],
+    "context": [
+      "The landscape records a century of digging. Surface mines, reclaimed spoil and, in places, old underground workings lie around the city and toward Bienfait, so mine maps and soil reports are worth consulting before anyone builds or buys on doubtful ground. The Rafferty and Boundary reservoirs provide cooling water, boating and shoreline scenery. In 2011 the Souris overwhelmed parts of the valley downstream, destroying homes in Roche Percée and forcing evacuations in Estevan itself; that year is a standard question for riverside property.",
+      "Sunny, dry and windy, this corner of the province attracts workers whose stay depends on projects. St. Joseph's Hospital, the college, schools and retail give the city a more permanent base, and families from nearby farms do much of their business here. The crossing at North Portal ties trucking and supply firms to North Dakota. Because outside news about power plants or oil can alter confidence quickly, the date attached to an opinion of value is as important as the number itself."
+    ],
+    "faq": [
+      {
+        "q": "Will talk of closing or extending the coal plants change my home's value?",
+        "a": "Announcements matter only as far as buyers react to them. The appraiser looks at listings, days on market and recent transactions instead of guessing about policy. The report applies to its effective date, so a later decision could call for an updated opinion."
+      },
+      {
+        "q": "My rental was full during the boom and is half empty now. Which income counts?",
+        "a": "Neither extreme by itself. The aim is a rent and vacancy level that a typical buyer would expect on the valuation date. Current leases, several past years and competing buildings are reviewed, and the appraiser explains any allowance for repairs or a lease-up period."
+      },
+      {
+        "q": "Could old mining affect land near Estevan or Bienfait?",
+        "a": "It could, depending on the site. Reclaimed ground, former shafts and spoil may influence settlement, drainage and allowable construction. Let the appraiser know about any subsidence or engineering study. A property with documented stability is compared differently from one where the question remains open."
+      },
+      {
+        "q": "Can North Dakota sales be used for a farm next to the border?",
+        "a": "They are background at best. Currency, farm programs, taxes and ownership rules differ, so a field across the line does not make a direct comparable. Land in the rural municipalities of Estevan, Coalfields or Cambria gives stronger evidence, even if the sale is somewhat older."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Estevan",
+    "at": "à Estevan",
+    "blurb": "Les rues établies et les lotissements de l’époque du boom à Estevan, les cours industrielles et pétrolières, ainsi que les propriétés rurales le long de la Souris près du parc régional Woodlawn : résidentiel, commercial, industriel et agricole près de la frontière américaine.",
+    "market": "L’énergie façonne le marché d’Estevan plus directement que presque partout ailleurs dans la province. Le charbon et les centrales de Boundary Dam et de Shand soutiennent depuis longtemps l’emploi local, et le gisement de Bakken a entraîné des vagues de lotissements, une forte demande locative et des cours de services pétroliers. Des maisons semblables ont donc pu se vendre à des moments très différents d’un boom ou d’un ralentissement ; les ajustements dans le temps comptent beaucoup, et les visées divergentes d’Ottawa et de la province sur le charbon ajoutent une incertitude. Ateliers, terres près de la frontière et propriétés de la vallée de la Souris génèrent aussi des mandats.",
+    "areas": [
+      "Pleasantdale",
+      "Hillside",
+      "Westview",
+      "Dominion Heights",
+      "Bienfait",
+      "Roche Percée",
+      "Macoun",
+      "Hitchcock",
+      "Torquay",
+      "Lampman",
+      "North Portal",
+      "réservoir Boundary Dam"
+    ],
+    "areasText": "Pleasantdale, Hillside et Westview sont des quartiers établis, avec écoles et cours matures. Dominion Heights appartient à la vague plus récente et mêle immeubles à logements et maisons. Bienfait, ville minière à quelques minutes à l’est, offre la vie de petite ville, tandis que Roche Percée se trouve au creux de la vallée, où l’historique des crues ne peut être ignoré. Lampman et Torquay suivent le pétrole et l’agriculture. North Portal se définit par son poste frontalier et ses camions.",
+    "types": [
+      {
+        "t": "Maisons de booms différents",
+        "d": "La construction est venue par poussées, et les maisons se classent facilement par époque. Dans chaque groupe, on vérifie la qualité d’exécution, le sous-sol, le garage et le rythme d’écoulement des propriétés concurrentes ; une rue trop bien pourvue en maisons à vendre peut freiner même une belle propriété."
+      },
+      {
+        "t": "Immeubles locatifs et duplex",
+        "d": "Le revenu a pu venir d’équipes en contrat de courte durée. Pour le normaliser, il faut plusieurs années de loyers, une inoccupation réaliste et des dépenses courantes. Mobilier et baux d’entreprise sont séparés de l’immeuble."
+      },
+      {
+        "t": "Cours pétrolières et industrielles",
+        "d": "Gravier clôturé, baies traversantes, lavage, ponts roulants et visibilité routière définissent la catégorie. L’historique environnemental est essentiel. Si peu de cours se sont vendues sur place, on cherche à Weyburn ou dans d’autres centres de services pétroliers du côté canadien."
+      }
+    ],
+    "context": [
+      "Le paysage garde la trace d’un siècle d’extraction. Mines à ciel ouvert, terrains remis en état et, par endroits, vieilles galeries souterraines entourent la ville et s’étendent vers Bienfait ; cartes minières et études de sol valent d’être consultées avant de bâtir ou d’acheter sur un terrain douteux. Les réservoirs Rafferty et Boundary offrent eau de refroidissement, navigation et rivage. En 2011, la Souris a submergé une partie de la vallée, détruisant des maisons à Roche Percée et forçant des évacuations à Estevan même ; cette année-là revient toujours pour une propriété riveraine.",
+      "Ensoleillé, sec et venteux, ce coin de province attire des travailleurs dont le séjour dépend des projets. L’hôpital St. Joseph’s, le collège, les écoles et les commerces donnent une base plus permanente, et les familles agricoles des environs y font leurs affaires. Le poste de North Portal relie camionneurs et fournisseurs au Dakota du Nord. Comme une nouvelle sur les centrales ou le pétrole peut vite changer la confiance, la date rattachée à l’opinion de valeur est aussi importante que le chiffre."
+    ],
+    "faq": [
+      {
+        "q": "Les annonces sur l’avenir des centrales au charbon changent-elles la valeur de ma maison?",
+        "a": "Elles comptent dans la mesure où les acheteurs y réagissent. On regarde les propriétés à vendre, les délais et les transactions récentes au lieu de spéculer sur les politiques. Le rapport vaut pour sa date de référence ; une décision ultérieure pourrait justifier une mise à jour."
+      },
+      {
+        "q": "Mon immeuble était plein pendant le boom et l’est à moitié maintenant. Quel revenu retient-on?",
+        "a": "Ni l’un ni l’autre extrême. On cherche le loyer et l’inoccupation qu’un acheteur type prévoirait à la date d’évaluation. Baux actuels, années passées et immeubles concurrents sont examinés, et toute provision pour réparations ou relocation des logements est expliquée."
+      },
+      {
+        "q": "D’anciennes mines peuvent-elles toucher un terrain près d’Estevan ou de Bienfait?",
+        "a": "Oui, selon le site. Sols remis en état, anciens puits et déblais peuvent influer sur le tassement, le drainage et la construction permise. Signalez tout affaissement ou toute étude. Une propriété dont la stabilité est documentée ne se compare pas de la même façon qu’une autre où la question reste ouverte."
+      },
+      {
+        "q": "Peut-on utiliser des ventes du Dakota du Nord pour une ferme à la frontière?",
+        "a": "Comme contexte, tout au plus. Monnaie, programmes agricoles, taxes et règles de propriété diffèrent ; un champ de l’autre côté n’est pas un comparable direct. Les municipalités rurales d’Estevan, de Coalfields ou de Cambria offrent de meilleures preuves, même si la vente est un peu plus ancienne."
+      }
+    ]
+  }
+}

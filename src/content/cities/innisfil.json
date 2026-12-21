@@ -1,0 +1,133 @@
+{
+  "slug": "innisfil",
+  "province": "ontario",
+  "region": "simcoe",
+  "published": false,
+  "near": [
+    "barrie",
+    "bradford-west-gwillimbury",
+    "georgina",
+    "essa",
+    "new-tecumseth",
+    "newmarket"
+  ],
+  "en": {
+    "name": "Innisfil",
+    "blurb": "Alcona, Lefroy, Stroud, Cookstown, Gilford and Big Bay Point: one form puts you in touch with an independent appraiser for Lake Simcoe waterfront, subdivision homes, resort condos, acreages or farmland in Innisfil.",
+    "market": "Innisfil is less a single town than a string of communities along the west shore of Lake Simcoe, which makes location within the municipality the first adjustment an appraiser makes. Alcona and Lefroy hold most of the newer detached and townhouse stock bought by Highway 400 commuters, while older shoreline lots from Big Bay Point to Gilford mix converted cottages with large rebuilt homes. Cookstown and Stroud carry heritage village properties, and the land-lease retirement community of Sandy Cove Acres follows a different valuation logic altogether. Rural parcels and farm severances round out demand.",
+    "areas": [
+      "Alcona",
+      "Lefroy",
+      "Belle Ewart",
+      "Stroud",
+      "Cookstown",
+      "Churchill",
+      "Gilford",
+      "Big Bay Point",
+      "Sandy Cove",
+      "Fennell",
+      "Killarney Beach"
+    ],
+    "areasText": "Alcona is the busiest address, with shops along Innisfil Beach Road and house styles from cottage to recent two-storey within a few blocks. Lefroy and Belle Ewart have fishing-village roots and new streets behind them. Gilford and Killarney Beach face Cook's Bay, calmer and shallower than the open lake at Big Bay Point. Stroud, Churchill and Fennell are inland, along the older roads, and Cookstown looks west toward Highway 27.",
+    "types": [
+      {
+        "t": "Open-lake and Cook's Bay frontage",
+        "d": "Shore type changes quickly here, from stone and sand to reeds. Lot depth, boathouse status, erosion protection and the age of the last major rebuild matter, as does a public lane or right-of-way running to the water beside the parcel."
+      },
+      {
+        "t": "Resort condominiums",
+        "d": "At Friday Harbour, monthly condominium charges are only part of the picture. Resort and club fees, an entry fee on purchase, marina views and rental use all enter the comparison, so sales within the resort are preferred to ordinary Barrie condos."
+      },
+      {
+        "t": "Land-lease bungalows",
+        "d": "Sandy Cove Acres residents own a home but not its lot. Year of manufacture or construction, additions, lease charges and clubhouse amenities guide the search, and financing available to buyers can narrow the pool."
+      },
+      {
+        "t": "Rural and estate properties",
+        "d": "West of the 20th Sideroad the setting turns to fields and woodlots. Highway 400 interchanges raise both convenience and speculation, which the appraiser must separate from proven, current uses."
+      }
+    ],
+    "context": [
+      "The present town came together in 1991, when Innisfil Township, Cookstown and part of West Gwillimbury were joined. That is why it has several cores, no single downtown and a patchwork of water and sewer areas. Two houses with an Innisfil address may be fifteen minutes apart and served quite differently. Cookstown's crossroads centre is a heritage conservation district, known for antique shops and nineteenth-century houses, a very distinct product from anything on the lake.",
+      "A Lake Simcoe setting also brings limits. Shoreline work, wetlands and creek valleys on the east side are reviewed by the Lake Simcoe Region Conservation Authority, while land draining west toward Innisfil Creek belongs to the Nottawasaga watershed. Specialty vegetable fields occupy part of the south, and Barrie's growing edge touches the north. A GO station has been planned on the rail line through town for years, but until trains stop there, commuting convenience is judged on the services that exist now."
+    ],
+    "faq": [
+      {
+        "q": "How would a Friday Harbour condo be appraised for refinancing?",
+        "a": "Mostly from sales in the same development, adjusted for marina or courtyard exposure, terrace size and furnishings. The lender will likely want the full fee structure disclosed. If the suite is in a rental arrangement, tell the appraiser whether you may leave it and on what terms."
+      },
+      {
+        "q": "Does it matter if there is a public lane beside my Alcona beach lot?",
+        "a": "It may. Streets that end at the water give neighbours access and can mean cars and noise in summer. On the other hand, some owners like the extra openness. A survey showing exact limits is helpful, along with sales of lots both beside and away from such lanes."
+      },
+      {
+        "q": "Can my home in Sandy Cove Acres be compared with a Stroud bungalow?",
+        "a": "Not directly, since the Stroud buyer obtains title to the ground. Suitable evidence comes from resales inside the community or from other Ontario land-lease neighbourhoods with similar age, fees and amenities. A copy of the site lease is one of the first documents to send."
+      },
+      {
+        "q": "My farm is close to Highway 400. Will development potential be counted?",
+        "a": "Only where the evidence supports it. The appraiser reviews the official plan, servicing, provincial policy and genuine sales of similarly placed land. Proximity by itself is not approval, so an agricultural value and a land-holding premium, if any, have to be explained clearly."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Innisfil",
+    "at": "à Innisfil",
+    "blurb": "Alcona, Lefroy, Stroud, Cookstown, Gilford et Big Bay Point : un seul formulaire vous met en contact avec un évaluateur indépendant pour une maison riveraine du lac Simcoe, un condo de villégiature, un terrain rural ou une ferme à Innisfil.",
+    "market": "Innisfil est moins une ville qu’un chapelet de communautés sur la rive ouest du lac Simcoe : l’emplacement dans la municipalité est donc le premier ajustement de l’évaluateur. Alcona et Lefroy regroupent l’essentiel des maisons récentes achetées par les navetteurs de l’autoroute 400, alors que les lots riverains plus anciens, de Big Bay Point à Gilford, mêlent chalets convertis et grandes maisons reconstruites. Cookstown et Stroud conservent des propriétés de village, et la communauté de retraités sur terrain loué de Sandy Cove Acres obéit à une logique tout à fait différente. Terrains ruraux et morcellements agricoles complètent la demande.",
+    "areas": [
+      "Alcona",
+      "Lefroy",
+      "Belle Ewart",
+      "Stroud",
+      "Cookstown",
+      "Churchill",
+      "Gilford",
+      "Big Bay Point",
+      "Sandy Cove",
+      "Fennell",
+      "Killarney Beach"
+    ],
+    "areasText": "Alcona est l’adresse la plus animée, avec ses commerces sur Innisfil Beach Road et des maisons allant du chalet à l’étage récent en quelques rues. Lefroy et Belle Ewart ont des racines de village de pêche. Gilford et Killarney Beach donnent sur la baie Cook, plus calme que le large à Big Bay Point. Stroud, Churchill et Fennell sont à l’intérieur, et Cookstown regarde vers la route 27.",
+    "types": [
+      {
+        "t": "Rive du large et de la baie Cook",
+        "d": "Le rivage change vite, de la pierre et du sable aux roseaux. Profondeur du lot, statut du hangar à bateaux, protection contre l’érosion et date de la dernière grande reconstruction comptent, tout comme un passage public voisin menant à l’eau."
+      },
+      {
+        "t": "Condos de villégiature",
+        "d": "À Friday Harbour, les charges de copropriété ne disent pas tout. Frais du complexe et du club, droit d’entrée à l’achat, vue sur la marina et location entrent dans la comparaison. On préfère donc les ventes internes aux condos ordinaires de Barrie."
+      },
+      {
+        "t": "Bungalows sur terrain loué",
+        "d": "À Sandy Cove Acres, on possède la maison sans le lot. Année de fabrication, rallonges, loyer du terrain et pavillon communautaire orientent la recherche, et le financement offert aux acheteurs peut réduire leur nombre."
+      },
+      {
+        "t": "Terres et domaines ruraux",
+        "d": "Vers l’ouest, le paysage passe aux champs et aux boisés. Les échangeurs de la 400 apportent commodité et spéculation, que l’évaluateur doit distinguer des usages actuels et démontrés."
+      }
+    ],
+    "context": [
+      "La ville actuelle est née en 1991 de la réunion du canton d’Innisfil, de Cookstown et d’une partie de West Gwillimbury. Elle a donc plusieurs noyaux, pas de centre unique et une mosaïque de secteurs desservis. Deux maisons d’Innisfil peuvent se trouver à quinze minutes l’une de l’autre avec des services bien différents. Le carrefour de Cookstown est un district de conservation du patrimoine, connu pour ses antiquaires et ses maisons du XIXe siècle, un produit sans rapport avec le bord du lac.",
+      "Le lac impose aussi des limites. Travaux en rive, milieux humides et vallées de ruisseaux du côté est sont examinés par l’office de protection du lac Simcoe, tandis que les terres qui s’égouttent vers le ruisseau Innisfil, à l’ouest, font partie du bassin de la Nottawasaga. Des champs maraîchers occupent une partie du sud, et Barrie touche la limite nord. Une gare GO est prévue depuis des années, mais tant que les trains n’y arrêtent pas, on juge la navette selon les services existants."
+    ],
+    "faq": [
+      {
+        "q": "Comment évalue-t-on un condo de Friday Harbour pour un refinancement?",
+        "a": "Surtout à partir de ventes du même complexe, ajustées selon la vue sur la marina ou la cour, la terrasse et le mobilier. Le prêteur voudra sans doute connaître tous les frais. Si l’appartement est confié à un programme de location, précisez si vous pouvez en sortir et à quelles conditions."
+      },
+      {
+        "q": "Un passage public à côté de mon lot de plage à Alcona a-t-il un effet?",
+        "a": "C’est possible. Les rues qui finissent à l’eau donnent accès aux voisins et amènent voitures et bruit l’été. En revanche, certains aiment l’ouverture qu’elles procurent. Un plan d’arpentage précis est utile, avec des ventes de lots situés à côté et à l’écart de ces passages."
+      },
+      {
+        "q": "Ma maison de Sandy Cove Acres se compare-t-elle à un bungalow de Stroud?",
+        "a": "Pas directement, car l’acheteur de Stroud devient propriétaire du sol. Les preuves viennent des reventes de la communauté ou d’autres quartiers ontariens sur terrain loué, d’âge, de frais et de services semblables. Le bail du lot est l’un des premiers documents à transmettre."
+      },
+      {
+        "q": "Ma ferme est près de la 400. Tiendra-t-on compte du potentiel de développement?",
+        "a": "Seulement si les faits l’appuient. On étudie le plan officiel, les services, la politique provinciale et de vraies ventes de terres situées de façon semblable. La proximité n’équivaut pas à une autorisation : la valeur agricole et toute prime de détention doivent être expliquées."
+      }
+    ]
+  }
+}

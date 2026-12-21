@@ -1,0 +1,137 @@
+{
+  "slug": "north-bay",
+  "province": "ontario",
+  "region": "northern-ontario",
+  "published": false,
+  "near": [
+    "sudbury",
+    "killarney",
+    "orillia",
+    "wasaga-beach",
+    "manitoulin-island",
+    "barrie"
+  ],
+  "en": {
+    "name": "North Bay",
+    "blurb": "Downtown, Thibeault Terrace, Airport Hill and the Lakeshore Drive corridor, out to Callander and the shores of Trout Lake — homes, cottages, waterfront and commercial property around North Bay.",
+    "market": "North Bay sits between two very different bodies of water, and that shapes values: Lake Nipissing's shallow, sandy shoreline along Lakeshore Drive and toward Callander, and the deeper, rockier frontage of Trout Lake to the east. In town, the stock runs from older two-storey homes near downtown and the waterfront to split-levels on Airport Hill and newer subdivisions on the higher ground. 22 Wing, Nipissing University, Canadore College and the junction of Highways 11 and 17 bring households whose housing needs, and length of stay, differ widely.",
+    "areas": [
+      "Downtown",
+      "West Ferris",
+      "Widdifield",
+      "Pinewood",
+      "Thibeault Terrace",
+      "Airport Hill",
+      "Cedar Heights",
+      "Trout Lake",
+      "Callander",
+      "Corbeil",
+      "Astorville",
+      "Powassan",
+      "Sturgeon Falls"
+    ],
+    "areasText": "A steep rise separates the lakeside city from Airport Hill, Thibeault Terrace and Cedar Heights, giving some houses long views and others challenging winter driveways. Downtown is close to the marina and older services. West Ferris stretches toward Callander, combining family streets, motels and lakefront lots; Pinewood lies on the west side, below Highway 17. Corbeil and Astorville, in East Ferris, are chosen for land and privacy, while Powassan and Sturgeon Falls form small towns with their own price evidence.",
+    "types": [
+      {
+        "t": "Detached homes in town",
+        "d": "Older houses downtown may have stone foundations and tight stairs; later split-levels on the hill bring garages and family rooms. Heating costs, roof loading, drainage and driveway grade are practical considerations here, not details to bury beneath a bedroom count."
+      },
+      {
+        "t": "Two kinds of waterfront",
+        "d": "Nipissing buyers may want sunset exposure and sand, accepting shallow water, wind and shifting ice. Trout Lake attracts those looking for depth and quieter bays. An appraiser studies shoreline, docks, flood elevation, year-round access and septic location before moving a sale from one lake to the other."
+      },
+      {
+        "t": "Student and military rentals",
+        "d": "A house near the shared university and college campus can be let by the room, while a posted family may prefer a complete detached home near the base. Lease length, furnishings and turnover are examined so that two unlike rental arrangements are not averaged together."
+      },
+      {
+        "t": "Rural lots and small farms",
+        "d": "East Ferris, Bonfield and Powassan add forest, fields and long driveways. A well record, septic permit, hydro capacity and passable access can determine whether apparently inexpensive land is ready to build on. Timber and outbuildings should be described rather than assumed to add their full cost."
+      }
+    ],
+    "context": [
+      "The city stands near a height of land. Lake Nipissing drains west through the French River, while Trout Lake flows toward the Mattawa and Ottawa rivers. Trout Lake also supplies North Bay's drinking water, giving development in its watershed particular importance. The North Bay-Mattawa Conservation Authority regulates hazards near lakes, streams and wetlands. A pleasant undeveloped shoreline may consequently carry more restrictions than a similar-looking inland lot, especially where a new septic bed or addition is proposed.",
+      "Widdifield and West Ferris joined the city in 1968, and their former centres still help explain the map. Rail once concentrated activity downtown; highways and the hilltop air base pulled later growth outward. Health care, education and public services now employ many residents. Winter remains part of any real inspection: snow storage, steep streets, roof shape and the thaw all reveal things that a summer photograph does not, particularly on shaded rural sites."
+    ],
+    "faq": [
+      {
+        "q": "We are being posted out of 22 Wing. What should we prepare for the appraisal?",
+        "a": "Give the appraiser the effective date required by your relocation program, floor plans, improvement receipts and any sale or purchase correspondence. Point out work completed since you moved in. The file should value the home as it stands, independently of what your posting allows you to spend next."
+      },
+      {
+        "q": "Can a Lake Nipissing sale support a Trout Lake value?",
+        "a": "Only as secondary evidence, and only after the lake differences are explained. Water depth, bottom, exposure, prestige and boating appeal are not the same. A less recent Trout Lake sale may provide a clearer starting point than yesterday's sale across town on Nipissing."
+      },
+      {
+        "q": "Is a leased waterfront lot west of the city appraised like freehold land?",
+        "a": "No. Some shoreline lots on Nipissing First Nation are held through leases. The remaining term, rent, renewal, transfer conditions and ownership of the building must be read first. Freehold sales nearby can help value the improvements, but they do not establish the leased land interest."
+      },
+      {
+        "q": "Do steep streets on the hill change what a house is worth?",
+        "a": "They can influence buyers, but the effect is not one-directional. A view and a walk-out lower level may offset a difficult driveway. The appraiser considers winter access, retaining walls and drainage alongside those advantages, preferably with sales on streets of comparable slope."
+      }
+    ]
+  },
+  "fr": {
+    "name": "North Bay",
+    "at": "à North Bay",
+    "blurb": "Le centre-ville, Thibeault Terrace, Airport Hill et le corridor de Lakeshore Drive, jusqu’à Callander et aux rives du lac Trout — maisons, chalets, propriétés riveraines et commerciales autour de North Bay.",
+    "market": "North Bay se trouve entre deux plans d’eau bien différents, ce qui influence les valeurs : la rive peu profonde et sablonneuse du lac Nipissing le long de Lakeshore Drive et vers Callander, et la rive plus profonde et rocheuse du lac Trout à l’est. En ville, le parc va des maisons anciennes à deux étages près du centre et du secteur riverain aux maisons à paliers d’Airport Hill et aux lotissements récents des hauteurs. La 22e Escadre, l’Université Nipissing, le Collège Canadore et la jonction des routes 11 et 17 amènent des ménages aux besoins très variés.",
+    "areas": [
+      "Centre-ville",
+      "West Ferris",
+      "Widdifield",
+      "Pinewood",
+      "Thibeault Terrace",
+      "Airport Hill",
+      "Cedar Heights",
+      "Lac Trout",
+      "Callander",
+      "Corbeil",
+      "Astorville",
+      "Powassan",
+      "Sturgeon Falls"
+    ],
+    "areasText": "Une montée abrupte sépare la ville riveraine d’Airport Hill, de Thibeault Terrace et de Cedar Heights : vues dégagées pour certains, entrées difficiles l’hiver pour d’autres. Le centre-ville est près de la marina et des services anciens. West Ferris s’étire vers Callander avec rues familiales, motels et lots riverains; Pinewood se trouve du côté ouest, sous la route 17. À East Ferris, Corbeil et Astorville attirent pour l’espace et l’intimité, tandis que Powassan et Sturgeon Falls sont de petites villes avec leurs propres repères de prix.",
+    "types": [
+      {
+        "t": "Maisons unifamiliales en ville",
+        "d": "Au centre, les vieilles maisons peuvent avoir des fondations de pierre et un escalier étroit; sur la colline, les maisons à paliers ajoutent garage et salle familiale. Chauffage, charge de neige, drainage et pente de l’entrée comptent vraiment ici."
+      },
+      {
+        "t": "Deux types de bord de l’eau",
+        "d": "Au lac Nipissing, on cherche le sable et les couchers de soleil, malgré l’eau peu profonde, le vent et la poussée des glaces. Le lac Trout plaît pour sa profondeur et ses baies calmes. Rive, quai, cote d’inondation, accès annuel et fosse septique sont étudiés avant de comparer un lac à l’autre."
+      },
+      {
+        "t": "Locations étudiantes et militaires",
+        "d": "Près du campus commun de l’université et du collège, on loue parfois à la chambre; une famille militaire préférera souvent une maison entière. Durée du bail, meubles et roulement sont examinés pour ne pas confondre les deux."
+      },
+      {
+        "t": "Lots ruraux et petites fermes",
+        "d": "East Ferris, Bonfield et Powassan offrent forêts, champs et longues entrées. Registre du puits, permis septique, capacité électrique et accès praticable disent si un terrain en apparence avantageux est prêt à construire. Bois et dépendances n’ajoutent pas forcément leur plein coût."
+      }
+    ],
+    "context": [
+      "Ici passe une ligne de partage des eaux : le lac Nipissing se vide vers l’ouest par la rivière des Français; le lac Trout s’écoule vers la Mattawa et l’Outaouais. Ce dernier fournit aussi l’eau potable de North Bay, d’où l’importance des projets dans son bassin. L’office de protection de la nature de North Bay-Mattawa encadre les risques près des lacs, ruisseaux et milieux humides. Une belle rive vierge peut donc être plus contrainte qu’un lot intérieur, surtout s’il faut y prévoir un champ d’épuration.",
+      "Widdifield et West Ferris se sont joints à la ville en 1968, et leurs anciens centres expliquent encore la carte. Le rail concentrait jadis l’activité au centre-ville; les routes et la base aérienne sur la colline ont attiré la croissance ailleurs. La santé, l’enseignement et les services publics emploient aujourd’hui bien des résidents. L’hiver fait partie d’une vraie inspection : espace pour la neige, rues raides, forme du toit et dégel révèlent ce qu’une photo d’été ne montre pas."
+    ],
+    "faq": [
+      {
+        "q": "Nous sommes mutés hors de la 22e Escadre. Que faut-il préparer pour l’évaluation?",
+        "a": "Fournissez la date requise par votre programme de réinstallation, les plans, les factures d’améliorations et les documents d’achat ou de vente. Signalez les travaux faits depuis votre arrivée. Le dossier évalue la maison telle qu’elle est, sans égard à votre prochain budget."
+      },
+      {
+        "q": "Une vente au lac Nipissing peut-elle appuyer une valeur au lac Trout?",
+        "a": "À titre secondaire seulement, une fois les différences expliquées. Profondeur, fond, exposition, prestige et navigation ne se ressemblent pas d’un lac à l’autre. Une vente plus ancienne au lac Trout est souvent un meilleur point de départ."
+      },
+      {
+        "q": "Un lot riverain loué à l’ouest de la ville s’évalue-t-il comme un terrain en pleine propriété?",
+        "a": "Non. Des lots riverains de la Première Nation de Nipissing sont détenus par bail. Il faut d’abord lire la durée restante, le loyer, le renouvellement, les conditions de cession et la propriété du bâtiment. Les ventes en pleine propriété n’établissent pas la valeur du droit sur le terrain loué."
+      },
+      {
+        "q": "Les rues en pente de la colline changent-elles la valeur d’une maison?",
+        "a": "Elles peuvent influencer l’acheteur, mais pas toujours dans le même sens. Une vue et un rez-de-jardin compensent parfois une entrée difficile. On pèse aussi accès hivernal, murs de soutènement et drainage, de préférence d’après des ventes sur des rues de pente comparable."
+      }
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "prescott",
+  "province": "ontario",
+  "region": "ottawa-valley",
+  "published": false,
+  "near": [
+    "brockville",
+    "kemptville",
+    "smiths-falls",
+    "manotick",
+    "perth"
+  ],
+  "en": {
+    "name": "Prescott",
+    "blurb": "From the St. Lawrence River waterfront and Fort Wellington to King Street's heritage storefronts and the Highway 401 and 416 junction, we match Prescott owners with a designated appraiser.",
+    "market": "Prescott is a small St. Lawrence River town in Leeds and Grenville, best known for Fort Wellington and a downtown of nineteenth-century stone and brick buildings along King Street. Riverfront homes with views toward New York State form a separate market from inland streets, and the town's marina keeps boating buyers interested. The junction of Highways 401 and 416, about an hour from Ottawa, supports logistics and industry in the surrounding area. Heritage properties, estate files and small income buildings are among the situations where an independent valuation helps.",
+    "areas": [
+      "King Street",
+      "Fort Wellington area",
+      "Windmill Point",
+      "Johnstown",
+      "Augusta Township",
+      "Maitland",
+      "Cardinal",
+      "Spencerville",
+      "Domville",
+      "Roebuck",
+      "North Augusta"
+    ],
+    "areasText": "Prescott itself is compact, and a few blocks can take you from river views to rail tracks to postwar streets. Augusta Township starts immediately outside, with larger lots, wells and stretches of shoreline along Highway 2. Maitland, farther west, has a cluster of early stone houses. Johnstown is defined by the port, the international bridge and highway access. Cardinal is an industrial village on the river, while Spencerville, Roebuck and Domville are inland farm communities.",
+    "types": [
+      {
+        "t": "Heritage homes near the river",
+        "d": "Stone walls, generous rooms and old carriage buildings invite closer inspection of masonry, chimneys, wiring and moisture. If the house once held apartments or an inn, the appraiser asks which layout is permitted now, not only what remains visible."
+      },
+      {
+        "t": "Storefronts with apartments",
+        "d": "Downtown buildings can have a sound façade and very different interiors. A walk through every level is useful, as are leases and heating details. Vacant retail space is examined for the tenant it could realistically attract on King Street."
+      },
+      {
+        "t": "Riverside lots outside town",
+        "d": "Along Highway 2, the road sometimes separates a house from its shoreline. The appraiser looks at where the parcel ends, the crossing to the water, bank protection and dock permissions before calling two properties equal."
+      },
+      {
+        "t": "Port and logistics land",
+        "d": "Around Johnstown, truck circulation, rail, highway exits, zoning and servicing shape industrial land. A paved yard and a usable loading area may well matter more to these buyers than a tidy office at the front."
+      }
+    ],
+    "context": [
+      "The St. Lawrence is wide, deep and commercially navigated here. Passing ships are an attraction to some owners and a source of wake to others. The town stands above the Iroquois control structure, so the river does not behave exactly like open Lake Ontario or a controlled canal. Appraisers look at seawalls, water depth and exposure, plus the footpath or public land between a building and the shore. A view across the street is not private frontage.",
+      "Prescott grew as a forwarding and railway town, which explains solid commercial blocks beside modest workers' streets. It is governed separately from the surrounding county, and Augusta or Edwardsburgh Cardinal addresses only minutes away have other tax and servicing arrangements. The international bridge to Ogdensburg is east of town at Johnstown. Cross-border traffic supports businesses there, but American homes across the river are not substitutes for Prescott houses in an appraisal, whatever their resemblance through binoculars."
+    ],
+    "faq": [
+      {
+        "q": "How does the railway affect a Prescott appraisal?",
+        "a": "Main-line trains pass through, so distance, elevation, screening and nearby crossings are noted. The effect is not identical on every street. The appraiser tries to compare a house beside the tracks with others in a similar position rather than apply a standard railway deduction."
+      },
+      {
+        "q": "We look at the river, but there is a public path in front. Is it waterfront?",
+        "a": "It is better described as a waterfront view unless title includes the shore. That can still be attractive. An appraiser separates the view, access to the marina and actual riparian use, since a buyer who owns a boat may value all three differently."
+      },
+      {
+        "q": "Can a former inn be valued as a home?",
+        "a": "Yes, if residential use is allowed and is what the market would choose. The number of bathrooms, commercial kitchen, parking and conversion cost must be considered. If business use remains realistic, the appraiser may test both possibilities before settling on one."
+      },
+      {
+        "q": "Do Brockville sales help value a Prescott riverfront house?",
+        "a": "They can, because a boating buyer may tour both. Brockville offers a larger downtown and is nearer the Thousand Islands, so the locations are not interchangeable. Shoreline depth, privacy, lot size and house condition would all be reconciled alongside that difference."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Prescott",
+    "at": "à Prescott",
+    "blurb": "Des rives du fleuve Saint-Laurent et du fort Wellington aux façades patrimoniales de la rue King et au carrefour des autoroutes 401 et 416, nous mettons les propriétaires de Prescott en relation avec un évaluateur désigné.",
+    "market": "Prescott est une petite ville au bord du Saint-Laurent, dans Leeds et Grenville, connue pour le fort Wellington et pour son centre-ville d’édifices en pierre et en brique du XIXe siècle le long de la rue King. Les maisons riveraines avec vue sur l’État de New York forment un marché distinct des rues intérieures, et la marina entretient l’intérêt des plaisanciers. Le carrefour des autoroutes 401 et 416, à environ une heure d’Ottawa, soutient la logistique et l’industrie des environs. Propriétés patrimoniales, successions et petits immeubles de revenu sont autant de situations où une valeur indépendante est utile.",
+    "areas": [
+      "Rue King",
+      "Secteur du fort Wellington",
+      "Windmill Point",
+      "Johnstown",
+      "Canton d’Augusta",
+      "Maitland",
+      "Cardinal",
+      "Spencerville",
+      "Domville",
+      "Roebuck",
+      "North Augusta"
+    ],
+    "areasText": "Prescott est compacte : en quelques rues, on passe de la vue sur le fleuve à la voie ferrée, puis aux quartiers d’après-guerre. Le canton d’Augusta commence aussitôt après, avec ses grands lots, ses puits et des segments de rive le long de la route 2. Maitland, plus à l’ouest, conserve un groupe de maisons de pierre anciennes. Johnstown se définit par le port, le pont international et les autoroutes. Cardinal est un village industriel; Spencerville, Roebuck et Domville sont des localités agricoles.",
+    "types": [
+      {
+        "t": "Maisons patrimoniales près du fleuve",
+        "d": "Murs de pierre, pièces généreuses et anciennes remises invitent à inspecter maçonnerie, cheminées, filage et humidité. Si la maison a déjà abrité des logements ou une auberge, l’évaluateur demande quel aménagement est permis aujourd’hui, et pas seulement ce qui se voit encore."
+      },
+      {
+        "t": "Commerces avec logements",
+        "d": "Au centre-ville, une belle façade peut cacher des intérieurs très inégaux. Une visite de chaque étage est utile, tout comme les baux et le mode de chauffage. Un local vacant s’analyse selon le commerçant qu’il pourrait vraiment attirer rue King."
+      },
+      {
+        "t": "Lots riverains hors de la ville",
+        "d": "Le long de la route 2, la chaussée sépare parfois la maison de sa rive. L’évaluateur vérifie où finit le terrain, comment on traverse vers l’eau, la protection de la berge et le droit au quai avant de mettre deux propriétés à égalité."
+      },
+      {
+        "t": "Terrains portuaires et logistiques",
+        "d": "Autour de Johnstown, circulation des camions, rail, sorties d’autoroute, zonage et services déterminent le terrain industriel. Une cour pavée et une aire de chargement pratique peuvent compter davantage, pour ces acheteurs, que des bureaux soignés à l’avant du bâtiment."
+      }
+    ],
+    "context": [
+      "Ici, le Saint-Laurent est large, profond et fréquenté par les navires. Leur passage enchante certains riverains et envoie des vagues aux autres. La ville se situe en amont de l’ouvrage de régulation d’Iroquois : le fleuve ne se comporte donc ni comme le lac Ontario ni comme un canal. L’évaluateur examine murs de protection, profondeur et exposition, ainsi que le sentier ou le terrain public qui peut séparer le bâtiment de la rive. Une vue de l’autre côté de la rue n’est pas une façade privée.",
+      "Prescott a grandi grâce au transbordement et au chemin de fer, d’où ses solides immeubles commerciaux voisins de rues ouvrières modestes. La ville est administrée séparément du comté, et des adresses d’Augusta ou d’Edwardsburgh Cardinal, à quelques minutes, ont d’autres taxes et d’autres services. Le pont international vers Ogdensburg se trouve à l’est, à Johnstown. La circulation frontalière y fait vivre des entreprises, mais les maisons américaines d’en face ne remplacent pas celles de Prescott dans une évaluation."
+    ],
+    "faq": [
+      {
+        "q": "Quel est l’effet du chemin de fer sur une évaluation à Prescott?",
+        "a": "Des trains de la ligne principale traversent la ville : distance, élévation, écrans et passages à niveau sont notés. L’effet varie d’une rue à l’autre. L’évaluateur cherche à comparer une maison voisine des voies à d’autres dans la même position plutôt qu’à retrancher un montant standard."
+      },
+      {
+        "q": "Nous voyons le fleuve, mais un sentier public passe devant. Est-ce riverain?",
+        "a": "On parlera plutôt de vue sur l’eau, à moins que le titre inclue la rive. L’évaluateur sépare la vue, l’accès à la marina et l’usage réel de la berge, car un propriétaire de bateau peut accorder un poids différent à chacun."
+      },
+      {
+        "q": "Une ancienne auberge peut-elle être évaluée comme maison?",
+        "a": "Oui, si l’usage résidentiel est permis et correspond au choix du marché. Nombre de salles de bain, cuisine commerciale, stationnement et coût de conversion entrent en compte. Si l’exploitation commerciale demeure réaliste, l’évaluateur peut examiner les deux scénarios avant de trancher."
+      },
+      {
+        "q": "Les ventes de Brockville aident-elles pour une maison riveraine de Prescott?",
+        "a": "Oui, parfois, car un plaisancier peut visiter les deux villes. Brockville a un centre plus grand et se trouve plus près des Mille-Îles; les emplacements ne sont donc pas interchangeables. Profondeur de l’eau, intimité, terrain et état de la maison seraient conciliés en plus de cet écart."
+      }
+    ]
+  }
+}

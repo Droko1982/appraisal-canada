@@ -1,0 +1,123 @@
+{
+  "slug": "hawkesbury",
+  "province": "ontario",
+  "region": "ottawa-valley",
+  "published": false,
+  "near": [
+    "ottawa",
+    "laval",
+    "gatineau",
+    "montreal",
+    "nepean",
+    "manotick"
+  ],
+  "en": {
+    "name": "Hawkesbury",
+    "blurb": "From the Ottawa River waterfront and the Long-Sault Bridge to Main Street, residential streets and farmland across Prescott-Russell, we match Hawkesbury owners with a designated appraiser.",
+    "market": "Hawkesbury is a largely francophone town on the Ottawa River, linked by the Long-Sault Bridge to Grenville, Quebec, and roughly halfway between Ottawa and Montreal. That position creates a cross-border market: buyers compare Ontario and Quebec properties on either side of the river, and many owners prefer to work in French, which you can note in your request. The housing stock leans toward older frame and brick homes, plexes and modest bungalows in a town long shaped by its mills. Farms and rural lots across Prescott-Russell add agricultural and land valuations.",
+    "areas": [
+      "Main Street",
+      "L'Orignal",
+      "Vankleek Hill",
+      "Champlain Township",
+      "East Hawkesbury",
+      "Chute-à-Blondeau",
+      "Saint-Eugène",
+      "Sainte-Anne-de-Prescott",
+      "Lefaivre",
+      "Alfred"
+    ],
+    "areasText": "Vankleek Hill is prized for its ornate Victorian brickwork and sits in farm country south of town. L'Orignal, the old county seat, combines a village grid with riverfront lots. East Hawkesbury runs to the Quebec border through Chute-à-Blondeau, Saint-Eugène and Sainte-Anne-de-Prescott, where long farm lots and hamlet houses prevail. Lefaivre and Alfred, to the west, belong to another township and depend less on Hawkesbury's shops and hospital.",
+    "types": [
+      {
+        "t": "Duplexes, triplexes and small plexes",
+        "d": "Outside stairs, stacked flats and heating paid by tenants give these buildings a Quebec flavour, but they operate under Ontario conditions. The appraiser reads leases, confirms unit count and prefers Ontario sales before looking across the bridge."
+      },
+      {
+        "t": "Workers' houses and bungalows",
+        "d": "Smaller homes from the mill years make up many central streets. Low basements, narrow lots and layered siding are recurring features. Updates to windows, insulation and electrical service create more separation than an extra bedroom tucked under the roof."
+      },
+      {
+        "t": "Farmland around the town",
+        "d": "Clay plains, drainage tile, field access and proximity to dairy or cash-crop operators influence land. House, barns, quota and machinery are not one thing: the assignment must say which real estate is included and leave movable assets aside."
+      }
+    ],
+    "context": [
+      "The river at Hawkesbury is not the river of old photographs. The Carillon dam, completed downstream in the 1960s, raised the water and drowned the Long Sault rapids, turning a turbulent stretch into a broad reservoir-like reach. Shoreline ownership, old flowage rights and erosion therefore merit a check of title documents and surveys. Voyageur Provincial Park, east of town, preserves part of the shore and brings summer visitors, though its campsites say little about the market for a private riverfront lot.",
+      "Work here once meant pulp and paper; the large mill closed in the early 1980s. Manufacturing remains in and around town, including steel at L'Orignal, alongside the regional hospital, schools and stores that draw shoppers from both provinces. The 417 passes well south, so travel to Ottawa or Montreal starts with a country road. For an appraiser, the challenge is to respect that regional pull without treating Hawkesbury as a suburb of either city."
+    ],
+    "faq": [
+      {
+        "q": "Can sales in Grenville, Quebec be used for my Hawkesbury house?",
+        "a": "They may offer background, but they come from another tax, legal and lending setting. An Ontario sale from Hawkesbury, L'Orignal or Vankleek Hill is normally stronger. If a Quebec transaction is mentioned, the report should explain why the buyer would consider both shores."
+      },
+      {
+        "q": "Can I ask for an appraisal report written in French?",
+        "a": "Say so in your first message and mention who will read it, such as a notary, lawyer, lender or relative in Quebec. Language is then part of the match from the beginning. Asking after the work is finished may require a separate translation."
+      },
+      {
+        "q": "My plex has long-time tenants with low rents. How will it be viewed?",
+        "a": "Existing leases describe today's income; market rents show the potential. An appraiser weighs both, plus how quickly change is realistic. Provide a rent roll with move-in dates, services included and arrears if any, so that the building is not judged from an advertised rent."
+      },
+      {
+        "q": "We own a village house in Saint-Eugène. Are there enough comparables?",
+        "a": "Not always within the same year. The appraiser may add Vankleek Hill, Chute-à-Blondeau or Sainte-Anne-de-Prescott, then examine servicing, lot size and distance to Highway 417. A wider map is acceptable when each selected village resembles yours for a stated reason."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Hawkesbury",
+    "at": "à Hawkesbury",
+    "blurb": "Des rives de la rivière des Outaouais et du pont du Long-Sault à la rue Principale, aux rues résidentielles et aux terres agricoles de Prescott-Russell, nous mettons les propriétaires de Hawkesbury en relation avec un évaluateur désigné.",
+    "market": "Hawkesbury est une ville majoritairement francophone sur la rivière des Outaouais, reliée par le pont du Long-Sault à Grenville, au Québec, et située à peu près à mi-chemin entre Ottawa et Montréal. Cette position crée un marché transfrontalier : les acheteurs comparent des propriétés des deux côtés de la rivière, et beaucoup de propriétaires préfèrent traiter en français, ce que vous pouvez préciser dans votre demande. Maisons anciennes de bois et de brique, plex et bungalows modestes composent l’essentiel d’une ville longtemps façonnée par ses usines. Les fermes et terrains de Prescott-Russell ajoutent des évaluations agricoles et foncières.",
+    "areas": [
+      "Rue Principale",
+      "L’Orignal",
+      "Vankleek Hill",
+      "Canton de Champlain",
+      "Hawkesbury Est",
+      "Chute-à-Blondeau",
+      "Saint-Eugène",
+      "Sainte-Anne-de-Prescott",
+      "Lefaivre",
+      "Alfred"
+    ],
+    "areasText": "Vankleek Hill est recherché pour ses briques victoriennes ornées et se trouve en pays agricole, au sud de la ville. L’Orignal, ancien chef-lieu, réunit une trame villageoise et des lots riverains. Hawkesbury Est s’étend jusqu’à la frontière québécoise par Chute-à-Blondeau, Saint-Eugène et Sainte-Anne-de-Prescott, où dominent longues terres et maisons de hameau. Plus à l’ouest, Lefaivre et Alfred relèvent d’un autre canton et dépendent moins des commerces et de l’hôpital de Hawkesbury.",
+    "types": [
+      {
+        "t": "Duplex, triplex et petits plex",
+        "d": "Escaliers extérieurs, logements superposés et chauffage payé par le locataire leur donnent un air québécois, mais ils s’exploitent dans un cadre ontarien. L’évaluateur lit les baux, confirme le nombre de logements et privilégie les ventes ontariennes avant de regarder de l’autre côté du pont."
+      },
+      {
+        "t": "Maisons ouvrières et bungalows",
+        "d": "De petites maisons de l’époque des usines occupent bien des rues centrales. Sous-sol bas, lot étroit et revêtements superposés reviennent souvent. Fenêtres, isolation et électricité refaites distinguent davantage deux maisons qu’une chambre de plus sous le toit."
+      },
+      {
+        "t": "Terres agricoles des environs",
+        "d": "Plaines d’argile, drainage souterrain, accès aux champs et voisinage de producteurs laitiers ou céréaliers influent sur la terre. Maison, bâtiments, quota et machinerie sont des choses distinctes : le mandat précise les immeubles visés et laisse les biens meubles de côté."
+      }
+    ],
+    "context": [
+      "À Hawkesbury, la rivière n’est plus celle des vieilles photos. Le barrage de Carillon, achevé en aval dans les années 1960, a haussé l’eau et noyé les rapides du Long-Sault, transformant un passage agité en un large plan d’eau. Propriété de la rive, anciens droits d’inondation et érosion méritent donc une vérification des titres et des arpentages. Le parc provincial Voyageur, à l’est, protège une partie du littoral et attire des vacanciers, mais ses emplacements de camping en disent peu sur le marché d’un lot riverain privé.",
+      "Ici, le travail a longtemps rimé avec pâtes et papiers; la grande usine a fermé au début des années 1980. Il reste du secteur manufacturier dans la région, dont l’acier à L’Orignal, ainsi que l’hôpital régional, les écoles et des magasins qui attirent des clients des deux provinces. La 417 passe bien au sud : le trajet vers Ottawa ou Montréal commence par une route de campagne. L’évaluateur doit reconnaître ce rôle régional sans traiter Hawkesbury comme la banlieue de l’une ou l’autre ville."
+    ],
+    "faq": [
+      {
+        "q": "Des ventes de Grenville, au Québec, peuvent-elles servir pour ma maison de Hawkesbury?",
+        "a": "Elles donnent un éclairage, mais viennent d’un autre cadre fiscal, juridique et hypothécaire. Une vente ontarienne de Hawkesbury, de L’Orignal ou de Vankleek Hill est normalement plus probante. Si une transaction québécoise est citée, le rapport doit expliquer pourquoi l’acheteur envisagerait les deux rives."
+      },
+      {
+        "q": "Puis-je demander un rapport d’évaluation rédigé en français?",
+        "a": "Dites-le dès votre premier message et indiquez qui le lira : notaire, avocat, prêteur ou parent au Québec. La langue fait alors partie du jumelage dès le départ. Le demander une fois le travail terminé pourrait exiger une traduction distincte."
+      },
+      {
+        "q": "Mon plex a des locataires de longue date et des loyers bas. Comment le verra-t-on?",
+        "a": "Les baux décrivent le revenu actuel, les loyers du marché montrent le potentiel. L’évaluateur pèse les deux, ainsi que le rythme réaliste du changement. Fournissez la liste des loyers avec dates d’arrivée, services inclus et arriérés, pour que l’immeuble ne soit pas jugé d’après une annonce."
+      },
+      {
+        "q": "Nous avons une maison de village à Saint-Eugène. Y a-t-il assez de comparables?",
+        "a": "Pas toujours dans la même année. L’évaluateur peut ajouter Vankleek Hill, Chute-à-Blondeau ou Sainte-Anne-de-Prescott, puis examiner services, taille du lot et distance de l’autoroute 417. Élargir la carte est acceptable lorsque chaque village retenu ressemble au vôtre pour une raison énoncée."
+      }
+    ]
+  }
+}

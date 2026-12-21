@@ -1,0 +1,127 @@
+{
+  "slug": "whitby",
+  "province": "ontario",
+  "region": "durham-york",
+  "published": false,
+  "near": [
+    "oshawa",
+    "ajax",
+    "pickering",
+    "scugog",
+    "clarington",
+    "markham"
+  ],
+  "en": {
+    "name": "Whitby",
+    "blurb": "From downtown Whitby and Port Whitby on the harbour to Brooklin, Williamsburg and the Highway 407 corridor, get matched with an independent appraiser for a house, townhouse, rural lot or commercial building.",
+    "market": "Whitby is the seat of Durham Region, and its market reads almost like three towns. The original downtown around Brock and Dundas streets keeps nineteenth-century brick homes and storefronts, while Port Whitby by the harbour and marina mixes older houses with newer lakeside townhouses and condos. North of Highway 401, decades of subdivision growth fill the middle of town, and the village of Brooklin has spread well beyond its old core since Highways 407 and 412 opened up the north. Beyond Brooklin, farms and estate lots toward the Oak Ridges Moraine rely on wells and septic systems.",
+    "areas": [
+      "Downtown Whitby",
+      "Port Whitby",
+      "Whitby Shores",
+      "Lynde Creek",
+      "Pringle Creek",
+      "Blue Grass Meadows",
+      "Rolling Acres",
+      "Williamsburg",
+      "Taunton North",
+      "Brooklin",
+      "Ashburn",
+      "Myrtle"
+    ],
+    "areasText": "Pringle Creek, Blue Grass Meadows and Rolling Acres give an appraiser plenty of similar houses to choose from, and adjustments there are about garages, basements and finish. Whitby Shores trades on its walk to the lake and the GO station. Brooklin splits in two: the old village, with its individually built homes, and the surrounding subdivisions. Ashburn and Myrtle are countryside, with acreage and private services instead of sidewalks.",
+    "types": [
+      {
+        "t": "Family subdivision homes",
+        "d": "Most Whitby detached houses belong to a recognizable builder phase. The work lies in choosing sales from the same phase and size, then testing whether a finished basement, a ravine lot or a busy collector road moved the price."
+      },
+      {
+        "t": "Heritage houses",
+        "d": "In old Brooklin and the streets south of downtown, brick farmhouse and cottage styles come with rear additions of uneven quality. Attention goes to foundations, ceiling heights, window replacement and how well the newer part has been joined to the original."
+      },
+      {
+        "t": "Townhouses and lakeside condos",
+        "d": "Freehold, common-element and full condominium townhouses exist side by side. Before any comparison, the appraiser confirms the form of ownership, what the monthly fee covers, parking and, near the harbour, whether the water view is protected or merely current."
+      }
+    ],
+    "context": [
+      "Two heritage conservation districts shape work on older homes here: the historic centre of Brooklin and Werden's Plan, a nineteenth-century neighbourhood just below downtown. Exterior alterations in those areas go through the Town's heritage process. An appraiser notes that status and looks for sales within or near the district, since some buyers seek it out and others hesitate. The effect is read from evidence and is never assumed to be a premium or a penalty.",
+      "Lynde Creek and Pringle Creek carve green corridors down to Lake Ontario, and homes along them can fall partly within flood plain regulated by the Central Lake Ontario Conservation Authority. Farther south sit the Lynde Shores marshes, the harbour and the Ontario Shores hospital grounds. Business parks near Highway 401 and the regional headquarters add office and industrial property. Highway tolls and commuting patterns differ by household, so road access is judged through sales north and south of the 407."
+    ],
+    "faq": [
+      {
+        "q": "Is Brooklin its own market or just part of Whitby?",
+        "a": "For valuation it is usually treated separately. The village has its own main street, schools and housing mix, and buyers often shop there specifically. If too few recent sales exist for your model, an appraiser may widen the search to Taunton North or north Oshawa and explain the adjustment."
+      },
+      {
+        "q": "My lot backs onto Lynde Creek. Is that good or bad for value?",
+        "a": "Often both. Privacy and trees appeal to buyers, yet part of the yard may be unusable for a pool, garage or addition. A survey and any correspondence from the conservation authority help the appraiser distinguish the usable land from the portion that is only a view."
+      },
+      {
+        "q": "We own a century home inside the Werden's Plan district. What will be examined?",
+        "a": "Expect questions about approvals for exterior work, the age of the roof, wiring and plumbing, and what remains of the original structure. Comparable sales should share the setting and period, because a renovated 1870s house and a 1990s two-storey attract different people."
+      },
+      {
+        "q": "Can an estate lot in Ashburn be appraised with only local sales?",
+        "a": "Sometimes there simply are not enough. The search then extends across rural north Durham, to similar acreage in Scugog, Oshawa or Pickering. Frontage, tree cover, well yield, septic age and the size of the shop or barn guide which of those sales deserve weight."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Whitby",
+    "at": "à Whitby",
+    "blurb": "Du centre-ville et de Port Whitby, sur le port, à Brooklin, Williamsburg et au corridor de l’autoroute 407, trouvez un évaluateur indépendant pour une maison, une maison en rangée, un terrain rural ou un immeuble commercial.",
+    "market": "Whitby est le siège de la région de Durham, et son marché se lit presque comme trois villes. Le centre d’origine, autour des rues Brock et Dundas, conserve des maisons et des commerces en brique du XIXe siècle, tandis que Port Whitby, près de la marina, mêle vieilles maisons, maisons en rangée récentes et condos. Au nord de l’autoroute 401, des décennies de lotissement remplissent le milieu de la ville, et le village de Brooklin déborde de son noyau ancien depuis l’ouverture des autoroutes 407 et 412. Plus haut, vers la moraine d’Oak Ridges, fermes et grands terrains dépendent de puits et de fosses septiques.",
+    "areas": [
+      "Centre-ville de Whitby",
+      "Port Whitby",
+      "Whitby Shores",
+      "Lynde Creek",
+      "Pringle Creek",
+      "Blue Grass Meadows",
+      "Rolling Acres",
+      "Williamsburg",
+      "Taunton North",
+      "Brooklin",
+      "Ashburn",
+      "Myrtle"
+    ],
+    "areasText": "Pringle Creek, Blue Grass Meadows et Rolling Acres fournissent beaucoup de maisons semblables : les ajustements y portent sur le garage, le sous-sol et la finition. Whitby Shores se distingue par la marche jusqu’au lac et à la gare GO. Brooklin se divise en deux, le vieux village aux maisons uniques et les lotissements qui l’entourent. Ashburn et Myrtle, c’est la campagne, avec de grands terrains et des services privés.",
+    "types": [
+      {
+        "t": "Maisons familiales de lotissement",
+        "d": "La plupart des maisons individuelles appartiennent à une phase de constructeur reconnaissable. Il faut choisir des ventes de la même phase et de la même taille, puis vérifier si un sous-sol fini, un ravin ou une rue passante a influencé le prix."
+      },
+      {
+        "t": "Maisons patrimoniales",
+        "d": "Dans le vieux Brooklin et au sud du centre, les maisons de brique ont reçu des rallonges de qualité inégale. On regarde les fondations, la hauteur des plafonds, les fenêtres et la façon dont la partie récente se raccorde à l’originale."
+      },
+      {
+        "t": "Maisons en rangée et condos près du lac",
+        "d": "Pleine propriété, parties communes ou copropriété complète : les trois existent côte à côte. L’évaluateur confirme d’abord le mode de propriété, ce que couvrent les frais, le stationnement et, près du port, la pérennité de la vue sur l’eau."
+      }
+    ],
+    "context": [
+      "Deux districts de conservation du patrimoine encadrent les maisons anciennes : le centre historique de Brooklin et Werden’s Plan, un quartier du XIXe siècle juste au sud du centre-ville. Les travaux extérieurs y passent par le processus patrimonial de la Ville. L’évaluateur note ce statut et cherche des ventes à l’intérieur ou à proximité du district, car certains acheteurs le recherchent et d’autres hésitent. L’effet se lit dans les ventes, sans prime ni pénalité présumée.",
+      "Les ruisseaux Lynde et Pringle dessinent des corridors verts jusqu’au lac Ontario, et les maisons riveraines peuvent se trouver en partie dans une plaine inondable réglementée par l’office de protection de la nature Central Lake Ontario. Au sud s’étendent les marais de Lynde Shores, le port et le terrain de l’hôpital Ontario Shores. Les parcs d’affaires voisins de la 401 ajoutent bureaux et bâtiments industriels. Le péage et les trajets ne pèsent pas autant pour chaque ménage, et l’accès routier s’apprécie donc par les ventes au nord et au sud de la 407."
+    ],
+    "faq": [
+      {
+        "q": "Brooklin forme-t-il un marché distinct de Whitby?",
+        "a": "On le traite généralement à part. Le village a sa rue principale, ses écoles et son propre éventail de maisons, et des acheteurs ne cherchent que là. S’il manque de ventes récentes pour votre modèle, l’évaluateur peut élargir à Taunton North ou au nord d’Oshawa en expliquant l’ajustement."
+      },
+      {
+        "q": "Mon terrain donne sur le ruisseau Lynde. Est-ce un avantage?",
+        "a": "Souvent oui et non. L’intimité et les arbres plaisent, mais une partie de la cour peut être inutilisable pour une piscine, un garage ou une rallonge. Un plan d’arpentage et les lettres de l’office de protection aident à séparer le terrain utile de la simple vue."
+      },
+      {
+        "q": "Nous avons une maison centenaire dans le district Werden’s Plan. Que va-t-on examiner?",
+        "a": "Attendez-vous à des questions sur l’approbation des travaux extérieurs, l’âge du toit, de l’électricité et de la plomberie, et sur ce qui reste de la structure d’origine. Les comparables devraient partager l’époque et le cadre, car une maison de 1870 et une autre de 1990 n’attirent pas les mêmes gens."
+      },
+      {
+        "q": "Peut-on évaluer un grand terrain d’Ashburn avec les seules ventes locales?",
+        "a": "Parfois, il n’y en a pas assez. La recherche s’étend alors au nord rural de Durham, vers des propriétés semblables de Scugog, d’Oshawa ou de Pickering. Façade, boisé, débit du puits, âge de la fosse et dimensions de l’atelier indiquent lesquelles retenir."
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "slug": "moose-jaw",
+  "province": "saskatchewan",
+  "region": "southern-saskatchewan",
+  "published": false,
+  "near": [
+    "regina",
+    "weyburn",
+    "swift-current",
+    "saskatoon",
+    "estevan",
+    "yorkton"
+  ],
+  "en": {
+    "name": "Moose Jaw",
+    "blurb": "From the heritage blocks of Main Street and the homes around Crescent Park to newer streets on the city's edges and acreages toward Buffalo Pound: residential, commercial and farm property around Moose Jaw.",
+    "market": "Moose Jaw's older core is unusually intact: early twentieth-century brick commercial buildings along Main Street and River Street, and character homes on tree-lined streets near Crescent Park, many with original foundations that an appraiser has to weigh against renovation quality. 15 Wing, a military pilot training base and home of the Snowbirds squadron, brings a steady rotation of relocation files. The Trans-Canada and Highway 2 junction, the potash mine at Belle Plaine and the drive to Regina support the wider market, while grain land, acreages and cabins at Buffalo Pound Lake add rural assignments.",
+    "areas": [
+      "South Hill",
+      "Sunningdale",
+      "Palliser Heights",
+      "Westmount",
+      "West Park",
+      "Hillcrest",
+      "Wakamow Valley",
+      "Bushell Park",
+      "Caronport",
+      "Mortlach",
+      "Briercrest",
+      "Belle Plaine",
+      "Buffalo Pound Lake"
+    ],
+    "areasText": "Rail yards and the river separate South Hill from downtown, and the two sides are not interchangeable to local buyers. South Hill offers modest houses and a strong sense of neighbourhood; Sunningdale and Palliser Heights, to the north, came later and tend toward bungalows with attached garages. Caronport grew around a Bible college on the highway. Bushell Park is the housing area beside the air base. At Buffalo Pound, small resort communities have cottages on both shores.",
+    "types": [
+      {
+        "t": "Older houses near downtown",
+        "d": "Two-storey homes from before the First World War can have generous rooms and tired systems. The visit covers stone or early concrete basements, galvanized plumbing, porches, dormers and the garage, if there is one, before finishes are discussed."
+      },
+      {
+        "t": "Heritage commercial buildings",
+        "d": "A Main Street block may have a shop below and empty or converted floors above. Income, upper-storey access, fire upgrades and visitor traffic from the spa and tunnels matter more than cost, which is rarely a useful guide for century-old brick."
+      },
+      {
+        "t": "Lake cabins and country yards",
+        "d": "Buffalo Pound cottages range from seasonal to fully winterized. Shore position, road access, water haulage, septic tank and form of land tenure are confirmed first. Acreages closer to town depend on well quality, outbuildings and distance from the pavement."
+      }
+    ],
+    "context": [
+      "The city sits in a fold of the prairie where Thunder Creek meets the Moose Jaw River, and Wakamow Valley threads parkland below the streets. Low ground there can take spring water, and lots along valley edges need a look at slope and retaining works. Clay subsoil affects older basements much as it does across the region. Mature elms, wide avenues and the hot mineral water used at the downtown spa give the centre an appeal that a price-per-square-foot comparison with newer districts fails to capture.",
+      "Employment is spread among the air base, Saskatchewan Polytechnic, the regional hospital, rail, food processing and the plants near Belle Plaine. Some households drive to Regina daily, so a sale there is occasionally relevant as a reference, never as a substitute. The relatively short list of annual transactions in any one price range means that a report often spells out why a property from two or three years earlier was retained and how conditions have changed in between."
+    ],
+    "faq": [
+      {
+        "q": "I am being posted to or from 15 Wing. Who should order the appraisal?",
+        "a": "That depends on your relocation instructions, so read them before booking. Once the appraiser knows the report is for a military move, they can confirm the client, the intended users and the date needed. Have your tax notice, survey and renovation list at hand."
+      },
+      {
+        "q": "Are River Street buildings appraised on rent or on sales?",
+        "a": "Usually on both. Few comparable blocks sell in Moose Jaw, so leases, vacancy and operating costs provide a second line of evidence. Sales from other Saskatchewan main streets may be brought in, with a clear explanation of how those towns differ in visitors and demand."
+      },
+      {
+        "q": "Does an old foundation make my Crescent Park house hard to value?",
+        "a": "Not hard, but it calls for detail. The appraiser records cracks, moisture, past reinforcement and floor levels, then compares the property with other pre-war homes in known condition. If there is an engineer's opinion, it helps distinguish ordinary age from a problem that requires repair."
+      },
+      {
+        "q": "We own a cabin at Buffalo Pound Lake. What should we find before the visit?",
+        "a": "Look for the title or lease, a sketch of the lot, septic information and proof of any work done on the shoreline. Note whether the cabin can be used in winter and who maintains the road. These answers decide which cottage sales are truly comparable."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Moose Jaw",
+    "at": "à Moose Jaw",
+    "blurb": "Des immeubles patrimoniaux de la rue Main et des maisons autour de Crescent Park aux rues récentes en périphérie et aux propriétés rurales vers Buffalo Pound : résidentiel, commercial et agricole autour de Moose Jaw.",
+    "market": "Le noyau ancien de Moose Jaw est remarquablement intact : immeubles commerciaux en brique du début du XXe siècle le long des rues Main et River, et maisons de caractère sur des rues arborées près de Crescent Park, souvent sur leurs fondations d’origine, à mettre en balance avec la qualité des rénovations. La 15e Escadre, base de formation de pilotes militaires et port d’attache de l’escadron des Snowbirds, amène un roulement de dossiers de relocalisation. La Transcanadienne et la route 2, la mine de potasse de Belle Plaine et la route vers Regina soutiennent le marché ; terres céréalières et chalets du lac Buffalo Pound ajoutent des mandats ruraux.",
+    "areas": [
+      "South Hill",
+      "Sunningdale",
+      "Palliser Heights",
+      "Westmount",
+      "West Park",
+      "Hillcrest",
+      "Wakamow Valley",
+      "Bushell Park",
+      "Caronport",
+      "Mortlach",
+      "Briercrest",
+      "Belle Plaine",
+      "lac Buffalo Pound"
+    ],
+    "areasText": "La gare de triage et la rivière séparent South Hill du centre-ville, et les acheteurs locaux ne confondent pas les deux côtés. South Hill offre des maisons modestes et une vraie vie de quartier ; Sunningdale et Palliser Heights, au nord, sont plus récents et comptent surtout des bungalows avec garage attenant. Caronport s’est formé autour d’un collège biblique. Bushell Park est le secteur résidentiel voisin de la base aérienne. À Buffalo Pound, de petites communautés de villégiature occupent les deux rives.",
+    "types": [
+      {
+        "t": "Maisons anciennes près du centre",
+        "d": "Les maisons à étage d’avant la Première Guerre mondiale ont parfois de belles pièces et une mécanique fatiguée. On examine le sous-sol en pierre ou en vieux béton, la plomberie galvanisée, les galeries, les lucarnes et le garage avant de parler des finis."
+      },
+      {
+        "t": "Immeubles commerciaux patrimoniaux",
+        "d": "Un immeuble de la rue Main peut avoir une boutique en bas et des étages vides ou convertis. Revenu, accès aux étages, mises aux normes incendie et achalandage du spa et des tunnels comptent plus que le coût, rarement un bon guide pour de la brique centenaire."
+      },
+      {
+        "t": "Chalets et propriétés de campagne",
+        "d": "Les chalets de Buffalo Pound vont du saisonnier à l’habitation quatre saisons. On confirme d’abord la position sur la rive, le chemin, l’approvisionnement en eau, la fosse et le mode de tenure. Plus près de la ville, le puits et les bâtiments dominent."
+      }
+    ],
+    "context": [
+      "La ville occupe un pli de la prairie, là où le ruisseau Thunder rejoint la rivière Moose Jaw, et la vallée Wakamow déroule son parc sous les rues. Les terrains bas peuvent recevoir l’eau du printemps, et les lots en bord de vallée demandent un regard sur la pente et le soutènement. Le sous-sol argileux éprouve les vieilles fondations. Ormes matures, larges avenues et eau minérale chaude du spa donnent au centre un attrait qu’un simple prix au pied carré ne traduit pas.",
+      "L’emploi se répartit entre la base aérienne, Saskatchewan Polytechnic, l’hôpital régional, le chemin de fer, la transformation alimentaire et les usines près de Belle Plaine. Certains ménages font la route jusqu’à Regina chaque jour ; une vente de là-bas peut donc servir de repère, jamais de remplacement. Comme peu de transactions se font chaque année dans une même gamme, le rapport explique souvent pourquoi une vente vieille de deux ou trois ans a été retenue et ce qui a changé depuis."
+    ],
+    "faq": [
+      {
+        "q": "Je suis muté à la 15e Escadre ou je la quitte. Qui commande l’évaluation?",
+        "a": "Cela dépend de vos directives de relocalisation ; lisez-les avant de réserver. Dès que l’évaluateur sait qu’il s’agit d’un déménagement militaire, il confirme le client, les utilisateurs prévus et l’échéance. Gardez à portée l’avis de taxes, le certificat d’arpentage et la liste des rénovations."
+      },
+      {
+        "q": "Les immeubles de la rue River s’évaluent-ils selon les loyers ou les ventes?",
+        "a": "Habituellement selon les deux. Peu d’immeubles semblables se vendent à Moose Jaw ; baux, inoccupation et dépenses fournissent donc une seconde preuve. On peut ajouter des ventes d’autres rues principales de la Saskatchewan, en expliquant ce qui distingue ces villes sur le plan des visiteurs et de la demande."
+      },
+      {
+        "q": "Une vieille fondation complique-t-elle l’évaluation près de Crescent Park?",
+        "a": "Elle demande surtout du détail. On note fissures, humidité, renforts passés et niveau des planchers, puis on compare avec d’autres maisons d’avant-guerre dont l’état est connu. L’avis d’un ingénieur, s’il existe, aide à distinguer l’usure normale d’un problème à réparer."
+      },
+      {
+        "q": "Nous avons un chalet au lac Buffalo Pound. Que faut-il retrouver avant la visite?",
+        "a": "Le titre ou le bail, un croquis du terrain, les renseignements sur la fosse et la preuve des travaux faits sur la rive. Précisez si le chalet est habitable l’hiver et qui entretient le chemin. Ces réponses déterminent quelles ventes de chalets sont vraiment comparables."
+      }
+    ]
+  }
+}

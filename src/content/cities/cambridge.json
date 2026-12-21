@@ -1,0 +1,138 @@
+{
+  "slug": "cambridge",
+  "province": "ontario",
+  "region": "waterloo-hamilton",
+  "published": true,
+  "near": [
+    "kitchener-waterloo",
+    "guelph",
+    "hamilton",
+    "milton",
+    "burlington",
+    "oakville",
+    "london"
+  ],
+  "en": {
+    "name": "Cambridge",
+    "blurb": "Galt, Preston and Hespeler, the three former municipalities behind today's Cambridge, from West Galt's stone houses to Clemens Mills and the Highway 401 industrial corridor.",
+    "market": "Cambridge still reads as three former towns: Galt's stone downtown and West Galt heritage streets, Preston's older core and postwar bungalows, and the mill village of Hespeler on the Speed River, each with its own price patterns. Newer tract housing in Clemens Mills, Southwood and Saginaw is easier to match. Industrial areas along Highway 401 and Franklin Boulevard, together with the Toyota plant, give the city a commercial property base of its own.",
+    "areas": [
+      "Downtown Galt",
+      "West Galt",
+      "Dickson Hill",
+      "Southwood",
+      "Preston",
+      "Preston Heights",
+      "Hespeler",
+      "Clemens Mills",
+      "Saginaw",
+      "Shades Mills",
+      "Fiddlesticks",
+      "Blair",
+      "Ayr"
+    ],
+    "areasText": "Ask residents where they live and many will name the old town before the city. Preston grew at the meeting of the Speed and Grand rivers, Hespeler around its textile mills, and Galt as the largest centre, with hilly residential streets west of the Grand. Blair remains a small historic village near the river. Clemens Mills, Saginaw and Fiddlesticks fill in the land between with family subdivisions, and Ayr, in North Dumfries, adds a village alternative beyond the city line.",
+    "types": [
+      {
+        "t": "Granite and limestone homes",
+        "d": "West Galt's masonry houses range from modest cottages to large residences overlooking the valley. Steep lots, retaining walls and detached parking complicate comparisons, while interior alterations vary widely. Matching only by age misses the premium or penalty attached to terrain and craftsmanship."
+      },
+      {
+        "t": "Mill conversions and river condos",
+        "d": "Former factories and newer buildings by the Grand have brought condominium living to Galt and Hespeler. Reserve funds, heritage components, commercial tenants downstairs, parking rights and river exposure are reviewed, and a suite with original beams may need evidence from more than one project."
+      },
+      {
+        "t": "Subdivision houses near the 401",
+        "d": "Commuters often shop by highway access first. Two similar houses can diverge because of road noise, proximity to an interchange, school location or a yard backing onto greenspace. Basement apartments and separate entrances should be described exactly, including permits."
+      },
+      {
+        "t": "Factories, warehouses and flex units",
+        "d": "Buildings range from old multi-storey works to modern plants serving auto production and logistics. Clear height, trailer access, power, office share and expansion land drive the comparison, and a dated structure may be worth more for its site than for continued use."
+      }
+    ],
+    "context": [
+      "The Grand River shaped Galt and also threatened it. A major flood in May 1974 led to the walls and berms now seen beside the core, while low areas along the Speed in Preston and Hespeler have water issues of their own. Grand River Conservation Authority mapping is therefore a basic check for riverside buildings. Protection structures reduce exposure but do not erase regulation, and they can influence views, access and the possibility of adding floor area at ground level.",
+      "Blair Village, Dickson Hill and Main Street in Galt are the established heritage conservation districts. The University of Waterloo's architecture school occupies a former mill on the Galt riverbank, and theatre, restaurants and film shoots have drawn attention to the stone streetscape. Elsewhere the economy looks outward, to Toyota, suppliers and distribution along the highway. That dual identity means a downtown storefront and an industrial condo ten minutes away respond to unrelated tenants, financing and risks."
+    ],
+    "faq": [
+      {
+        "q": "Should a Hespeler house be compared with houses in Galt?",
+        "a": "Sometimes, if village sales are too few, but local ones come first. Hespeler has quick access to the 401 and toward Guelph, a compact old centre and its own schools. When Galt evidence is used, the report should say why and account for those differences."
+      },
+      {
+        "q": "My building in downtown Galt has a shop below and two apartments above. Which approach applies?",
+        "a": "Usually both sales and income are studied. Retail lease terms, vacancy, apartment rents and expenses show earning capacity, while sales of comparable mixed-use buildings test the result. Stone maintenance, upper-floor exits and flood exposure near the river can alter what an investor would pay."
+      },
+      {
+        "q": "Is a house in the Dickson Hill district harder to value?",
+        "a": "It needs more explanation. There may be few sales of the same scale and period, and exterior alterations are guided by the district plan. An appraiser can reach back in time or look to other West Galt streets, then justify each adjustment for setting and condition."
+      },
+      {
+        "q": "I am being transferred to the Toyota plant and buying in Cambridge. What should I look at?",
+        "a": "Compare travel routes at shift times, highway noise, age of major systems and the resale record of the precise neighbourhood. An appraisal can be based on market value on a chosen date; it does not replace a home inspection, which looks for defects in much greater detail."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Cambridge",
+    "at": "à Cambridge",
+    "blurb": "Galt, Preston et Hespeler, les trois anciennes municipalités derrière la ville actuelle de Cambridge, des maisons de pierre de West Galt à Clemens Mills et au corridor industriel de l’autoroute 401.",
+    "market": "Cambridge se lit encore comme trois anciennes villes : le centre de pierre de Galt et les rues patrimoniales de West Galt, le vieux noyau et les bungalows d’après-guerre de Preston, et le village industriel de Hespeler sur la rivière Speed, chacun avec ses propres tendances de prix. Les quartiers plus récents, comme Clemens Mills et Saginaw, se comparent plus facilement. Les zones industrielles de l’autoroute 401 et l’usine Toyota donnent à la ville son propre marché commercial.",
+    "areas": [
+      "Centre-ville de Galt",
+      "West Galt",
+      "Dickson Hill",
+      "Southwood",
+      "Preston",
+      "Preston Heights",
+      "Hespeler",
+      "Clemens Mills",
+      "Saginaw",
+      "Shades Mills",
+      "Fiddlesticks",
+      "Blair",
+      "Ayr"
+    ],
+    "areasText": "Bien des résidents nomment leur ancienne ville avant Cambridge. Preston est né au confluent de la Speed et de la Grand, Hespeler autour de ses filatures, et Galt, le plus grand centre, a grimpé les coteaux à l’ouest de la Grand. Blair demeure un petit village historique près de la rivière. Clemens Mills, Saginaw et Fiddlesticks comblent l’espace avec des lotissements familiaux, et Ayr, dans North Dumfries, offre une option villageoise au-delà de la limite municipale.",
+    "types": [
+      {
+        "t": "Maisons de granit et de calcaire",
+        "d": "À West Galt, la maçonnerie va du modeste cottage à la grande résidence dominant la vallée. Lots en pente, murs de soutènement et stationnement détaché compliquent les comparaisons, et les intérieurs ont été diversement modifiés. Se fier à l’âge seul fait oublier l’effet du relief et du savoir-faire."
+      },
+      {
+        "t": "Usines converties et condos riverains",
+        "d": "D’anciennes fabriques et des immeubles neufs près de la Grand ont amené la copropriété à Galt et à Hespeler. On étudie fonds de réserve, éléments patrimoniaux, commerces au rez-de-chaussée, stationnement et vue; une unité aux poutres d’origine peut exiger des preuves tirées de plusieurs projets."
+      },
+      {
+        "t": "Maisons de lotissement près de la 401",
+        "d": "Les navetteurs magasinent souvent selon l’accès à l’autoroute. Deux maisons semblables peuvent s’écarter à cause du bruit, d’un échangeur, de l’école ou d’une cour donnant sur un espace vert. Logement au sous-sol et entrée distincte doivent être décrits avec exactitude, permis compris."
+      },
+      {
+        "t": "Usines, entrepôts et locaux polyvalents",
+        "d": "Le parc va de vieilles fabriques à étages aux usines modernes au service de l’automobile et de la logistique. Hauteur libre, accès des remorques, électricité, part de bureaux et terrain d’expansion guident l’analyse; un bâtiment désuet peut valoir surtout par son site."
+      }
+    ],
+    "context": [
+      "La rivière Grand a façonné Galt et l’a aussi menacée. L’inondation majeure de mai 1974 a mené aux murs et aux digues visibles près du centre, et les secteurs bas le long de la Speed, à Preston et à Hespeler, ont leurs propres enjeux. La cartographie de l’office de protection de la nature de la rivière Grand est donc une vérification de base au bord de l’eau. Les ouvrages réduisent l’exposition sans lever la réglementation, et influencent parfois la vue, l’accès ou un agrandissement.",
+      "Blair Village, Dickson Hill et Main Street, à Galt, sont les districts patrimoniaux établis. L’école d’architecture de l’Université de Waterloo occupe une ancienne usine sur la berge de Galt; théâtre et tournages ont mis en valeur les façades de pierre. Ailleurs, l’économie regarde vers Toyota, ses fournisseurs et la distribution le long de l’autoroute. Un commerce du centre et un condo industriel répondent donc à des locataires et à des risques sans rapport."
+    ],
+    "faq": [
+      {
+        "q": "Faut-il comparer une maison de Hespeler à des maisons de Galt?",
+        "a": "Parfois, si les ventes du village sont trop rares, mais les ventes locales passent d’abord. Hespeler offre un accès rapide à la 401, un vieux centre compact et ses écoles. Si l’on recourt à Galt, le rapport doit dire pourquoi et tenir compte de ces écarts."
+      },
+      {
+        "q": "Mon immeuble du centre de Galt a un commerce en bas et deux logements en haut. Quelle méthode s’applique?",
+        "a": "On étudie en général les ventes et le revenu. Bail commercial, inoccupation, loyers et dépenses montrent la capacité de gain; les ventes d’immeubles mixtes vérifient le résultat. L’entretien de la pierre, les issues de l’étage et le risque d’inondation peuvent modifier ce qu’un investisseur paierait."
+      },
+      {
+        "q": "Une maison du district Dickson Hill est-elle plus difficile à évaluer?",
+        "a": "Elle demande plus d’explications. Les ventes de même échelle et de même époque sont peu nombreuses, et le plan du district encadre les modifications extérieures. L’évaluateur peut remonter dans le temps ou regarder d’autres rues de West Galt, puis justifier chaque ajustement pour le cadre et l’état."
+      },
+      {
+        "q": "Je suis muté à l’usine Toyota et j’achète à Cambridge. Que dois-je regarder?",
+        "a": "Comparez les trajets aux heures de quart, le bruit de l’autoroute, l’âge des systèmes et l’historique de revente du quartier précis. L’évaluation établit la valeur marchande à une date choisie; elle ne remplace pas l’inspection du bâtiment, qui cherche les défauts en détail."
+      }
+    ]
+  }
+}

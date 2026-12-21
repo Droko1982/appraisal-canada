@@ -1,0 +1,139 @@
+{
+  "slug": "oshawa",
+  "province": "ontario",
+  "region": "durham-york",
+  "published": true,
+  "near": [
+    "whitby",
+    "clarington",
+    "ajax",
+    "scugog",
+    "pickering",
+    "scarborough"
+  ],
+  "en": {
+    "name": "Oshawa",
+    "blurb": "From the O'Neill and Lakeview neighbourhoods to Windfields, Taunton and Samac near Ontario Tech, we match Oshawa owners with independent appraisers for homes, student rentals and commercial property.",
+    "market": "Oshawa pairs wartime and post-war housing around downtown, O'Neill and Lakeview with newer subdivisions north of Taunton Road in Windfields and Kedron, where building continued once the Highway 407 extension arrived. Ontario Tech and Durham College sustain student-rental demand, so houses with a second unit or rented rooms need income as well as sale evidence. Older central neighbourhoods bring estate and separation files, while the north end is mostly purchase and refinance work.",
+    "areas": [
+      "O'Neill",
+      "Lakeview",
+      "Central",
+      "Vanier",
+      "McLaughlin",
+      "Northglen",
+      "Samac",
+      "Windfields",
+      "Kedron",
+      "Taunton",
+      "Eastdale",
+      "Donevan",
+      "Columbus",
+      "Raglan"
+    ],
+    "areasText": "Oshawa changes by the decade as you drive north. Lakeview and Central are small houses on workable lots, O'Neill has the larger character homes near Parkwood, and Northglen, Eastdale and Donevan are settled postwar streets of bungalows and side-splits. Windfields and Kedron are recent and tightly built. Columbus and Raglan are rural hamlets, still inside the city limits, where a suburban sale makes a poor comparable.",
+    "types": [
+      {
+        "t": "Student rentals and second units",
+        "d": "Around the north campus, the appraiser separates a family house from one laid out for renters: number of bedrooms, kitchens, parking, exits and whether the extra unit was approved. Rents, leases and any City rental licence help show which buyer group sets the value."
+      },
+      {
+        "t": "Postwar bungalows and storey-and-a-halfs",
+        "d": "Modest frame and brick houses south of Rossland Road vary widely in condition. Updated wiring, basement height, a side entrance and garage space often separate two homes that look identical from the street, so interior inspection counts for more than model or age."
+      },
+      {
+        "t": "Newer detached homes and townhouses",
+        "d": "In Windfields and Kedron, builder sales and resales sit side by side. Upgrades, lot premiums, walkout basements and incentives have to be pulled apart so a contract price is compared with what a similar resale would actually bring."
+      },
+      {
+        "t": "Industrial and commercial",
+        "d": "Buildings near the harbour, along Simcoe Street and around the auto-plant lands call for zoning, clear height, loading and environmental history. Some sites are worth more for what they could become than for the structure standing there."
+      }
+    ],
+    "context": [
+      "The city was built around General Motors, and much of its older housing was put up for plant workers within reach of the assembly lines. That legacy explains the grid of compact homes in the south and centre, and also the executive houses near Parkwood, the estate of the McLaughlin family. In the north, Windfields takes its name from the horse farm where Northern Dancer was bred. The university and college now anchor that same end of town.",
+      "Oshawa Creek and its branches run through the city from north to south, and the Second Marsh lies on the lakeshore to the east. The Central Lake Ontario Conservation Authority maps the regulated valley land, which can affect additions and rebuilding on lots that back onto a ravine. The rail corridor, the harbour, Highway 401 and the executive airport are other location influences an appraiser weighs, because noise and truck traffic are felt street by street."
+    ],
+    "faq": [
+      {
+        "q": "I rent rooms to students near Ontario Tech. Does that change how the house is appraised?",
+        "a": "It can. The City licenses rental houses in the area around the campus, so bring your licence, leases and floor plan if you have them. The appraiser considers both investor purchases and owner-occupied sales, then decides which group a typical buyer for your house belongs to."
+      },
+      {
+        "q": "Will an older home in O'Neill be compared with newer houses up north?",
+        "a": "Normally not. A pre-war two-storey near Parkwood draws buyers who want trim, plaster and mature trees, and who accept older systems. Comparables should come from the same kind of street in the centre, or from similar pockets nearby, before anyone looks at Windfields."
+      },
+      {
+        "q": "Our bungalow has a basement apartment with a side door. What should we have ready?",
+        "a": "Permits, any registration paperwork for the second unit, dates for electrical and fire-separation work, and the current rent. Without them the appraiser may still describe the space, but might treat it as finished basement area and not as a recognized dwelling unit."
+      },
+      {
+        "q": "Can a property in Raglan or Columbus be valued like the rest of the city?",
+        "a": "Those hamlets need their own approach. Wells, septic systems, larger lots, outbuildings and farm neighbours matter there, and the closest useful sales may lie in Scugog, north Whitby or rural Clarington, well away from the city streets that share an Oshawa address."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Oshawa",
+    "at": "à Oshawa",
+    "blurb": "Des quartiers O’Neill et Lakeview jusqu’à Windfields, Taunton et Samac, près d’Ontario Tech, nous mettons les propriétaires d’Oshawa en contact avec des évaluateurs indépendants pour maisons, logements étudiants et immeubles commerciaux.",
+    "market": "Oshawa juxtapose les maisons des années 1940 et 1950 du centre, d’O’Neill et de Lakeview et les quartiers récents au nord du chemin Taunton, à Windfields et à Kedron, où la construction s’est poursuivie avec l’arrivée de l’autoroute 407. Ontario Tech et le Durham College soutiennent la demande de logements étudiants : une maison avec second logement ou chambres louées s’analyse autant par ses revenus que par les ventes. Le centre génère des successions et des séparations, le nord surtout des achats et des refinancements.",
+    "areas": [
+      "O’Neill",
+      "Lakeview",
+      "Central",
+      "Vanier",
+      "McLaughlin",
+      "Northglen",
+      "Samac",
+      "Windfields",
+      "Kedron",
+      "Taunton",
+      "Eastdale",
+      "Donevan",
+      "Columbus",
+      "Raglan"
+    ],
+    "areasText": "À Oshawa, on change de décennie en roulant vers le nord. Lakeview et le centre offrent de petites maisons sur des terrains pratiques, O’Neill regroupe de plus grandes demeures de caractère près de Parkwood, et Northglen, Eastdale et Donevan sont des secteurs d’après-guerre bien établis. Windfields et Kedron sont récents et denses. Columbus et Raglan restent des hameaux ruraux pour lesquels une vente de banlieue constitue un mauvais comparable.",
+    "types": [
+      {
+        "t": "Logements étudiants et seconds logements",
+        "d": "Autour du campus nord, l’évaluateur distingue la maison familiale de celle aménagée pour des locataires : chambres, cuisines, stationnement, issues et autorisation du logement. Loyers, baux et permis municipal de location aident à cerner le type d’acheteur qui fixe la valeur."
+      },
+      {
+        "t": "Bungalows et maisons d’un étage et demi",
+        "d": "Au sud du chemin Rossland, ces maisons modestes varient beaucoup selon leur état. Électricité refaite, hauteur du sous-sol, entrée latérale et garage départagent souvent deux façades identiques, d’où l’importance de la visite intérieure."
+      },
+      {
+        "t": "Maisons et maisons en rangée récentes",
+        "d": "À Windfields et à Kedron, ventes de constructeurs et reventes se côtoient. Il faut isoler les options, les primes de terrain, les sous-sols de plain-pied et les rabais pour comparer le prix au contrat à celui d’une revente semblable."
+      },
+      {
+        "t": "Industriel et commercial",
+        "d": "Près du port, de la rue Simcoe et des terrains liés à l’automobile, on examine le zonage, la hauteur libre, les quais et le passé environnemental. Certains sites valent davantage par leur potentiel que par le bâtiment en place."
+      }
+    ],
+    "context": [
+      "La ville s’est bâtie autour de General Motors, et une bonne partie du parc ancien a logé les ouvriers à portée des chaînes de montage. Cet héritage explique la trame de petites maisons du sud et du centre, mais aussi les résidences cossues voisines de Parkwood, le domaine des McLaughlin. Au nord, Windfields doit son nom au haras où est né Northern Dancer. L’université et le collège animent maintenant ce même bout de la ville.",
+      "Le ruisseau Oshawa et ses bras traversent la ville du nord au sud, et le marais Second Marsh borde le lac à l’est. L’office de protection de la nature Central Lake Ontario cartographie les vallées réglementées, ce qui peut toucher un agrandissement sur un terrain adossé à un ravin. La voie ferrée, le port, l’autoroute 401 et l’aéroport comptent aussi, car le bruit et le camionnage se ressentent d’une rue à l’autre."
+    ],
+    "faq": [
+      {
+        "q": "Je loue des chambres à des étudiants près d’Ontario Tech. Est-ce que cela change l’évaluation?",
+        "a": "C’est possible. La Ville exige un permis pour les maisons louées dans le secteur du campus : préparez ce permis, les baux et un plan. L’évaluateur examine les achats d’investisseurs et ceux de propriétaires occupants, puis détermine à quel groupe appartient l’acheteur probable."
+      },
+      {
+        "q": "Ma maison ancienne d’O’Neill sera-t-elle comparée aux maisons neuves du nord?",
+        "a": "Normalement non. Une vieille maison à étage près de Parkwood attire des acheteurs qui aiment les boiseries et les arbres matures et qui acceptent des systèmes plus âgés. Les comparables viennent d’abord de rues semblables du centre, avant qu’on regarde du côté de Windfields."
+      },
+      {
+        "q": "Notre bungalow a un logement au sous-sol avec porte latérale. Que faut-il préparer?",
+        "a": "Les permis, tout document d’enregistrement du second logement, les dates des travaux d’électricité et de séparation coupe-feu et le loyer actuel. Sans ces pièces, l’espace pourrait être traité comme un sous-sol fini et non comme un logement reconnu."
+      },
+      {
+        "q": "Une propriété de Raglan ou de Columbus s’évalue-t-elle comme en ville?",
+        "a": "Ces hameaux demandent une autre approche. Puits, installation septique, grand terrain, dépendances et fermes voisines y comptent, et les ventes les plus utiles peuvent se trouver à Scugog, au nord de Whitby ou dans la campagne de Clarington."
+      }
+    ]
+  }
+}

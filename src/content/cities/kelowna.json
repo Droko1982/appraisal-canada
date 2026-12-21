@@ -1,0 +1,139 @@
+{
+  "slug": "kelowna",
+  "province": "british-columbia",
+  "region": null,
+  "published": true,
+  "near": [
+    "surrey",
+    "burnaby",
+    "vancouver",
+    "richmond-bc",
+    "victoria",
+    "calgary"
+  ],
+  "en": {
+    "name": "Kelowna",
+    "blurb": "Downtown, Glenmore, Rutland, the Mission and West Kelowna: homes, lakefront, orchards and vineyards in the central Okanagan.",
+    "market": "Kelowna valuations swing on view, slope and water access: a Lower Mission lakefront property, a hillside build in Upper Mission or Wilden, and a Rutland rancher sit in genuinely different price bands. Vineyard and orchard parcels in East Kelowna and Lake Country need an approach that separates the land, the plantings and the residence, while downtown Bernard-corridor towers, carriage houses and replacement-cost estimates for wildfire insurance make up much of the rest.",
+    "areas": [
+      "Downtown",
+      "Pandosy",
+      "Lower Mission",
+      "Upper Mission",
+      "Glenmore",
+      "Wilden",
+      "Dilworth Mountain",
+      "Rutland",
+      "Black Mountain",
+      "East Kelowna",
+      "McKinley Beach",
+      "West Kelowna",
+      "Lake Country",
+      "Peachland"
+    ],
+    "areasText": "Okanagan Lake organizes everything. Pandosy and Lower Mission are flat, close to beaches and well suited to small lots or suites; Upper Mission, Wilden and Black Mountain climb the slopes and trade yard space for outlook. Rutland, on the east side, offers plainer houses on useful lots. Across the bridge, buyers looking around West Kelowna also find neighbourhoods on Westbank First Nation land, where tenure needs checking before any sale is treated as comparable.",
+    "types": [
+      {
+        "t": "Lakeshore property",
+        "d": "Feet of frontage are only a beginning. Beach quality, depth, dock status, high-water mark, road noise and whether a public path crosses the front all count. Since few such homes change hands, sales from Lake Country to Peachland may enter the analysis."
+      },
+      {
+        "t": "Hillside view homes",
+        "d": "Walkout levels, retaining walls, driveway grade and geotechnical conditions are part of the inspection. An unobstructed lake view, a partial glimpse and a valley outlook form three separate groups, so photographs from the main living area are useful evidence."
+      },
+      {
+        "t": "Orchards, vineyards and rural homes",
+        "d": "Irrigation supply, frost exposure, variety and age of plantings, trellising and any grape contract must be separated from the house. A small hobby parcel attracts lifestyle buyers; a working block interests growers who think in terms of yield."
+      },
+      {
+        "t": "Condos and resort-style units",
+        "d": "Downtown towers, lakeside complexes and buildings near UBC Okanagan serve different owners. Rules on short-term rentals, strata fees for pools or marinas, parking and seasonal demand can all affect how the market sees a unit."
+      }
+    ],
+    "context": [
+      "Fire has left its mark on local real estate. The Okanagan Mountain Park fire of 2003 destroyed homes on the city's southern slopes, and the wildfires of 2023 did the same on the west side of the lake and in parts of Lake Country and north Kelowna. Rebuilt houses now stand beside older survivors, which complicates age comparisons. Roofing, defensible space and access routes are of interest to insurers. A replacement-cost figure for coverage is separate from market value, and steep sites can push the two apart.",
+      "Water is the second theme. Mill Creek and Mission Creek can overflow during the spring melt, and a high lake reaches docks, crawl spaces and low patios. Outside the city system, separate irrigation and improvement districts supply homes and farms, so the source must be identified. The hospital, the airport, the Okanagan campus and aircraft maintenance give the area a year-round economy beneath the tourist season, which means summer visitors influence some addresses much more than others."
+    ],
+    "faq": [
+      {
+        "q": "What makes a leasehold home on Westbank First Nation land different to appraise?",
+        "a": "The buyer acquires a long-term interest in the land instead of freehold title. Lease expiry, prepaid or periodic rent, registration and community fees are examined. Sales in the same development are preferred, because terms vary from one project to the next even when the houses look identical."
+      },
+      {
+        "q": "I own a small vineyard with a house. Will you value the wine business too?",
+        "a": "A real estate appraisal covers land, buildings, vines and irrigation. Inventory, brand, licences and goodwill belong to a business valuation, which is a separate mandate. If a winery building or tasting room is on site, say so at the start, as it changes the skills needed."
+      },
+      {
+        "q": "Our home was rebuilt after a wildfire. How is its age treated?",
+        "a": "By what is actually there. The appraiser notes the year of reconstruction, any original foundation that was reused and the building code upgrades. Burned slopes, lost trees and an altered view are considered as well, with sales drawn from neighbourhoods that went through a similar recovery."
+      },
+      {
+        "q": "Is the view from my Upper Mission home protected?",
+        "a": "Often it is not, unless a covenant or the topography does the job. The appraiser looks at vacant lots below, permitted heights and building schemes on title. A lasting panorama and one that may disappear with the next house are not treated as equivalent."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Kelowna",
+    "at": "à Kelowna",
+    "blurb": "Centre-ville, Glenmore, Rutland, la Mission et West Kelowna : maisons, bord de lac, vergers et vignobles au cœur de l’Okanagan.",
+    "market": "À Kelowna, la vue, la pente et l’accès à l’eau font basculer la valeur : une propriété riveraine de Lower Mission, une maison à flanc de colline à Upper Mission ou Wilden et un bungalow de Rutland ne se situent pas dans les mêmes fourchettes. Les vignobles et vergers d’East Kelowna et de Lake Country exigent une approche qui sépare le sol, les plantations et la résidence, alors que les tours du corridor Bernard, les pavillons arrière et les coûts de remplacement liés au risque de feux de forêt occupent une bonne part du reste.",
+    "areas": [
+      "Centre-ville",
+      "Pandosy",
+      "Lower Mission",
+      "Upper Mission",
+      "Glenmore",
+      "Wilden",
+      "Dilworth Mountain",
+      "Rutland",
+      "Black Mountain",
+      "East Kelowna",
+      "McKinley Beach",
+      "West Kelowna",
+      "Lake Country",
+      "Peachland"
+    ],
+    "areasText": "Tout s’organise autour du lac Okanagan. Pandosy et Lower Mission sont plats, près des plages et propices aux petits lots ; Upper Mission, Wilden et Black Mountain grimpent les versants et troquent la cour contre le panorama. Rutland, à l’est, offre des maisons plus simples sur des terrains pratiques. De l’autre côté du pont, autour de West Kelowna, on trouve aussi des quartiers situés sur les terres de la Première Nation de Westbank, où il faut vérifier le mode de tenure avant toute comparaison.",
+    "types": [
+      {
+        "t": "Propriétés au bord du lac",
+        "d": "La largeur sur l’eau n’est qu’un début. Qualité de la plage, profondeur, statut du quai, ligne des hautes eaux, bruit routier et passage public devant la maison comptent tous. Comme ces ventes sont rares, on peut chercher de Lake Country à Peachland."
+      },
+      {
+        "t": "Maisons à flanc de colline",
+        "d": "Rez-de-jardin, murs de soutènement, pente de l’allée et conditions géotechniques font partie de la visite. Vue dégagée sur le lac, simple échappée et vue sur la vallée forment trois groupes distincts ; des photos prises du séjour sont donc utiles."
+      },
+      {
+        "t": "Vergers, vignobles et maisons rurales",
+        "d": "L’irrigation, l’exposition au gel, l’âge et la variété des plants, le palissage et tout contrat de raisin se distinguent de la maison. Une petite parcelle attire les amateurs de vie à la campagne ; un bloc productif intéresse des cultivateurs qui raisonnent en rendement."
+      },
+      {
+        "t": "Condos et unités de villégiature",
+        "d": "Tours du centre, ensembles au bord du lac et immeubles près de UBC Okanagan visent des clientèles différentes. Règles sur la location à court terme, frais pour piscine ou marina, stationnement et saisonnalité influencent la perception du marché."
+      }
+    ],
+    "context": [
+      "Le feu a marqué l’immobilier local. L’incendie du parc Okanagan Mountain, en 2003, a détruit des maisons sur les versants sud de la ville ; ceux de 2023 ont fait de même sur la rive ouest et dans des secteurs de Lake Country et du nord de Kelowna. Des maisons reconstruites voisinent maintenant des survivantes plus âgées, ce qui complique les comparaisons d’âge. Toiture, espace dégagé et voies d’accès intéressent les assureurs. Un coût de remplacement n’est pas une valeur marchande, et un site abrupt peut creuser l’écart.",
+      "L’eau est le second thème. Les ruisseaux Mill et Mission peuvent déborder à la fonte, et un lac haut atteint quais, vides sanitaires et terrasses basses. Hors du réseau de la ville, des districts d’irrigation distincts desservent maisons et fermes ; il faut donc préciser la source. L’hôpital, l’aéroport, le campus de l’Okanagan et l’entretien d’aéronefs soutiennent une économie à l’année sous la saison touristique : les visiteurs d’été influencent certaines adresses bien plus que d’autres."
+    ],
+    "faq": [
+      {
+        "q": "Pourquoi une maison à bail sur les terres de la Première Nation de Westbank s’évalue-t-elle autrement?",
+        "a": "L’acheteur acquiert un droit à long terme sur le sol, et non la pleine propriété. On examine l’échéance, le loyer prépayé ou périodique, l’enregistrement et les frais communs. Les ventes du même ensemble sont préférées, car les conditions varient d’un projet à l’autre, même quand les maisons sont identiques."
+      },
+      {
+        "q": "J’ai un petit vignoble avec maison. Évalue-t-on aussi l’entreprise viticole?",
+        "a": "L’évaluation immobilière porte sur le sol, les bâtiments, les vignes et l’irrigation. Stocks, marque, permis et achalandage relèvent de l’évaluation d’entreprise, un mandat distinct. S’il y a un chai ou une salle de dégustation, signalez-le d’emblée : les compétences requises ne sont plus les mêmes."
+      },
+      {
+        "q": "Notre maison a été reconstruite après un feu de forêt. Quel âge lui donne-t-on?",
+        "a": "On part de ce qui existe réellement : année de reconstruction, fondation d’origine réutilisée ou non, mises aux normes. Pentes brûlées, arbres perdus et vue modifiée sont aussi pris en compte, à l’aide de ventes tirées de quartiers qui ont connu un rétablissement semblable."
+      },
+      {
+        "q": "La vue de ma maison d’Upper Mission est-elle protégée?",
+        "a": "Souvent non, à moins qu’une servitude ou le relief ne s’en charge. L’évaluateur regarde les terrains vacants en contrebas, les hauteurs permises et les restrictions inscrites au titre. Un panorama durable et un autre que la prochaine maison peut faire disparaître ne sont pas traités de la même façon."
+      }
+    ]
+  }
+}

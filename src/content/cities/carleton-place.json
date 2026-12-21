@@ -1,0 +1,131 @@
+{
+  "slug": "carleton-place",
+  "province": "ontario",
+  "region": "ottawa-valley",
+  "published": false,
+  "near": [
+    "almonte",
+    "perth",
+    "smiths-falls",
+    "nepean",
+    "ottawa",
+    "arnprior"
+  ],
+  "en": {
+    "name": "Carleton Place",
+    "blurb": "From Bridge Street and the older brick homes near the Mississippi River to new subdivisions off Highway 7 and cottages on Mississippi Lake, we match Carleton Place owners with a designated appraiser.",
+    "market": "Carleton Place sits on Highway 7 at the eastern edge of Lanark County, close enough to Kanata to be a commuter town. New detached homes and townhouses bring purchase, refinance and progress-draw assignments. The older core tells a different story: brick and stone houses and commercial blocks near the Mississippi River and along Bridge Street. Upstream, Mississippi Lake adds waterfront homes and cottages, where frontage, shoreline and septic condition carry as much weight as the house itself.",
+    "areas": [
+      "Bridge Street",
+      "Mississippi Lake",
+      "Lake Park",
+      "Beckwith",
+      "Franktown",
+      "Black's Corners",
+      "Ashton",
+      "Appleton",
+      "Innisville",
+      "Scotch Corners"
+    ],
+    "areasText": "Beckwith, the township south of town, is known for country subdivisions: newish houses on an acre or more, close to stores yet off municipal pipes. Franktown and Black's Corners sit deeper in that landscape. Ashton straddles the Ottawa boundary and appeals to people who need Highway 7 daily. Lake Park, Innisville and Scotch Corners belong to Mississippi Lake, where a former seasonal lane may now hold cottages and full-time homes side by side.",
+    "types": [
+      {
+        "t": "Houses under construction",
+        "d": "Progress-draw inspections report how complete a build is at each stage, from foundation to finishes. The appraiser works from plans, specifications and the builder's contract, and distinguishes extras chosen by the buyer from the standard model shown in the brochure."
+      },
+      {
+        "t": "In-town brick and stone homes",
+        "d": "Streets near the river hold modest workers' houses as well as larger residences linked to the foundry and mill era. Ceiling height, kitchen extensions, damp basements and off-street parking separate one from the next more than age does."
+      },
+      {
+        "t": "Mississippi Lake property",
+        "d": "The lake is broad, shallow in places and weedy in others. An appraiser records water depth at the dock, afternoon sun, private road agreements and whether a converted cottage has proper insulation and an approved septic system."
+      },
+      {
+        "t": "Beckwith country homes",
+        "d": "Lots look similar on a map, but drainage, rock near the surface, tree cover and garage space create distinctions. Large workshops are common requests from tradespeople, so their heating, power and permits are worth documenting."
+      }
+    ],
+    "context": [
+      "The town draws its water from the Mississippi River and has always been organized around it, first for mills and a well-known stove foundry, now for paddling and riverside paths. The Mississippi Valley Conservation Authority has its offices on the edge of town and maps flood-prone ground on both river and lake. Spring levels on Mississippi Lake can reach low cottages and lanes, so an owner's record of past seasons is more useful to an appraiser than a general reassurance.",
+      "Growth has gathered near Highway 7 and McNeely Avenue, where large stores serve much of Lanark County. This shifted everyday shopping away from Bridge Street and gave its historic buildings another role: restaurants, services, apartments above. In residential work, the interesting question is often phase. A house resold next to a street still being built competes directly with the developer's sales office, including incentives that never appear in the registered price. An appraiser needs to ask about them."
+    ],
+    "faq": [
+      {
+        "q": "My new house in Carleton Place closed only months ago. Why might the appraisal differ from the contract?",
+        "a": "The contract may include upgrades, credits or a price agreed long before completion. The appraiser examines resales and recent builder transactions around the effective date. If your lot premium or options are not recognized by other buyers, they may contribute less than they cost."
+      },
+      {
+        "q": "Is Mississippi Lake valued like Big Rideau or Otty Lake?",
+        "a": "No, each lake has its own depth, clarity, boating reach and buyers. Mississippi Lake benefits from its closeness to Ottawa but does not connect with the Rideau Canal. Evidence from another lake may be used if the report explains the differences and supports the adjustment."
+      },
+      {
+        "q": "We turned a seasonal cottage near Innisville into our home. What proof is useful?",
+        "a": "Building permits, insulation and heating invoices, a septic approval sized for the bedrooms, winter road arrangements and a water test. Those documents help show that year-round use is practical, not simply that someone has stayed there in January."
+      },
+      {
+        "q": "Do I live in Carleton Place or Beckwith for appraisal purposes?",
+        "a": "Your tax bill gives the answer. A Beckwith address just past the town line can mean a private well, septic system and township roads. The appraiser will use that municipality's zoning and look for buyers who accept the same arrangement."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Carleton Place",
+    "at": "à Carleton Place",
+    "blurb": "De la rue Bridge et des maisons de brique près de la rivière Mississippi aux lotissements le long de la route 7 et aux chalets du lac Mississippi, nous mettons les propriétaires de Carleton Place en relation avec un évaluateur désigné.",
+    "market": "Carleton Place se trouve sur la route 7, à la limite est du comté de Lanark, assez près de Kanata pour servir de ville-dortoir. Les maisons neuves, individuelles ou en rangée, donnent lieu à des mandats d’achat, de refinancement et d’avances progressives. Le noyau ancien raconte autre chose : maisons et immeubles commerciaux en brique et en pierre près de la rivière Mississippi et le long de la rue Bridge. En amont, le lac Mississippi ajoute maisons riveraines et chalets, où la façade sur l’eau, l’état de la rive et celui de la fosse septique pèsent autant que la maison elle-même.",
+    "areas": [
+      "Rue Bridge",
+      "Lac Mississippi",
+      "Lake Park",
+      "Beckwith",
+      "Franktown",
+      "Black’s Corners",
+      "Ashton",
+      "Appleton",
+      "Innisville",
+      "Scotch Corners"
+    ],
+    "areasText": "Beckwith, le canton au sud de la ville, est connu pour ses lotissements champêtres : des maisons assez récentes sur un acre ou plus, près des commerces mais sans aqueduc. Franktown et Black’s Corners s’enfoncent davantage dans ce paysage. Ashton chevauche la limite d’Ottawa et convient à ceux qui empruntent la route 7 chaque jour. Lake Park, Innisville et Scotch Corners vivent au rythme du lac Mississippi, où chalets et résidences permanentes se côtoient sur d’anciens chemins saisonniers.",
+    "types": [
+      {
+        "t": "Maisons en construction",
+        "d": "Les inspections liées aux avances progressives indiquent l’avancement du chantier, de la fondation aux finitions. L’évaluateur s’appuie sur les plans, le devis et le contrat du constructeur, et distingue les options de l’acheteur du modèle de base."
+      },
+      {
+        "t": "Maisons de brique et de pierre en ville",
+        "d": "Près de la rivière, de modestes maisons ouvrières voisinent avec de plus grandes demeures de l’époque de la fonderie et des moulins. Hauteur des plafonds, cuisine agrandie, sous-sol humide et stationnement les distinguent davantage que l’âge."
+      },
+      {
+        "t": "Propriétés du lac Mississippi",
+        "d": "Le lac est vaste, peu profond par endroits et envahi de plantes ailleurs. L’évaluateur note la profondeur au quai, le soleil d’après-midi, les ententes de chemin privé et si un chalet converti est isolé et doté d’une installation septique approuvée."
+      },
+      {
+        "t": "Maisons champêtres de Beckwith",
+        "d": "Les lots se ressemblent sur une carte, mais le drainage, le roc près de la surface, le boisé et l’espace de garage créent des écarts. Les grands ateliers sont recherchés par les gens de métier : chauffage, électricité et permis méritent d’être documentés."
+      }
+    ],
+    "context": [
+      "La ville puise son eau dans la rivière Mississippi et s’est toujours organisée autour d’elle, d’abord pour les moulins et une fonderie de poêles réputée, aujourd’hui pour le canot et les sentiers. L’office de protection de la nature de la vallée Mississippi a ses bureaux à la sortie de la ville et cartographie les terrains inondables de la rivière et du lac. Au printemps, l’eau du lac peut atteindre des chalets et des chemins bas, d’où l’utilité de noter les saisons passées.",
+      "Le développement s’est concentré près de la route 7 et de l’avenue McNeely, où de grandes surfaces desservent une bonne partie du comté de Lanark. Les bâtiments historiques de la rue Bridge ont trouvé un autre rôle : restaurants, services, logements à l’étage. En résidentiel, la question est souvent celle de la phase. Une maison revendue près d’une rue en chantier concurrence le bureau des ventes du promoteur, y compris des incitatifs absents du prix enregistré. L’évaluateur doit s’en informer."
+    ],
+    "faq": [
+      {
+        "q": "J’ai pris possession de ma maison neuve à Carleton Place il y a quelques mois. Pourquoi l’évaluation diffère-t-elle du contrat?",
+        "a": "Le contrat peut inclure des options, des crédits ou un prix convenu bien avant la livraison. L’évaluateur examine les reventes et les ventes récentes du constructeur autour de la date d’effet. Une prime de lot ou des choix que les autres acheteurs ne recherchent pas peuvent rapporter moins que leur coût."
+      },
+      {
+        "q": "Le lac Mississippi s’évalue-t-il comme les lacs Big Rideau ou Otty?",
+        "a": "Non, chaque lac a sa profondeur, sa limpidité, son étendue navigable et sa clientèle. Le lac Mississippi profite de la proximité d’Ottawa, mais n’est pas relié au canal Rideau. Une vente d’un autre lac peut servir si le rapport explique les différences et appuie l’ajustement."
+      },
+      {
+        "q": "Nous avons transformé un chalet près d’Innisville en résidence permanente. Quelles preuves aident?",
+        "a": "Permis de construire, factures d’isolation et de chauffage, approbation septique adaptée au nombre de chambres, entente de déneigement et analyse d’eau. Ces documents montrent que l’usage à l’année est réaliste, et pas seulement que quelqu’un y a déjà dormi en janvier."
+      },
+      {
+        "q": "Pour l’évaluation, suis-je à Carleton Place ou à Beckwith?",
+        "a": "Votre compte de taxes le dira. Une adresse de Beckwith juste après la limite de la ville peut signifier puits, fosse septique et chemins du canton. L’évaluateur appliquera le zonage de cette municipalité et cherchera des acheteurs qui acceptent les mêmes conditions."
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "saskatchewan",
+  "en": {
+    "name": "Saskatchewan",
+    "at": "in Saskatchewan",
+    "intro": "Two mid-sized cities, resource towns and a great deal of farmland make comparable sales harder to find than in larger provinces. Start with your city.",
+    "note": "Saskatchewan revalues all property for taxation every four years against a legislated base date. The 2025 revaluation uses January 1, 2023, and sales after that date are left for the next cycle. Homes and commercial buildings are assessed under a market valuation standard, while some other property types follow a regulated one. An assessment notice can therefore sit several years behind the market, in either direction, which matters if you plan to use it for a loan, a family settlement or an estate instead of a current appraisal."
+  },
+  "fr": {
+    "name": "Saskatchewan",
+    "at": "en Saskatchewan",
+    "intro": "Deux villes moyennes, des villes de ressources et beaucoup de terres agricoles : les ventes comparables sont plus rares que dans les grandes provinces. Commencez par votre ville.",
+    "note": "La Saskatchewan réévalue toutes les propriétés tous les quatre ans aux fins de l’impôt foncier, selon une date de base prévue par la loi. La réévaluation de 2025 retient le 1er janvier 2023, et les ventes postérieures attendent le cycle suivant. Les maisons et les immeubles commerciaux sont évalués selon une norme de valeur marchande, d’autres types de biens selon une norme réglementée. L’avis peut donc accuser plusieurs années d’écart avec le marché, à la hausse comme à la baisse. C’est à retenir si vous pensiez l’utiliser pour un prêt, un partage familial ou une succession."
+  },
+  "sources": [
+    {
+      "en": "Government of Saskatchewan, revaluation",
+      "fr": "Gouvernement de la Saskatchewan, réévaluation (en anglais)",
+      "url": "https://www.saskatchewan.ca/residents/taxes-and-investments/property-taxes/revaluation"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "manotick",
+  "province": "ontario",
+  "region": "ottawa-valley",
+  "published": false,
+  "near": [
+    "nepean",
+    "kemptville",
+    "ottawa",
+    "gatineau",
+    "carleton-place",
+    "smiths-falls"
+  ],
+  "en": {
+    "name": "Manotick",
+    "blurb": "From the village core by Watson's Mill to Long Island, the Rideau River waterfront and the estate subdivisions beyond, we match Manotick owners with a designated appraiser for homes, acreages and riverfront lots.",
+    "market": "Manotick is a village within the City of Ottawa, set where the Rideau River splits around Long Island. Riverfront homes on the Rideau Canal system, estate lots of an acre or more on private wells and septic systems, and newer subdivisions at the village's edges each need different evidence. Frontage, shoreline condition, flood-plain mapping and well and septic records are the details lenders often ask about on rural Ottawa properties, and they are worth collecting before the visit.",
+    "areas": [
+      "Village core",
+      "Long Island",
+      "Rideau Forest",
+      "Manotick Estates",
+      "Mahogany",
+      "Greely",
+      "Kars",
+      "Osgoode",
+      "North Gower"
+    ],
+    "areasText": "Long Island is reached by bridge and holds many of the village's river lots. Rideau Forest, east of the water, is a wooded estate enclave where houses are individually designed and land is generous. Mahogany offers recent production homes on compact lots, closer in kind to suburban Ottawa. Greely is a separate village with its own estate subdivisions, while Kars, Osgoode and North Gower supply rural evidence that should be used for Manotick only with care.",
+    "types": [
+      {
+        "t": "Riverfront houses",
+        "d": "The appraiser studies usable frontage, bank height, dock arrangement and depth of water in front of the lot. Two neighbouring houses can diverge sharply if one has a gentle slope to the river and the other needs stairs and a retaining wall."
+      },
+      {
+        "t": "Custom homes on estate lots",
+        "d": "Here cost and value part ways easily. Pools, triple garages, geothermal systems and elaborate landscaping are inspected, then tested against what buyers have paid in Rideau Forest or a similar enclave, since a highly personal design is rarely recovered in full on resale."
+      },
+      {
+        "t": "Village houses near Main Street",
+        "d": "Older cottages, bungalows and small commercial conversions sit within a walk of shops. Lot depth, parking, heritage character and permitted uses drive the comparison. A building with an office below and living space above needs both residential and commercial reasoning."
+      }
+    ],
+    "context": [
+      "The Rideau Canal gives Manotick something rare: a long stretch of navigable river running south to Burritts Rapids without a single lock. Boaters value that open reach, and it separates Manotick frontage from water that is merely scenic. Parks Canada manages the canal and its levels, while the Rideau Valley Conservation Authority regulates development near the shore. An appraiser therefore checks whether docks, boathouses and shoreline walls are documented before treating them as permanent features.",
+      "Services change from street to street. Some of the village is connected to municipal water and sewer; many older and estate properties still rely on a drilled well and a septic bed. That affects room for a pool, an addition or a coach house, and it narrows which sales are comparable. Watson's Mill and Dickinson Square anchor the historic core, where mill-era buildings have been put to new uses. Commuting by River Road or over the bridge toward Highway 416 also enters buyers' thinking."
+    ],
+    "faq": [
+      {
+        "q": "Is east-channel frontage worth the same as the west side of Long Island?",
+        "a": "It should be checked, never assumed. Width, current, boat traffic, privacy and depth differ around the island. The appraiser compares recent sales on the same channel where possible, then explains any adjustment when only the opposite shore offers evidence."
+      },
+      {
+        "q": "Which well and septic papers should I find first?",
+        "a": "Look for the well record, a recent water test, the septic permit, pumping receipts and any plan showing where the tank and bed lie. On an estate lot, a sketch also shows how much ground remains free for a pool, garage or future addition."
+      },
+      {
+        "q": "Will a very large custom house be hard to value in Manotick?",
+        "a": "It takes more digging. The appraiser may reach back in time or look to other estate communities around Ottawa, such as Greely or Cumberland, then adjust for location and date. The cost approach can serve as a cross-check, with careful attention to features that suit only one owner."
+      },
+      {
+        "q": "My dock and boathouse are old. Do they add anything?",
+        "a": "They can, if they are usable and properly documented. Bring approvals, repair receipts and photographs taken in summer. A sagging structure with no paperwork may be viewed by buyers as a future expense, and the report should reflect that reaction instead of its replacement cost."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Manotick",
+    "at": "à Manotick",
+    "blurb": "Du cœur du village près du moulin Watson à Long Island, aux berges de la rivière Rideau et aux lotissements de grands terrains, nous mettons les propriétaires de Manotick en relation avec un évaluateur désigné.",
+    "market": "Manotick est un village de la Ville d’Ottawa, là où la rivière Rideau se divise autour de Long Island. Les maisons riveraines du réseau du canal Rideau, les grands terrains d’un acre ou plus desservis par puits et fosse septique et les lotissements récents en périphérie demandent chacun des preuves de marché différentes. Façade sur l’eau, état de la rive, cartes des zones inondables, dossiers de puits et de fosse septique : voilà ce que les prêteurs demandent souvent en secteur rural d’Ottawa, et ce qu’il vaut mieux réunir avant la visite.",
+    "areas": [
+      "Cœur du village",
+      "Long Island",
+      "Rideau Forest",
+      "Manotick Estates",
+      "Mahogany",
+      "Greely",
+      "Kars",
+      "Osgoode",
+      "North Gower"
+    ],
+    "areasText": "On accède à Long Island par un pont, et l’île regroupe bon nombre des lots riverains du village. Rideau Forest, à l’est de l’eau, est une enclave boisée de maisons sur mesure et de vastes terrains. Mahogany propose des maisons récentes de constructeur sur des lots compacts, plus proches de la banlieue d’Ottawa. Greely est un village distinct avec ses propres lotissements, tandis que Kars, Osgoode et North Gower fournissent des ventes rurales à utiliser avec prudence pour Manotick.",
+    "types": [
+      {
+        "t": "Maisons au bord de la rivière",
+        "d": "L’évaluateur étudie la façade utilisable, la hauteur de la berge, le quai et la profondeur de l’eau devant le lot. Deux maisons voisines peuvent s’écarter nettement si l’une descend en pente douce et que l’autre exige un escalier et un mur de soutènement."
+      },
+      {
+        "t": "Maisons sur mesure et grands terrains",
+        "d": "Ici, coût et valeur se séparent vite. Piscine, garage triple, géothermie et aménagement paysager élaboré sont relevés, puis confrontés à ce que les acheteurs ont payé à Rideau Forest ou dans une enclave semblable, car un projet très personnel se récupère rarement en entier."
+      },
+      {
+        "t": "Maisons du village près de la rue Main",
+        "d": "Anciennes maisonnettes, bungalows et petites conversions commerciales se trouvent à pied des boutiques. Profondeur du lot, stationnement, cachet et usages permis orientent la comparaison. Un bureau au rez-de-chaussée avec logement à l’étage appelle un raisonnement à la fois résidentiel et commercial."
+      }
+    ],
+    "context": [
+      "Le canal Rideau offre à Manotick un atout rare : un long bief navigable vers le sud, jusqu’à Burritts Rapids, sans aucune écluse. Les plaisanciers apprécient ce parcours libre, qui distingue Manotick des rives simplement pittoresques. Parcs Canada gère le canal et ses niveaux, tandis que l’office de protection de la nature de la vallée Rideau réglemente les travaux près de la rive. L’évaluateur vérifie donc si quais, abris à bateaux et murets sont documentés avant de les traiter comme des éléments permanents.",
+      "Les services changent d’une rue à l’autre. Une partie du village est raccordée à l’aqueduc et aux égouts; bien des propriétés plus anciennes ou sur grand terrain dépendent encore d’un puits foré et d’un champ d’épuration. L’espace disponible pour une piscine ou un agrandissement en dépend, tout comme le choix des ventes comparables. Le moulin Watson et la place Dickinson ancrent le noyau historique, où des bâtiments de l’époque du moulin ont trouvé de nouveaux usages. Le trajet par le chemin River ou vers l’autoroute 416 entre aussi en ligne de compte."
+    ],
+    "faq": [
+      {
+        "q": "Une façade sur le chenal est vaut-elle autant qu’une façade du côté ouest de Long Island?",
+        "a": "Il faut le vérifier, jamais le présumer. Largeur, courant, circulation des bateaux, intimité et profondeur varient autour de l’île. L’évaluateur privilégie les ventes récentes du même chenal et explique son ajustement lorsque seule la rive opposée offre des données."
+      },
+      {
+        "q": "Quels papiers de puits et de fosse septique chercher en premier?",
+        "a": "Trouvez le registre du puits, une analyse d’eau récente, le permis de fosse septique, les reçus de vidange et tout plan situant le réservoir et le champ. Sur un grand terrain, un croquis montre aussi l’espace libre pour une piscine, un garage ou un agrandissement."
+      },
+      {
+        "q": "Une très grande maison sur mesure est-elle difficile à évaluer à Manotick?",
+        "a": "Elle demande plus de recherche. L’évaluateur peut remonter plus loin dans le temps ou consulter d’autres secteurs de grands terrains autour d’Ottawa, comme Greely ou Cumberland, puis ajuster selon le lieu et la date. La méthode du coût sert de contre-vérification, surtout pour les éléments qui ne plaisent qu’à un seul propriétaire."
+      },
+      {
+        "q": "Mon quai et mon abri à bateau sont vieux. Ajoutent-ils quelque chose?",
+        "a": "C’est possible, s’ils sont utilisables et bien documentés. Apportez autorisations, factures de réparation et photos prises en été. Une structure affaissée et sans papiers peut être perçue comme une dépense à venir, et le rapport doit traduire cette réaction plutôt que le coût de remplacement."
+      }
+    ]
+  }
+}

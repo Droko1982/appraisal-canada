@@ -1,0 +1,133 @@
+{
+  "slug": "new-tecumseth",
+  "province": "ontario",
+  "region": "simcoe",
+  "published": false,
+  "near": [
+    "bradford-west-gwillimbury",
+    "essa",
+    "innisfil",
+    "barrie",
+    "newmarket",
+    "aurora"
+  ],
+  "en": {
+    "name": "New Tecumseth",
+    "blurb": "Alliston, Beeton, Tottenham and the farmland between them: tell us what you own in New Tecumseth and be matched with an independent appraiser for detached homes, adult-lifestyle condos, potato farms or commercial property.",
+    "market": "New Tecumseth combines three distinct towns, and an appraiser rarely treats them as one market. Alliston is anchored by the Honda of Canada assembly plant, which supports demand for starter homes and rentals, along with older brick houses near the Boyne River in the town centre. Tottenham, at the south end, draws commuters heading toward Bolton and the GTA, while Beeton keeps a smaller-village feel with larger lots. Sandy loam farmland around Alliston is known for potatoes, so farm sales, severances and estate transfers of agricultural land sit alongside ordinary residential work.",
+    "areas": [
+      "Alliston",
+      "Beeton",
+      "Tottenham",
+      "Briar Hill",
+      "Nicolston",
+      "Thompsonville",
+      "Penville",
+      "Everett",
+      "Loretto",
+      "Colgan",
+      "Rosemont"
+    ],
+    "areasText": "Alliston has the shops, hospital and widest price ladder, from small rentals to new two-storeys on its west side. Briar Hill, just east of it, is built around golf and mature residents. Beeton and Tottenham share schools and services but not buyers: Tottenham answers more to Caledon and King. Everett, Loretto and Colgan belong to neighbouring Adjala-Tosorontio, and Nicolston, Thompsonville and Penville are rural crossroads with few recorded transfers.",
+    "types": [
+      {
+        "t": "Adult-lifestyle bungalows",
+        "d": "In the Briar Hill community, attached and detached bungalows are often condominium property. Golf or courtyard outlook, walkout level, finished lower floor and what the corporation maintains, such as snow, lawns or roofs, are lined up before prices are."
+      },
+      {
+        "t": "Family homes near the plant",
+        "d": "Shift workers and suppliers' staff look for simple, well-kept houses. Subdivision sales are plentiful in Alliston, so the task is to filter them: builder, garage, second kitchen, and whether the vendor was relocating or an investor leaving."
+      },
+      {
+        "t": "Potato and cash-crop land",
+        "d": "Irrigation permits, water source, stone-free soil and storage with climate control distinguish potato ground from general field crops. Rotational rental between growers is common in the area, so rent evidence should be read with the crop in mind."
+      },
+      {
+        "t": "Main-street and industrial buildings",
+        "d": "Victoria Street in Alliston and the smaller strips in Beeton and Tottenham combine retail with flats above. Industrial premises serving the auto sector depend on power, loading and how easily another tenant could move in."
+      }
+    ],
+    "context": [
+      "The town dates only from the early 1990s, when Alliston, Beeton, Tottenham and Tecumseth Township were merged. Each centre had its own water system, street pattern and civic pride, and property data still reflects that. A buyer choosing Beeton for quiet is seldom the one choosing Alliston to walk to work. When sales run short, an appraiser may do better with Bond Head or Angus than with the next town inside the municipal border.",
+      "The Boyne and Nottawasaga rivers shape the land. Parts of central Alliston lie close to the Boyne, and the Nottawasaga Valley Conservation Authority can confirm whether a lot is inside a regulated area. South of Highway 9 lies another commuter belt, while Highway 89 brings weekend traffic past Alliston. Dependence on one large manufacturer is a characteristic of the local economy that a report may mention, but any effect on value must be shown by transactions and not by headlines."
+    ],
+    "faq": [
+      {
+        "q": "I am selling my Briar Hill bungalow to my daughter. Which comparables are fair?",
+        "a": "Other bungalows in the same community, matched for unit style, view and lower-level finish. Freehold houses in Alliston lack the maintenance package and the setting. The appraiser should also be told that the parties are related, so the intended use is properly stated."
+      },
+      {
+        "q": "Does being close to the Honda plant raise or reduce what a house is worth?",
+        "a": "Neither can be assumed. A short drive to work appeals to employees and landlords, whereas shift-change traffic on certain roads can deter others. An appraiser tests this with sales near the plant and across town, keeping house type and age constant."
+      },
+      {
+        "q": "We have forty acres outside Beeton with a rented field and a brick farmhouse. What will be looked at?",
+        "a": "The house and yard, the workable land and any bush or stream are considered in turn. Have the tax bill, tenant's name, crop history and tile map if one exists. Because soils change across a short distance, a field visit is worthwhile."
+      },
+      {
+        "q": "Is Tottenham compared with Bolton?",
+        "a": "Sometimes, as a cross-check, because commuters shop both. Bolton belongs to Caledon in Peel Region, with different services and a larger commercial base. Tottenham transactions should come first, followed by Beeton, and only then should an analyst step over the boundary."
+      }
+    ]
+  },
+  "fr": {
+    "name": "New Tecumseth",
+    "at": "à New Tecumseth",
+    "blurb": "Alliston, Beeton, Tottenham et les terres qui les relient : décrivez votre bien à New Tecumseth et trouvez un évaluateur indépendant pour une maison, un condo pour adultes, une ferme de pommes de terre ou un immeuble commercial.",
+    "market": "New Tecumseth réunit trois villes distinctes, et un évaluateur les traite rarement comme un seul marché. Alliston s’articule autour de l’usine d’assemblage de Honda Canada, qui soutient la demande de premières maisons et de logements locatifs, avec de vieilles maisons en brique près de la rivière Boyne au centre-ville. Tottenham, au sud, attire les navetteurs en direction de Bolton et du Grand Toronto, tandis que Beeton garde une ambiance de petit village avec des lots plus grands. Les terres sablonneuses autour d’Alliston sont réputées pour la pomme de terre : ventes de fermes, morcellements et transferts successoraux côtoient les mandats résidentiels.",
+    "areas": [
+      "Alliston",
+      "Beeton",
+      "Tottenham",
+      "Briar Hill",
+      "Nicolston",
+      "Thompsonville",
+      "Penville",
+      "Everett",
+      "Loretto",
+      "Colgan",
+      "Rosemont"
+    ],
+    "areasText": "Alliston concentre les commerces, l’hôpital et la plus large gamme de maisons, du petit locatif aux constructions neuves de l’ouest. Briar Hill, juste à l’est, s’organise autour du golf et d’une clientèle plus âgée. Beeton et Tottenham partagent des services, mais pas les acheteurs : Tottenham regarde vers Caledon et King. Everett, Loretto et Colgan relèvent d’Adjala-Tosorontio, et Nicolston, Thompsonville et Penville sont des carrefours ruraux où peu de ventes sont enregistrées.",
+    "types": [
+      {
+        "t": "Bungalows pour adultes",
+        "d": "À Briar Hill, les bungalows, attenants ou non, sont souvent en copropriété. Vue sur le golf ou la cour, sous-sol de plain-pied, finition et entretien assumé par l’association condominiale, comme la neige, la pelouse ou les toits, se comparent avant les prix."
+      },
+      {
+        "t": "Maisons familiales près de l’usine",
+        "d": "Les employés de quart et des fournisseurs cherchent des maisons simples et bien tenues. Les ventes abondent à Alliston : il faut donc les filtrer selon le constructeur, le garage, la seconde cuisine et la situation du vendeur, muté ou investisseur sortant."
+      },
+      {
+        "t": "Terres à pommes de terre et grandes cultures",
+        "d": "Permis d’irrigation, source d’eau, sol sans pierres et entrepôt à climat contrôlé distinguent la terre à pommes de terre. La location en rotation entre producteurs étant courante, un loyer se lit en tenant compte de la culture."
+      },
+      {
+        "t": "Rues principales et industrie",
+        "d": "La rue Victoria à Alliston et les petites artères de Beeton et de Tottenham associent commerces et logements. Les locaux industriels liés à l’automobile dépendent de l’électricité, des quais et de la facilité à trouver un autre locataire."
+      }
+    ],
+    "context": [
+      "La ville ne date que du début des années 1990, quand Alliston, Beeton, Tottenham et le canton de Tecumseth ont été fusionnés. Chaque centre avait son réseau d’eau, sa trame de rues et sa fierté, et les données immobilières en gardent la trace. Celui qui choisit Beeton pour le calme n’est guère celui qui veut marcher jusqu’à son travail à Alliston. Faute de ventes, on trouvera parfois mieux à Bond Head ou à Angus que dans la ville voisine de la même municipalité.",
+      "Les rivières Boyne et Nottawasaga façonnent le territoire. Une partie du centre d’Alliston se trouve près de la Boyne, et l’Office de protection de la nature de la vallée de la Nottawasaga peut confirmer si un lot est réglementé. La route 9 borde le sud, du côté des navetteurs, et la route 89 amène la circulation de fin de semaine. La dépendance envers un grand fabricant est un trait de l’économie locale qu’un rapport peut mentionner, mais tout effet sur la valeur doit se voir dans les transactions, pas dans les manchettes."
+    ],
+    "faq": [
+      {
+        "q": "Je vends mon bungalow de Briar Hill à ma fille. Quels comparables sont équitables?",
+        "a": "D’autres bungalows de la même communauté, assortis selon le style, la vue et la finition du sous-sol. Les maisons en pleine propriété d’Alliston n’offrent ni l’entretien inclus ni le même cadre. Signalez aussi le lien de parenté, afin que l’usage prévu du rapport soit bien indiqué."
+      },
+      {
+        "q": "La proximité de l’usine Honda augmente-t-elle ou réduit-elle la valeur?",
+        "a": "On ne peut présumer ni l’un ni l’autre. Un court trajet plaît aux employés et aux locateurs, alors que la circulation des changements de quart peut en rebuter d’autres. On le vérifie avec des ventes proches et éloignées de l’usine, à type et âge de maison constants."
+      },
+      {
+        "q": "Nous avons quarante acres près de Beeton, avec un champ loué et une maison de brique. Que regardera-t-on?",
+        "a": "La maison et sa cour, la terre cultivable, puis les boisés ou ruisseaux. Préparez le compte de taxes, le nom du locataire, l’historique des cultures et le plan de drainage s’il existe. Les sols changent sur de courtes distances, d’où l’intérêt d’une visite du champ."
+      },
+      {
+        "q": "Compare-t-on Tottenham à Bolton?",
+        "a": "Parfois, à titre de vérification, car les navetteurs magasinent aux deux endroits. Bolton fait partie de Caledon, dans la région de Peel, avec d’autres services et un plus grand pôle commercial. Les ventes de Tottenham passent en premier, puis celles de Beeton, avant de franchir la limite."
+      }
+    ]
+  }
+}

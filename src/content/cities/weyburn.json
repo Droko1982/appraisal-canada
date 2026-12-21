@@ -1,0 +1,126 @@
+{
+  "slug": "weyburn",
+  "province": "saskatchewan",
+  "region": "southern-saskatchewan",
+  "published": false,
+  "near": [
+    "estevan",
+    "regina",
+    "moose-jaw",
+    "yorkton",
+    "swift-current"
+  ],
+  "en": {
+    "name": "Weyburn",
+    "blurb": "Homes along the Souris River valley, Weyburn's downtown and highway commercial areas, inland grain terminals, and farmland and acreages out toward Nickle Lake: residential, commercial and agricultural valuations.",
+    "market": "Weyburn rests on two economies at once: grain and oilseed land whose crops move through large inland terminals beside the rail lines, and a long-running oil field to the southeast, toward Midale, where carbon dioxide has been injected for enhanced recovery. Housing demand follows both, so appraisers look closely at when a comparable sold relative to the energy cycle. The Souris River valley gives some older neighbourhoods their character, while newer subdivisions extend the city outward. Farm transfers, operating-loan refinancing, acreages near Nickle Lake and estate files on family homes make up much of the work.",
+    "areas": [
+      "Downtown",
+      "Signal Hill",
+      "The Creeks",
+      "North Weyburn",
+      "McTaggart",
+      "Yellow Grass",
+      "Griffin",
+      "Halbrite",
+      "Midale",
+      "Goodwater",
+      "Radville",
+      "Nickle Lake"
+    ],
+    "areasText": "Signal Hill, with its old water tower, looks over a compact city that can be crossed in minutes, so street and house quality count for more than commute. The Creeks is one of the newer residential addresses. North Weyburn is a small settlement on a former wartime air training site, separate from the city proper. Midale and Halbrite live close to the oil field, whereas Yellow Grass and Radville are farming communities where a tidy house may wait longer for the right buyer.",
+    "types": [
+      {
+        "t": "Family houses in the city",
+        "d": "Split-levels, bungalows and newer two-storeys make up the bulk of the stock. Attached garages, RV parking, finished basements and proximity to schools matter to oil-patch and farm families alike, while original windows and aging roofs usually show up as adjustments."
+      },
+      {
+        "t": "Grain land near the terminals",
+        "d": "Hauling distance to an elevator is a real cost, so location is judged partly in kilometres of road. Soil class, stones, salinity, wetlands and field shape follow. Surface leases for wells are itemized because they affect both income and farming patterns."
+      },
+      {
+        "t": "Shops and service yards",
+        "d": "Oilfield and agricultural contractors need gravelled yards, tall doors, sumps and heavy power. The best evidence may be other shop properties in southeast Saskatchewan, with attention to possible contamination and to how long a similar unit remained vacant."
+      }
+    ],
+    "context": [
+      "The Souris begins its long course not far north of here and flows through Weyburn before reaching Nickle Lake, the reservoir behind the city's water supply. Dykes protect low-lying districts, and the high water of 2011 is still within memory. A house behind a dyke is not the same as one on the hill, even if both stayed dry; flood mapping, foundation records and any insurance limits belong in the file. Heavy prairie clay adds the familiar question of basement movement.",
+      "Main routes to Regina, Estevan and the United States meet at the city, and the former Soo Line railway explains its position in the grain trade. Public work is found at the hospital, schools and college, balancing jobs in drilling, trucking and steel fabrication. In a busy oil year, rental houses fill with crews; in a quiet one, landlords compete. An appraiser asked about a revenue property therefore studies more than one year of leases before settling on a typical income."
+    ],
+    "faq": [
+      {
+        "q": "Is a home behind the Weyburn dyke considered flood-prone?",
+        "a": "The answer comes from current mapping and the property's history, not from the river's reputation. The appraiser identifies the zone, asks about past seepage and looks at how nearby homes have sold. Protective works reduce the risk, but a lender or insurer may still want details."
+      },
+      {
+        "q": "There are oil wells on our quarter. How does that change the appraisal?",
+        "a": "Surface leases bring annual income and take land out of production. Mineral rights may belong to someone else entirely. Provide the leases, payment records and site locations. The report normally covers surface land only, unless a specialist in mineral interests is also engaged."
+      },
+      {
+        "q": "Should a sale from the last oil boom be used for my house?",
+        "a": "Only with caution. If a very similar home sold at that time, it can help, but the appraiser must show how the local market has moved since then. More recent sales of slightly different houses often give better support than an old sale of an identical one."
+      },
+      {
+        "q": "My parents' farmhouse is empty. Can it be valued without the fields?",
+        "a": "Yes, if the parcel can be described clearly. The appraiser may assume a yard of a certain size with legal access, water and septic, and will state that assumption. Whether the subdivision can actually be approved is a question for the rural municipality."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Weyburn",
+    "at": "à Weyburn",
+    "blurb": "Maisons le long de la vallée de la rivière Souris, centre-ville et zones commerciales routières de Weyburn, terminaux céréaliers, terres agricoles et propriétés rurales vers le lac Nickle : évaluations résidentielles, commerciales et agricoles.",
+    "market": "Weyburn repose sur deux économies à la fois : des terres à céréales et à oléagineux, dont les récoltes passent par de grands terminaux intérieurs le long des voies ferrées, et un champ pétrolier exploité de longue date au sud-est, vers Midale, où l’on injecte du dioxyde de carbone pour la récupération assistée. La demande résidentielle suit l’une et l’autre ; on examine donc de près à quel moment du cycle énergétique un comparable s’est vendu. La vallée de la Souris donne leur caractère à certains quartiers anciens. Transferts de fermes, refinancement de prêts d’exploitation, propriétés rurales près du lac Nickle et successions constituent une grande part des mandats.",
+    "areas": [
+      "Centre-ville",
+      "Signal Hill",
+      "The Creeks",
+      "North Weyburn",
+      "McTaggart",
+      "Yellow Grass",
+      "Griffin",
+      "Halbrite",
+      "Midale",
+      "Goodwater",
+      "Radville",
+      "lac Nickle"
+    ],
+    "areasText": "Signal Hill et son vieux château d’eau dominent une ville compacte qu’on traverse en quelques minutes ; la rue et la maison comptent donc plus que le trajet. The Creeks est l’une des adresses résidentielles récentes. North Weyburn est un hameau établi sur un ancien site d’entraînement aérien de guerre, distinct de la ville. Midale et Halbrite vivent près du champ pétrolier, alors que Yellow Grass et Radville sont des communautés agricoles où une maison soignée peut attendre plus longtemps son acheteur.",
+    "types": [
+      {
+        "t": "Maisons familiales en ville",
+        "d": "Maisons à paliers, bungalows et maisons à étage plus récentes forment l’essentiel du parc. Garage attenant, stationnement pour véhicule récréatif, sous-sol fini et écoles proches comptent pour les familles du pétrole comme pour celles de la ferme ; fenêtres d’origine et toiture usée entraînent des ajustements."
+      },
+      {
+        "t": "Terres à grain près des terminaux",
+        "d": "La distance jusqu’au silo est un coût réel ; l’emplacement se juge donc en partie en kilomètres. Viennent ensuite la classe de sol, les pierres, la salinité, les milieux humides et la forme des champs. Les baux de surface pour puits sont détaillés, car ils touchent revenu et culture."
+      },
+      {
+        "t": "Ateliers et cours de service",
+        "d": "Entrepreneurs pétroliers et agricoles ont besoin de cours gravelées, de hautes portes, de puisards et d’une forte alimentation électrique. Les meilleures preuves viennent souvent d’autres ateliers du sud-est de la province, avec attention à la contamination et à la durée d’inoccupation."
+      }
+    ],
+    "context": [
+      "La Souris naît un peu au nord et traverse Weyburn avant d’atteindre le lac Nickle, réservoir d’eau de la ville. Des digues protègent les secteurs bas, et les hautes eaux de 2011 restent en mémoire. Une maison derrière une digue n’équivaut pas à une maison sur la colline, même si les deux sont restées au sec : cartographie, historique de la fondation et limites d’assurance ont leur place au dossier. L’argile lourde ajoute la question bien connue des mouvements de sous-sol.",
+      "Les routes vers Regina, Estevan et les États-Unis se croisent ici, et l’ancien chemin de fer Soo Line explique la place de la ville dans le commerce du grain. L’hôpital, les écoles et le collège équilibrent les emplois du forage, du camionnage et de la fabrication d’acier. Une bonne année pétrolière remplit les logements d’équipes de travail ; une année calme met les propriétaires en concurrence. Pour un immeuble à revenus, on étudie donc plus d’une année de baux avant de retenir un revenu typique."
+    ],
+    "faq": [
+      {
+        "q": "Une maison derrière la digue est-elle considérée comme inondable?",
+        "a": "La réponse vient de la cartographie actuelle et de l’historique de la propriété, pas de la réputation de la rivière. L’évaluateur repère la zone, s’informe des infiltrations passées et regarde les ventes voisines. La digue réduit le risque, mais un prêteur ou un assureur peut vouloir des précisions."
+      },
+      {
+        "q": "Il y a des puits de pétrole sur notre quart. Qu’est-ce que cela change?",
+        "a": "Les baux de surface rapportent un revenu annuel et retirent des acres de la production. Les droits miniers peuvent appartenir à quelqu’un d’autre. Fournissez baux, paiements et emplacements. Le rapport vise normalement la surface seulement, à moins qu’un spécialiste des droits miniers soit aussi mandaté."
+      },
+      {
+        "q": "Peut-on utiliser une vente du dernier boom pétrolier pour ma maison?",
+        "a": "Avec prudence. Si une maison très semblable s’est vendue alors, elle peut aider, mais il faut montrer comment le marché local a évolué depuis. Des ventes plus récentes de maisons un peu différentes appuient souvent mieux la conclusion qu’une vieille vente d’une maison identique."
+      },
+      {
+        "q": "La maison de ferme de mes parents est vide. Peut-on l’évaluer sans les champs?",
+        "a": "Oui, si la parcelle peut être clairement décrite. On peut supposer une cour d’une certaine superficie avec accès légal, eau et installation septique, et cette hypothèse sera écrite. Savoir si le morcellement serait approuvé relève de la municipalité rurale."
+      }
+    ]
+  }
+}

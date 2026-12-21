@@ -1,0 +1,137 @@
+{
+  "slug": "kingston",
+  "province": "ontario",
+  "region": "eastern-ontario",
+  "published": true,
+  "near": [
+    "prince-edward-county",
+    "belleville",
+    "brockville",
+    "smiths-falls",
+    "perth",
+    "prescott"
+  ],
+  "en": {
+    "name": "Kingston",
+    "blurb": "From historic limestone homes downtown to the west end, CFB Kingston and rural Frontenac, we match Kingston owners with a designated appraiser for houses, student rentals, condos and waterfront.",
+    "market": "Kingston's housing mix runs from heritage limestone houses in Sydenham Ward to postwar bungalows in Reddendale and newer subdivisions pushing toward Westbrook and Amherstview. Purpose-built and converted student rentals near Queen's and St. Lawrence College trade on income, so appraisers weigh rent rolls alongside comparable sales. Posting cycles at CFB Kingston, estates in long-held homes and cottages across rural Frontenac and the Rideau corridor create quite different assignments within a short drive.",
+    "areas": [
+      "Sydenham Ward",
+      "Williamsville",
+      "Portsmouth Village",
+      "Kingscourt",
+      "Strathcona Park",
+      "Reddendale",
+      "Bayridge",
+      "Westbrook",
+      "Barriefield",
+      "Greenwood Park",
+      "Glenburnie",
+      "Wolfe Island",
+      "Amherstview"
+    ],
+    "areasText": "Sydenham Ward combines heritage controls with a walk to campus and the lake. Williamsville has student houses and mid-rise apartments along Princess Street. Portsmouth is an old village absorbed by the city, and Barriefield, across the Cataraqui River, remains a tightly defined heritage setting. Reddendale and Bayridge lean toward families. Greenwood Park faces the military and eastern employment lands. Wolfe Island depends on a ferry, and Amherstview is in Loyalist Township, not the City of Kingston.",
+    "types": [
+      {
+        "t": "Limestone and brick heritage homes",
+        "d": "Thick walls do not guarantee low upkeep. The appraiser considers masonry, windows, drainage, additions and any permit limits. A restored Sydenham Ward house needs comparisons with similar workmanship; a suburban home clad in thin stone belongs in another conversation entirely."
+      },
+      {
+        "t": "Student houses near Queen's",
+        "d": "Bedroom count attracts investors, but only lawful bedrooms with proper exits should support the income. Leases, turnover, utility costs and condition are tested against both investor and owner-occupier sales, since a house may have value beyond its current student use."
+      },
+      {
+        "t": "Suburban houses in the west and east ends",
+        "d": "Bungalows, split-levels and recent two-storeys give the appraiser more direct matches. Lot backing, basement completion and access to the Waaban Crossing or Highway 401 can often explain differences that a simple price-per-square-foot figure would hide."
+      },
+      {
+        "t": "Lake, river and island property",
+        "d": "St. Lawrence exposure differs from sheltered water in the Cataraqui system. Ferry service affects daily life on Wolfe Island. Appraisers examine shoreline, road access, water supply and whether a place is truly usable in winter."
+      }
+    ],
+    "context": [
+      "Limestone is visible in Kingston's walls and also lies close beneath many yards. Excavating a basement, adding parking or replacing a septic system can be harder than the lawn suggests. Around the Inner Harbour, earlier rail and industrial uses may call for environmental questions before redevelopment potential is accepted. Regulated shorelines and creeks are mapped by the Cataraqui Region Conservation Authority. An owner should provide actual studies where available, not simply a broker's phrase such as \"great future site\".",
+      "Large institutions steady the city but do not produce one uniform clientele. Queen's, the hospitals, the Royal Military College, the base and correctional facilities bring professionals, students and relocating families into different price and housing choices. The 1998 amalgamation joined the older city with Kingston and Pittsburgh townships, leaving urban blocks and genuinely rural roads under one name. When an appraiser says \"Kingston comparable\", the useful follow-up is: which Kingston, and for which kind of buyer?"
+    ],
+    "faq": [
+      {
+        "q": "Will a student rental be appraised by the number of bedrooms?",
+        "a": "Bedrooms matter, but they are only one input. The appraiser checks legal occupancy, room sizes, common space, leases, expenses and nearby sales. A crowded layout may earn rent today and still worry a future buyer who must improve safety or turn it back into a family house."
+      },
+      {
+        "q": "Our house is in a heritage district. Can we ignore ordinary home sales?",
+        "a": "No, although the closest protected houses deserve priority. Unprotected period homes can show what buyers pay for age and location. The report then considers design limits, restoration quality and the difficulty of finding craftspeople, without assuming that a heritage plaque adds a fixed amount."
+      },
+      {
+        "q": "Does the Waaban Crossing change values on the east side?",
+        "a": "It improved the connection across the Cataraqui River, but the influence must be read in actual transactions. Some buyers save travel time; others focus on schools, base access or traffic. The appraiser compares sales from before and after its opening cautiously, allowing for wider market changes."
+      },
+      {
+        "q": "Can you use Amherstview sales for my west-end Kingston home?",
+        "a": "Yes, when style and buyer overlap, but Amherstview has its own municipality, taxes and services. An appraiser should explain that boundary and look first for suitable houses in Bayridge, Westbrook or Reddendale. Geographic closeness is evidence only when the market treats the locations as alternatives."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Kingston",
+    "at": "à Kingston",
+    "blurb": "Des maisons historiques en pierre calcaire du centre-ville à l’ouest, à la BFC Kingston et au Frontenac rural, nous mettons les propriétaires de Kingston en relation avec un évaluateur désigné : maisons, logements étudiants, condos et rives.",
+    "market": "Le parc immobilier de Kingston va des maisons patrimoniales en pierre calcaire du quartier Sydenham aux bungalows d’après-guerre de Reddendale et aux développements plus récents vers Westbrook et Amherstview. Les logements étudiants, construits à cette fin ou convertis, près de l’Université Queen’s et du Collège St. Lawrence se négocient selon le revenu : l’évaluateur désigné analyse alors les baux autant que les ventes comparables. Les mutations à la BFC Kingston, les successions et les chalets du Frontenac rural et du corridor Rideau créent des mandats très différents à courte distance.",
+    "areas": [
+      "Quartier Sydenham",
+      "Williamsville",
+      "Portsmouth Village",
+      "Kingscourt",
+      "Strathcona Park",
+      "Reddendale",
+      "Bayridge",
+      "Westbrook",
+      "Barriefield",
+      "Greenwood Park",
+      "Glenburnie",
+      "Île Wolfe",
+      "Amherstview"
+    ],
+    "areasText": "Le quartier Sydenham allie contraintes patrimoniales et marche vers le campus et le lac. Williamsville mêle maisons étudiantes et immeubles de moyenne hauteur le long de la rue Princess. Portsmouth est un ancien village absorbé par la ville; Barriefield, de l’autre côté de la rivière Cataraqui, demeure un ensemble patrimonial bien délimité. Reddendale et Bayridge penchent vers les familles. L’île Wolfe dépend d’un traversier, et Amherstview se trouve dans le canton de Loyalist, pas dans la Ville de Kingston.",
+    "types": [
+      {
+        "t": "Maisons patrimoniales de calcaire et de brique",
+        "d": "Des murs épais ne garantissent pas un entretien facile. L’évaluateur considère la maçonnerie, les fenêtres, le drainage, les ajouts et les limites aux permis. Une maison restaurée du quartier Sydenham se compare à un travail de même qualité, et non à une maison de banlieue au mince parement de pierre."
+      },
+      {
+        "t": "Maisons étudiantes près de Queen’s",
+        "d": "Le nombre de chambres attire les investisseurs, mais seules des chambres conformes, avec issues adéquates, devraient appuyer le revenu. Baux, roulement, services et état sont confrontés aux ventes à des investisseurs et à des occupants, car la maison peut valoir au-delà de son usage étudiant."
+      },
+      {
+        "t": "Maisons de banlieue à l’ouest et à l’est",
+        "d": "Bungalows, maisons à paliers et modèles récents à deux étages offrent des correspondances plus directes. Vue arrière, sous-sol fini et accès au pont Waaban ou à la 401 peuvent expliquer des écarts qu’un simple prix au pied carré dissimulerait."
+      },
+      {
+        "t": "Propriétés du lac, de la rivière et des îles",
+        "d": "L’exposition au Saint-Laurent diffère des eaux abritées du réseau Cataraqui. Le service de traversier rythme la vie sur l’île Wolfe. L’évaluateur examine la rive, l’accès routier, l’approvisionnement en eau et la possibilité réelle d’y vivre en hiver."
+      }
+    ],
+    "context": [
+      "Le calcaire se voit dans les murs de Kingston et se cache aussi sous bien des cours. Creuser un sous-sol, ajouter du stationnement ou remplacer une fosse septique peut être plus ardu que la pelouse ne le suggère. Autour de l’Inner Harbour, d’anciens usages ferroviaires et industriels soulèvent des questions environnementales avant qu’on accepte un potentiel de redéveloppement. L’office de protection de la nature de la région de Cataraqui cartographie les rives et ruisseaux réglementés. Mieux vaut fournir de vraies études qu’une formule d’annonce.",
+      "De grands établissements stabilisent la ville, sans produire une clientèle uniforme. L’Université Queen’s, les hôpitaux, le Collège militaire royal, la base et les pénitenciers amènent professionnels, étudiants et familles mutées vers des choix de logement distincts. La fusion de 1998 a réuni l’ancienne ville et les cantons de Kingston et de Pittsburgh, si bien que des rues urbaines et de vrais chemins ruraux portent le même nom. Quand on parle d’un « comparable de Kingston », la bonne question est : quel Kingston, et pour quel acheteur?"
+    ],
+    "faq": [
+      {
+        "q": "Une location étudiante s’évalue-t-elle selon le nombre de chambres?",
+        "a": "Les chambres comptent, mais ne suffisent pas. L’évaluateur vérifie l’occupation permise, la taille des pièces, les aires communes, les baux, les dépenses et les ventes voisines. Un plan surchargé peut rapporter aujourd’hui et inquiéter un futur acheteur."
+      },
+      {
+        "q": "Notre maison est dans un district patrimonial. Peut-on ignorer les ventes ordinaires?",
+        "a": "Non, même si les maisons protégées les plus proches ont priorité. Des maisons anciennes non protégées montrent ce que l’on paie pour l’âge et l’emplacement. Le rapport examine ensuite les limites de conception, la qualité de la restauration et la rareté des artisans, sans supposer qu’une plaque ajoute un montant fixe."
+      },
+      {
+        "q": "Le pont Waaban change-t-il les valeurs du côté est?",
+        "a": "Il a amélioré le lien par-dessus la rivière Cataraqui, mais son influence se lit dans les transactions réelles. Certains gagnent du temps; d’autres pensent aux écoles ou à l’accès à la base. L’évaluateur compare avec prudence les ventes d’avant et d’après l’ouverture."
+      },
+      {
+        "q": "Peut-on utiliser des ventes d’Amherstview pour ma maison de l’ouest de Kingston?",
+        "a": "Oui, si le style et la clientèle se recoupent, mais Amherstview a sa propre municipalité, ses taxes et ses services. L’évaluateur doit expliquer cette limite et chercher d’abord à Bayridge, Westbrook ou Reddendale. La proximité seule ne prouve rien."
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "slug": "newmarket",
+  "province": "ontario",
+  "region": "gta",
+  "published": false,
+  "near": [
+    "aurora",
+    "bradford-west-gwillimbury",
+    "georgina",
+    "richmond-hill",
+    "innisfil",
+    "markham"
+  ],
+  "en": {
+    "name": "Newmarket",
+    "blurb": "From Main Street and Fairy Lake to Stonehaven, Summerhill Estates, Glenway and the Davis Drive corridor, we introduce you to an independent appraiser for homes, condos, mixed-use buildings and offices in Newmarket.",
+    "market": "Newmarket is the administrative seat of York Region and home to the Southlake hospital, two employers that give it a working centre of its own. The historic Main Street area near Fairy Lake and the Holland River has brick commercial buildings with apartments above and older homes on irregular lots. Around it lie late twentieth-century neighbourhoods like Glenway and Summerhill Estates, and newer family subdivisions such as Stonehaven and Woodland Hill.",
+    "areas": [
+      "Main Street",
+      "Gorham–College Manor",
+      "Huron Heights",
+      "Bristol–London",
+      "Armitage",
+      "Summerhill Estates",
+      "Glenway Estates",
+      "Woodland Hill",
+      "Stonehaven",
+      "Copper Hills",
+      "Holland Landing",
+      "Sharon"
+    ],
+    "areasText": "The old centre is a patchwork: a renovated frame house, a triplex and a small medical office may be neighbours. Huron Heights and Bristol–London contain solid, practical houses from the decades after the war. On the west side, Glenway and Summerhill Estates have larger family homes. Stonehaven and Copper Hills, on the southeast edge, are newer again. Holland Landing and Sharon, in East Gwillimbury, become useful references when a Newmarket house has unusual acreage.",
+    "types": [
+      {
+        "t": "Family homes in later subdivisions",
+        "d": "Interior size differs less than condition and setting. A lot against the former Glenway golf lands, a hydro corridor or a trail deserves separate treatment. The appraiser also notes whether a finished basement was built as living space or as an independent apartment."
+      },
+      {
+        "t": "Older houses and small multiplexes",
+        "d": "Near Main Street and the hospital, some detached homes were split into units decades ago. Legal status, separate utilities, ceiling height and tenant turnover decide whether rental evidence should guide value or whether conversion back to a single home is more likely."
+      },
+      {
+        "t": "Condos and townhouses near Yonge and Davis",
+        "d": "The local inventory is limited and varied, with older low-rises, retirement-oriented buildings and recent projects near the rapidway. An appraiser may need Aurora or Richmond Hill evidence, but must account for the smaller pool of apartment buyers this far north."
+      },
+      {
+        "t": "Medical, office and mixed-use buildings",
+        "d": "Hospital proximity supports clinics and professional suites along Davis Drive. Parking count, elevator access, specialised plumbing and lease renewal terms are central. A former house used as an office may have another value if residential use can legally resume."
+      }
+    ],
+    "context": [
+      "Quaker settlers and a mill on the Holland River gave the town its start, and Fairy Lake is the old mill pond. The lower end of Main Street South is a heritage conservation district with nineteenth-century commercial blocks. That small-town form still controls value: laneways, shared walls, basements prone to dampness and apartments reached by steep stairs require a different inspection from a plaza on Yonge Street. The municipality has little vacant land left inside its borders, so infill and redevelopment have become the normal sources of new housing.",
+      "The east branch of the Holland River runs north through the centre, and the Lake Simcoe Region Conservation Authority regulates its flood plain and other sensitive land. A property may show only a corner of its lot within the mapped area, yet that corner could be where an owner hoped to build. Shopping around Upper Canada Mall, regional offices on Yonge Street and the hospital on Davis Drive form three separate activity nodes. Homes between them trade convenience for traffic, and buyers do not all weigh that the same way."
+    ],
+    "faq": [
+      {
+        "q": "Are Aurora sales acceptable for my Newmarket house?",
+        "a": "They may be, particularly near the shared boundary, where Stonehaven and parts of Aurora attract similar families. The appraiser should not assume equal prices. Lot size, school area, age and commuting route need to be checked, with Newmarket evidence carrying the most weight when it is available."
+      },
+      {
+        "q": "I want to value a triplex near Southlake. What records matter most?",
+        "a": "A current rent roll, leases, utility arrangements, repair history and proof of the permitted number of units. The appraiser will compare actual and market rents and examine expenses. A strong location cannot compensate for units that have no clear legal status."
+      },
+      {
+        "q": "Did losing the golf course affect every home in Glenway?",
+        "a": "No. A house that once backed onto a fairway has a different history from one on an interior street. The analysis should look at what lies behind the property today, privacy, any new construction and sales completed after buyers knew about the change."
+      },
+      {
+        "q": "What should an owner on Main Street show the appraiser?",
+        "a": "Bring the leases for shop and apartments, fire inspection papers, heritage approvals, a floor plan and a list of repairs to brickwork, roof and wiring. Access to the basement and rear lane is useful too. These details often explain more than the renovated storefront."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Newmarket",
+    "at": "à Newmarket",
+    "blurb": "De la rue Main et du lac Fairy à Stonehaven, Summerhill Estates, Glenway et Davis Drive, nous vous présentons un évaluateur indépendant pour une maison, un condo, un immeuble mixte ou un bureau à Newmarket.",
+    "market": "Newmarket est le siège administratif de la région de York et accueille l’hôpital Southlake, deux employeurs qui lui donnent une vie propre. Le secteur historique de la rue Main, près du lac Fairy et de la rivière Holland, compte des immeubles commerciaux en brique avec logements à l’étage et des maisons anciennes sur des terrains irréguliers. Autour se trouvent des quartiers de la fin du XXe siècle comme Glenway et Summerhill Estates, ainsi que des lotissements familiaux plus récents comme Stonehaven et Woodland Hill.",
+    "areas": [
+      "Rue Main",
+      "Gorham–College Manor",
+      "Huron Heights",
+      "Bristol–London",
+      "Armitage",
+      "Summerhill Estates",
+      "Glenway Estates",
+      "Woodland Hill",
+      "Stonehaven",
+      "Copper Hills",
+      "Holland Landing",
+      "Sharon"
+    ],
+    "areasText": "Le vieux centre est une mosaïque : maison de bois rénovée, triplex et petit cabinet médical peuvent être voisins. Huron Heights et Bristol–London réunissent des maisons solides et pratiques bâties dans les décennies d’après-guerre. À l’ouest, Glenway et Summerhill Estates comptent de plus grandes résidences familiales. Stonehaven et Copper Hills, au sud-est, sont plus récents encore. Holland Landing et Sharon, à East Gwillimbury, deviennent des repères utiles quand une maison de Newmarket a un terrain hors norme.",
+    "types": [
+      {
+        "t": "Maisons familiales des lotissements récents",
+        "d": "La superficie varie moins que l’état et l’emplacement. Un lot donnant sur les anciens terrains de golf de Glenway, un corridor électrique ou un sentier mérite un traitement distinct. L’évaluateur note aussi si le sous-sol fini est une pièce de vie ou un logement indépendant."
+      },
+      {
+        "t": "Maisons anciennes et petits multiplex",
+        "d": "Près de la rue Main et de l’hôpital, des maisons ont été divisées il y a des décennies. Statut légal, services distincts, hauteur des plafonds et roulement des locataires disent si les loyers doivent guider la valeur ou si un retour à l’unifamiliale est plus probable."
+      },
+      {
+        "t": "Condos et rangées près de Yonge et Davis",
+        "d": "L’offre locale est restreinte et variée : petits immeubles anciens, bâtiments prisés des retraités et projets récents près de la voie d’autobus rapides. Des ventes d’Aurora ou de Richmond Hill peuvent aider, en tenant compte du bassin plus réduit d’acheteurs d’appartements."
+      },
+      {
+        "t": "Cabinets, bureaux et immeubles mixtes",
+        "d": "La proximité de l’hôpital soutient les cliniques le long de Davis Drive. Stationnement, ascenseur, plomberie spécialisée et options de renouvellement sont essentiels. Une ancienne maison devenue bureau peut avoir une autre valeur si l’usage résidentiel peut légalement reprendre."
+      }
+    ],
+    "context": [
+      "Des colons quakers et un moulin sur la rivière Holland sont à l’origine de la ville, et le lac Fairy est l’ancien étang du moulin. Le bas de la rue Main Sud est un district de conservation du patrimoine aux immeubles commerciaux du XIXe siècle. Ruelles, murs communs, sous-sols humides et logements au bout d’escaliers raides exigent une autre inspection qu’un centre commercial de la rue Yonge. Comme il reste peu de terrains vacants dans les limites municipales, les nouveaux logements viennent surtout de l’insertion et du réaménagement.",
+      "La branche est de la rivière Holland traverse le centre vers le nord, et l’office de protection de la nature de la région du lac Simcoe réglemente sa plaine inondable et d’autres milieux sensibles. Parfois, seul un coin du lot figure sur la carte, mais c’est justement là que le propriétaire voulait bâtir. Upper Canada Mall, les bureaux régionaux de la rue Yonge et l’hôpital de Davis Drive forment trois pôles d’activité. Entre eux, les maisons échangent commodité contre circulation, et tous les acheteurs n’y accordent pas le même poids."
+    ],
+    "faq": [
+      {
+        "q": "Des ventes d’Aurora sont-elles acceptables pour ma maison de Newmarket?",
+        "a": "Oui, dans certains cas, surtout près de la limite commune, où Stonehaven et une partie d’Aurora attirent des familles semblables. Les prix ne sont pas présumés égaux : lot, école, âge et trajet se vérifient, et les preuves de Newmarket pèsent davantage lorsqu’elles existent."
+      },
+      {
+        "q": "Je veux faire évaluer un triplex près de Southlake. Quels documents comptent le plus?",
+        "a": "La liste à jour des loyers, les baux, le partage des services publics, l’historique des réparations et la preuve du nombre de logements permis. L’évaluateur compare loyers réels et loyers du marché. Un bon emplacement ne compense pas des logements au statut incertain."
+      },
+      {
+        "q": "La fermeture du golf a-t-elle touché toutes les maisons de Glenway?",
+        "a": "Non. Une maison qui donnait sur une allée du parcours n’a pas la même histoire qu’une autre sur une rue intérieure. L’analyse porte sur ce qui se trouve derrière aujourd’hui, l’intimité, les constructions nouvelles et les ventes conclues une fois le changement connu."
+      },
+      {
+        "q": "Qu’est-ce qu’un propriétaire de la rue Main devrait montrer à l’évaluateur?",
+        "a": "Les baux du commerce et des logements, les papiers d’inspection incendie, les autorisations patrimoniales et la liste des travaux de maçonnerie, de toiture et de câblage. Donnez aussi accès au sous-sol et à la ruelle."
+      }
+    ]
+  }
+}

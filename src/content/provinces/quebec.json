@@ -1,0 +1,22 @@
+{
+  "slug": "quebec",
+  "en": {
+    "name": "Quebec",
+    "at": "in Quebec",
+    "intro": "Montréal plexes, divided and undivided co-ownership, suburban bungalows and heritage houses each call for their own comparables. Start with your city.",
+    "note": "In Quebec, municipal assessment rolls show the “real value” of each property, meaning its exchange value in a free and open market, and they are updated every three years for taxation. A roll value is the product of a mass exercise tied to a past reference date, so it does not replace an appraisal of one specific property for a loan, a separation or a succession. Two documents save time when an appraiser is engaged here: the certificate of location and, for a condo, the declaration of co-ownership."
+  },
+  "fr": {
+    "name": "Québec",
+    "at": "au Québec",
+    "intro": "Plex montréalais, copropriété divise ou indivise, bungalow de banlieue, maison patrimoniale : chacun demande ses propres comparables. Commencez par votre ville.",
+    "note": "Au Québec, le rôle d’évaluation foncière indique la « valeur réelle » de chaque propriété, soit sa valeur d’échange sur un marché libre et ouvert à la concurrence, et il est mis à jour tous les trois ans aux fins de taxation. Cette valeur résulte d’un exercice de masse lié à une date de référence passée. Elle ne remplace donc pas l’évaluation d’une propriété précise pour un prêt, une séparation ou une succession. Deux documents font gagner du temps à l’évaluateur : le certificat de localisation et, pour un condo, la déclaration de copropriété."
+  },
+  "sources": [
+    {
+      "en": "Gouvernement du Québec, municipal property assessment (in French)",
+      "fr": "Gouvernement du Québec, À propos de l’évaluation foncière municipale",
+      "url": "https://www.quebec.ca/habitation-territoire/information-fonciere/evaluation-fonciere/a-propos"
+    }
+  ]
+}

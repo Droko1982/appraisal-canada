@@ -1,0 +1,132 @@
+{
+  "slug": "kitchener-waterloo",
+  "province": "ontario",
+  "region": "waterloo-hamilton",
+  "published": true,
+  "near": [
+    "cambridge",
+    "guelph",
+    "milton",
+    "hamilton",
+    "burlington",
+    "brampton",
+    "london"
+  ],
+  "en": {
+    "name": "Kitchener–Waterloo",
+    "blurb": "From uptown Waterloo and downtown Kitchener along the ION line to Laurelwood, Doon and Stanley Park: condos, student rentals, family homes and commercial property in Kitchener and Waterloo.",
+    "market": "Kitchener and Waterloo's valuation questions rarely repeat: purpose-built student housing near the two universities is analyzed on per-bed income, while the ION light rail line has concentrated intensification along the King Street spine from downtown Kitchener into uptown Waterloo. Victoria Park's Victorian homes and the Mennonite farmland around Elmira, St. Jacobs and New Hamburg draw on entirely separate evidence, as do new-build purchases in Doon South and Vista Hills financed through progress advances.",
+    "areas": [
+      "Uptown Waterloo",
+      "Northdale",
+      "Westmount",
+      "Beechwood",
+      "Laurelwood",
+      "Eastbridge",
+      "Downtown Kitchener",
+      "Victoria Park",
+      "Forest Heights",
+      "Stanley Park",
+      "Doon South",
+      "Bridgeport",
+      "Elmira",
+      "St. Jacobs"
+    ],
+    "areasText": "Two city halls govern what feels like one built-up area, and the boundary is easy to miss on the ground. Westmount spans mature, treed streets; Beechwood and Laurelwood are planned communities on Waterloo's west side; Forest Heights and Stanley Park gave Kitchener much of its later twentieth-century family housing. Northdale has shifted from bungalows to student buildings. Bridgeport keeps the texture of an old river village, and Elmira and St. Jacobs belong to Woolwich Township, with small-town lots and farms at the edge.",
+    "types": [
+      {
+        "t": "Student condos and rental blocks",
+        "d": "Units near the University of Waterloo and Wilfrid Laurier are often furnished, multi-bedroom and sold to investors. Management contracts, condominium fees, rent guarantees and turnover are examined, since an ordinary two-bedroom condo uptown may have the same floor area yet a different audience."
+      },
+      {
+        "t": "Core condos and lofts",
+        "d": "Downtown Kitchener combines new towers with former industrial buildings converted to homes. Ceiling height, parking, exposure, storage and distance to an ION stop separate one suite from another, and a loft in a true factory building seldom has a perfect match in a tower next door."
+      },
+      {
+        "t": "Detached houses by era",
+        "d": "Wartime and early postwar houses in St. Mary's, side-splits in Stanley Park and recent two-storeys in Doon differ in layout, garages and basement potential. Accessory suites and backyard units may be part of the inspection, so their permits and separate entrances need documenting."
+      }
+    ],
+    "context": [
+      "The local economy joins insurance offices, technology firms, manufacturing, two universities and Conestoga College's main campus in Doon. Old industry left a visible legacy: button, rubber, furniture and leather factories close to the rail line have found new lives as offices and lofts. Such sites may carry environmental histories, and an appraiser will state what has been assumed when no assessment report is available. Meanwhile, single houses beside the light rail corridor can have more value to an assembler than to a family.",
+      "Heritage districts on the Kitchener side include Victoria Park, St. Mary's, the Civic Centre neighbourhood and Upper Doon; in Waterloo, MacGregor-Albert is the residential one. Natural limits matter as well. The Grand River passes Bridgeport and Doon, with floodplain land regulated by the Grand River Conservation Authority, and the Waterloo Moraine to the west feeds municipal wells, which influences what may be built above it. Regional planning has long separated urban growth from the farm belt, so a field near a subdivision is not automatically future housing."
+    ],
+    "faq": [
+      {
+        "q": "Does an ION station around the corner raise the value of my house?",
+        "a": "It may, in two ways: easier commuting for a resident, or redevelopment interest where zoning allows more density. The second depends on lot size, planning rules and neighbouring parcels. An appraiser tests both against sales near other stops instead of applying a flat transit premium."
+      },
+      {
+        "q": "I bought a furnished five-bedroom student unit in Northdale. What will it be compared with?",
+        "a": "First with resales in the same building or in others run on the same model, then with their actual rents and expenses. Family condos are poor evidence because purchasers want different things. Furniture and any rental guarantee are identified separately from the real estate."
+      },
+      {
+        "q": "We are separating and own a new home in Doon that still has builder items outstanding. Can it be valued?",
+        "a": "Yes, as of a specific date and condition. The appraiser notes missing grading, driveway, decks or interior finishes and looks at resales of comparable models rather than relying solely on the builder's price list. Keep the purchase agreement, upgrade sheet and warranty correspondence handy."
+      },
+      {
+        "q": "Is a farm property near St. Jacobs treated like other rural real estate?",
+        "a": "The method is the same, but the setting is particular. Mennonite farms may have lanes, second dwellings, workshops or limited electrical systems that mainstream buyers would change. Land quality, permitted on-farm businesses and livestock setbacks also figure in the analysis."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Kitchener–Waterloo",
+    "at": "à Kitchener–Waterloo",
+    "blurb": "Du secteur uptown de Waterloo et du centre-ville de Kitchener le long du train léger ION jusqu’à Laurelwood, Doon et Stanley Park : condos, logements étudiants, maisons familiales et propriétés commerciales à Kitchener et à Waterloo.",
+    "market": "À Kitchener et à Waterloo, deux mandats se ressemblent rarement : les résidences construites expressément pour les étudiants près des deux universités s’analysent au revenu par chambre, tandis que le train léger ION a concentré la densification le long de la rue King. Les maisons victoriennes de Victoria Park et les terres mennonites d’Elmira, de St. Jacobs et de New Hamburg reposent sur des preuves de marché tout autres, comme les constructions neuves de Doon South et de Vista Hills financées par avances progressives.",
+    "areas": [
+      "Uptown Waterloo",
+      "Northdale",
+      "Westmount",
+      "Beechwood",
+      "Laurelwood",
+      "Eastbridge",
+      "Centre-ville de Kitchener",
+      "Victoria Park",
+      "Forest Heights",
+      "Stanley Park",
+      "Doon South",
+      "Bridgeport",
+      "Elmira",
+      "St. Jacobs"
+    ],
+    "areasText": "Deux hôtels de ville administrent ce qui ressemble à une seule agglomération, et la limite passe facilement inaperçue. Westmount aligne des rues matures et ombragées; Beechwood et Laurelwood sont des quartiers planifiés de l’ouest de Waterloo; Forest Heights et Stanley Park ont fourni à Kitchener une bonne part de ses maisons familiales de la fin du XXe siècle. Northdale est passé des bungalows aux immeubles étudiants. Bridgeport garde l’allure d’un vieux village de rivière; Elmira et St. Jacobs, dans le canton de Woolwich, mêlent petits lots et fermes voisines.",
+    "types": [
+      {
+        "t": "Condos étudiants et immeubles locatifs",
+        "d": "Près des deux universités, les unités sont souvent meublées, à plusieurs chambres et vendues à des investisseurs. On examine contrat de gestion, frais de condo, garanties de loyer et roulement : un condo ordinaire de même superficie s’adresse à une tout autre clientèle."
+      },
+      {
+        "t": "Condos et lofts du centre",
+        "d": "Le centre-ville de Kitchener combine tours neuves et anciens bâtiments industriels convertis en logements. Hauteur des plafonds, stationnement, orientation, rangement et distance d’un arrêt ION distinguent les unités, et un loft dans une véritable usine trouve rarement son équivalent exact dans la tour voisine."
+      },
+      {
+        "t": "Maisons unifamiliales selon l’époque",
+        "d": "Les maisons du temps de guerre de St. Mary’s, les maisons à paliers de Stanley Park et les deux-étages récents de Doon diffèrent par le plan, le garage et le potentiel du sous-sol. Un logement accessoire ou un pavillon de jardin peut s’ajouter à l’inspection : permis et entrée distincte doivent être documentés."
+      }
+    ],
+    "context": [
+      "L’économie locale réunit assureurs, entreprises technologiques, fabricants, deux universités et le campus principal du Collège Conestoga à Doon. L’ancienne industrie a laissé des traces : des fabriques de boutons, de caoutchouc, de meubles et de cuir, près de la voie ferrée, sont devenues bureaux et lofts. Leur passé environnemental oblige parfois l’évaluateur à préciser ses hypothèses, faute de rapport. Le long du train léger, une simple maison peut valoir davantage pour un assembleur de terrains que pour une famille.",
+      "Du côté de Kitchener, les districts patrimoniaux comprennent Victoria Park, St. Mary’s, le secteur Civic Centre et Upper Doon; à Waterloo, MacGregor-Albert est le district résidentiel. La rivière Grand longe Bridgeport et Doon, avec une plaine inondable régie par l’office de protection de la nature de la rivière Grand, et la moraine de Waterloo, à l’ouest, alimente les puits municipaux, ce qui influence les constructions permises. La planification régionale sépare depuis longtemps la ville de la ceinture agricole : un champ voisin d’un lotissement n’est pas forcément un futur quartier."
+    ],
+    "faq": [
+      {
+        "q": "Une station ION au coin de la rue augmente-t-elle la valeur de ma maison?",
+        "a": "C’est possible, de deux façons : des déplacements plus faciles pour l’occupant, ou un intérêt de redéveloppement là où le zonage permet plus de densité. Ce second effet dépend du lot, de l’urbanisme et des parcelles voisines. L’évaluateur vérifie les deux à partir de ventes près d’autres arrêts, sans prime fixe."
+      },
+      {
+        "q": "J’ai acheté une unité étudiante meublée de cinq chambres à Northdale. À quoi sera-t-elle comparée?",
+        "a": "D’abord aux reventes du même immeuble ou d’immeubles exploités de la même manière, puis à leurs loyers et dépenses réels. Les condos familiaux sont de mauvais repères, car leurs acheteurs cherchent autre chose. Les meubles et toute garantie de loyer sont distingués de l’immeuble."
+      },
+      {
+        "q": "Nous nous séparons et notre maison neuve de Doon n’est pas tout à fait terminée. Peut-on l’évaluer?",
+        "a": "Oui, à une date et dans un état précis. L’évaluateur note le nivellement, l’entrée, les terrasses ou les finitions manquantes et regarde la revente de modèles comparables, pas seulement la liste de prix du constructeur. Gardez le contrat, la liste des options et les échanges sur la garantie."
+      },
+      {
+        "q": "Une ferme près de St. Jacobs est-elle traitée comme toute autre propriété rurale?",
+        "a": "La méthode est la même, mais le milieu est particulier. Une ferme mennonite peut avoir des allées, une deuxième habitation, un atelier ou une installation électrique limitée que d’autres acheteurs modifieraient. Qualité de la terre, commerces permis à la ferme et distances d’élevage font aussi partie de l’analyse."
+      }
+    ]
+  }
+}

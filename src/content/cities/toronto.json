@@ -1,0 +1,139 @@
+{
+  "slug": "toronto",
+  "province": "ontario",
+  "region": "gta",
+  "published": true,
+  "near": [
+    "north-york",
+    "etobicoke",
+    "scarborough",
+    "mississauga",
+    "vaughan",
+    "markham"
+  ],
+  "en": {
+    "name": "Toronto",
+    "blurb": "From downtown condos and Victorian rows to homes in East York, North York, Scarborough and Etobicoke, we match owners, executors and lawyers with independent appraisers for residential and commercial property in Toronto.",
+    "market": "Valuation in Toronto turns on unit-level detail: two comparable-looking condos in CityPlace or along the Yonge corridor can differ by floor, exposure, locker and parking. Older neighbourhoods raise separate questions, such as Edwardian semis in Riverdale and the Annex, postwar bungalows in Scarborough rebuilt as two-storey homes, and laneway or garden suites added behind existing houses. Properties bought decades ago often need a value at a past date for a divorce, an estate or a capital gain.",
+    "areas": [
+      "The Annex",
+      "Riverdale",
+      "Leslieville",
+      "The Beaches",
+      "Cabbagetown",
+      "Rosedale",
+      "Forest Hill",
+      "Leaside",
+      "East York",
+      "High Park",
+      "Roncesvalles",
+      "The Junction",
+      "Liberty Village",
+      "CityPlace"
+    ],
+    "areasText": "Comparables rarely travel far here. A Leslieville semi with no parking, a Leaside detached with a private drive and a Junction house near the rail corridor can sit on similar lots and still attract different buyers. Rosedale and Cabbagetown add heritage controls. Liberty Village and CityPlace are almost entirely condominium. East York keeps many modest bungalows on lots large enough to tempt builders, so an appraiser there often has to test the site as well as the house.",
+    "types": [
+      {
+        "t": "High-rise condominiums",
+        "d": "The best evidence is usually in the same tower. The appraiser adjusts for floor height, view, balcony, layout and an owned parking space or locker, then looks at monthly fees, any special assessment and planned construction that could block the outlook."
+      },
+      {
+        "t": "Victorian and Edwardian semis and rows",
+        "d": "Party walls, narrow lots and mutual driveways are the norm. Underpinned basements, rear additions, older wiring and the quality of past renovations separate houses that look identical from the sidewalk. Interior inspection carries more weight than any street-level comparison."
+      },
+      {
+        "t": "Multiplexes and converted houses",
+        "d": "Many large old houses contain two, three or more units. Rents in place, separate entrances and meters, fire separation and evidence that the units were legally created all matter, because an income approach is only as good as the units behind it."
+      },
+      {
+        "t": "Co-operative and co-ownership apartments",
+        "d": "Some mid-century buildings are owned through shares or an undivided interest instead of condominium title. Financing choices are narrower and fees may include property tax, so a sale in the condo next door needs adjustment or may not be usable."
+      }
+    ],
+    "context": [
+      "The present city dates from 1998, when the former Toronto, York, East York, North York, Scarborough and Etobicoke were merged. Each had its own lot pattern and building habits, and those differences still show in the sales record. A map drawn around a postal code can therefore mix two unrelated housing stocks. Good reports explain why the search stopped at a certain street, ravine or rail line, and what adjustment was made when it had to cross one.",
+      "The Don and Humber valleys and their side ravines cut through many residential blocks. Backing onto one brings privacy and trees, but steep slopes, protected vegetation and regulated land can shrink the part of a lot that is usable or buildable. Heritage conservation districts such as Cabbagetown, Rosedale and Harbord Village add review of exterior changes. In the core, office conversions and evolving zoning make highest and best use a real question for small commercial buildings."
+    ],
+    "faq": [
+      {
+        "q": "Does a laneway or garden suite add its full construction cost to value?",
+        "a": "Not automatically. The appraiser looks at what buyers paid for houses with a finished suite nearby, the rent it can earn, the yard or garage lost, and the permits. Cost is one reference point, but the market may recognise more or less than was spent."
+      },
+      {
+        "q": "My condo building has very few recent sales. What happens then?",
+        "a": "The search widens to towers of similar age, quality and location, ideally within walking distance. The report should show how amenities, fees and floor plans compare. Older sales in your own building can still help when adjusted for the change in market conditions."
+      },
+      {
+        "q": "Can a Toronto house be valued as of the date a parent died years ago?",
+        "a": "Yes. In a retrospective appraisal, the appraiser relies on sales from around that date and on the condition of the house at that time. Old photographs, listings, permits and renovation invoices help separate later improvements from what existed then."
+      },
+      {
+        "q": "How is street parking treated compared with a private space?",
+        "a": "A licensed front pad, a garage off the lane and a street permit are different things. In dense areas such as Riverdale or Roncesvalles, the appraiser compares sales with and without on-site parking and checks whether a front pad is actually authorized."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Toronto",
+    "at": "à Toronto",
+    "blurb": "Des condos du centre-ville et des rangées victoriennes aux maisons d’East York, North York, Scarborough et Etobicoke, nous mettons propriétaires, exécuteurs testamentaires et avocats en relation avec des évaluateurs indépendants pour les propriétés résidentielles et commerciales de Toronto.",
+    "market": "À Toronto, l’évaluation se joue dans le détail : deux condos d’apparence semblable à CityPlace ou le long de la rue Yonge peuvent différer par l’étage, l’orientation, le rangement et le stationnement. Les quartiers anciens posent d’autres questions : jumelés édouardiens de Riverdale et de l’Annex, bungalows d’après-guerre de Scarborough reconstruits sur deux étages, logements de ruelle ou de jardin ajoutés derrière la maison. Pour une propriété achetée il y a des décennies, un divorce, une succession ou un gain en capital demande souvent une valeur à une date passée.",
+    "areas": [
+      "The Annex",
+      "Riverdale",
+      "Leslieville",
+      "The Beaches",
+      "Cabbagetown",
+      "Rosedale",
+      "Forest Hill",
+      "Leaside",
+      "East York",
+      "High Park",
+      "Roncesvalles",
+      "The Junction",
+      "Liberty Village",
+      "CityPlace"
+    ],
+    "areasText": "Ici, un bon comparable se trouve rarement loin. Un jumelé sans stationnement à Leslieville, une maison isolée avec allée privée à Leaside et une maison près des voies ferrées dans The Junction n’attirent pas les mêmes acheteurs, même sur des terrains semblables. Rosedale et Cabbagetown ajoutent des contrôles patrimoniaux. Liberty Village et CityPlace sont presque entièrement en copropriété. À East York, bien des bungalows modestes occupent des lots qui intéressent les constructeurs : il faut analyser le terrain autant que la maison.",
+    "types": [
+      {
+        "t": "Condos en tour",
+        "d": "Les meilleures preuves viennent souvent du même immeuble. L’évaluateur ajuste selon l’étage, la vue, le balcon, le plan, la case de stationnement ou le casier, puis examine les frais mensuels, toute cotisation spéciale et les chantiers prévus qui pourraient boucher la vue."
+      },
+      {
+        "t": "Jumelés et rangées victoriens ou édouardiens",
+        "d": "Murs mitoyens, terrains étroits et allées partagées sont la règle. Sous-sol excavé, agrandissement arrière, vieux câblage et qualité des rénovations distinguent des maisons identiques vues du trottoir. La visite intérieure compte plus que la comparaison de façades."
+      },
+      {
+        "t": "Multiplex et maisons converties",
+        "d": "Beaucoup de grandes maisons anciennes abritent deux, trois logements ou plus. Loyers en vigueur, entrées et compteurs distincts, séparations coupe-feu et preuve de la légalité des logements sont essentiels : l’approche par le revenu ne vaut que ce que valent les unités."
+      },
+      {
+        "t": "Coopératives et copropriétés indivises",
+        "d": "Certains immeubles du milieu du XXe siècle se détiennent par actions ou en parts indivises. Le financement y est plus restreint et les frais incluent parfois l’impôt foncier. La vente d’un condo voisin doit donc être ajustée, ou écartée."
+      }
+    ],
+    "context": [
+      "La ville actuelle date de 1998, année de la fusion de l’ancienne Toronto avec York, East York, North York, Scarborough et Etobicoke. Chacune avait son lotissement et ses façons de bâtir, et ces écarts se lisent encore dans les ventes. Un périmètre tracé autour d’un code postal peut donc mêler deux parcs immobiliers sans rapport. Un bon rapport explique pourquoi la recherche s’arrête à telle rue, à tel ravin ou à telle voie ferrée, et l’ajustement fait quand il a fallu les franchir.",
+      "Les vallées du Don et de la Humber et leurs ravins traversent de nombreux îlots résidentiels. Un terrain adossé à un ravin offre intimité et arbres, mais les pentes, la végétation protégée et les zones réglementées peuvent réduire la portion utilisable ou constructible. Les districts patrimoniaux comme Cabbagetown, Rosedale et Harbord Village encadrent les travaux extérieurs. Au centre, la conversion de bureaux et l’évolution du zonage font de l’usage le meilleur et le plus profitable une vraie question pour les petits immeubles commerciaux."
+    ],
+    "faq": [
+      {
+        "q": "Un logement de ruelle ajoute-t-il à la valeur tout ce qu’il a coûté?",
+        "a": "Pas forcément. L’évaluateur regarde les ventes voisines de maisons dotées d’un tel logement, le loyer possible, la cour ou le garage sacrifié et les permis. Le coût est un repère parmi d’autres : le marché peut reconnaître plus ou moins que la dépense."
+      },
+      {
+        "q": "Il y a eu très peu de ventes récentes dans ma tour. Comment procède-t-on?",
+        "a": "La recherche s’élargit à des tours d’âge, de qualité et d’emplacement comparables, idéalement à distance de marche. Le rapport compare services, frais et plans. Une vente plus ancienne dans votre immeuble reste utile si elle est ajustée à l’évolution du marché."
+      },
+      {
+        "q": "Peut-on évaluer une maison torontoise à la date du décès d’un parent, il y a des années?",
+        "a": "Oui, au moyen d’une évaluation rétrospective fondée sur les ventes de l’époque et sur l’état de la maison à ce moment. Photos, anciennes annonces, permis et factures aident à distinguer les travaux faits depuis de ce qui existait alors."
+      },
+      {
+        "q": "Le permis de stationnement sur rue vaut-il une place privée?",
+        "a": "Non, ce sont des choses distinctes. Dans les secteurs denses comme Riverdale ou Roncesvalles, l’évaluateur compare des ventes avec et sans place sur le terrain, garage de ruelle compris, et vérifie si une case aménagée en façade est bel et bien autorisée."
+      }
+    ]
+  }
+}

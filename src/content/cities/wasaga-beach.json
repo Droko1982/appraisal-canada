@@ -1,0 +1,129 @@
+{
+  "slug": "wasaga-beach",
+  "province": "ontario",
+  "region": "simcoe",
+  "published": false,
+  "near": [
+    "essa",
+    "barrie",
+    "the-blue-mountains",
+    "new-tecumseth",
+    "innisfil",
+    "orillia"
+  ],
+  "en": {
+    "name": "Wasaga Beach",
+    "blurb": "From the beach areas along Nottawasaga Bay to River Road on the Nottawasaga River and the newer subdivisions inland, connect with an independent appraiser for a year-round home, cottage, condo or business in Wasaga Beach.",
+    "market": "Wasaga Beach has shifted from a summer cottage strip into a year-round town, and its housing reflects every stage of that change: small seasonal cottages on narrow lots near the beach, older cottages winterized and expanded, and newer bungalow subdivisions popular with retirees. Lots fronting the long sand beach on Nottawasaga Bay, those backing onto the provincial park dunes, and riverfront properties with boat access each trade in their own price tier. Before anything else, an appraiser has to sort out whether a property is truly winterized, how its additions were permitted, and what the beachfront location adds.",
+    "areas": [
+      "Beach Area 1",
+      "Beach Area 2",
+      "Beach Areas 3 to 6",
+      "New Wasaga Beach",
+      "Allenwood Beach",
+      "Wasaga Sands",
+      "Stayner",
+      "Tiny",
+      "Collingwood"
+    ],
+    "areasText": "The blocks around Beach Areas 1 and 2 are the busiest, with motels, cottage courts and redevelopment sites. New Wasaga and Allenwood, on the far side of the river, are calmer and lead toward Tiny Township. Moving west from Beach Area 3 to 6, streets grow more residential and look to Collingwood, whose jobs and shops influence demand. Wasaga Sands trades sand for trees, offering bigger lots inland. Stayner, minutes south in Clearview, is a non-beach alternative useful for comparison.",
+    "types": [
+      {
+        "t": "Cottages, seasonal and converted",
+        "d": "Crawl spaces, posts on sand, baseboard heaters and add-on bedrooms are typical findings. A cottage occupied in January is not automatically a winter home, so insulation, water-line protection and heat source are confirmed room by room where possible."
+      },
+      {
+        "t": "Bungalows for retirees",
+        "d": "Planned neighbourhoods offer single-floor living, double garages and little yard work. Sales are regular enough for close matching, with attention to basement finish, distance from summer traffic and any fee for shared amenities."
+      },
+      {
+        "t": "Riverfront",
+        "d": "The Nottawasaga gives boaters a protected dock with access to Georgian Bay. Appraisers record bank height, retaining wall, dock condition and any history of ice or high water, all of which can weigh more than an extra bathroom."
+      },
+      {
+        "t": "Homes in land-lease communities",
+        "d": "Some neighbourhoods sell the building only, on a leased site, and resort-style parks may restrict winter use. Lease term, occupancy season and monthly charge determine which transactions are relevant."
+      }
+    ],
+    "context": [
+      "Sand is the constant. The town occupies a spit between bay and river, backed by old dunes, and much of the shore has long been held as Wasaga Beach Provincial Park. The province and the Town have been changing how certain beach areas are managed, which matters to owners beside them. An appraiser should confirm the present status of the adjoining land and avoid describing a view, a path or a parking arrangement as permanent when it is not.",
+      "Seasons change the feel of a street. Beachside blocks can be crowded in July and nearly silent in February, and inspection photos taken in one month do not tell the whole story. The Nottawasaga Valley Conservation Authority regulates flood-prone land along the river, where spring ice has caused trouble, as well as dune and wetland edges. Town water and sewers reach most built-up neighbourhoods, which sets Wasaga apart from many cottage shores, although a given lot's connections should still be verified."
+    ],
+    "faq": [
+      {
+        "q": "Our cottage is on a tiny lot near Beach Area 2. Is the land worth more than the building?",
+        "a": "That is often the central question. The appraiser considers what the zoning would allow on the lot, recent rebuilds close by, parking and whether adjoining lots could be combined. A worn cottage may add little, yet a clean, usable one still appeals to buyers wanting summers only."
+      },
+      {
+        "q": "Can I use Collingwood sales for a house in the west end?",
+        "a": "With explanation, yes. Shoppers in that part of town compare the two, but Collingwood has a historic downtown, a harbour and closer ski access. Western Wasaga transactions remain the starting point, with Collingwood or Stayner brought in to confirm the range."
+      },
+      {
+        "q": "I rent my place weekly in summer. Should the appraisal reflect that?",
+        "a": "Rental history is relevant background, provided the use is permitted and records exist. For most houses, though, buyers decide on the home itself, so sales comparison leads. Cottage courts and motels are another matter, and there the income is central."
+      },
+      {
+        "q": "What documents help for a riverfront estate on the Nottawasaga?",
+        "a": "Bring the survey, any permits for the wall or dock, photographs from around the date of death and insurance papers about past flooding. Executors who live elsewhere should also arrange winter access, since a closed cottage with the water off is hard to inspect fully."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Wasaga Beach",
+    "at": "à Wasaga Beach",
+    "blurb": "Des secteurs de plage de la baie Nottawasaga à River Road, au bord de la rivière, et aux lotissements récents de l’intérieur, entrez en contact avec un évaluateur indépendant pour une maison, un chalet, un condo ou un commerce à Wasaga Beach.",
+    "market": "Wasaga Beach est passée d’un chapelet de chalets d’été à une ville habitée à l’année, et son parc résidentiel reflète chaque étape de cette transformation : petits chalets saisonniers sur des lots étroits près de la plage, anciens chalets isolés et agrandis, et lotissements récents de bungalows prisés des retraités. Les lots donnant sur la longue plage de sable, ceux adossés aux dunes du parc provincial et les propriétés de la rivière avec accès pour bateau se négocient chacun dans leur propre gamme. Avant tout, il faut établir si une propriété est réellement habitable l’hiver, si ses agrandissements ont été autorisés et ce qu’apporte l’emplacement.",
+    "areas": [
+      "Secteur de plage 1",
+      "Secteur de plage 2",
+      "Secteurs de plage 3 à 6",
+      "New Wasaga Beach",
+      "Allenwood Beach",
+      "Wasaga Sands",
+      "Stayner",
+      "Tiny",
+      "Collingwood"
+    ],
+    "areasText": "Les abords des secteurs de plage 1 et 2 sont les plus animés, avec motels, groupes de chalets et sites à redévelopper. New Wasaga et Allenwood, de l’autre côté de la rivière, sont plus calmes et mènent au canton de Tiny. Vers l’ouest, du secteur 3 au secteur 6, les rues deviennent plus résidentielles et regardent Collingwood, dont les emplois influencent la demande. Wasaga Sands échange le sable contre les arbres, avec de plus grands lots. Stayner, un peu au sud, offre une solution sans plage utile à la comparaison.",
+    "types": [
+      {
+        "t": "Chalets saisonniers ou convertis",
+        "d": "Vide sanitaire, pilotis sur sable, plinthes électriques et chambres ajoutées sont courants. Un chalet occupé en janvier n’est pas d’office une maison d’hiver : isolation, protection de la conduite d’eau et chauffage se vérifient pièce par pièce si possible."
+      },
+      {
+        "t": "Bungalows de retraités",
+        "d": "Les quartiers planifiés offrent la vie sur un étage, un garage double et peu de terrain à entretenir. Les ventes régulières permettent un bon appariement selon le sous-sol, l’éloignement de la circulation d’été et les frais communs."
+      },
+      {
+        "t": "Bord de la rivière",
+        "d": "La Nottawasaga offre un quai abrité avec accès à la baie Georgienne. Hauteur de la berge, mur de soutènement, état du quai et antécédents de glace ou de crue peuvent peser plus lourd qu’une salle de bain de plus."
+      },
+      {
+        "t": "Communautés sur terrain loué",
+        "d": "Certains quartiers vendent seulement le bâtiment, et des parcs de villégiature limitent l’usage l’hiver. Durée du bail, saison d’occupation et montant mensuel déterminent les transactions pertinentes."
+      }
+    ],
+    "context": [
+      "Le sable est partout. La ville occupe une langue de terre entre la baie et la rivière, adossée à d’anciennes dunes, et une grande partie de la rive forme depuis longtemps le parc provincial Wasaga Beach. La province et la Ville modifient la gestion de certains secteurs de plage, ce qui importe aux voisins. L’évaluateur devrait confirmer le statut actuel du terrain adjacent et éviter de présenter une vue, un sentier ou un stationnement comme permanent s’il ne l’est pas.",
+      "Les saisons changent l’ambiance d’une rue. Bondés en juillet, les abords de la plage sont presque silencieux en février, et des photos prises un seul mois ne disent pas tout. L’Office de protection de la nature de la vallée de la Nottawasaga réglemente les terrains inondables de la rivière, où les glaces printanières ont causé des ennuis, ainsi que les dunes et milieux humides. L’aqueduc et les égouts desservent la plupart des quartiers bâtis, contrairement à bien des rives de villégiature, mais le raccordement de chaque lot se vérifie."
+    ],
+    "faq": [
+      {
+        "q": "Notre chalet occupe un tout petit lot près du secteur de plage 2. Le terrain vaut-il plus que le bâtiment?",
+        "a": "C’est souvent la question centrale. On examine ce que le zonage permettrait, les reconstructions voisines, le stationnement et la possibilité de réunir des lots. Un chalet usé ajoute parfois peu, mais un chalet propre et fonctionnel plaît encore à ceux qui ne veulent que l’été."
+      },
+      {
+        "q": "Peut-on utiliser des ventes de Collingwood pour une maison de l’ouest de la ville?",
+        "a": "Oui, en l’expliquant. Les acheteurs y comparent les deux endroits, mais Collingwood possède un centre historique, un port et des pentes plus proches. Les ventes de l’ouest de Wasaga restent le point de départ, celles de Collingwood ou de Stayner confirmant la fourchette."
+      },
+      {
+        "q": "Je loue ma propriété à la semaine l’été. L’évaluation doit-elle en tenir compte?",
+        "a": "L’historique de location est utile si l’usage est permis et documenté. Pour la plupart des maisons, l’acheteur choisit toutefois la maison elle-même, et la comparaison des ventes domine. Pour un motel ou un groupe de chalets, le revenu devient central."
+      },
+      {
+        "q": "Quels documents aident pour une succession au bord de la Nottawasaga?",
+        "a": "Le plan d’arpentage, les permis du mur ou du quai, des photos prises vers la date du décès et les papiers d’assurance sur les inondations passées. L’exécuteur qui habite ailleurs devrait aussi prévoir l’accès l’hiver, car un chalet fermé et sans eau s’inspecte mal."
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "victoria",
+  "province": "british-columbia",
+  "region": null,
+  "published": true,
+  "near": [
+    "richmond-bc",
+    "vancouver",
+    "burnaby",
+    "surrey",
+    "kelowna"
+  ],
+  "en": {
+    "name": "Victoria",
+    "blurb": "James Bay, Oak Bay, Saanich and the Westshore: homes, strata units and small commercial buildings across Greater Victoria and southern Vancouver Island.",
+    "market": "Greater Victoria pairs heritage housing (Fairfield and James Bay conversions, Oak Bay Tudors, Rockland estates) with the newer Langford and Colwood subdivisions filling in the Westshore. Estate and probate valuations come up often among long-time owners, and appraisers also handle Saanich Peninsula acreages inside the Agricultural Land Reserve, Songhees and Vic West strata units, and postings tied to CFB Esquimalt.",
+    "areas": [
+      "James Bay",
+      "Fairfield",
+      "Rockland",
+      "Fernwood",
+      "Vic West",
+      "Esquimalt",
+      "Oak Bay",
+      "Uplands",
+      "Saanich",
+      "Cordova Bay",
+      "Langford",
+      "Colwood",
+      "Sidney",
+      "Sooke"
+    ],
+    "areasText": "Greater Victoria is a patchwork of thirteen municipalities, each with its own zoning and building department. The City itself is dense and old; Oak Bay guards its large lots, above all in the Uplands with its curving streets and rocky shore. Saanich runs from Gordon Head student rentals to rural Prospect Lake. Langford builds in volume, so new stock sets the tone. Sidney draws downsizers to flat, walkable blocks near the ferry and airport.",
+    "types": [
+      {
+        "t": "Heritage and character houses",
+        "d": "An Edwardian or Arts and Crafts home may be designated, listed on the register or simply old, and the difference affects what an owner may alter. The appraiser records original features, chimney and foundation condition, and whether old wiring or an oil tank has been dealt with."
+      },
+      {
+        "t": "House conversions",
+        "d": "Many grand houses in Fairfield, Rockland and Fernwood became suites long ago. Some are strata-titled, others are one property with several tenants. The legal number of units, ceiling heights, fire separation and rent roll guide the choice between comparable sales and income."
+      },
+      {
+        "t": "Strata apartments",
+        "d": "James Bay has mid-century towers, a few with unusual forms of ownership, while Songhees and Harris Green are more recent. Harbour outlook, walking distance to shops, seismic design and the state of the contingency fund are weighed for each building."
+      },
+      {
+        "t": "Peninsula and Westshore acreage",
+        "d": "Metchosin, Highlands and North Saanich properties may depend on a drilled well and septic field and include barns, rock outcrop or Garry oak meadow. Land in the agricultural reserve is studied for what can really be farmed or built."
+      }
+    ],
+    "context": [
+      "Being on an island narrows the evidence. Buyers arrive from the mainland, the Prairies and Ontario, but there is only one commuting region, and the Malahat separates it from the Cowichan Valley. An unusual waterfront house may have no close match in the same year, so sales in Oak Bay, Cadboro Bay and Ten Mile Point are examined together and adjusted for exposure, bank height and beach access. Shoreline erosion, foreshore structures and tsunami mapping are checked where they apply.",
+      "The legislature, the dockyard at Esquimalt, the University of Victoria, Camosun College and two large hospitals provide steady employment without heavy industry. The naval base brings households that must move on a set posting date. Earthquake risk is part of ordinary conversation, and unreinforced masonry downtown or a house not bolted to its foundation can be raised by buyers, insurers and lenders. The Westshore's rock and hillsides add blasting, retaining walls and drainage to the list of construction questions."
+    ],
+    "faq": [
+      {
+        "q": "Is my Victoria house worth less because it is heritage-designated?",
+        "a": "There is no single answer. Designation limits demolition and exterior changes, which can reduce its appeal to a builder, yet many buyers in Rockland or Fernwood look for exactly this kind of house. Sales of other designated homes, and the quality of the restoration, provide the most reliable guidance."
+      },
+      {
+        "q": "We are posted out of CFB Esquimalt. What should the appraiser know?",
+        "a": "Mention that the file relates to a military move and share your reporting date, any relocation instructions and the list of improvements made since purchase. If the home is in Colwood or Langford, builder incentives on competing new houses nearby will also be considered."
+      },
+      {
+        "q": "How do you compare a home when little sells in Oak Bay?",
+        "a": "The search goes back further in time and then outward to comparable parts of Saanich and Fairfield. Each sale is adjusted for lot, age, finish and market movement. The report explains why every property was selected, so a lawyer or beneficiary can follow the reasoning."
+      },
+      {
+        "q": "Does a float home or a Gulf Islands cottage require a different approach?",
+        "a": "It does. A float home depends on its moorage agreement, utilities and hull, not on land. An island cottage raises questions of ferry service, water supply and septic capacity. Say so at the outset, so you are matched with an appraiser suited to that kind of property."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Victoria",
+    "at": "à Victoria",
+    "blurb": "James Bay, Oak Bay, Saanich et le Westshore : maisons, copropriétés et petits immeubles commerciaux du Grand Victoria et du sud de l’île de Vancouver.",
+    "market": "Le Grand Victoria combine un patrimoine bâti ancien (maisons converties de Fairfield et James Bay, résidences de style Tudor à Oak Bay, propriétés de Rockland) et les quartiers neufs de Langford et Colwood qui remplissent le Westshore. Les évaluations pour succession et homologation reviennent souvent chez les propriétaires de longue date, tout comme les terres de la péninsule Saanich visées par la réserve agricole, les copropriétés de Songhees et Vic West, et les mutations liées à la BFC Esquimalt.",
+    "areas": [
+      "James Bay",
+      "Fairfield",
+      "Rockland",
+      "Fernwood",
+      "Vic West",
+      "Esquimalt",
+      "Oak Bay",
+      "Uplands",
+      "Saanich",
+      "Cordova Bay",
+      "Langford",
+      "Colwood",
+      "Sidney",
+      "Sooke"
+    ],
+    "areasText": "Le Grand Victoria réunit treize municipalités, chacune avec son zonage et son service des permis. La ville centrale est dense et ancienne ; Oak Bay protège ses grands terrains, surtout aux Uplands, avec leurs rues courbes et leur rivage rocheux. Saanich va des logements étudiants de Gordon Head au secteur rural de Prospect Lake. Langford construit beaucoup, et le neuf y donne le ton. Sidney attire ceux qui veulent plus petit, à plat, près du traversier et de l’aéroport.",
+    "types": [
+      {
+        "t": "Maisons patrimoniales et de caractère",
+        "d": "Une maison édouardienne ou Arts and Crafts peut être classée, inscrite au registre ou simplement vieille ; la nuance détermine ce qu’on peut modifier. L’évaluateur note les éléments d’origine, l’état des cheminées et des fondations, le vieux câblage et la présence éventuelle d’un réservoir de mazout."
+      },
+      {
+        "t": "Grandes maisons converties",
+        "d": "À Fairfield, Rockland et Fernwood, bien des demeures ont été divisées il y a longtemps. Certaines sont en copropriété, d’autres forment un seul immeuble locatif. Nombre légal de logements, hauteur des plafonds, séparations coupe-feu et loyers orientent le choix entre comparaison et revenu."
+      },
+      {
+        "t": "Appartements en copropriété",
+        "d": "James Bay possède des tours du milieu du XXe siècle, dont quelques-unes sous des formes de propriété inhabituelles ; Songhees et Harris Green sont plus récents. Vue sur le port, commerces à pied, conception parasismique et fonds de prévoyance se pèsent immeuble par immeuble."
+      },
+      {
+        "t": "Terrains de la péninsule et du Westshore",
+        "d": "À Metchosin, Highlands et North Saanich, une propriété peut dépendre d’un puits foré et d’un champ d’épuration, et comprendre grange, affleurements rocheux ou prairie de chênes de Garry. En zone agricole protégée, on vérifie ce qui peut vraiment être cultivé ou bâti."
+      }
+    ],
+    "context": [
+      "L’insularité restreint les preuves. Les acheteurs viennent du continent, des Prairies ou de l’Ontario, mais il n’y a qu’un seul bassin de navettage, et le Malahat le sépare de la vallée de la Cowichan. Une maison riveraine atypique peut n’avoir aucun équivalent la même année ; on étudie donc ensemble Oak Bay, Cadboro Bay et Ten Mile Point, en ajustant pour l’exposition, la hauteur du talus et l’accès à la plage. Érosion, ouvrages sur l’estran et cartes de tsunami se vérifient au besoin.",
+      "L’assemblée législative, le chantier naval d’Esquimalt, l’Université de Victoria, le collège Camosun et deux grands hôpitaux assurent des emplois sans industrie lourde. La base navale amène des ménages qui doivent partir à date fixe. Le risque sismique fait partie des conversations : une maçonnerie non renforcée au centre ou une maison non ancrée à sa fondation peut inquiéter acheteurs, assureurs et prêteurs. Sur le Westshore, le roc et les pentes ajoutent dynamitage, murs de soutènement et drainage aux questions de construction."
+    ],
+    "faq": [
+      {
+        "q": "Ma maison de Victoria vaut-elle moins parce qu’elle est classée?",
+        "a": "Il n’y a pas de réponse unique. Le classement limite la démolition et les changements extérieurs, ce qui refroidit les constructeurs, mais bien des acheteurs de Rockland ou de Fernwood cherchent justement ce genre de maison. Les ventes d’autres propriétés classées et la qualité de la restauration sont les meilleurs repères."
+      },
+      {
+        "q": "Nous sommes mutés hors de la BFC Esquimalt. Que faut-il dire à l’évaluateur?",
+        "a": "Précisez qu’il s’agit d’un déménagement militaire et transmettez la date d’entrée en fonction, les directives de relocalisation reçues et la liste des améliorations depuis l’achat. À Colwood ou Langford, on tiendra aussi compte des avantages offerts par les constructeurs sur les maisons neuves concurrentes."
+      },
+      {
+        "q": "Comment comparer quand peu de maisons se vendent à Oak Bay?",
+        "a": "On remonte plus loin dans le temps, puis on élargit à des secteurs semblables de Saanich et de Fairfield. Chaque vente est ajustée pour le terrain, l’âge, la finition et l’évolution du marché. Le rapport explique le choix de chaque propriété, pour qu’un avocat ou un héritier puisse suivre."
+      },
+      {
+        "q": "Une maison flottante ou un chalet des îles Gulf demande-t-il une autre méthode?",
+        "a": "Oui. La maison flottante dépend de son contrat d’amarrage, de ses services et de sa coque, non d’un terrain. Le chalet insulaire soulève la desserte par traversier, l’eau et la capacité septique. Dites-le dès la demande, pour qu’on vous jumelle à une personne habituée à ce type de bien."
+      }
+    ]
+  }
+}

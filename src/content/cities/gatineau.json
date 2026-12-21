@@ -1,0 +1,137 @@
+{
+  "slug": "gatineau",
+  "province": "quebec",
+  "region": null,
+  "published": true,
+  "near": [
+    "ottawa",
+    "nepean",
+    "manotick",
+    "almonte",
+    "kemptville",
+    "arnprior",
+    "carleton-place",
+    "hawkesbury"
+  ],
+  "en": {
+    "name": "Gatineau",
+    "blurb": "Hull, Aylmer, Buckingham and the Collines municipalities: the Outaouais, just across the river from Ottawa.",
+    "market": "Gatineau's stock ranges from Hull's plexes and walk-ups near the federal office complexes to Aylmer's newer subdivisions and the former industrial towns of Buckingham and Masson-Angers, with larger parcels toward Val-des-Monts and Chelsea. Federal relocations, the cross-river price gap with Ottawa, estates and separations are frequent reasons for an appraisal; flood-mapped riverfront lots and disagreements with the municipal assessment roll add to them.",
+    "areas": [
+      "Hull",
+      "Aylmer",
+      "Le Plateau",
+      "Mont-Bleu",
+      "Pointe-Gatineau",
+      "Limbour",
+      "Masson-Angers",
+      "Buckingham",
+      "Chelsea",
+      "Cantley",
+      "Val-des-Monts",
+      "Wakefield"
+    ],
+    "areasText": "Old Hull has the most urban fabric, with narrow houses, plexes and office towers. Le Plateau is a planned district of townhouses, semis and condos, while Aylmer pairs a historic main street with subdivisions around its edges. Eastward, Buckingham and Masson-Angers are organized around the Lièvre River. Chelsea, Cantley and Wakefield belong to a market of hills, woodlots and private services.",
+    "types": [
+      {
+        "t": "Townhouses and semis",
+        "d": "Common in Le Plateau and Aylmer, these sell in nearly identical models, which makes comparison easier. The differences then come from the garage, an end-unit position, a finished basement, what lies behind the yard and, in certain developments, common charges."
+      },
+      {
+        "t": "Hull matchstick houses and plexes",
+        "d": "The small gabled workers' houses of old Hull, known locally as maisons allumettes, stand on very narrow lots. Ceiling height, foundation, rear additions and the land's real potential are examined, because some are bought to live in and others for the location."
+      },
+      {
+        "t": "Country homes",
+        "d": "In Cantley, Chelsea or Val-des-Monts, the well, septic system, sloping driveway and woods are part of the value. The appraiser separates the landscaped portion from the rest of the parcel and checks who maintains the road in winter."
+      },
+      {
+        "t": "Rental buildings and offices",
+        "d": "Close to the federal departments, small apartment buildings depend on rents, vacancy and physical condition. For office property, the time left on the leases and the possibility of converting floors to another use deserve particular attention."
+      }
+    ],
+    "context": [
+      "Three rivers, the Ottawa, the Gatineau and the Lièvre, shaped the city and sometimes complicate valuation. Pointe-Gatineau flooded in 2017 and again in 2019, and buildings were demolished there. The valley's clay subsoil also calls for caution near embankments, where landslide constraints can limit additions. A fine water view and a restricted lot may therefore exist at the same address, and the report has to deal with both instead of letting one hide the other.",
+      "The provincial border blurs the reference points. Many households live on one side and work on the other, yet the two markets differ in taxation, sale documents and buying habits. An Aylmer townhouse is valued with Outaouais sales even if the purchaser's search began in Kanata. Gatineau Park, which reaches right down to Hull's neighbourhoods, offers access to nature whose effect on price only nearby sales can measure, street by street."
+    ],
+    "faq": [
+      {
+        "q": "My lender is in Ontario and the house is in Aylmer. Will the report work?",
+        "a": "Say so at the start: the lender may impose its own appraiser list, a form or the language of the report. Once those requirements are known, the match is made accordingly. The sales themselves will come from the Outaouais, wherever the lender's head office happens to be."
+      },
+      {
+        "q": "My street in Pointe-Gatineau flooded but my basement stayed dry. What is the effect?",
+        "a": "Buyers often react to the area as much as to the house. The appraiser looks at the mapped zone, the height of the main floor, what the City still allows to be built and what has sold nearby since the high water. Proof that water never came in is useful and worth keeping."
+      },
+      {
+        "q": "The federal government is transferring me. What should I prepare?",
+        "a": "Ask the relocation program which type of value and which date it requires, and pass those instructions along word for word. For the visit, gather the certificate of location, tax bill and list of improvements. A report written for refinancing does not necessarily meet the needs of a move."
+      },
+      {
+        "q": "My Val-des-Monts property is on a lake. How are comparables found?",
+        "a": "The same lake comes first, then waters similar in size, permitted boating and distance from Gatineau. A four-season home is distinguished from a summer cottage. Slope down to the shore, sun exposure and access in January often explain more than square footage does."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Gatineau",
+    "at": "à Gatineau",
+    "blurb": "Hull, Aylmer, Buckingham et les municipalités des Collines : l’Outaouais, juste de l’autre côté de la rivière face à Ottawa.",
+    "market": "Le parc immobilier gatinois va des plex et petits immeubles du secteur Hull, près des complexes fédéraux, aux développements récents d’Aylmer et aux anciennes villes industrielles de Buckingham et de Masson-Angers, avec des terrains plus vastes vers Val-des-Monts et Chelsea. Les mutations de fonctionnaires fédéraux, l’écart de prix avec Ottawa, les successions et les séparations sont des motifs d’évaluation fréquents ; s’y ajoutent les terrains riverains en zone inondable et les désaccords avec le rôle d’évaluation foncière.",
+    "areas": [
+      "Hull",
+      "Aylmer",
+      "Le Plateau",
+      "Mont-Bleu",
+      "Pointe-Gatineau",
+      "Limbour",
+      "Masson-Angers",
+      "Buckingham",
+      "Chelsea",
+      "Cantley",
+      "Val-des-Monts",
+      "Wakefield"
+    ],
+    "areasText": "L’ancien Hull a la trame la plus urbaine, avec ses maisons étroites, ses plex et ses tours à bureaux. Le Plateau est un quartier planifié de maisons en rangée, de jumelés et de condos, tandis qu’Aylmer associe une rue Principale ancienne à des lotissements en périphérie. Vers l’est, Buckingham et Masson-Angers s’organisent autour de la rivière du Lièvre. Chelsea, Cantley et Wakefield relèvent d’un marché de collines, de boisés et de services privés.",
+    "types": [
+      {
+        "t": "Maisons en rangée et jumelés",
+        "d": "Fréquents au Plateau et à Aylmer, ils se vendent en modèles presque identiques, ce qui facilite la comparaison. Les écarts viennent alors du garage, de l’unité de coin, du sous-sol aménagé, de l’arrière-voisin et, dans certains ensembles, des charges communes."
+      },
+      {
+        "t": "Maisons allumettes et plex de Hull",
+        "d": "Les petites maisons ouvrières à pignon du Vieux-Hull occupent des lots très étroits. Hauteur sous plafond, fondation, ajouts à l’arrière et potentiel réel du terrain sont examinés, car certaines s’achètent pour y vivre et d’autres pour l’emplacement."
+      },
+      {
+        "t": "Maisons de campagne",
+        "d": "À Cantley, à Chelsea ou à Val-des-Monts, le puits, l’installation septique, l’entrée en pente et le boisé font partie de la valeur. L’évaluateur sépare la portion aménagée du reste du lot et vérifie qui entretient le chemin en hiver."
+      },
+      {
+        "t": "Immeubles à logements et bureaux",
+        "d": "Près des ministères, les petits immeubles locatifs dépendent des loyers, de l’inoccupation et de l’état du bâtiment. Pour des bureaux, la durée restante des baux et la possibilité de reconvertir les étages méritent une attention particulière."
+      }
+    ],
+    "context": [
+      "Trois rivières, l’Outaouais, la Gatineau et la Lièvre, ont façonné la ville et compliquent parfois l’évaluation. Pointe-Gatineau a été inondée en 2017 puis en 2019, et des bâtiments y ont été démolis. Le sous-sol argileux de la vallée exige aussi de la prudence près des talus, où des contraintes liées aux glissements de terrain peuvent limiter les agrandissements. Une belle vue sur l’eau et un terrain contraint peuvent donc cohabiter à la même adresse, et le rapport doit traiter les deux sans laisser l’une masquer l’autre.",
+      "La frontière provinciale brouille les repères. Bien des ménages vivent d’un côté et travaillent de l’autre, mais les deux marchés n’ont ni la même fiscalité, ni les mêmes documents de vente, ni les mêmes habitudes d’achat. Une maison en rangée d’Aylmer s’évalue avec des ventes de l’Outaouais, même si la recherche de l’acheteur a commencé à Kanata. Le parc de la Gatineau, qui s’avance jusqu’aux quartiers de Hull, offre un accès à la nature dont seules des ventes voisines permettent de mesurer l’effet."
+    ],
+    "faq": [
+      {
+        "q": "Mon prêteur est en Ontario et la maison est à Aylmer. Le rapport peut-il servir?",
+        "a": "Dites-le d’entrée de jeu : le prêteur peut imposer sa liste d’évaluateurs, un formulaire ou la langue du rapport. Une fois ces exigences connues, le jumelage se fait en conséquence. Les ventes, elles, seront tirées de l’Outaouais, peu importe où se trouve le siège du prêteur."
+      },
+      {
+        "q": "Ma rue de Pointe-Gatineau a été inondée, mais pas mon sous-sol. Quel effet?",
+        "a": "Les acheteurs réagissent souvent au secteur autant qu’à la maison. L’évaluateur examine la zone cartographiée, la hauteur du rez-de-chaussée, ce que la Ville permet encore de construire et les ventes conclues autour depuis les crues. Une preuve que l’eau n’est jamais entrée reste utile et mérite d’être conservée."
+      },
+      {
+        "q": "Je suis muté par le gouvernement fédéral. Que dois-je préparer?",
+        "a": "Demandez au programme de réinstallation quel type de valeur et quelle date il exige, puis transmettez ces consignes telles quelles. Pour la visite, réunissez certificat de localisation, compte de taxes et liste des améliorations. Un rapport préparé pour un refinancement ne répond pas forcément aux besoins d’un déménagement."
+      },
+      {
+        "q": "Ma propriété de Val-des-Monts donne sur un lac. Comment trouve-t-on des comparables?",
+        "a": "On cherche d’abord sur le même lac, puis sur des plans d’eau semblables par la taille, la navigation permise et la distance de Gatineau. L’habitation quatre saisons est distinguée du chalet d’été. Pente vers la rive, exposition et accès en janvier expliquent souvent plus que la superficie."
+      }
+    ]
+  }
+}

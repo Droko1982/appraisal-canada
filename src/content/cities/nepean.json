@@ -1,0 +1,137 @@
+{
+  "slug": "nepean",
+  "province": "ontario",
+  "region": "ottawa-valley",
+  "published": false,
+  "near": [
+    "ottawa",
+    "manotick",
+    "gatineau",
+    "carleton-place",
+    "almonte",
+    "kemptville"
+  ],
+  "en": {
+    "name": "Nepean",
+    "blurb": "From Barrhaven and Centrepointe to Bells Corners, Craig Henry and the Merivale Road corridor, we match Nepean owners with a designated appraiser for townhomes, detached houses, condos and commercial property.",
+    "market": "Nepean has been part of the City of Ottawa since amalgamation, but its housing still reads as its own suburb: side-splits and bungalows from the 1960s and 1970s inside the Greenbelt around Craig Henry, Qualicum and Bells Corners, and successive phases of townhouses and detached homes south of it in Barrhaven. A resale on an established street and a recent build a few kilometres away rarely share comparables. Merivale Road adds retail and light-industrial frontage, and Algonquin College supports rentals nearby.",
+    "areas": [
+      "Barrhaven",
+      "Bells Corners",
+      "Centrepointe",
+      "Craig Henry",
+      "Qualicum",
+      "Crystal Beach",
+      "Arlington Woods",
+      "Leslie Park",
+      "Tanglewood",
+      "Manordale",
+      "City View",
+      "Fisher Heights",
+      "Stonebridge"
+    ],
+    "areasText": "City View kept unusually wide lots, so the land can matter more than the bungalow on it. Qualicum's larger houses sit a class above the tract homes around them. Crystal Beach draws buyers who want the Ottawa River within a walk. Arlington Woods lost much of its pine canopy in the September 2018 tornado, and some houses there were substantially rebuilt. Stonebridge, at Barrhaven's southern end, is arranged around a golf course, which makes rear exposure a real variable.",
+    "types": [
+      {
+        "t": "Side-splits and older bungalows",
+        "d": "Many have changed little in layout, but kitchens, windows, wiring and additions vary from door to door. The appraiser grades renovation quality closely and measures finished levels consistently, because partly buried half-storeys are easily overcounted in a side-split."
+      },
+      {
+        "t": "Barrhaven townhouses and singles",
+        "d": "Dozens of near-identical models make sales plentiful, yet phase matters. Homes in Longfields, Half Moon Bay or older Barrhaven differ in age, lot depth and school access. Builder incentives on new units have to be stripped out before those prices are used."
+      },
+      {
+        "t": "Condo townhouse complexes",
+        "d": "Leslie Park, Craig Henry and Centrepointe include condominium row housing whose fees may cover roofs, windows or even water. Two units with the same floor plan can differ because one corporation has replaced its roofs and the other has not."
+      },
+      {
+        "t": "Merivale and Colonnade commercial space",
+        "d": "Plazas, office condos and light-industrial bays are read through leases, ceiling height, loading and parking. The appraiser separates rent paid to the landlord from recoverable costs before comparing one Merivale Road address with the next one down the street."
+      }
+    ],
+    "context": [
+      "The Greenbelt cuts Nepean in two. North of it, streets were laid out while Nepean was still a township, and mature trees, larger yards and dated interiors are common. South of it, Barrhaven grew outward in phases from an older core near Fallowfield Road. An appraiser crossing that line for comparables has to justify it, since commute patterns, lot sizes and construction methods all change along with the postal code.",
+      "Water shapes the southern edge. The Jock River winds through Barrhaven before reaching the Rideau, and parcels beside it may fall within regulated flood limits mapped by the local conservation authority. Elsewhere, influences are more ordinary: a backyard on Hunt Club Road or Highway 416, a hydro corridor behind the fence, or a short walk to Algonquin College and Baseline station. None has a fixed percentage; paired sales on nearby streets show whether buyers care."
+    ],
+    "faq": [
+      {
+        "q": "Should my report say Nepean or Ottawa?",
+        "a": "The municipality is Ottawa, and the report will identify the property by its legal description. Appraisers commonly name Nepean or Barrhaven as the neighbourhood, because that is how buyers search. Either wording is fine on your request form as long as the civic address and postal code are complete."
+      },
+      {
+        "q": "I rent rooms to Algonquin College students. Is the house valued as an investment?",
+        "a": "Usually a detached house near the college is still compared mainly with owner-occupied sales, because those buyers set the price. Room rents may be described, and a lender may ask for a market rent opinion. Leases and any municipal permits help the appraiser choose the emphasis."
+      },
+      {
+        "q": "My City View bungalow is on a very wide lot. Will that count?",
+        "a": "Yes, provided the market supports it. The appraiser looks at zoning, frontage and whether similar lots have sold for division or replacement, then tests whether the best use is the current house or the site. A hoped-for severance is treated differently from an approved one."
+      },
+      {
+        "q": "We rebuilt in Arlington Woods after the tornado. What records help?",
+        "a": "Provide the building permit, final plans, contractor's scope and completion dates. They show which parts are original and which were replaced. That lets the appraiser assign a fair effective age, since an older address with new framing, roof and systems should not be compared to an untouched neighbour."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Nepean",
+    "at": "à Nepean",
+    "blurb": "De Barrhaven et Centrepointe à Bells Corners, Craig Henry et l’axe du chemin Merivale, nous mettons les propriétaires de Nepean en relation avec un évaluateur désigné : maisons en rangée, maisons individuelles, condos et propriétés commerciales.",
+    "market": "Nepean fait partie de la Ville d’Ottawa depuis la fusion municipale, mais son parc résidentiel garde une identité propre : maisons à paliers et bungalows des années 1960 et 1970 à l’intérieur de la Ceinture de verdure, autour de Craig Henry, Qualicum et Bells Corners, puis des phases successives de maisons en rangée et individuelles au sud, à Barrhaven. Une revente dans une rue établie et une construction récente à quelques kilomètres partagent rarement les mêmes comparables. Le chemin Merivale ajoute commerces et industriel léger, et le Collège algonquin soutient la location.",
+    "areas": [
+      "Barrhaven",
+      "Bells Corners",
+      "Centrepointe",
+      "Craig Henry",
+      "Qualicum",
+      "Crystal Beach",
+      "Arlington Woods",
+      "Leslie Park",
+      "Tanglewood",
+      "Manordale",
+      "City View",
+      "Fisher Heights",
+      "Stonebridge"
+    ],
+    "areasText": "City View a conservé des terrains très larges, si bien que le sol y pèse parfois plus que le bungalow. Les grandes maisons de Qualicum se classent au-dessus des constructions en série voisines. Crystal Beach plaît à ceux qui veulent marcher jusqu’à la rivière des Outaouais. Arlington Woods a perdu une grande partie de ses pins lors de la tornade de septembre 2018, et des maisons y ont été largement reconstruites. À Stonebridge, au sud de Barrhaven, le terrain de golf rend la vue arrière déterminante.",
+    "types": [
+      {
+        "t": "Maisons à paliers et bungalows",
+        "d": "Les plans ont peu changé, mais cuisines, fenêtres, électricité et agrandissements varient d’une porte à l’autre. L’évaluateur gradue la qualité des rénovations et mesure les étages avec constance, car on surestime facilement les demi-niveaux partiellement enfouis."
+      },
+      {
+        "t": "Maisons en rangée et individuelles de Barrhaven",
+        "d": "Les modèles presque identiques abondent, donc les ventes aussi, mais la phase compte. Longfields, Half Moon Bay et le vieux Barrhaven diffèrent par l’âge, la profondeur des lots et les écoles. Les rabais du constructeur doivent être retirés avant d’utiliser le prix d’une maison neuve."
+      },
+      {
+        "t": "Copropriétés en rangée",
+        "d": "Leslie Park, Craig Henry et Centrepointe comptent des ensembles en copropriété dont les frais couvrent parfois toitures, fenêtres ou même l’eau. Deux unités au plan identique peuvent différer parce qu’une association condominiale a refait ses toits et l’autre non."
+      },
+      {
+        "t": "Locaux commerciaux de Merivale et Colonnade",
+        "d": "Petits centres commerciaux, bureaux en copropriété et ateliers légers s’analysent selon les baux, la hauteur libre, les quais et le stationnement. L’évaluateur sépare le loyer net des frais récupérables avant de comparer deux adresses du chemin Merivale."
+      }
+    ],
+    "context": [
+      "La Ceinture de verdure coupe Nepean en deux. Au nord, les rues datent de l’époque où Nepean était encore un canton : arbres matures, cours plus grandes et intérieurs souvent d’origine. Au sud, Barrhaven s’est étendu par phases à partir d’un noyau plus ancien près du chemin Fallowfield. L’évaluateur qui franchit cette ligne pour trouver des comparables doit le justifier, car les trajets, la taille des lots et les méthodes de construction changent en même temps que le code postal.",
+      "L’eau dessine la limite sud. La rivière Jock serpente dans Barrhaven avant de rejoindre la Rideau, et les terrains voisins peuvent se trouver dans une zone inondable cartographiée par l’office de protection de la nature. Ailleurs, les influences sont plus ordinaires : une cour donnant sur le chemin Hunt Club ou l’autoroute 416, une ligne électrique derrière la clôture, le Collège algonquin et la station Baseline à quelques pas. Aucune n’a de pourcentage fixe; les ventes jumelées du secteur révèlent si les acheteurs s’en soucient."
+    ],
+    "faq": [
+      {
+        "q": "Le rapport doit-il indiquer Nepean ou Ottawa?",
+        "a": "La municipalité est Ottawa, et le rapport identifie la propriété par sa description légale. L’évaluateur nomme couramment Nepean ou Barrhaven comme secteur, puisque c’est ainsi que les acheteurs cherchent. Les deux conviennent si votre adresse est complète."
+      },
+      {
+        "q": "Je loue des chambres à des étudiants du Collège algonquin. Ma maison est-elle évaluée comme un placement?",
+        "a": "En général, une maison individuelle près du collège se compare surtout aux ventes à des propriétaires occupants, car ce sont eux qui fixent le prix. Les loyers peuvent être décrits, et le prêteur demande parfois une opinion de loyer du marché. Fournissez baux et permis."
+      },
+      {
+        "q": "Mon bungalow de City View occupe un terrain très large. En tient-on compte?",
+        "a": "Oui, si le marché le confirme. L’évaluateur examine le zonage, la façade et les ventes de terrains semblables destinés à la division ou au remplacement, puis détermine si l’usage optimal est la maison actuelle ou l’emplacement. Un morcellement espéré ne vaut pas un morcellement approuvé."
+      },
+      {
+        "q": "Nous avons reconstruit à Arlington Woods après la tornade. Quels documents sont utiles?",
+        "a": "Fournissez le permis de construire, les plans finaux, la liste des travaux et les dates d’achèvement. On distingue ainsi l’original du neuf et on attribue un âge effectif juste : une maison ancienne dont la charpente, le toit et les systèmes sont neufs ne se compare pas à une voisine intacte."
+      }
+    ]
+  }
+}

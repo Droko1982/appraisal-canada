@@ -1,0 +1,131 @@
+{
+  "slug": "niagara-falls",
+  "province": "ontario",
+  "region": null,
+  "published": true,
+  "near": [
+    "st-catharines",
+    "hamilton",
+    "burlington",
+    "oakville",
+    "mississauga",
+    "toronto"
+  ],
+  "en": {
+    "name": "Niagara Falls",
+    "blurb": "From Chippawa's riverfront and the older streets of Stamford and Drummondville to the new subdivisions off Garner Road and the Fallsview and Lundy's Lane hotel districts.",
+    "market": "Tourism shapes the local market: hotels, motels and mixed-use buildings along Lundy's Lane and in the Fallsview and Clifton Hill districts generate commercial and short-term-rental valuation work found in few other Ontario cities. Residential demand splits between postwar bungalows in Stamford, older houses in Drummondville, riverfront and village property in Chippawa, and west-end subdivisions near Garner and Kalar Roads, with rural parcels toward Willoughby and vineyards toward Niagara-on-the-Lake.",
+    "areas": [
+      "Stamford",
+      "Drummondville",
+      "Chippawa",
+      "Silvertown",
+      "Queen Street",
+      "Fallsview",
+      "Clifton Hill",
+      "Lundy's Lane",
+      "Rolling Acres",
+      "Thundering Waters",
+      "Willoughby",
+      "Niagara-on-the-Lake",
+      "Fort Erie",
+      "Thorold"
+    ],
+    "areasText": "Visitors see a narrow band above the gorge; most residents live well away from it. Stamford, formerly a township, supplies conventional houses on regular lots. Silvertown and the Queen Street area grew near the railway and factories, with smaller homes and older storefronts. Chippawa has a village feel and its own creek and river edges. South of it, Willoughby is open and lightly serviced. Each step away from the tourist core reduces hotel influence and brings ordinary household preferences to the front.",
+    "types": [
+      {
+        "t": "Bungalows and side-splits",
+        "d": "Stamford's single-storey houses attract retirees as well as young households. Lot width, a separate side door, garage size and the finish downstairs explain many price differences. The appraiser also separates cosmetic staging from new roofs, windows, plumbing and heating equipment."
+      },
+      {
+        "t": "Homes used for visitor stays",
+        "d": "A furnished house booked by the night is not simply worth its best summer month. City zoning and licensing determine whether that use is allowed, and off-season vacancies, cleaning, management and furniture must be stripped from the figures before income says anything about real estate."
+      },
+      {
+        "t": "Hotels, motels and attractions",
+        "d": "Room mix, franchise terms, renovations, parking and position relative to the falls enter the analysis. The going concern includes staff, reservations and equipment as well as a building, so the assignment must state clearly which components are being valued."
+      }
+    ],
+    "context": [
+      "Much of the present city came together when Stamford Township joined in the 1960s and Chippawa, with rural land to the south, followed in 1970. Those origins explain the switch from town streets to farm fields inside one boundary. South of Chippawa, a parcel can depend on a cistern or well and a private septic bed, while heavy clay may affect drainage. Land by the Niagara Parkway can also involve the Niagara Parks Commission, so access and encroachments merit a title check.",
+      "Hydroelectric history is visible in canals, tunnels and corridors crossing the area, and the lower Welland River at Chippawa was altered to feed power generation. The Niagara Peninsula Conservation Authority reviews work near many watercourses and wetlands. Employment remains tied to visitors, casinos and hospitality, though health care, trades and commuting along the QEW widen the picture. For a house close to event venues, ordinary weekday conditions and peak weekend traffic should both be understood."
+    ],
+    "faq": [
+      {
+        "q": "I want to turn a house near Clifton Hill into a vacation rental. Can its projected bookings be used?",
+        "a": "Projections alone are weak support. The appraiser needs to know whether zoning and licensing permit the use, then reviews actual operating records, seasonal swings and similar sales. Without that approval, the property is generally considered in its ordinary residential use, not as a small hotel."
+      },
+      {
+        "q": "Does living close to the falls always increase value?",
+        "a": "No. Hotels may pay for a view or walking distance, but households may dislike traffic, noise and limited parking. A house in quiet Stamford can appeal to more families than one beside an attraction. Zoning is decisive where a residential lot has realistic tourist-commercial potential."
+      },
+      {
+        "q": "What is special about creek frontage in Chippawa?",
+        "a": "The waterline is only the beginning. Navigability, current, dock approvals, retaining walls, depth and parkland between the lot and water all need checking. A home with private mooring cannot be equated with one overlooking the same creek across a public road."
+      },
+      {
+        "q": "My motel on Lundy's Lane is ageing. Might the land be worth more than the business?",
+        "a": "That is precisely what a highest-and-best-use study examines. Continued operation, renovation, conversion to housing and redevelopment are considered against zoning, demolition cost, lot depth and demand. The conclusion should be based on evidence for the site, not on ambitious plans announced for another property."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Niagara Falls",
+    "at": "à Niagara Falls",
+    "blurb": "Du bord de l’eau à Chippawa et des rues plus anciennes de Stamford et Drummondville jusqu’aux nouveaux quartiers de Garner Road et aux secteurs hôteliers de Fallsview et de Lundy’s Lane.",
+    "market": "Le tourisme façonne le marché local : hôtels, motels et immeubles à usage mixte le long de Lundy’s Lane et dans les secteurs Fallsview et Clifton Hill génèrent des mandats commerciaux et de location à court terme qu’on trouve dans peu d’autres villes ontariennes. Le résidentiel se partage entre les bungalows d’après-guerre de Stamford, les maisons plus anciennes de Drummondville, les propriétés riveraines du village de Chippawa et les nouveaux quartiers de l’ouest, près des chemins Garner et Kalar, avec des terres rurales vers Willoughby et des vignobles vers Niagara-on-the-Lake.",
+    "areas": [
+      "Stamford",
+      "Drummondville",
+      "Chippawa",
+      "Silvertown",
+      "Rue Queen",
+      "Fallsview",
+      "Clifton Hill",
+      "Lundy’s Lane",
+      "Rolling Acres",
+      "Thundering Waters",
+      "Willoughby",
+      "Niagara-on-the-Lake",
+      "Fort Erie",
+      "Thorold"
+    ],
+    "areasText": "Les visiteurs voient une mince bande au-dessus de la gorge; la plupart des résidents vivent bien à l’écart. Stamford, ancien canton, offre des maisons classiques sur des lots réguliers. Silvertown et la rue Queen se sont développés près du chemin de fer et des usines, avec de petites maisons et de vieux commerces. Chippawa garde l’esprit d’un village, avec ses rives de ruisseau et de rivière. Plus au sud, Willoughby est rural et peu desservi. En s’éloignant du noyau touristique, l’influence des hôtels cède aux préférences ordinaires des ménages.",
+    "types": [
+      {
+        "t": "Bungalows et maisons à paliers",
+        "d": "Les maisons de plain-pied de Stamford attirent retraités et jeunes ménages. Largeur du lot, porte latérale, taille du garage et finition du bas expliquent bien des écarts de prix. L’évaluateur distingue aussi la mise en valeur cosmétique d’une toiture, de fenêtres, d’une plomberie ou d’un chauffage neufs."
+      },
+      {
+        "t": "Maisons louées aux visiteurs",
+        "d": "Une maison meublée louée à la nuitée ne vaut pas son meilleur mois d’été multiplié par douze. Le zonage et les permis municipaux déterminent si l’usage est autorisé; basse saison, ménage, gestion et meubles doivent être retranchés avant que le revenu renseigne sur l’immeuble."
+      },
+      {
+        "t": "Hôtels, motels et attractions",
+        "d": "Répartition des chambres, franchise, rénovations, stationnement et position par rapport aux chutes entrent dans l’analyse. L’exploitation comprend du personnel, des réservations et de l’équipement en plus du bâtiment : le mandat doit préciser quels éléments sont évalués."
+      }
+    ],
+    "context": [
+      "Une bonne partie de la ville actuelle s’est formée lorsque le canton de Stamford s’y est joint dans les années 1960, puis Chippawa et des terres rurales du sud en 1970. D’où le passage, dans une même municipalité, de rues urbaines à des champs. Au sud de Chippawa, une propriété peut dépendre d’une citerne ou d’un puits et d’une fosse septique, et l’argile lourde nuit parfois au drainage. Près de la promenade du Niagara, la Commission des parcs du Niagara peut aussi être en cause : accès et empiétements méritent une vérification du titre.",
+      "L’histoire hydroélectrique se voit dans les canaux, tunnels et corridors qui traversent le secteur; le cours inférieur de la rivière Welland, à Chippawa, a été modifié pour alimenter les centrales. L’office de protection de la nature de la péninsule du Niagara examine les travaux près de nombreux cours d’eau et milieux humides. L’emploi demeure lié aux visiteurs, aux casinos et à l’hôtellerie, avec l’appoint de la santé, des métiers et des trajets sur la QEW. Près des salles de spectacle, il faut saisir le calme de semaine comme l’affluence des fins de semaine."
+    ],
+    "faq": [
+      {
+        "q": "Je veux louer aux touristes une maison près de Clifton Hill. Peut-on se servir des réservations prévues?",
+        "a": "Des prévisions seules sont un appui fragile. Il faut d’abord savoir si le zonage et les permis autorisent l’usage, puis examiner les résultats réels, les variations saisonnières et des ventes semblables. Sans autorisation, la propriété est généralement considérée dans son usage résidentiel, non comme un petit hôtel."
+      },
+      {
+        "q": "Habiter près des chutes augmente-t-il toujours la valeur?",
+        "a": "Non. Un hôtel peut payer pour la vue ou la proximité, alors qu’un ménage peut redouter circulation, bruit et manque de stationnement. Une maison tranquille de Stamford attire parfois plus de familles. Le zonage devient décisif si un lot résidentiel a un potentiel touristique réaliste."
+      },
+      {
+        "q": "Qu’est-ce qui distingue un terrain au bord du ruisseau à Chippawa?",
+        "a": "La ligne d’eau n’est qu’un début. Navigabilité, courant, autorisation du quai, murs de soutènement, profondeur et parc entre le lot et l’eau sont à vérifier. Une maison avec amarrage privé ne se compare pas à une autre qui voit le même ruisseau de l’autre côté d’une rue publique."
+      },
+      {
+        "q": "Mon motel de Lundy’s Lane vieillit. Le terrain vaut-il plus que l’entreprise?",
+        "a": "C’est exactement ce qu’examine l’étude de l’usage le meilleur et le plus profitable. Exploitation, rénovation, conversion en logements et redéveloppement sont confrontés au zonage, au coût de démolition, à la profondeur du lot et à la demande. La conclusion repose sur le site lui-même, non sur un projet annoncé ailleurs."
+      }
+    ]
+  }
+}

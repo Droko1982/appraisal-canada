@@ -1,0 +1,140 @@
+{
+  "slug": "guelph",
+  "province": "ontario",
+  "region": "waterloo-hamilton",
+  "published": true,
+  "near": [
+    "cambridge",
+    "kitchener-waterloo",
+    "milton",
+    "hamilton",
+    "burlington",
+    "oakville",
+    "brampton"
+  ],
+  "en": {
+    "name": "Guelph",
+    "blurb": "From the stone homes near Exhibition Park and the Ward to Westminster Woods, Kortright Hills and Village by the Arboretum: houses, student rentals and commercial property.",
+    "market": "Guelph's older core around Exhibition Park, the Ward and Old University is known for limestone and red-brick century homes, some converted to student rentals or legal accessory apartments near the University of Guelph. South-end subdivisions such as Westminster Woods, Clairfields and Kortright Hills supply the newer detached and townhouse stock, while acreage in Puslinch and Guelph/Eramosa has to be read as rural property.",
+    "areas": [
+      "Exhibition Park",
+      "The Ward",
+      "Old University",
+      "Downtown Guelph",
+      "Riverside Park",
+      "Grange Hill East",
+      "Pineridge",
+      "Westminster Woods",
+      "Clairfields",
+      "Kortright Hills",
+      "Village by the Arboretum",
+      "Rockwood",
+      "Aberfoyle",
+      "Eden Mills"
+    ],
+    "areasText": "Local stone is Guelph's signature, but only part of the city wears it. Around Exhibition Park the older houses are substantial; the Ward, once a district of factories and immigrant workers, mixes small cottages, infill and former industrial land. Old University has twentieth-century houses beside the campus. The south end is newer and closer to Highway 401, the east side has grown past the Eramosa River, and Rockwood, Eden Mills and Aberfoyle offer village or country settings outside city jurisdiction.",
+    "types": [
+      {
+        "t": "Limestone and brick century houses",
+        "d": "Thick masonry walls, additions of several dates and uneven floors make measurement and condition the starting point. Repointing, moisture and past stone repairs need a close look. True stone houses are scarce, so an older sale nearby may be more instructive than a recent one of another construction."
+      },
+      {
+        "t": "Homes with accessory apartments",
+        "d": "A registered second unit in a Guelph house can appeal both to parents buying for a student and to owners seeking help with the mortgage. Proof of registration, ceiling height, fire separation and parking are what set it apart from a basement with a hot plate."
+      },
+      {
+        "t": "Leasehold in the Arboretum community",
+        "d": "Village by the Arboretum, a community for residents aged 55 and over, stands largely on land leased from the university. The buyer acquires a home and a lease interest, not freehold ground, so remaining term, land rent, service fees and resale rules shape the comparison."
+      },
+      {
+        "t": "Puslinch and Eramosa acreages",
+        "d": "Country homes south and east of the city may have ponds, forest, horses or a gravel pit down the road. The review covers well yield, septic design, traffic from aggregate haul routes and any mapped wetland that limits where a barn or addition could go."
+      }
+    ],
+    "context": [
+      "The University of Guelph, with its veterinary and agricultural colleges, is both an employer and the reason rental demand rises south of downtown. Government agri-food offices, manufacturers and commuters to Waterloo Region and the western GTA broaden that base. Brooklyn and College Hill, between the river and the campus, is a heritage conservation district, and many individual stone buildings elsewhere are designated or listed. A purchaser planning a rear addition should know which category applies before relying on expansion potential.",
+      "Two rivers, the Speed and the Eramosa, meet in the city, giving parkland to some streets and regulated flood areas to others. Guelph also draws its drinking water mainly from groundwater, which makes source protection a real planning consideration in and around town. In the Ward and near the rail lines, sites once used for foundries or other manufacturing can require environmental study before housing is built. Reports on such parcels should set out which cleanup assumptions have been made."
+    ],
+    "faq": [
+      {
+        "q": "How do you compare a leasehold bungalow at Village by the Arboretum with a regular bungalow?",
+        "a": "The best evidence comes from resales inside the community, where the lease structure is alike. A freehold bungalow elsewhere may help with features or finish, but its price includes the land. Bring the lease and the latest statement of monthly charges to the inspection."
+      },
+      {
+        "q": "My stone house was partly rebuilt behind the original front. Does it still count as a century home?",
+        "a": "The report describes what exists: an old facade, newer structure or a blend of both. Buyers may prize the street presence and also like modern insulation and wiring. Building permits and photographs taken during construction help show the actual effective age of each part."
+      },
+      {
+        "q": "Could a nearby gravel pit affect my property in Puslinch?",
+        "a": "It could, depending on distance, truck routes, noise, dust, remaining licence life and planned rehabilitation. Some pits end up as ponds or naturalized land. Sales of homes exposed to similar operations carry far more weight than a general impression of the industry."
+      },
+      {
+        "q": "We rent bedrooms to university students. Does the income set the value?",
+        "a": "Only partly. In many Guelph neighbourhoods a single-family house still sells to a mix of families and investors, so sales remain central. Rent matters more when the layout, licensing or registration and location make continued rental the most likely choice for the next owner."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Guelph",
+    "at": "à Guelph",
+    "blurb": "Des maisons de pierre près d’Exhibition Park et du quartier The Ward jusqu’à Westminster Woods, Kortright Hills et Village by the Arboretum : maisons, logements étudiants et immeubles commerciaux.",
+    "market": "Le noyau ancien de Guelph, autour d’Exhibition Park, du quartier The Ward et d’Old University, est connu pour ses maisons centenaires en calcaire et en brique rouge, dont certaines ont été converties en logements étudiants ou dotées d’un appartement accessoire légal près de l’Université de Guelph. Au sud, Westminster Woods, Clairfields et Kortright Hills fournissent les maisons et rangées plus récentes, tandis que les terrains de Puslinch et de Guelph/Eramosa s’analysent comme des propriétés rurales.",
+    "areas": [
+      "Exhibition Park",
+      "The Ward",
+      "Old University",
+      "Centre-ville de Guelph",
+      "Riverside Park",
+      "Grange Hill East",
+      "Pineridge",
+      "Westminster Woods",
+      "Clairfields",
+      "Kortright Hills",
+      "Village by the Arboretum",
+      "Rockwood",
+      "Aberfoyle",
+      "Eden Mills"
+    ],
+    "areasText": "La pierre locale est la signature de Guelph, mais seule une partie de la ville la porte. Près d’Exhibition Park, les maisons anciennes sont imposantes; The Ward, ancien quartier d’usines et d’ouvriers immigrants, mêle petites maisons, insertions récentes et terrains industriels. Old University aligne des maisons du XXe siècle à côté du campus. Le sud est plus récent et plus proche de l’autoroute 401, l’est s’est étendu au-delà de la rivière Eramosa, et Rockwood, Eden Mills et Aberfoyle offrent un cadre villageois hors de la ville.",
+    "types": [
+      {
+        "t": "Maisons centenaires de calcaire et de brique",
+        "d": "Murs massifs, rallonges de plusieurs époques et planchers inégaux : tout commence par le mesurage et l’état. Joints, humidité et anciennes réparations demandent un examen attentif. Les vraies maisons de pierre étant rares, une vente voisine plus ancienne peut être plus instructive qu’une vente récente d’une autre construction."
+      },
+      {
+        "t": "Maisons avec appartement accessoire",
+        "d": "Un second logement dûment enregistré plaît autant aux parents d’un étudiant qu’aux propriétaires qui veulent alléger leur hypothèque. Preuve d’enregistrement, hauteur libre, séparation coupe-feu et stationnement le distinguent d’un simple sous-sol muni d’une plaque chauffante."
+      },
+      {
+        "t": "Tenure à bail à l’Arboretum",
+        "d": "Village by the Arboretum, communauté pour les 55 ans et plus, occupe surtout des terrains loués de l’université. On y achète une maison et un droit de bail, non le sol : durée restante, loyer foncier, frais de service et règles de revente orientent la comparaison."
+      },
+      {
+        "t": "Propriétés rurales de Puslinch et d’Eramosa",
+        "d": "Au sud et à l’est, une maison de campagne peut avoir étang, forêt, chevaux ou gravière à proximité. On examine le débit du puits, la fosse septique, le camionnage des granulats et tout milieu humide cartographié qui limite l’emplacement d’une grange ou d’une rallonge."
+      }
+    ],
+    "context": [
+      "L’Université de Guelph, avec ses collèges vétérinaire et agricole, est à la fois un employeur et la raison d’une demande locative soutenue au sud du centre-ville. Bureaux gouvernementaux de l’agroalimentaire, fabricants et navetteurs vers Waterloo ou Toronto élargissent cette base. Brooklyn and College Hill, entre la rivière et le campus, est un district de conservation du patrimoine, et bien d’autres bâtiments de pierre sont désignés ou répertoriés. Avant de miser sur une rallonge, mieux vaut savoir quelle catégorie s’applique.",
+      "La Speed et l’Eramosa se rejoignent en ville : certaines rues y gagnent un parc, d’autres une zone inondable réglementée. Guelph tire aussi son eau potable principalement du sous-sol, ce qui fait de la protection des sources un véritable enjeu d’aménagement. Dans The Ward et près des voies ferrées, d’anciens terrains de fonderies ou d’usines peuvent exiger une étude environnementale avant la construction de logements. Le rapport doit alors énoncer les hypothèses retenues quant à la décontamination."
+    ],
+    "faq": [
+      {
+        "q": "Comment comparer un bungalow à bail de Village by the Arboretum à un bungalow ordinaire?",
+        "a": "Les meilleures preuves viennent des reventes dans la communauté, où le bail est du même type. Un bungalow en pleine propriété ailleurs peut éclairer les finitions, mais son prix comprend le terrain. Ayez en main le bail et le dernier relevé des frais mensuels lors de la visite."
+      },
+      {
+        "q": "Ma maison de pierre a été en partie rebâtie derrière la façade. Est-elle encore centenaire?",
+        "a": "Le rapport décrit ce qui existe : façade ancienne, structure récente ou mélange des deux. Les acheteurs peuvent aimer à la fois l’allure sur la rue et l’isolation moderne. Permis et photos du chantier aident à établir l’âge effectif de chaque partie."
+      },
+      {
+        "q": "Une gravière voisine peut-elle influer sur ma propriété à Puslinch?",
+        "a": "Oui, selon la distance, le trajet des camions, le bruit, la poussière, la durée restante du permis et la remise en état prévue. Certaines deviennent des étangs. Des ventes de maisons exposées à des activités semblables pèsent bien plus qu’une impression générale."
+      },
+      {
+        "q": "Nous louons des chambres à des étudiants. Est-ce le revenu qui fixe la valeur?",
+        "a": "En partie seulement. Dans bien des quartiers de Guelph, une maison se vend encore autant à des familles qu’à des investisseurs, et les ventes restent centrales. Le loyer compte davantage quand le plan, l’enregistrement et l’emplacement font de la location le choix le plus probable du prochain propriétaire."
+      }
+    ]
+  }
+}

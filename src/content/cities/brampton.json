@@ -1,0 +1,137 @@
+{
+  "slug": "brampton",
+  "province": "ontario",
+  "region": "gta",
+  "published": true,
+  "near": [
+    "mississauga",
+    "vaughan",
+    "etobicoke",
+    "milton",
+    "oakville",
+    "toronto"
+  ],
+  "en": {
+    "name": "Brampton",
+    "blurb": "From the Four Corners downtown and Bramalea to Springdale, Mount Pleasant, Castlemore and Credit Valley, we refer you to an independent appraiser for detached homes, freehold towns and industrial property.",
+    "market": "Brampton's newer districts are filled with detached homes, semis and freehold townhouses in Springdale, Fletcher's Meadow, Mount Pleasant and Credit Valley. They surround older areas: Bramalea's planned sections from the 1960s, Peel Village and the century buildings around the Four Corners. Secondary suites are a recurring question in refinancing files, while the warehouse and logistics belt near Highway 407 and Airport Road calls for industrial and land expertise.",
+    "areas": [
+      "Downtown Brampton",
+      "Peel Village",
+      "Bramalea",
+      "Heart Lake",
+      "Snelgrove",
+      "Springdale",
+      "Castlemore",
+      "Toronto Gore",
+      "Fletcher's Meadow",
+      "Mount Pleasant",
+      "Credit Valley",
+      "Churchville",
+      "Huttonville"
+    ],
+    "areasText": "Bramalea is easy to read once you know its code: streets in each section begin with the same letter, and each section has its own housing mix. Heart Lake and Peel Village offer mature trees and larger yards than the west end. Mount Pleasant was designed around its GO station, with lanes and small lots. Castlemore and Toronto Gore hold estate properties that belong to a different price tier. Churchville and Huttonville are remnants of river hamlets, where few houses match.",
+    "types": [
+      {
+        "t": "Two-storey subdivision homes",
+        "d": "Builders repeated their models many times, so the evidence is plentiful. What separates one from the next is frontage, a walkout basement, backing onto a pond or a busy road, finished area below grade and the wear that comes with a large household."
+      },
+      {
+        "t": "Houses with a second unit",
+        "d": "The City keeps a registry of two-unit houses. An appraiser asks whether the basement unit is registered, how tenants enter, and whether the bedrooms have proper windows. Rent from an unregistered space may be described without being given full weight."
+      },
+      {
+        "t": "Estate lots in the Gore",
+        "d": "Properties near Castlemore Road and The Gore Road can include very large houses, long driveways, detached garages and, on some older lots, a private septic system. Buyers are fewer, so sales may be drawn from Kleinburg, Caledon or King."
+      },
+      {
+        "t": "Truck, warehouse and yard property",
+        "d": "The CN intermodal terminal and three 400-series highways make eastern Brampton a freight address. Outdoor parking of trailers is worth money only where zoning allows it, so the appraiser confirms legal use before relying on yard rent."
+      }
+    ],
+    "context": [
+      "Until 1974 much of today's city lay in the rural townships of Chinguacousy and Toronto Gore. Bramalea was launched there at the end of the 1950s as a satellite town with its own shops, parks and industry, long before the farms around it were developed. Downtown, by contrast, grew as a county seat and greenhouse centre and still has Victorian brick houses near Main and Queen. Age is therefore no simple guide: a forty-year-old home may be in one of the older parts of the city or close to its edge.",
+      "Etobicoke Creek runs through the centre of town in a concrete bypass channel, and downtown is subject to special flood planning policies that may limit what an owner can add. The Credit River and its valley shape the southwest, where Churchville is a heritage conservation district. Road position also deserves care. Homes backing onto Bovaird Drive, Queen Street or a rail corridor often include fences and berms that reduce noise without removing it, and the best comparable is one with the same exposure."
+    ],
+    "faq": [
+      {
+        "q": "My basement apartment is not registered with the City. Will the appraiser mention it?",
+        "a": "Yes. The report has to describe what is there and identify its known status. It may be valued as finished basement space, with commentary on the potential to register. Giving the appraiser permits or correspondence in advance avoids assumptions that work against you."
+      },
+      {
+        "q": "All the houses on my Springdale street are the same model. Why not just average them?",
+        "a": "An average hides the date of sale, lot premium, basement finish and condition. The appraiser selects the few that resemble yours most, adjusts the remaining differences and explains the result. Identical plans simplify the work, but interiors diverge after years of ownership."
+      },
+      {
+        "q": "Does being in the downtown flood area prevent an appraisal?",
+        "a": "No, though it changes the research. The appraiser checks the policy area, asks about insurance and past water damage, and looks for sales affected by the same conditions. For a commercial building, limits on adding residential space could influence the conclusion on use."
+      },
+      {
+        "q": "We are buying out a sibling after inheriting a Bramalea house. What date is used?",
+        "a": "There may be two: the date of death for the estate and a current date for the buyout. Tell your lawyer and the appraiser about both needs at the start, because one inspection can often support two separately dated opinions."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Brampton",
+    "at": "à Brampton",
+    "blurb": "Des Four Corners et de Bramalea à Springdale, Mount Pleasant, Castlemore et Credit Valley, nous vous dirigeons vers un évaluateur indépendant pour une maison isolée, une maison de ville en propriété franche ou un immeuble industriel.",
+    "market": "Les nouveaux quartiers de Brampton regroupent maisons isolées, jumelés et maisons de ville en propriété franche à Springdale, Fletcher’s Meadow, Mount Pleasant et Credit Valley. Ils entourent des secteurs plus anciens : les sections planifiées de Bramalea, lancées vers 1960, Peel Village et les bâtiments centenaires des Four Corners. Les logements accessoires reviennent souvent dans les dossiers de refinancement, tandis que le pôle logistique de l’autoroute 407 et d’Airport Road demande une expertise industrielle et foncière.",
+    "areas": [
+      "Centre-ville de Brampton",
+      "Peel Village",
+      "Bramalea",
+      "Heart Lake",
+      "Snelgrove",
+      "Springdale",
+      "Castlemore",
+      "Toronto Gore",
+      "Fletcher’s Meadow",
+      "Mount Pleasant",
+      "Credit Valley",
+      "Churchville",
+      "Huttonville"
+    ],
+    "areasText": "Bramalea se lit facilement quand on en connaît le code : les rues d’une même section commencent par la même lettre, et chaque section a ses types de maisons. Heart Lake et Peel Village offrent des arbres matures et des cours plus grandes que l’ouest. Mount Pleasant a été conçu autour de sa gare GO, avec ruelles et petits lots. Castlemore et Toronto Gore relèvent d’une autre gamme de prix. Churchville et Huttonville, vestiges de hameaux riverains, comptent peu de maisons semblables.",
+    "types": [
+      {
+        "t": "Maisons à étage de lotissement",
+        "d": "Les constructeurs ont répété leurs modèles : les preuves abondent. Ce qui distingue une maison de sa voisine, c’est la façade du lot, un sous-sol de plain-pied, un étang ou une artère à l’arrière, la surface finie sous terre et l’usure d’une grande maisonnée."
+      },
+      {
+        "t": "Maisons avec deuxième logement",
+        "d": "La Ville tient un registre des maisons à deux logements. L’évaluateur demande si celui du sous-sol y figure, par où entrent les locataires et si les chambres ont des fenêtres adéquates. Le loyer d’un espace non inscrit peut être décrit sans recevoir tout son poids."
+      },
+      {
+        "t": "Grands terrains du secteur Gore",
+        "d": "Près de Castlemore Road et de The Gore Road, on trouve de très grandes maisons, de longues allées, des garages détachés et, sur certains lots anciens, une fosse septique. Les acheteurs étant moins nombreux, on puise parfois des ventes à Kleinburg, à Caledon ou à King."
+      },
+      {
+        "t": "Entrepôts, camionnage et cours",
+        "d": "Le terminal intermodal du CN et trois autoroutes font de l’est de Brampton un carrefour de marchandises. Le stationnement extérieur de remorques n’a de valeur que si le zonage le permet : l’usage légal se confirme avant de s’appuyer sur un loyer de cour."
+      }
+    ],
+    "context": [
+      "Jusqu’en 1974, une bonne part de la ville actuelle se trouvait dans les cantons ruraux de Chinguacousy et de Toronto Gore. Bramalea y a vu le jour à la fin des années 1950 comme ville satellite, avec commerces, parcs et industries, bien avant l’urbanisation des fermes voisines. Le centre-ville, ancien chef-lieu de comté et centre de serres, garde des maisons victoriennes en brique près de Main et Queen. L’âge n’est donc pas un repère simple : une maison de quarante ans peut se trouver au cœur des vieux secteurs comme en périphérie.",
+      "Le ruisseau Etobicoke traverse le centre dans un canal de dérivation en béton, et le centre-ville est assujetti à des politiques particulières sur les inondations qui peuvent restreindre les ajouts. La vallée de la rivière Credit façonne le sud-ouest, où Churchville est un district de conservation du patrimoine. La position par rapport aux routes mérite aussi attention. Derrière Bovaird Drive, Queen Street ou une voie ferrée, clôtures et talus atténuent le bruit sans l’éliminer ; le meilleur comparable est celui qui subit la même exposition."
+    ],
+    "faq": [
+      {
+        "q": "Mon logement au sous-sol n’est pas inscrit auprès de la Ville. L’évaluateur le dira-t-il?",
+        "a": "Oui. Le rapport doit décrire ce qui existe et préciser le statut connu. L’espace peut être évalué comme un sous-sol fini, avec un commentaire sur une inscription possible. Remettre d’avance permis et correspondance évite des hypothèses qui vous nuiraient."
+      },
+      {
+        "q": "Toutes les maisons de ma rue à Springdale sont du même modèle. Pourquoi ne pas faire une moyenne?",
+        "a": "Une moyenne masque la date de vente, la prime de lot, le sous-sol et l’état. L’évaluateur retient les quelques ventes les plus proches, ajuste ce qui reste et s’explique. Des plans identiques aident, mais les intérieurs divergent."
+      },
+      {
+        "q": "La zone inondable du centre-ville empêche-t-elle une évaluation?",
+        "a": "Non, mais elle modifie la recherche. L’évaluateur consulte la politique applicable, s’informe des assurances et des dégâts d’eau passés, puis cherche des ventes touchées par les mêmes conditions. Pour un immeuble commercial, les limites aux ajouts résidentiels peuvent peser sur l’usage retenu."
+      },
+      {
+        "q": "Je rachète la part de ma sœur dans une maison héritée à Bramalea. Quelle date utiliser?",
+        "a": "Il peut y en avoir deux : la date du décès pour la succession et une date actuelle pour le rachat. Parlez des deux besoins à votre avocat et à l’évaluateur dès le départ, car une seule visite permet souvent deux conclusions datées séparément."
+      }
+    ]
+  }
+}

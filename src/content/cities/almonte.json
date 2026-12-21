@@ -1,0 +1,131 @@
+{
+  "slug": "almonte",
+  "province": "ontario",
+  "region": "ottawa-valley",
+  "published": false,
+  "near": [
+    "carleton-place",
+    "arnprior",
+    "perth",
+    "ottawa",
+    "nepean",
+    "smiths-falls"
+  ],
+  "en": {
+    "name": "Almonte",
+    "blurb": "From Mill Street and the falls of the Mississippi River to converted mill lofts, newer subdivisions and hobby farms across Mississippi Mills, we match Almonte owners with a designated appraiser.",
+    "market": "Almonte, the largest community in Mississippi Mills, built its downtown around the falls of the Mississippi River and the textile mills they once powered. Several of those stone buildings now hold condominiums, a property type with few direct comparables in the area. Victorian homes on the hills above Mill Street, newer subdivisions within commuting distance of Kanata, and hobby farms and rural acreages in the surrounding countryside each call for a different approach, and an estate or downsizing file can involve any of them.",
+    "areas": [
+      "Mill Street",
+      "Riverfront Estates",
+      "Pakenham",
+      "Appleton",
+      "Blakeney",
+      "Clayton",
+      "Cedar Hill",
+      "Ramsay",
+      "Corkery",
+      "Carp"
+    ],
+    "areasText": "Pakenham, known for its five-arch stone bridge, is a village market with private services and a small stock of period houses. Appleton and Blakeney are quieter river hamlets where a single unusual sale can mislead. Clayton leans toward its lake and cottages. The former Ramsay Township surrounds Almonte with farms and severed lots. Corkery and Carp, across the Ottawa line, show what similar country houses achieve under another municipality and a shorter drive.",
+    "types": [
+      {
+        "t": "Mill condominiums",
+        "d": "Thick masonry, tall windows and river noise make each unit its own case. The appraiser studies the corporation's finances, repairs to the old envelope, parking and exposure to the falls, then looks beyond Almonte for other industrial conversions if resales in the building are too few."
+      },
+      {
+        "t": "Victorian and Edwardian houses",
+        "d": "Brick homes on the slopes near downtown vary in grade: stairs from the street, retaining walls, additions at the rear. Original trim and porches appeal to buyers, but the condition of the roof, heating and foundation sets the starting point."
+      },
+      {
+        "t": "New detached homes and townhouses",
+        "d": "Production housing at the edge of town attracts families and retirees who want one-floor living. Bungalow plans can sell to a distinct buyer, so an appraiser avoids matching them with two-storey models simply because the floor area agrees."
+      },
+      {
+        "t": "Hobby farms",
+        "d": "A few acres, a horse barn and a good well can appeal strongly here. Fencing, paddock drainage, hay land and outbuilding condition are reviewed individually, because equestrian improvements suit some buyers and are irrelevant to others."
+      }
+    ],
+    "context": [
+      "The Mississippi drops sharply through the middle of Almonte, and that descent explains the town's shape: mills at the water, shops on Mill Street, houses stepping uphill. The downtown is a heritage conservation district. River frontage near the falls is dramatic but constrained by rock, spray, hydroelectric works and limits set by the Mississippi Valley Conservation Authority. Two houses with the same view may therefore offer very different usable yards, a point that photographs rarely make clear.",
+      "Municipal water and sewer serve Almonte itself, while the rest of Mississippi Mills relies on private systems. The bedrock around town ranges from flat limestone, thinly covered near the Burnt Lands alvar, to Canadian Shield farther west, with direct consequences for wells, septic beds and basements. The Almonte hospital, the textile museum and a calendar of small festivals sustain local life. Buyers from Ottawa often compare this package with Carleton Place, Carp and Perth, and the appraiser should understand those trade-offs."
+    ],
+    "faq": [
+      {
+        "q": "There are so few loft sales in Almonte. How can mine be valued?",
+        "a": "The search widens in steps: older sales in your building, other units in town, then mill or factory conversions elsewhere in eastern Ontario. Each is adjusted for date, fees, parking and view. The report should explain why those choices were made and how reliable they are."
+      },
+      {
+        "q": "Our house overlooks the falls. Does the noise cancel the view?",
+        "a": "Some people love the roar and others would not sleep. An appraiser visits, notes which rooms face the water and checks whether nearby sales with the same exposure needed longer to find a buyer. Upgraded windows and a sheltered terrace are worth mentioning."
+      },
+      {
+        "q": "Is a Pakenham house comparable with one in Almonte?",
+        "a": "Sometimes, if style and size match, but the services differ. Pakenham relies on wells and septic systems, and has fewer shops within walking distance. An appraiser would adjust for that or prefer another village without municipal pipes."
+      },
+      {
+        "q": "We are leaving our century home for a bungalow. Should both be appraised?",
+        "a": "An opinion on the house you own helps you plan the listing and any financing between the two. The bungalow may need its own report if a lender requests one. State the purpose of each at the start, since the two assignments can have different readers."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Almonte",
+    "at": "à Almonte",
+    "blurb": "De la rue Mill et des chutes de la rivière Mississippi aux lofts aménagés dans d’anciens moulins, aux lotissements récents et aux fermettes de Mississippi Mills, nous mettons les propriétaires d’Almonte en relation avec un évaluateur désigné.",
+    "market": "Almonte, principale localité de Mississippi Mills, s’est bâtie autour des chutes de la rivière Mississippi et des filatures qu’elles alimentaient. Plusieurs de ces bâtiments de pierre abritent aujourd’hui des condos, un type de propriété qui compte peu de comparables directs dans la région. Les maisons victoriennes sur les hauteurs de la rue Mill, les lotissements récents à distance de navettage de Kanata, ainsi que les fermettes et terrains ruraux des environs exigent chacun une approche différente, qu’il s’agisse d’une succession ou d’un passage à plus petit.",
+    "areas": [
+      "Rue Mill",
+      "Riverfront Estates",
+      "Pakenham",
+      "Appleton",
+      "Blakeney",
+      "Clayton",
+      "Cedar Hill",
+      "Ramsay",
+      "Corkery",
+      "Carp"
+    ],
+    "areasText": "Pakenham, connue pour son pont de pierre à cinq arches, est un marché de village avec services privés et quelques maisons d’époque. Appleton et Blakeney sont des hameaux riverains plus calmes, où une seule vente atypique peut induire en erreur. Clayton regarde vers son lac et ses chalets. L’ancien canton de Ramsay entoure Almonte de fermes et de lots morcelés. Corkery et Carp, du côté d’Ottawa, montrent ce que donnent des maisons semblables sous une autre municipalité.",
+    "types": [
+      {
+        "t": "Condos dans les anciens moulins",
+        "d": "Maçonnerie épaisse, hautes fenêtres et bruit de la rivière font de chaque unité un cas à part. L’évaluateur étudie les finances de la copropriété, les réparations de l’enveloppe, le stationnement et la vue sur les chutes, puis cherche hors d’Almonte d’autres conversions industrielles si les reventes manquent."
+      },
+      {
+        "t": "Maisons victoriennes et édouardiennes",
+        "d": "Sur les pentes près du centre, les maisons de brique composent avec escaliers, murs de soutènement et ajouts à l’arrière. Boiseries et galeries d’origine séduisent, mais l’état du toit, du chauffage et de la fondation fixe le point de départ."
+      },
+      {
+        "t": "Maisons neuves, individuelles ou en rangée",
+        "d": "Les nouveaux secteurs attirent des familles et des retraités qui veulent vivre de plain-pied. Un bungalow peut viser une clientèle bien précise : l’évaluateur évite de l’apparier à un modèle à deux étages du seul fait que les superficies concordent."
+      },
+      {
+        "t": "Fermettes",
+        "d": "Quelques acres, une écurie et un bon puits plaisent beaucoup ici. Clôtures, drainage des enclos, foin et état des dépendances sont examinés un à un, car les installations équestres conviennent à certains acheteurs et laissent les autres indifférents."
+      }
+    ],
+    "context": [
+      "La Mississippi chute brusquement au milieu d’Almonte, et cette dénivellation explique la forme de la ville : les moulins au bord de l’eau, les boutiques rue Mill, les maisons en gradins. Le centre-ville est un district de conservation du patrimoine. Près des chutes, la rive est spectaculaire, mais limitée par le roc, les embruns, les ouvrages hydroélectriques et les règles de l’office de protection de la nature de la vallée Mississippi. Deux maisons dotées de la même vue peuvent donc offrir des cours utilisables très différentes, ce que les photos montrent rarement.",
+      "L’aqueduc et les égouts desservent Almonte, alors que le reste de Mississippi Mills dépend d’installations privées. Le socle passe du calcaire plat, à peine couvert près de l’alvar Burnt Lands, au Bouclier canadien plus à l’ouest, avec des effets directs sur les puits, les champs d’épuration et les sous-sols. L’hôpital, le musée du textile et de petits festivals animent la vie locale. Les acheteurs d’Ottawa comparent souvent cet ensemble à Carleton Place, à Carp et à Perth, et l’évaluateur doit comprendre ces arbitrages."
+    ],
+    "faq": [
+      {
+        "q": "Il se vend très peu de lofts à Almonte. Comment évaluer le mien?",
+        "a": "La recherche s’élargit par étapes : ventes plus anciennes dans l’immeuble, autres unités en ville, puis conversions de moulins ou d’usines ailleurs dans l’Est ontarien. Chacune est ajustée selon la date, les frais, le stationnement et la vue. Le rapport explique ces choix et leur fiabilité."
+      },
+      {
+        "q": "Notre maison donne sur les chutes. Le bruit annule-t-il la vue?",
+        "a": "Certains adorent ce grondement, d’autres n’en dormiraient pas. L’évaluateur se rend sur place, note les pièces qui font face à l’eau et vérifie si des ventes exposées de la même façon ont mis plus de temps à trouver preneur. Signalez les fenêtres améliorées et une terrasse abritée."
+      },
+      {
+        "q": "Une maison de Pakenham se compare-t-elle à une maison d’Almonte?",
+        "a": "Parfois, si le style et la taille concordent, mais les services diffèrent. Pakenham fonctionne avec puits et fosses septiques et offre moins de commerces à pied. L’évaluateur ajustera en conséquence ou préférera un autre village sans aqueduc municipal."
+      },
+      {
+        "q": "Nous quittons notre maison centenaire pour un bungalow. Faut-il faire évaluer les deux?",
+        "a": "Une opinion sur la maison que vous possédez aide à préparer la mise en vente et le financement entre les deux. Le bungalow peut nécessiter son propre rapport si un prêteur l’exige. Précisez d’emblée le but de chacun, car les deux mandats peuvent avoir des lecteurs différents."
+      }
+    ]
+  }
+}

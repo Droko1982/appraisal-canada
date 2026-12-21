@@ -1,0 +1,138 @@
+{
+  "slug": "vancouver",
+  "province": "british-columbia",
+  "region": "metro-vancouver",
+  "published": true,
+  "near": [
+    "burnaby",
+    "richmond-bc",
+    "surrey",
+    "victoria",
+    "kelowna"
+  ],
+  "en": {
+    "name": "Vancouver",
+    "blurb": "From the West End and Kitsilano to Hastings-Sunrise, Marpole and the False Creek towers, with the North Shore across the inlet.",
+    "market": "In Vancouver, land often carries more of the value than the house standing on it, a distinction that matters on a Point Grey or Shaughnessy lot as much as on a Vancouver Special near Commercial Drive. Appraisers here work regularly with laneway houses, secondary suites, pre-1940 character homes in Kitsilano and Mount Pleasant, and concrete strata towers in Yaletown and Coal Harbour, along with capital-gains and BC Assessment appeal files.",
+    "areas": [
+      "West End",
+      "Coal Harbour",
+      "Yaletown",
+      "Strathcona",
+      "Kitsilano",
+      "Point Grey",
+      "Shaughnessy",
+      "Dunbar",
+      "Kerrisdale",
+      "Mount Pleasant",
+      "Hastings-Sunrise",
+      "Renfrew-Collingwood",
+      "Marpole",
+      "False Creek South"
+    ],
+    "areasText": "Locals still sort the city into a West Side and an East Side, and buyers pay for that line even where houses look alike. Dunbar and Kerrisdale are lot-driven markets with large new houses beside older ones. Strathcona and Grandview hold some of the oldest dwellings, often on narrow parcels. Renfrew-Collingwood mixes Vancouver Specials with towers around Joyce station. On the downtown peninsula, West End rental blocks stand close to Coal Harbour strata units with marina views.",
+    "types": [
+      {
+        "t": "Detached houses and laneway homes",
+        "d": "Frontage, slope, lane access and what the zoning would let a builder put up usually outweigh the kitchen. A laneway house is generally sold together with the main dwelling, so its contribution is drawn from sales of properties that have one and from its rent."
+      },
+      {
+        "t": "Concrete strata towers",
+        "d": "Floor level, orientation, a protected or threatened view, parking and storage can separate two identical plans. The Form B certificate, depreciation report and meeting minutes tell the appraiser whether a levy for elevators, piping or windows is coming."
+      },
+      {
+        "t": "Low-rise wood-frame condos",
+        "d": "Fairview, Kitsilano and Mount Pleasant have many three- and four-storey buildings from the 1980s and 1990s, the period known for leaky envelopes. Whether the exterior was fully rainscreened, partly repaired or never opened up is a central question."
+      },
+      {
+        "t": "Leasehold homes",
+        "d": "In False Creek South, Champlain Heights and on some Musqueam land, owners hold a lease and not the ground. Years remaining, prepaid or adjustable rent and lender appetite set these apart, so freehold units nearby are weak evidence on their own."
+      }
+    ],
+    "context": [
+      "Hemmed in by the ocean, the Fraser River and Burnaby, the city has almost no vacant land, which is why redevelopment potential enters so many valuations. Recent zoning changes allow several units on lots once limited to one house, and plans for the Broadway subway corridor contemplate far larger buildings. A heritage house in First Shaughnessy follows separate rules again. An appraiser must sort out what is permitted, what is merely hoped for, and what buyers actually paid.",
+      "Physical details matter too. Many prewar houses were heated by oil, and a buried tank left in the yard can hold up a sale. Creeks filled in long ago run under parts of the East Side, where wet basements and settlement are known issues; Southlands, down on the Fraser flats, has horse properties in a flood-prone setting. Beyond the municipal boundary, the university lands at UBC are largely leasehold. Hospitals, film production, the port and technology firms widen the pool of tenants."
+    ],
+    "faq": [
+      {
+        "q": "My lot in East Vancouver could hold a multiplex. Will the appraisal reflect that?",
+        "a": "It should consider it. The appraiser compares the value as a lived-in house with what builders pay for similar sites, taking account of lot size, lane, slope, trees and servicing. If builder sales point higher, that use can become the basis for the opinion of value."
+      },
+      {
+        "q": "How much does the view count in a downtown condo?",
+        "a": "Enough to need its own evidence. Ideally, the appraiser compares sales in the same stack on different floors, or units facing the water and the city in one tower. A vacant site or an approved project across the street also has to be mentioned if it may block the outlook."
+      },
+      {
+        "q": "Our strata has a special levy pending. Should I disclose it?",
+        "a": "Yes. An approved levy, a repair under discussion or an engineering report affects what a buyer would pay. Give the appraiser the minutes and any notice from council. Work already paid for can count in your favour, especially a completed envelope or piping replacement."
+      },
+      {
+        "q": "Can a Vancouver property be appraised as of an earlier year?",
+        "a": "Yes. For an estate or a change of use, the appraiser rebuilds the picture at that date, using sales from the time and the zoning that then applied. Old listings, photos, renovation invoices and permits help establish what the home was like before later work."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Vancouver",
+    "at": "à Vancouver",
+    "blurb": "Du West End et de Kitsilano à Hastings-Sunrise, Marpole et aux tours de False Creek, avec la Rive-Nord de l’autre côté du bras de mer.",
+    "market": "À Vancouver, le terrain vaut souvent plus que la maison qui s’y trouve, une réalité aussi vraie pour un lot de Point Grey ou de Shaughnessy que pour une « Vancouver Special » près de Commercial Drive. Les évaluateurs désignés y traitent couramment les maisons de ruelle, les logements accessoires, les maisons de caractère d’avant 1940 à Kitsilano et Mount Pleasant, les tours en copropriété de Yaletown et Coal Harbour, ainsi que les dossiers de gain en capital et de contestation d’évaluation auprès de BC Assessment.",
+    "areas": [
+      "West End",
+      "Coal Harbour",
+      "Yaletown",
+      "Strathcona",
+      "Kitsilano",
+      "Point Grey",
+      "Shaughnessy",
+      "Dunbar",
+      "Kerrisdale",
+      "Mount Pleasant",
+      "Hastings-Sunrise",
+      "Renfrew-Collingwood",
+      "Marpole",
+      "False Creek South"
+    ],
+    "areasText": "On distingue encore le West Side et l’East Side, et les acheteurs paient cette frontière même quand les maisons se ressemblent. Dunbar et Kerrisdale sont des marchés de terrains, où de grandes maisons neuves côtoient les anciennes. Strathcona et Grandview comptent parmi les plus vieux logements, sur des lots étroits. Renfrew-Collingwood mêle Vancouver Specials et tours autour de la station Joyce. Au centre, les immeubles locatifs du West End voisinent les copropriétés de Coal Harbour avec vue sur la marina.",
+    "types": [
+      {
+        "t": "Maisons unifamiliales et maisons de ruelle",
+        "d": "Façade, pente, ruelle et volume autorisé par le zonage pèsent souvent plus que la cuisine. Une maison de ruelle se vend généralement avec la résidence principale ; sa contribution se dégage donc des ventes de propriétés qui en possèdent une et de son loyer."
+      },
+      {
+        "t": "Tours en copropriété de béton",
+        "d": "Étage, orientation, vue protégée ou menacée, stationnement et rangement distinguent deux plans identiques. Le certificat « Form B », le rapport de dépréciation et les procès-verbaux indiquent si une cotisation s’en vient pour les ascenseurs, la plomberie ou les fenêtres."
+      },
+      {
+        "t": "Petits immeubles à ossature de bois",
+        "d": "Fairview, Kitsilano et Mount Pleasant comptent beaucoup d’immeubles de trois ou quatre étages des années 1980 et 1990, époque connue pour ses enveloppes qui fuient. L’extérieur a-t-il été refait au complet, réparé en partie ou jamais ouvert? La question est centrale."
+      },
+      {
+        "t": "Propriétés à bail foncier",
+        "d": "À False Creek South, à Champlain Heights et sur certaines terres musqueam, on détient un bail et non le sol. Durée restante, loyer prépayé ou révisable et ouverture des prêteurs en font un marché à part ; les logements voisins en pleine propriété ne suffisent pas comme preuve."
+      }
+    ],
+    "context": [
+      "Coincée entre l’océan, le fleuve Fraser et Burnaby, la ville n’a presque plus de terrains vacants, d’où la place du potentiel de redéveloppement dans tant d’évaluations. Des changements récents au zonage permettent plusieurs logements là où une seule maison était admise, et les plans du corridor du métro Broadway prévoient des immeubles bien plus gros. Une maison patrimoniale de First Shaughnessy obéit encore à d’autres règles. Il faut distinguer ce qui est permis, ce qui est espéré et ce que les acheteurs ont réellement payé.",
+      "Les détails physiques comptent aussi. Bien des maisons d’avant-guerre étaient chauffées au mazout, et un réservoir enfoui oublié dans la cour peut bloquer une vente. D’anciens ruisseaux remblayés passent sous une partie de l’East Side, où sous-sols humides et tassements sont connus ; Southlands, sur les basses terres du Fraser, réunit des propriétés équestres en terrain inondable. Hors des limites municipales, les terres universitaires de UBC sont surtout à bail. Hôpitaux, cinéma, port et technologies élargissent le bassin de locataires."
+    ],
+    "faq": [
+      {
+        "q": "Mon terrain de l’est de Vancouver pourrait accueillir un multiplex. En tiendra-t-on compte?",
+        "a": "On devrait l’examiner. L’évaluateur compare la valeur comme maison habitée à ce que les constructeurs paient pour des sites semblables, selon la superficie, la ruelle, la pente, les arbres et les services. Si les ventes à des constructeurs donnent un résultat supérieur, cet usage peut fonder la conclusion."
+      },
+      {
+        "q": "Quel poids a la vue pour un condo du centre-ville?",
+        "a": "Assez pour exiger ses propres preuves. L’idéal est de comparer des ventes du même alignement à des étages différents, ou des unités côté mer et côté ville dans une même tour. Un terrain vacant ou un projet approuvé en face doit aussi être signalé s’il risque de boucher la vue."
+      },
+      {
+        "q": "Notre copropriété prévoit une cotisation spéciale. Dois-je le dire?",
+        "a": "Oui. Une cotisation votée, une réparation en discussion ou un rapport d’ingénieur influe sur ce qu’un acheteur paierait. Remettez les procès-verbaux et les avis du conseil. Des travaux déjà payés peuvent jouer en votre faveur, surtout la réfection complète de l’enveloppe ou de la plomberie."
+      },
+      {
+        "q": "Peut-on évaluer une propriété de Vancouver à une date passée?",
+        "a": "Oui. Pour une succession ou un changement d’usage, l’évaluateur reconstitue la situation à cette date avec les ventes et le zonage de l’époque. D’anciennes annonces, des photos, des factures de rénovation et des permis aident à établir l’état de la maison avant les travaux ultérieurs."
+      }
+    ]
+  }
+}

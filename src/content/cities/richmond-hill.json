@@ -1,0 +1,137 @@
+{
+  "slug": "richmond-hill",
+  "province": "ontario",
+  "region": "gta",
+  "published": true,
+  "near": [
+    "markham",
+    "vaughan",
+    "aurora",
+    "north-york",
+    "newmarket",
+    "toronto"
+  ],
+  "en": {
+    "name": "Richmond Hill",
+    "blurb": "From Mill Pond and Bayview Hill to Jefferson, Rouge Woods, Oak Ridges and the Yonge Street corridor, get matched with an independent appraiser for a house, a condo or a property on the moraine.",
+    "market": "Richmond Hill pairs established large-lot enclaves like Bayview Hill and South Richvale with newer subdivisions in Jefferson, Rouge Woods and the former Observatory lands, plus lakeside and semi-rural parcels around Lake Wilcox and Oak Ridges. Because much of the north sits on the Oak Ridges Moraine, lot size, servicing and conservation constraints materially affect value. Along Yonge Street and Highway 7, mid- and high-rise condominiums form a separate market.",
+    "areas": [
+      "Mill Pond",
+      "Bayview Hill",
+      "South Richvale",
+      "North Richvale",
+      "Crosby",
+      "Harding",
+      "Observatory",
+      "Rouge Woods",
+      "Westbrook",
+      "Jefferson",
+      "Oak Ridges",
+      "Lake Wilcox",
+      "Langstaff"
+    ],
+    "areasText": "Crosby and Harding hold modest postwar bungalows close to the train station and Yonge Street, many now bought for replacement. South Richvale's older estate lots have attracted some of the city's largest custom houses. Bayview Hill is more uniform, with brick homes from one era and a well-known school area. Mill Pond mixes century cottages and infill. Drive north to Oak Ridges and buyers are weighing trails, kettle lakes and a longer commute.",
+    "types": [
+      {
+        "t": "Brick two-storeys from the 1980s and 1990s",
+        "d": "Bayview Hill, Doncrest and similar tracts have many double-garage houses with circular stairs and formal rooms. Original kitchens, roofs and windows are reaching replacement age together. The appraiser places renovated and untouched sales on a scale instead of treating the model as decisive."
+      },
+      {
+        "t": "Older bungalow and estate lots",
+        "d": "In Crosby and Richvale, the appraiser studies frontage, depth, slope, trees and recent building permits nearby. A corner position or an easement may shrink the buildable envelope. Where new houses line the street, the land comparison generally comes first."
+      },
+      {
+        "t": "Lake Wilcox and moraine properties",
+        "d": "Former cottages stand beside large rebuilt houses around the lake. Water frontage, shoreline limits, sewer connection and flood or wetland mapping vary by address. On rural parcels, a well, septic bed, woodlot and driveway access require verification during the site visit."
+      },
+      {
+        "t": "Yonge corridor condos",
+        "d": "Older mid-rises near Major Mackenzie Drive offer space and quiet, while newer towers close to Highway 7 sell transit and amenities. The appraiser should not blend the two. Concierge service, guest suites and pools also feed into the monthly charge."
+      }
+    ],
+    "context": [
+      "The old village grew at the crest of Yonge Street and later became known for its greenhouses and roses. Its core still has nineteenth-century churches and houses, but most of the city was subdivided from the 1950s onward, in tracts that advanced north one concession at a time. The David Dunlap Observatory, opened in 1935, kept a large green property in the middle of this growth; part is parkland and part has become a residential neighbourhood. Its edges combine new houses, older ranch homes and protected open space.",
+      "The Oak Ridges Moraine is a band of sand and gravel hills that stores groundwater and feeds rivers flowing to both Lake Ontario and Lake Simcoe. In the north end, planning rules for the moraine influence additions, severances, grading and tree removal. High water tables around kettle lakes can also create basement moisture. Further south, business parks at Beaver Creek and Headford supply offices, hotels and flex units, and the planned Yonge North subway extension draws attention to sites near Highway 7."
+    ],
+    "faq": [
+      {
+        "q": "My property is on the Oak Ridges Moraine. Can I assume the back acreage could be severed?",
+        "a": "No. An appraiser would ask for the zoning, moraine land-use designation and any municipal decision before attributing value to a potential lot. Without that support, the extra land is usually considered as privacy, recreation or habitat, which buyers price differently from a building lot."
+      },
+      {
+        "q": "Is a renovated house in Bayview Hill compared only with other renovated ones?",
+        "a": "Preferably, but not exclusively. Unrenovated sales of the same plan show the base, and updated ones show what the improvement adds. Reading both groups helps avoid double counting when a sale also had a better lot or a finished walkout."
+      },
+      {
+        "q": "What makes a Lake Wilcox home harder to value?",
+        "a": "Each lot meets the water differently. Direct frontage, a road between the house and shore, or a view only from the second floor lead to separate comparisons. Few homes change hands around the lake in any season, so older sales may be needed."
+      },
+      {
+        "q": "Does the future subway already increase the value of condos near Highway 7?",
+        "a": "Expectations may be partly built into prices, but the appraiser needs proof in actual resales. Construction disruption and additional towers can pull in the opposite direction. A present-day value should describe the project as planned infrastructure, not as a service already available."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Richmond Hill",
+    "at": "à Richmond Hill",
+    "blurb": "De Mill Pond et Bayview Hill à Jefferson, Rouge Woods, Oak Ridges et la rue Yonge, soyez jumelé à un évaluateur indépendant pour une maison, un condo ou une propriété sur la moraine.",
+    "market": "Richmond Hill juxtapose des secteurs établis à grands terrains, comme Bayview Hill et South Richvale, aux lotissements plus récents de Jefferson, de Rouge Woods et des anciens terrains de l’Observatoire, ainsi qu’à des parcelles riveraines ou semi-rurales autour du lac Wilcox et d’Oak Ridges. Comme une bonne partie du nord se trouve sur la moraine, la superficie du terrain, les services et les contraintes de conservation influent réellement sur la valeur. Le long de Yonge et de la route 7, les condos forment un marché distinct.",
+    "areas": [
+      "Mill Pond",
+      "Bayview Hill",
+      "South Richvale",
+      "North Richvale",
+      "Crosby",
+      "Harding",
+      "Observatory",
+      "Rouge Woods",
+      "Westbrook",
+      "Jefferson",
+      "Oak Ridges",
+      "Lake Wilcox",
+      "Langstaff"
+    ],
+    "areasText": "Crosby et Harding gardent de modestes bungalows d’après-guerre près de la gare et de la rue Yonge, souvent achetés pour être remplacés. Les anciens domaines de South Richvale ont accueilli certaines des plus grandes maisons de la ville. Bayview Hill est plus homogène : brique, une seule époque, un secteur scolaire réputé. Mill Pond mêle petites maisons centenaires et constructions intercalaires. Plus au nord, à Oak Ridges, l’acheteur met en balance sentiers, petits lacs glaciaires et trajet plus long.",
+    "types": [
+      {
+        "t": "Maisons à étage en brique des années 1980 et 1990",
+        "d": "Bayview Hill, Doncrest et les secteurs semblables comptent beaucoup de maisons à garage double et escalier circulaire. Cuisine, toiture et fenêtres d’origine arrivent ensemble en fin de vie. L’évaluateur situe la maison entre les ventes rénovées et intactes plutôt que de s’en remettre au modèle."
+      },
+      {
+        "t": "Vieux lots de bungalows et domaines",
+        "d": "À Crosby et à Richvale, on étudie façade, profondeur, pente, arbres et permis récents du voisinage. Un coin de rue ou une servitude peut réduire l’enveloppe constructible. Là où les maisons neuves dominent, la comparaison des terrains vient généralement en premier."
+      },
+      {
+        "t": "Lac Wilcox et propriétés de la moraine",
+        "d": "D’anciens chalets voisinent de grandes maisons reconstruites. Façade sur l’eau, limites riveraines, raccordement à l’égout et milieux humides varient d’une adresse à l’autre. Sur une parcelle rurale, puits, champ d’épuration, boisé et accès se vérifient lors de la visite."
+      },
+      {
+        "t": "Condos du corridor Yonge",
+        "d": "Les immeubles moyens plus anciens près de Major Mackenzie Drive offrent espace et calme ; les tours récentes près de la route 7 misent sur le transport et les services. Conciergerie, suites d’invités et piscine se paient aussi dans les frais mensuels."
+      }
+    ],
+    "context": [
+      "Le vieux village s’est formé sur la crête de la rue Yonge, puis s’est fait connaître par ses serres et ses roses. Le centre conserve des églises et des maisons du XIXe siècle, mais l’essentiel de la ville a été loti à partir des années 1950, une concession à la fois, vers le nord. L’observatoire David Dunlap, ouvert en 1935, a maintenu un vaste espace vert au milieu de cette croissance : une partie est devenue parc, l’autre quartier résidentiel.",
+      "La moraine d’Oak Ridges est une chaîne de collines de sable et de gravier qui emmagasine l’eau souterraine et alimente des rivières coulant vers le lac Ontario et le lac Simcoe. Au nord, ses règles d’aménagement encadrent agrandissements, morcellements, nivellement et abattage d’arbres. Près des lacs, une nappe élevée peut humidifier les sous-sols. Plus au sud, les parcs d’affaires de Beaver Creek et de Headford offrent bureaux et locaux polyvalents, et le prolongement prévu du métro Yonge Nord attire l’attention sur les sites proches de la route 7."
+    ],
+    "faq": [
+      {
+        "q": "Mon terrain est sur la moraine d’Oak Ridges. Puis-je supposer que l’arrière est divisible?",
+        "a": "Non. L’évaluateur demandera le zonage, la désignation applicable de la moraine et toute décision municipale avant d’attribuer de la valeur à un lot éventuel. Sans cet appui, le surplus compte plutôt comme intimité, loisir ou milieu naturel, ce qui se paie autrement."
+      },
+      {
+        "q": "Une maison rénovée de Bayview Hill n’est-elle comparée qu’à d’autres maisons rénovées?",
+        "a": "De préférence, mais pas seulement. Les ventes non rénovées du même plan établissent la base, et les autres montrent ce que les travaux ajoutent. Lire les deux groupes évite de compter deux fois un meilleur lot ou un sous-sol fini."
+      },
+      {
+        "q": "Pourquoi une maison du lac Wilcox est-elle plus difficile à évaluer?",
+        "a": "Chaque lot rencontre l’eau à sa façon. Rive directe, route entre la maison et le lac ou vue de l’étage seulement mènent à des comparaisons distinctes. Peu de maisons changent de mains autour du lac : il faut parfois remonter à des ventes plus anciennes."
+      },
+      {
+        "q": "Le futur métro fait-il déjà monter la valeur des condos près de la route 7?",
+        "a": "Les attentes sont peut-être en partie dans les prix, mais il faut le constater dans les reventes. Le chantier et l’arrivée d’autres tours peuvent jouer en sens inverse. Une valeur actuelle décrit le projet comme une infrastructure prévue, non comme un service offert."
+      }
+    ]
+  }
+}

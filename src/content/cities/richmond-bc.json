@@ -1,0 +1,138 @@
+{
+  "slug": "richmond-bc",
+  "province": "british-columbia",
+  "region": "metro-vancouver",
+  "published": true,
+  "near": [
+    "vancouver",
+    "burnaby",
+    "surrey",
+    "victoria",
+    "kelowna"
+  ],
+  "en": {
+    "name": "Richmond",
+    "blurb": "From Steveston and Terra Nova to the City Centre towers along No. 3 Road: condos, custom homes, farmland and airport-area industrial property.",
+    "market": "Richmond sits on the Fraser delta, and its condo supply is concentrated in the City Centre and Golden Village blocks along No. 3 Road and the Canada Line, while Steveston keeps its heritage waterfront character and Terra Nova, Seafair and Broadmoor see 1960s ranchers replaced by large custom builds. Much of East Richmond remains Agricultural Land Reserve farmland, and Sea Island adds airport-related industrial and air-cargo space. Presale completions, farm parcels and investor purchases all generate appraisal files.",
+    "areas": [
+      "City Centre",
+      "Brighouse",
+      "Golden Village",
+      "Steveston",
+      "Terra Nova",
+      "Seafair",
+      "Broadmoor",
+      "Shellmont",
+      "Ironwood",
+      "Thompson",
+      "Burkeville",
+      "Bridgeport",
+      "East Cambie",
+      "Hamilton"
+    ],
+    "areasText": "West of No. 3 Road lie the established subdivisions: Thompson, Seafair and Broadmoor, where a lot's depth and a quiet crescent count for a lot. Steveston has fishing-village streets, dyke walks and townhouses on former cannery land. Brighouse is vertical and transit-oriented. Burkeville, a wartime enclave beside the runways, keeps small homes unlike anything else in the city. Hamilton, at the far eastern end, looks to New Westminster and Queensborough as much as to Richmond itself.",
+    "types": [
+      {
+        "t": "City Centre condos",
+        "d": "Concrete towers and lower podium buildings stand side by side near the Canada Line. Amenities, air conditioning, aircraft noise, unit exposure and monthly strata charges separate them. A mixed-use strata with a mall or hotel below needs its cost-sharing agreements read."
+      },
+      {
+        "t": "Custom houses and older ranchers",
+        "d": "Floor area alone is misleading. The appraiser weighs lot frontage, quality of finish, radiant heating, wok kitchens, ceiling heights and actual age. For a dated rancher on the same street, the question becomes how much value remains in the building at all."
+      },
+      {
+        "t": "Townhouses",
+        "d": "Rows along Blundell, Garden City and Williams have replaced single houses on arterial lots. Garage layout, traffic exposure, yard, and position in the row matter, as does whether the ground floor contains a bedroom for older relatives."
+      },
+      {
+        "t": "Agricultural parcels",
+        "d": "Cranberry bogs, blueberry fields and vegetable ground lie east of the city streets. Size, drainage, road frontage, existing house and permitted farm uses are assessed, and an estate-style residence on farmland is not measured like one in Terra Nova."
+      }
+    ],
+    "context": [
+      "Nearly the whole municipality is flat, low and ringed by dykes. Homes are built without basements, new floors must be raised, and large buildings need ground preparation because loose, wet soils could liquefy in an earthquake. A noticeable difference in grade between a new house and its older neighbour is therefore normal, and drainage onto the lower lot deserves a look. Buyers also ask about insurance, so evidence on flood protection and floor elevation can be part of a sound report.",
+      "Vancouver International Airport is on Sea Island, within city limits, and influences Richmond in two ways: jobs and logistics on one hand, flight noise and building-height limits on the other. Industrial demand spreads to Mitchell Island, Bridgeport and the Fraser port lands. The historic Steveston core, with its cannery buildings and Japanese Canadian heritage, has design guidelines of its own. Shopping, schools and temples along No. 5 Road and in Golden Village draw households from the entire region."
+    ],
+    "faq": [
+      {
+        "q": "The new house beside mine sits much higher. Does that affect my appraisal?",
+        "a": "It may. New homes have to meet flood-related floor levels, so older ranchers can end up lower than the lots around them. The appraiser checks for standing water, loss of light and privacy, then considers whether buyers discount such lots or simply see a future building site."
+      },
+      {
+        "q": "How is aircraft noise handled in a Richmond valuation?",
+        "a": "First by locating the home relative to the flight paths, then by comparing sales inside and outside the affected area. Newer condos may have better glazing and ventilation, which softens the effect. A report states what was observed and avoids a flat deduction for the entire district."
+      },
+      {
+        "q": "Can I get an appraisal for a house on farmland in East Richmond?",
+        "a": "Yes. Mention the acreage, whether a farmer leases it, and what buildings exist. The reserve restricts both subdivision and house size, so the value cannot be built from ordinary residential lots. Comparable parcels may come from Delta or Surrey when local sales are scarce."
+      },
+      {
+        "q": "My Steveston townhouse is close to the water. Is that a premium or a concern?",
+        "a": "Sometimes both. Access to the dyke trail and village shops attracts buyers, while building age, envelope condition and tourist traffic can pull the other way. Sales in your own complex show best how those points balance out, before looking to London Landing or elsewhere."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Richmond",
+    "at": "à Richmond",
+    "blurb": "De Steveston et Terra Nova aux tours du City Centre le long de No. 3 Road : condos, maisons sur mesure, terres agricoles et industriel près de l’aéroport.",
+    "market": "Richmond occupe le delta du Fraser : l’offre de condos se concentre au City Centre et dans le Golden Village, le long de No. 3 Road et de la Canada Line, tandis que Steveston conserve son caractère patrimonial riverain et que Terra Nova, Seafair et Broadmoor voient leurs bungalows des années 1960 remplacés par de grandes maisons sur mesure. L’est de Richmond demeure en bonne partie dans la réserve de terres agricoles, et Sea Island ajoute des espaces industriels et de fret aérien. Livraisons de préventes, parcelles agricoles et achats d’investisseurs génèrent des mandats.",
+    "areas": [
+      "City Centre",
+      "Brighouse",
+      "Golden Village",
+      "Steveston",
+      "Terra Nova",
+      "Seafair",
+      "Broadmoor",
+      "Shellmont",
+      "Ironwood",
+      "Thompson",
+      "Burkeville",
+      "Bridgeport",
+      "East Cambie",
+      "Hamilton"
+    ],
+    "areasText": "À l’ouest de No. 3 Road s’étendent les lotissements établis : Thompson, Seafair et Broadmoor, où la profondeur du lot et un croissant tranquille comptent beaucoup. Steveston a des rues de village de pêche, des promenades sur la digue et des maisons en rangée. Brighouse est vertical et axé sur le transport en commun. Burkeville, enclave du temps de guerre près des pistes, garde de petites maisons uniques en ville. Hamilton, tout à l’est, regarde autant vers New Westminster que vers Richmond.",
+    "types": [
+      {
+        "t": "Condos du City Centre",
+        "d": "Tours de béton et bâtiments plus bas se côtoient près de la Canada Line. Commodités, climatisation, bruit des avions, orientation et charges mensuelles les distinguent. Dans une copropriété mixte, avec centre commercial ou hôtel, il faut lire les ententes de partage des coûts."
+      },
+      {
+        "t": "Maisons sur mesure et vieux bungalows",
+        "d": "La superficie seule trompe. On pèse la façade du lot, la qualité des finis, le plancher radiant, la cuisine à wok, la hauteur des plafonds et l’âge réel. Pour un bungalow défraîchi de la même rue, la question est de savoir ce que vaut encore le bâtiment."
+      },
+      {
+        "t": "Maisons en rangée",
+        "d": "Le long de Blundell, Garden City et Williams, des rangées ont remplacé des maisons isolées sur les artères. Garage, exposition à la circulation, cour et position dans la rangée comptent, tout comme une chambre au rez-de-chaussée pour des parents âgés."
+      },
+      {
+        "t": "Parcelles agricoles",
+        "d": "Cannebergières, bleuetières et terres maraîchères s’étendent à l’est. On évalue la superficie, le drainage, l’accès au chemin, la maison existante et les usages permis ; une grande résidence sur une terre agricole ne se mesure pas comme une maison de Terra Nova."
+      }
+    ],
+    "context": [
+      "Presque toute la municipalité est plate, basse et ceinturée de digues. On construit sans sous-sol, les planchers neufs doivent être surélevés et les grands bâtiments exigent une préparation du sol, car les terrains meubles et saturés pourraient se liquéfier lors d’un séisme. Un écart de niveau entre une maison neuve et sa voisine plus ancienne est donc normal, et l’écoulement vers le lot le plus bas mérite un coup d’œil. Les acheteurs s’informent aussi des assurances ; la protection contre les crues a sa place dans le rapport.",
+      "L’aéroport international de Vancouver se trouve à Sea Island, dans les limites de la ville, et agit de deux façons : emplois et logistique d’un côté, bruit et limites de hauteur de l’autre. La demande industrielle s’étend à Mitchell Island, à Bridgeport et aux terrains portuaires du Fraser. Le cœur historique de Steveston, avec ses conserveries et son héritage canadien d’origine japonaise, a ses propres lignes directrices. Commerces, écoles et temples de No. 5 Road et du Golden Village attirent des ménages de toute la région."
+    ],
+    "faq": [
+      {
+        "q": "La maison neuve d’à côté est bien plus haute que la mienne. Est-ce que cela joue?",
+        "a": "C’est possible. Le neuf doit respecter des niveaux de plancher liés aux crues, et les vieux bungalows se retrouvent parfois en contrebas. On vérifie l’eau stagnante, la perte de lumière et d’intimité, puis on se demande si les acheteurs réduisent leur prix ou y voient simplement un terrain à bâtir."
+      },
+      {
+        "q": "Comment traite-t-on le bruit des avions à Richmond?",
+        "a": "On situe d’abord la propriété par rapport aux couloirs aériens, puis on compare des ventes à l’intérieur et à l’extérieur du secteur touché. Les condos récents ont parfois un meilleur vitrage et une meilleure ventilation. Le rapport décrit ce qui a été observé et évite une déduction uniforme pour tout le quartier."
+      },
+      {
+        "q": "Peut-on évaluer une maison sur une terre agricole de l’est de Richmond?",
+        "a": "Oui. Indiquez la superficie, l’existence d’un bail avec un agriculteur et les bâtiments. La réserve agricole limite le lotissement et la taille des maisons ; on ne peut donc pas partir du prix de lots résidentiels. Faute de ventes locales, des parcelles de Delta ou de Surrey peuvent servir."
+      },
+      {
+        "q": "Ma maison en rangée de Steveston est près de l’eau. Avantage ou inconvénient?",
+        "a": "Parfois les deux. Le sentier de la digue et les commerces du village attirent, tandis que l’âge du bâtiment, l’état de l’enveloppe et l’affluence touristique peuvent jouer en sens inverse. Les ventes de votre propre ensemble montrent le mieux l’équilibre, avant de regarder vers London Landing."
+      }
+    ]
+  }
+}

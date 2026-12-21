@@ -1,0 +1,136 @@
+{
+  "slug": "clarington",
+  "province": "ontario",
+  "region": "durham-york",
+  "published": false,
+  "near": [
+    "oshawa",
+    "whitby",
+    "scugog",
+    "ajax",
+    "pickering"
+  ],
+  "en": {
+    "name": "Clarington",
+    "blurb": "Bowmanville, Courtice, Newcastle, Orono, Hampton and the farmland between them. Whatever you own in the Municipality of Clarington, you can be matched here with an independent appraiser who values that kind of property.",
+    "market": "Clarington is a municipality of distinct communities and not one town. Bowmanville has a Victorian main street and older brick homes surrounded by large newer subdivisions, Courtice is largely commuter housing on the Oshawa border, and Newcastle and Orono keep a small-village scale. Between them lie working farms, orchards and rural residential lots rising to the Oak Ridges Moraine, where wells, septic systems and severance rules matter. The Darlington Nuclear Generating Station is a major regional employer, and Highway 418 now links the 401 to Highway 407. Typical files range from new-build purchases to estates that include a long-held farm.",
+    "areas": [
+      "Bowmanville",
+      "Courtice",
+      "Newcastle",
+      "Orono",
+      "Hampton",
+      "Enniskillen",
+      "Tyrone",
+      "Newtonville",
+      "Kendal",
+      "Solina",
+      "Burketon",
+      "Maple Grove",
+      "Wilmot Creek"
+    ],
+    "areasText": "Each settlement has its own sales pool. Courtice looks west to Oshawa for comparables, Bowmanville is large enough to supply its own, and Newcastle draws on both its village core and the newer homes toward the lake. Orono is compact and older. Hampton, Tyrone, Enniskillen and Solina are hamlets surrounded by fields, where a house on a village lot and one on ten acres belong in separate analyses.",
+    "types": [
+      {
+        "t": "Subdivision houses",
+        "d": "Bowmanville and Courtice supply long runs of detached homes and townhouses by the same builders. Phase, lot depth, basement finish and distance to the 401 interchange explain most differences, while model names help the appraiser line up truly equivalent floor plans."
+      },
+      {
+        "t": "Farms and orchards",
+        "d": "Apple growing has deep roots near Newcastle and Bowmanville. An orchard or cash-crop file considers soil class, trees, cold storage, drainage, road frontage and any lease, then values the farmhouse as part of the holding or apart from it, depending on the assignment."
+      },
+      {
+        "t": "Rural residential acreages",
+        "d": "On the slopes north of Taunton Road, buyers pay for setting, garage or shop space and privacy. The appraiser checks what portion of the parcel is wooded, wet or steep, and whether the driveway, well and septic bed all sit within the lot lines."
+      },
+      {
+        "t": "Land-lease homes",
+        "d": "At Wilmot Creek, on the lake beside Newcastle, residents own the house and rent the site. Value has to be drawn from sales under the same arrangement, with the monthly charge and included services set out clearly."
+      }
+    ],
+    "context": [
+      "From the Lake Ontario bluffs the ground climbs through the farm belt to the Oak Ridges Moraine and the edge of the Ganaraska Forest. Two conservation authorities divide the territory, Central Lake Ontario in the west and Ganaraska Region in the east, so the first step for a creekside property is knowing which one to ask. The regulations and mapping on Bowmanville Creek, Soper Creek or Wilmot Creek can influence whether an outbuilding, pond or addition is realistic.",
+      "Older architecture is concentrated in Bowmanville, where Beech Avenue is the municipality's heritage conservation district, and in the main streets of Newcastle and Orono. Large industry sits by the lake: the Darlington station and the cement plant between Courtice and Bowmanville. Jobs there bring transfers and purchases, while truck routes and views of the sites are something nearby streets have to be tested for. GO train service to Bowmanville is still a plan, so appraisers look at what sales show today and not at the promise."
+    ],
+    "faq": [
+      {
+        "q": "My father's farm near Orono has two houses on it. How would it be approached for an estate?",
+        "a": "Usually as one agricultural holding valued at the date of death, with each dwelling described and its contribution explained. Tell the appraiser about leases, tenants, woodlots and any past severance. Farm sales from neighbouring townships may be required, because few comparable properties trade in a given season."
+      },
+      {
+        "q": "Does a Courtice address compare with Oshawa or with Bowmanville?",
+        "a": "West Courtice often behaves like the adjoining Oshawa streets, sharing schools, shops and commuting routes, whereas homes farther east can be tested against Bowmanville. A careful report uses at least some sales from Courtice itself and explains why it crossed the municipal line for others."
+      },
+      {
+        "q": "Can I get a valuation of a home I own on leased land in Newcastle?",
+        "a": "Yes. The appraiser will ask for the land lease, the current monthly fee and what it covers. Sales of freehold bungalows in the same village are not direct comparables, since those buyers also acquire the ground and carry different ongoing costs."
+      },
+      {
+        "q": "We would like to sever a lot in Hampton. Should we appraise before or after?",
+        "a": "An appraisal can address both situations: the property as it stands, and a hypothetical new parcel if stated as such. The planning approval itself is for the municipality and region to decide. Until it exists, the report must identify severance as an assumption and not a fact."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Clarington",
+    "at": "à Clarington",
+    "blurb": "Bowmanville, Courtice, Newcastle, Orono, Hampton et la campagne qui les relie : quel que soit votre bien dans la municipalité de Clarington, trouvez ici un évaluateur indépendant qui connaît ce genre de propriété.",
+    "market": "Clarington réunit des communautés distinctes et non une seule ville. Bowmanville possède une rue principale victorienne et des maisons de brique entourées de vastes quartiers récents, Courtice loge surtout des navetteurs à la limite d’Oshawa, et Newcastle et Orono gardent une échelle villageoise. Entre elles s’étendent des fermes, des vergers et des terrains ruraux qui montent vers la moraine d’Oak Ridges, où puits, fosses septiques et règles de morcellement comptent. La centrale nucléaire de Darlington est un grand employeur, et l’autoroute 418 relie désormais la 401 à la 407. Les dossiers vont de l’achat d’une maison neuve à la succession comprenant une ferme familiale.",
+    "areas": [
+      "Bowmanville",
+      "Courtice",
+      "Newcastle",
+      "Orono",
+      "Hampton",
+      "Enniskillen",
+      "Tyrone",
+      "Newtonville",
+      "Kendal",
+      "Solina",
+      "Burketon",
+      "Maple Grove",
+      "Wilmot Creek"
+    ],
+    "areasText": "Chaque localité a son bassin de ventes. Courtice regarde vers Oshawa, Bowmanville est assez grande pour fournir ses propres comparables, et Newcastle puise à la fois dans son noyau villageois et dans les maisons récentes près du lac. Orono est compact et plus ancien. Hampton, Tyrone, Enniskillen et Solina sont des hameaux entourés de champs, où une maison de village et une autre sur dix acres s’analysent séparément.",
+    "types": [
+      {
+        "t": "Maisons de lotissement",
+        "d": "Bowmanville et Courtice comptent de longues séries de maisons et de maisons en rangée des mêmes constructeurs. Phase, profondeur du terrain, sous-sol et distance de la 401 expliquent l’essentiel des écarts, et le nom du modèle aide à retrouver un plan équivalent."
+      },
+      {
+        "t": "Fermes et vergers",
+        "d": "La pomme a de vieilles racines près de Newcastle et de Bowmanville. On considère la classe de sol, les arbres, l’entreposage froid, le drainage, la façade et les baux, puis on traite la maison avec l’ensemble ou à part, selon le mandat."
+      },
+      {
+        "t": "Propriétés rurales résidentielles",
+        "d": "Sur les pentes au nord du chemin Taunton, on paie le cadre, l’atelier et la tranquillité. L’évaluateur vérifie quelle part du terrain est boisée, humide ou escarpée, et si l’allée, le puits et le champ d’épuration respectent les limites du lot."
+      },
+      {
+        "t": "Maisons sur terrain loué",
+        "d": "À Wilmot Creek, au bord du lac près de Newcastle, les résidents possèdent la maison et louent l’emplacement. La valeur se tire de ventes faites sous le même régime, en précisant le loyer mensuel et les services inclus."
+      }
+    ],
+    "context": [
+      "Des falaises du lac Ontario, le terrain grimpe à travers la zone agricole jusqu’à la moraine et à la lisière de la forêt de Ganaraska. Deux offices de protection de la nature se partagent le territoire, Central Lake Ontario à l’ouest et Ganaraska à l’est : pour un bien au bord d’un ruisseau, il faut d’abord savoir auquel s’adresser. La cartographie des ruisseaux Bowmanville, Soper ou Wilmot peut influencer la faisabilité d’un bâtiment secondaire, d’un étang ou d’une rallonge.",
+      "L’architecture ancienne se concentre à Bowmanville, où l’avenue Beech forme le district patrimonial de la municipalité, et dans les rues principales de Newcastle et d’Orono. La grande industrie longe le lac : la centrale de Darlington et la cimenterie entre Courtice et Bowmanville. Ces emplois amènent des mutations et des achats, tandis que le camionnage et la vue des installations se vérifient rue par rue. Le train GO jusqu’à Bowmanville demeure un projet, et l’évaluateur s’en tient à ce que montrent les ventes actuelles."
+    ],
+    "faq": [
+      {
+        "q": "La ferme de mon père près d’Orono compte deux maisons. Comment l’aborder dans une succession?",
+        "a": "Le plus souvent comme un seul ensemble agricole évalué à la date du décès, avec une description de chaque habitation et de son apport. Mentionnez les baux, les locataires, les boisés et tout morcellement passé. Des ventes de cantons voisins seront peut-être nécessaires, faute de transactions semblables."
+      },
+      {
+        "q": "Une adresse de Courtice se compare-t-elle à Oshawa ou à Bowmanville?",
+        "a": "L’ouest de Courtice se comporte souvent comme les rues voisines d’Oshawa, avec les mêmes commerces et trajets, alors que l’est peut se mesurer à Bowmanville. Un bon rapport retient au moins quelques ventes de Courtice et explique pourquoi il franchit la limite municipale pour les autres."
+      },
+      {
+        "q": "Puis-je faire évaluer ma maison située sur un terrain loué à Newcastle?",
+        "a": "Oui. On vous demandera le bail foncier, le montant mensuel et ce qu’il comprend. Les bungalows en pleine propriété du même village ne sont pas des comparables directs, puisque leurs acheteurs acquièrent aussi le sol et assument d’autres frais."
+      },
+      {
+        "q": "Nous voulons détacher un lot à Hampton. Vaut-il mieux évaluer avant ou après?",
+        "a": "Le rapport peut traiter les deux situations : la propriété telle quelle, et un nouveau lot hypothétique, à condition de le dire. L’autorisation relève de la municipalité et de la région. Tant qu’elle n’existe pas, le morcellement doit figurer comme une hypothèse et non comme un fait."
+      }
+    ]
+  }
+}

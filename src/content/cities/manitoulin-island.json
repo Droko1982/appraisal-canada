@@ -1,0 +1,129 @@
+{
+  "slug": "manitoulin-island",
+  "province": "ontario",
+  "region": "northern-ontario",
+  "published": false,
+  "near": [
+    "killarney",
+    "sudbury",
+    "the-blue-mountains",
+    "north-bay",
+    "wasaga-beach",
+    "barrie"
+  ],
+  "en": {
+    "name": "Manitoulin Island",
+    "blurb": "Little Current, Gore Bay, Mindemoya, Manitowaning, Providence Bay and South Baymouth — farms, waterfront cottages, village homes and commercial property across Manitoulin Island.",
+    "market": "On the world's largest island in a freshwater lake, access shapes value: Manitoulin connects to the mainland by the swing bridge at Little Current and, in season, by the Chi-Cheemaun ferry between South Baymouth and Tobermory. Property ranges from cattle and hay farms on the limestone plain to cottages on the North Channel, Lake Manitou, Lake Mindemoya and Lake Kagawong, plus older homes in villages such as Gore Bay and Manitowaning. Sales are thin and spread across several small townships, so comparables often come from across the island.",
+    "areas": [
+      "Little Current",
+      "Sheguiandah",
+      "Manitowaning",
+      "South Baymouth",
+      "Tehkummah",
+      "Mindemoya",
+      "Providence Bay",
+      "Spring Bay",
+      "Kagawong",
+      "Gore Bay",
+      "Evansville",
+      "Silver Water",
+      "Meldrum Bay"
+    ],
+    "areasText": "Little Current has the bridge, harbour and a hospital, so it suits people who cross to the mainland regularly. Mindemoya is the central service village, also with a hospital, while Gore Bay is a compact harbour town and judicial centre. Providence Bay is known for its broad Lake Huron beach. West of Gore Bay, Silver Water and Meldrum Bay are far quieter, with long drives for groceries and trades. Two similar cottages at opposite ends of the island can therefore represent quite different commitments.",
+    "types": [
+      {
+        "t": "Farms and pasture",
+        "d": "Beef farms may combine improved hay land with rough grazing, bush and exposed limestone. Soil depth, fencing, water for livestock, drainage and winter feed storage carry real weight. Total acres should be divided by actual use, since a large holding can contain only limited cropland."
+      },
+      {
+        "t": "Great Lakes and inland cottages",
+        "d": "North Channel frontage may offer boating shelter, while a Lake Huron beach is more exposed; inland lakes warm sooner and have their own following. Bottom conditions, wave damage, slope, seasonal roads and guest cabins help define which purchasers would compare the property."
+      },
+      {
+        "t": "Village homes and storefronts",
+        "d": "Gore Bay, Little Current and Manitowaning have older houses, waterfront lodging and small commercial buildings. Heating, foundations and layout affect a home directly. For a shop, summer trade must be separated from rent the space could command through a long island winter."
+      }
+    ],
+    "context": [
+      "Limestone and dolostone lie close to the surface over much of Manitoulin, creating cliffs, caves and open alvar habitat. The same geology can leave little soil for a septic bed and make drilled-well quality uneven. Ask for well tests and approvals rather than judging a site from its view. The Manitoulin Planning Board has a role across several municipalities and western unorganized townships, so the governing office depends on where the lot sits, not simply on its island address.",
+      "The island is home to several Anishinaabe communities, including Wiikwemkoong, M'Chigeeng, Aundeck Omni Kaning, Sheguiandah, Sheshegwaning and Zhiibaahaasing. Reserve lands and unceded territory follow different tenure arrangements from freehold townships, and leased sites require review of the actual lease. Tourism swells activity during ferry season, whereas farming, schools, local health services and public employment support year-round life. An appraiser must decide which part of that economy influences the subject property most."
+    ],
+    "faq": [
+      {
+        "q": "Is a farm near Gore Bay comparable with farmland on the mainland?",
+        "a": "Island sales come first because soils, haulage, livestock numbers and buyers differ. A mainland transaction may illustrate a similar pasture operation if local evidence is thin, but trucking, climate, scale and access must be accounted for. Matching acreage totals alone would conceal those distinctions."
+      },
+      {
+        "q": "We rent our Providence Bay cottage in July and August. Does that income count?",
+        "a": "It is relevant if the use is lawful and purchasers expect it. Provide a full year's records, including vacant weeks, cleaning, maintenance and management. Peak bookings do not describe the entire year, and private family use should be separated from income a new owner could reproduce."
+      },
+      {
+        "q": "Can you appraise land leased from a First Nation?",
+        "a": "The request must identify the exact interest: a house, leasehold rights or another arrangement. The appraiser reviews term, rent, transfer approval and use restrictions, then finds evidence suited to that tenure. Freehold sales outside the community cannot simply be substituted for the lease."
+      },
+      {
+        "q": "Will being off the bridge route reduce the value of a western property?",
+        "a": "Distance can shrink the pool of year-round buyers, but some seasonal owners seek exactly that isolation. Road conditions, available services, shoreline quality and ferry or bridge travel all enter the reading. Sales around Silver Water or Meldrum Bay speak more clearly than a fixed distance deduction."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Île Manitoulin",
+    "at": "sur l’île Manitoulin",
+    "blurb": "Little Current, Gore Bay, Mindemoya, Manitowaning, Providence Bay et South Baymouth — fermes, chalets riverains, maisons de village et propriétés commerciales sur toute l’île Manitoulin.",
+    "market": "Sur la plus grande île au monde située dans un lac d’eau douce, l’accès influence la valeur : Manitoulin est reliée au continent par le pont tournant de Little Current et, en saison, par le traversier Chi-Cheemaun entre South Baymouth et Tobermory. Les propriétés vont des fermes bovines et de foin de la plaine calcaire aux chalets du chenal du Nord et des lacs Manitou, Mindemoya et Kagawong, en passant par les maisons anciennes de villages comme Gore Bay et Manitowaning. Les ventes sont rares et réparties entre plusieurs petits cantons; les comparables viennent souvent de l’autre bout de l’île.",
+    "areas": [
+      "Little Current",
+      "Sheguiandah",
+      "Manitowaning",
+      "South Baymouth",
+      "Tehkummah",
+      "Mindemoya",
+      "Providence Bay",
+      "Spring Bay",
+      "Kagawong",
+      "Gore Bay",
+      "Evansville",
+      "Silver Water",
+      "Meldrum Bay"
+    ],
+    "areasText": "Avec le pont, le port et un hôpital, Little Current convient à ceux qui passent souvent sur le continent. Mindemoya, village de services au centre, a aussi un hôpital, tandis que Gore Bay est une petite ville portuaire dotée du palais de justice. Providence Bay est connue pour sa grande plage du lac Huron. À l’ouest de Gore Bay, Silver Water et Meldrum Bay sont bien plus tranquilles, loin des épiceries et des artisans. Deux chalets semblables aux extrémités de l’île ne demandent donc pas le même engagement.",
+    "types": [
+      {
+        "t": "Fermes et pâturages",
+        "d": "Une ferme bovine peut réunir champs de foin améliorés, pâturage rude, boisé et calcaire à nu. Profondeur du sol, clôtures, eau pour le bétail, drainage et entreposage du fourrage ont un vrai poids. Il faut répartir les acres selon l’usage réel : une grande terre peut contenir peu de sol cultivable."
+      },
+      {
+        "t": "Chalets des Grands Lacs et de l’intérieur",
+        "d": "Le chenal du Nord peut offrir des abris aux plaisanciers; une plage du lac Huron est plus exposée; les lacs intérieurs se réchauffent plus tôt et ont leurs adeptes. Fond, dommages des vagues, pente, chemin saisonnier et pavillons d’invités précisent quels acheteurs compareraient la propriété."
+      },
+      {
+        "t": "Maisons et commerces de village",
+        "d": "Gore Bay, Little Current et Manitowaning ont des maisons anciennes, de l’hébergement riverain et de petits commerces. Chauffage, fondation et plan touchent directement l’habitation. Pour un commerce, on distingue l’achalandage d’été du loyer que le local obtiendrait pendant un long hiver insulaire."
+      }
+    ],
+    "context": [
+      "Calcaire et dolomie affleurent dans une bonne partie de Manitoulin, d’où ses falaises, ses grottes et ses alvars. La même géologie laisse parfois peu de sol pour un champ d’épuration et rend la qualité des puits forés inégale. Demandez analyses et approbations au lieu de juger un terrain sur sa vue. Le Conseil d’aménagement de Manitoulin intervient dans plusieurs municipalités et des cantons non organisés de l’ouest : le bureau responsable dépend de l’emplacement précis, pas simplement d’une adresse sur l’île.",
+      "L’île compte plusieurs communautés anishinaabées, dont Wiikwemkoong, M’Chigeeng, Aundeck Omni Kaning, Sheguiandah, Sheshegwaning et Zhiibaahaasing. Les terres de réserve et les terres non cédées relèvent d’un régime foncier différent de celui des cantons en pleine propriété, et un site loué exige la lecture du bail. Le tourisme gonfle l’activité pendant la saison du traversier; agriculture, écoles, santé et emploi public soutiennent la vie à l’année. L’évaluateur doit établir quelle part de cette économie touche surtout la propriété."
+    ],
+    "faq": [
+      {
+        "q": "Une ferme près de Gore Bay se compare-t-elle à une terre du continent?",
+        "a": "Les ventes de l’île passent d’abord, car les sols, le transport, les troupeaux et les acheteurs diffèrent. Une vente du continent peut éclairer un élevage semblable si les données locales manquent, mais camionnage, climat, échelle et accès doivent être pris en compte. L’égalité des superficies masquerait ces écarts."
+      },
+      {
+        "q": "Nous louons notre chalet de Providence Bay en juillet et en août. Ce revenu compte-t-il?",
+        "a": "Oui, si l’usage est permis et recherché par les acheteurs. Fournissez une année complète : semaines vides, ménage, entretien et gestion compris. La haute saison ne résume pas l’année, et l’usage familial doit être séparé du revenu qu’un nouveau propriétaire pourrait reproduire."
+      },
+      {
+        "q": "Peut-on évaluer un terrain loué d’une Première Nation?",
+        "a": "La demande doit préciser le droit exact : maison, droit de bail ou autre entente. L’évaluateur étudie durée, loyer, approbation de cession et limites d’usage, puis cherche des preuves adaptées à cette tenure. Des ventes en pleine propriété hors de la communauté ne remplacent pas le bail."
+      },
+      {
+        "q": "L’éloignement du pont diminue-t-il la valeur d’une propriété de l’ouest?",
+        "a": "La distance peut réduire le nombre d’acheteurs à l’année, mais certains saisonniers recherchent justement cet isolement. État des routes, services, rive et trajets par pont ou traversier entrent en jeu. Des ventes près de Silver Water ou de Meldrum Bay parlent mieux qu’une déduction fixe au kilomètre."
+      }
+    ]
+  }
+}

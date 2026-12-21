@@ -1,0 +1,133 @@
+{
+  "slug": "scugog",
+  "province": "ontario",
+  "region": "durham-york",
+  "published": false,
+  "near": [
+    "oshawa",
+    "whitby",
+    "clarington",
+    "brock",
+    "ajax",
+    "pickering"
+  ],
+  "en": {
+    "name": "Scugog",
+    "blurb": "Port Perry, Scugog Island, Caesarea, Blackstock, Greenbank and Seagrave: find an independent appraiser for Lake Scugog waterfront, village homes, hobby farms and commercial property across the Township of Scugog.",
+    "market": "The Township of Scugog is centred on Port Perry, whose Victorian Queen Street downtown and lakeside streets draw both retirees and commuters willing to drive to south Durham and the GTA. Lake Scugog is shallow and weedy, so waterfront value depends heavily on frontage, water depth, docking and shoreline condition, not on the view alone. Caesarea's cottages on the east shore have often been converted to year-round homes with mixed quality. Inland, horse farms, hobby farms and rural estates around Blackstock, Greenbank and Seagrave rely on private wells and septic systems. On Scugog Island, the reserve of the Mississaugas of Scugog Island First Nation is held differently from the freehold lots around it.",
+    "areas": [
+      "Port Perry",
+      "Prince Albert",
+      "Scugog Island",
+      "Caesarea",
+      "Nestleton",
+      "Blackstock",
+      "Greenbank",
+      "Seagrave",
+      "Epsom",
+      "Utica",
+      "Manchester"
+    ],
+    "areasText": "Port Perry and neighbouring Prince Albert are the only places with something close to an in-town market. Around the lake, a Caesarea lane, an Island shoreline road and the west shore each offer different depth and exposure. Blackstock and Nestleton sit in former Cartwright Township, among dairy and crop land. Epsom, Utica and Manchester, on the Uxbridge side, attract people who want acreage within commuting reach.",
+    "types": [
+      {
+        "t": "Lake Scugog waterfront",
+        "d": "Two lots with equal frontage may not be equal. Bottom type, weed growth, retaining walls, lot depth, road between house and water, and year-round plowing are recorded before the cottage or home itself is measured and compared."
+      },
+      {
+        "t": "Port Perry village homes",
+        "d": "Brick Victorians within walking distance of Queen Street appeal to a different public from the bungalows and two-storeys on the edge of town. Restoration quality, parking and main-floor bedrooms are recurring adjustment items, especially where downsizers compete."
+      },
+      {
+        "t": "Horse properties and hobby farms",
+        "d": "Fencing, footing, stalls, hay storage and water lines to the paddocks can cost an owner far more than a buyer will repay. The appraiser measures that contribution through sales of similar equestrian parcels and avoids adding up invoices."
+      },
+      {
+        "t": "Queen Street commercial",
+        "d": "Storefronts with apartments above are analysed by rents, lease terms, upper-floor access and building condition. Heritage controls on façades and seasonal visitor trade both shape how investors look at these blocks."
+      }
+    ],
+    "context": [
+      "The lake as it exists today is the product of a dam at Lindsay that flooded a river valley in the nineteenth century, and it now forms part of the Trent-Severn Waterway. That history accounts for the shallow water, the marshes at the south end and the stumps some owners know well. Kawartha Conservation regulates most of the shoreline and the Nonquon River valley, and its records are useful when a boathouse, wall or addition appears without obvious approval.",
+      "Downtown Port Perry is a heritage conservation district, rebuilt largely in brick after fires in the 1880s. Its hospital, shops and waterfront park make it the service centre for a wide countryside, so distance to town is a real variable for rural houses. The Great Blue Heron Casino on Scugog Island supplies jobs and traffic along Highway 7A. South of town, moraine hills with sand and gravel beneath them raise another point: whether a pit is operating or licensed near the property."
+    ],
+    "faq": [
+      {
+        "q": "Why did my neighbour's cottage in Caesarea appraise differently from mine?",
+        "a": "Look below the surface: heated crawl space or posts, insulated walls, a drilled well against a shallow one, holding tank or full septic bed. Lots there also vary in depth and in how the shoreline is retained. Similar square footage tells only a small part of the story."
+      },
+      {
+        "q": "Is a weedy waterfront worth less than a clear one?",
+        "a": "Buyers do pay attention to it, particularly boaters. An appraiser compares sales from the same section of Lake Scugog where possible, so the usual vegetation is already reflected in those prices, and then considers dock reach, channel access and swimming conditions at your lot."
+      },
+      {
+        "q": "I board horses near Blackstock. Will the business be included?",
+        "a": "A real estate appraisal covers land, buildings and fixed improvements. Boarding income may help demonstrate demand for the facility, but goodwill, animals and equipment are normally outside the assignment. Say so at the start if a lawyer or accountant needs the operation valued as well."
+      },
+      {
+        "q": "How far can comparables be from a rural house in Seagrave?",
+        "a": "Farther than most owners expect. Kawartha Lakes, Brock and Uxbridge share the same type of countryside, and a well-matched sale twenty minutes away can be stronger than a poor one on the next concession. The report should describe the location differences openly."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Scugog",
+    "at": "à Scugog",
+    "blurb": "Port Perry, l’île Scugog, Caesarea, Blackstock, Greenbank et Seagrave : trouvez un évaluateur indépendant pour une propriété au bord du lac Scugog, une maison de village, une fermette ou un commerce du canton de Scugog.",
+    "market": "Le canton de Scugog est centré sur Port Perry, dont le centre-ville victorien de la rue Queen et les rues au bord du lac attirent retraités et navetteurs prêts à rouler vers le sud de Durham et le Grand Toronto. Le lac Scugog est peu profond et riche en végétation : la valeur d’un terrain riverain dépend fortement de la façade, de la profondeur de l’eau, de l’amarrage et de l’état de la rive, pas seulement de la vue. Les chalets de Caesarea, sur la rive est, sont souvent devenus des résidences à l’année, avec une qualité inégale. Dans les terres, fermes équestres, fermettes et domaines ruraux dépendent de puits et de fosses septiques. Sur l’île, les terres de réserve de la Première Nation des Mississaugas de Scugog Island n’ont pas le même régime que les lots en pleine propriété voisins.",
+    "areas": [
+      "Port Perry",
+      "Prince Albert",
+      "Île Scugog",
+      "Caesarea",
+      "Nestleton",
+      "Blackstock",
+      "Greenbank",
+      "Seagrave",
+      "Epsom",
+      "Utica",
+      "Manchester"
+    ],
+    "areasText": "Port Perry et Prince Albert, juste à côté, sont les seuls endroits qui ressemblent à un marché urbain. Autour du lac, une ruelle de Caesarea, un chemin de l’île et la rive ouest n’offrent ni la même profondeur d’eau ni la même exposition. Blackstock et Nestleton occupent l’ancien canton de Cartwright, parmi les terres laitières. Epsom, Utica et Manchester, du côté d’Uxbridge, attirent ceux qui veulent de l’espace sans renoncer à la navette.",
+    "types": [
+      {
+        "t": "Rive du lac Scugog",
+        "d": "Deux lots de même façade ne se valent pas toujours. Nature du fond, algues, murs de soutènement, profondeur du terrain, chemin entre la maison et l’eau et déneigement sont notés avant même de mesurer le chalet."
+      },
+      {
+        "t": "Maisons du village de Port Perry",
+        "d": "Les victoriennes en brique à distance de marche de la rue Queen plaisent à un autre public que les bungalows en périphérie. Qualité de la restauration, stationnement et chambre au rez-de-chaussée reviennent souvent dans les ajustements."
+      },
+      {
+        "t": "Propriétés équestres et fermettes",
+        "d": "Clôtures, carrière, stalles, entrepôt à foin et conduites d’eau peuvent coûter bien plus que ce qu’un acheteur remboursera. Leur apport se mesure par des ventes de propriétés équestres semblables et non par l’addition des factures."
+      },
+      {
+        "t": "Commerces de la rue Queen",
+        "d": "Les boutiques avec logements à l’étage s’analysent selon les loyers, les baux, l’accès aux étages et l’état du bâtiment. Les règles patrimoniales sur les façades et l’achalandage saisonnier influencent le regard des investisseurs."
+      }
+    ],
+    "context": [
+      "Le lac actuel est né d’un barrage construit à Lindsay, qui a inondé une vallée au XIXe siècle, et il fait maintenant partie de la voie navigable Trent-Severn. Cela explique les eaux basses, les marais du sud et les souches que certains riverains connaissent bien. Kawartha Conservation réglemente la majeure partie des rives et la vallée de la rivière Nonquon. Ses dossiers sont utiles lorsqu’un hangar à bateaux, un mur ou une rallonge semble avoir été fait sans autorisation.",
+      "Le centre de Port Perry est un district de conservation du patrimoine, reconstruit surtout en brique après les incendies des années 1880. Son hôpital, ses commerces et son parc riverain en font le pôle de services d’une vaste campagne : la distance du village est donc une vraie variable. Le casino Great Blue Heron, sur l’île, apporte des emplois et de la circulation sur la route 7A. Au sud, les collines de la moraine renferment du sable et du gravier, d’où une autre question : y a-t-il une carrière en activité ou autorisée à proximité?"
+    ],
+    "faq": [
+      {
+        "q": "Pourquoi le chalet de mon voisin à Caesarea n’a-t-il pas la même valeur que le mien?",
+        "a": "Regardez ce qui ne se voit pas : vide sanitaire chauffé ou simples pilotis, murs isolés, puits foré ou de surface, réservoir de rétention ou champ d’épuration. Les lots diffèrent aussi par leur profondeur et leur rive. La superficie n’explique qu’une petite partie de l’écart."
+      },
+      {
+        "q": "Une rive envahie par les plantes aquatiques vaut-elle moins?",
+        "a": "Les acheteurs y sont sensibles, surtout les plaisanciers. L’évaluateur compare si possible des ventes du même secteur du lac Scugog, où la végétation habituelle se reflète déjà dans les prix, puis considère la portée du quai, l’accès au chenal et la baignade devant votre lot."
+      },
+      {
+        "q": "Je prends des chevaux en pension près de Blackstock. L’entreprise est-elle incluse?",
+        "a": "L’évaluation immobilière couvre le terrain, les bâtiments et les aménagements fixes. Les revenus de pension peuvent montrer que l’installation est recherchée, mais l’achalandage, les animaux et l’équipement sont normalement exclus. Précisez-le dès le départ si un avocat ou un comptable a besoin de davantage."
+      },
+      {
+        "q": "Jusqu’où peut-on chercher des comparables pour une maison rurale de Seagrave?",
+        "a": "Plus loin qu’on ne le croit. Kawartha Lakes, Brock et Uxbridge partagent le même type de campagne, et une vente bien assortie à vingt minutes peut être plus solide qu’une vente médiocre au rang voisin. Le rapport devrait exposer les différences d’emplacement."
+      }
+    ]
+  }
+}

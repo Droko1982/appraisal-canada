@@ -1,0 +1,127 @@
+{
+  "slug": "yorkton",
+  "province": "saskatchewan",
+  "region": "southern-saskatchewan",
+  "published": false,
+  "near": [
+    "regina",
+    "weyburn",
+    "estevan",
+    "moose-jaw",
+    "saskatoon",
+    "winnipeg"
+  ],
+  "en": {
+    "name": "Yorkton",
+    "blurb": "Yorkton's established neighbourhoods and newer subdivisions, Broadway Street commercial frontage, and farms and cabins out toward York Lake and Good Spirit Lake: residential, commercial and agricultural appraisals.",
+    "market": "Yorkton is the service centre for a wide stretch of east-central Saskatchewan farm country, and its market moves with agriculture more than most. Canola crushing plants on the edge of the city and the equipment dealers and ag-service businesses along the highways account for much of the commercial and industrial work. Residential stock ranges from modest postwar homes near the older core to larger builds in the newer subdivisions, with the city's Ukrainian heritage visible in its churches and older neighbourhoods. Farmland and yard-site valuations, estate settlements on long-held family land and cabins at Good Spirit Lake round out typical requests.",
+    "areas": [
+      "Silver Heights",
+      "Riverside Grove",
+      "York Lake",
+      "Maple Grove Estates",
+      "Good Spirit Lake",
+      "Springside",
+      "Ebenezer",
+      "Rhein",
+      "Saltcoats",
+      "Theodore",
+      "Melville",
+      "Canora"
+    ],
+    "areasText": "Inside the city, streets close to Broadway carry the oldest houses, Silver Heights represents a later planned suburb, and Riverside Grove is among the places with recent lots. Just south, York Lake and Maple Grove Estates combine lakeside and country living a few minutes from work. Melville, a small city, and the town of Canora have their own hospitals, shops and price levels. In Saltcoats, Springside or Ebenezer a buyer accepts a drive in return for a bigger yard and a quieter street.",
+    "types": [
+      {
+        "t": "Town houses and bungalows",
+        "d": "Most files concern detached homes with full basements. Seepage history, a sewer backflow valve, furnace age, shingles and garage size often explain the spread between two bungalows built in the same year only a few blocks apart."
+      },
+      {
+        "t": "Grain farms and yard sites",
+        "d": "Parkland soils support canola, cereals and pasture, but sloughs and poplar bluffs reduce the acres a large seeder can work. Cultivated area, drainage, bin storage and rented quarters are listed separately from the farmhouse and shop."
+      },
+      {
+        "t": "Highway commercial and industrial",
+        "d": "Dealership lots, repair bays and warehouses along the Yellowhead and Highway 9 are judged on visibility, yard depth, crane or door height and lease terms. Specialized processing plants need different expertise from a small retail strip."
+      }
+    ],
+    "context": [
+      "Water has caused trouble here before. On the first of July 2010 a violent storm flooded Broadway and many basements, and heavy rain returned in 2014. The city lies on gently rolling ground with Yorkton Creek passing through, so drainage can vary from one block to another. For a home that took in water, the useful record is what was replaced, whether grading or pumps were improved, and what has happened during later storms. An unexplained dehumidifier says less than a folder of receipts.",
+      "The regional health centre, schools, a college campus and big-box stores serve families from well beyond the city, including people across the Manitoba line. That role gives retail and rental buildings a wider base than the population alone would suggest. Farm income still sets the mood: buyers of land, trucks and houses are often the same families. Because each season's harvest colours expectations, the appraiser distinguishes a passing swing from a lasting change, relying on closed sales and not on coffee-shop talk."
+    ],
+    "faq": [
+      {
+        "q": "My Yorkton basement flooded in 2010. Do I have to bring it up?",
+        "a": "Yes, tell the appraiser what happened and what was done. Repairs, new flooring, a sump or a backflow device can be verified with invoices. A dry record since then is worth noting too. Hiding the event may weaken the report if the buyer or lender learns about it later."
+      },
+      {
+        "q": "How are sloughs and bush treated on a quarter section?",
+        "a": "They are measured apart from cultivated acres. A slough may hold little value for cropping yet serve for hay, water or wildlife, and bush can shelter a yard. The appraiser uses aerial images, assessment records and sales of quarters with a similar share of open land."
+      },
+      {
+        "q": "Is a cottage at Good Spirit Lake compared with houses in the city?",
+        "a": "No. Seasonal use, beach access, leased or titled land and winter services make it a different product. Other cottages around the lake come first, and sales at lakes elsewhere in the parkland may follow. Only a year-round home near pavement might be tested against Yorkton houses."
+      },
+      {
+        "q": "Three siblings inherited the family farm. Can the land and home be valued separately?",
+        "a": "They can, and it frequently makes discussions easier. One heir may want the yard while another rents out the fields. Provide the land locations, leases, building list and date required, and ask whether the report should show the values individually as well as together."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Yorkton",
+    "at": "à Yorkton",
+    "blurb": "Les quartiers établis et les nouveaux lotissements de Yorkton, les commerces de la rue Broadway, ainsi que les fermes et les chalets vers les lacs York et Good Spirit : évaluations résidentielles, commerciales et agricoles.",
+    "market": "Yorkton est le centre de services d’une vaste région agricole du centre-est de la Saskatchewan, et son marché suit l’agriculture plus que la plupart des autres. Les usines de trituration de canola en bordure de la ville, les concessionnaires de machinerie et les entreprises de services agricoles représentent une grande part des mandats commerciaux et industriels. Le parc résidentiel va des maisons modestes d’après-guerre près du vieux centre aux constructions plus grandes des nouveaux quartiers, et l’héritage ukrainien se lit dans les églises. Terres agricoles, cours de ferme, successions sur des terres familiales et chalets du lac Good Spirit complètent les demandes.",
+    "areas": [
+      "Silver Heights",
+      "Riverside Grove",
+      "lac York",
+      "Maple Grove Estates",
+      "lac Good Spirit",
+      "Springside",
+      "Ebenezer",
+      "Rhein",
+      "Saltcoats",
+      "Theodore",
+      "Melville",
+      "Canora"
+    ],
+    "areasText": "En ville, les rues proches de Broadway ont les plus vieilles maisons, Silver Heights est une banlieue planifiée plus tardive et Riverside Grove compte des terrains récents. Juste au sud, le lac York et Maple Grove Estates réunissent bord de lac et vie à la campagne à quelques minutes du travail. Melville et Canora ont leurs propres hôpitaux, commerces et niveaux de prix. À Saltcoats, Springside ou Ebenezer, l’acheteur accepte la route en échange d’une cour plus grande et d’une rue tranquille.",
+    "types": [
+      {
+        "t": "Maisons et bungalows en ville",
+        "d": "La plupart des dossiers portent sur des maisons isolées avec sous-sol complet. Infiltrations passées, clapet antiretour, âge de la fournaise, bardeaux et garage expliquent souvent l’écart entre deux bungalows construits la même année à quelques rues l’un de l’autre."
+      },
+      {
+        "t": "Fermes céréalières et cours de ferme",
+        "d": "Les sols de la forêt-parc portent canola, céréales et pâturages, mais étangs et bosquets de trembles réduisent la surface qu’un grand semoir peut travailler. Superficie cultivée, drainage, silos et quarts loués sont dénombrés à part de la maison et de l’atelier."
+      },
+      {
+        "t": "Commercial routier et industriel",
+        "d": "Concessionnaires, garages et entrepôts le long de la Yellowhead et de la route 9 se jugent selon la visibilité, la profondeur de la cour, la hauteur des portes et les baux. Une usine de transformation spécialisée demande une autre expertise qu’un petit commerce."
+      }
+    ],
+    "context": [
+      "L’eau a déjà causé des ennuis ici. Le 1er juillet 2010, un violent orage a inondé Broadway et bien des sous-sols, et de fortes pluies sont revenues en 2014. La ville repose sur un terrain légèrement ondulé que traverse le ruisseau Yorkton ; le drainage varie d’une rue à l’autre. Pour une maison touchée, l’information utile est ce qui a été remplacé, l’amélioration du nivellement ou des pompes et ce qui s’est passé lors des orages suivants. Un dossier de factures en dit plus qu’un déshumidificateur inexpliqué.",
+      "Le centre de santé régional, les écoles, un campus collégial et les grandes surfaces servent des familles venues de bien au-delà de la ville, y compris du Manitoba voisin. Les immeubles commerciaux et locatifs y gagnent un bassin plus large que la seule population. Le revenu agricole donne le ton : les acheteurs de terres, de camions et de maisons sont souvent les mêmes familles. L’évaluateur distingue donc la variation d’une récolte d’un changement durable, à partir de ventes conclues et non de rumeurs."
+    ],
+    "faq": [
+      {
+        "q": "Mon sous-sol a été inondé en 2010. Faut-il en parler?",
+        "a": "Oui, dites ce qui est arrivé et ce qui a été fait. Réparations, nouveaux planchers, puisard ou clapet se vérifient avec des factures. Un sous-sol resté sec depuis mérite aussi d’être noté. Cacher l’événement peut affaiblir le rapport si l’acheteur ou le prêteur l’apprend plus tard."
+      },
+      {
+        "q": "Comment traite-t-on les étangs et les boisés d’un quart de section?",
+        "a": "On les mesure à part des acres cultivées. Un étang sert peu à la culture, mais peut fournir foin, eau ou habitat faunique, et un boisé protège une cour. L’évaluateur utilise photos aériennes, données d’évaluation foncière et ventes de quarts ayant une proportion semblable de terre ouverte."
+      },
+      {
+        "q": "Compare-t-on un chalet du lac Good Spirit aux maisons de la ville?",
+        "a": "Non. Usage saisonnier, accès à la plage, terrain loué ou titré et services d’hiver en font un autre produit. On regarde d’abord les chalets du lac, puis ceux d’autres lacs de la région. Seule une résidence permanente près d’une route pavée pourrait être vérifiée avec des ventes de Yorkton."
+      },
+      {
+        "q": "Trois enfants héritent de la ferme. Peut-on évaluer séparément la terre et la maison?",
+        "a": "Oui, et cela facilite souvent les discussions. L’un peut vouloir la cour pendant qu’un autre loue les champs. Fournissez les descriptions de terres, les baux, la liste des bâtiments et la date voulue, et demandez si le rapport doit montrer les valeurs une à une et ensemble."
+      }
+    ]
+  }
+}

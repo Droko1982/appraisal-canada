@@ -1,0 +1,132 @@
+{
+  "slug": "ottawa",
+  "province": "ontario",
+  "region": "ottawa-valley",
+  "published": true,
+  "near": [
+    "nepean",
+    "gatineau",
+    "manotick",
+    "almonte",
+    "carleton-place",
+    "kemptville",
+    "arnprior"
+  ],
+  "en": {
+    "name": "Ottawa",
+    "blurb": "From Centretown and the Glebe to Kanata, Barrhaven and Orléans, we match you with a designated appraiser for condos, houses, small rental buildings and commercial property in Ottawa.",
+    "market": "Ottawa's stock ranges from postwar brick bungalows in Alta Vista and Carlington to redevelopment semis in Westboro and Hintonburg, plus acreages and severed rural lots out toward Osgoode, Manotick and North Gower. Federal and military postings bring relocation files, and secondary dwelling units and small multiplexes are a recurring question on lots near O-Train stations. One city boundary takes in downtown towers, former villages and working farmland, so choosing the right submarket comes before choosing comparables.",
+    "areas": [
+      "Centretown",
+      "The Glebe",
+      "Sandy Hill",
+      "Lowertown",
+      "Westboro",
+      "Hintonburg",
+      "Alta Vista",
+      "Vanier",
+      "Rockcliffe Park",
+      "Orléans",
+      "Kanata",
+      "Stittsville",
+      "Barrhaven",
+      "Riverside South"
+    ],
+    "areasText": "Rockcliffe Park was a separate village and still trades on large lots and architect-designed houses, with few sales to compare. Sandy Hill, beside the University of Ottawa, mixes family homes with converted student rentals on the same block. In Hintonburg and Westboro a small house may be bought for its land. Kanata, Orléans, Stittsville and Riverside South offer many similar houses, so upgrades, lot position and the builder's model carry the analysis.",
+    "types": [
+      {
+        "t": "Condo apartments",
+        "d": "Downtown and Centretown towers differ by age, parking and what the monthly fee includes. An appraiser reads the status certificate, compares sales in the same building first, then widens to buildings with a similar reserve fund position, exposure and distance from the O-Train."
+      },
+      {
+        "t": "Infill semis and triplexes",
+        "d": "On older central streets, one bungalow often becomes two long semis. The appraiser separates original houses from replacements, checks actual zoning rather than assumed density, and asks whether a basement apartment was built with permits before giving it rental weight."
+      },
+      {
+        "t": "Suburban freehold townhouses",
+        "d": "Row housing is a mainstay of Kanata, Barrhaven and Orléans. End units, garage width, finished basements and rear neighbours explain most differences. Some streets carry a shared road or common-element fee, which must be matched in the comparables."
+      }
+    ],
+    "context": [
+      "Much of Ottawa sits on Leda clay, a sensitive marine deposit left by the ancient Champlain Sea. It can shrink, settle or, on riverbanks, slide, so foundation cracks and slopes deserve attention. The Ottawa River flooded low-lying areas such as Britannia, Constance Bay and Cumberland in 2017 and 2019. Appraisers compare the parcel with conservation authority mapping and then look for sales with the same exposure, instead of applying a rule-of-thumb deduction.",
+      "The federally managed Greenbelt separates the older city from its outer suburbs and leaves a visible break in housing age. Inside it, heritage conservation districts in Rockcliffe Park, New Edinburgh, Sandy Hill, Lowertown and Centretown influence how houses can be altered. Government departments, two large universities, hospitals and Kanata's technology employers all shape demand, but each touches different neighbourhoods. A report should say which buyers would realistically compete for the property."
+    ],
+    "faq": [
+      {
+        "q": "Does being near an O-Train station automatically raise my appraised value?",
+        "a": "No. The appraiser looks for sales that show what buyers actually pay for walking distance to a stop on that line. Noise, station access and zoning around it matter too. A condo in Hintonburg and a detached house in Blossom Park may react quite differently."
+      },
+      {
+        "q": "How is a coach house or basement apartment in Ottawa treated?",
+        "a": "The unit is described as it exists, and the appraiser asks for permits, leases and proof of separate services. If comparable houses with similar units have sold nearby, those sales guide the adjustment. An undocumented unit may be reported as finished space instead of a second dwelling."
+      },
+      {
+        "q": "My home flooded near the Ottawa River. What should I give the appraiser?",
+        "a": "Gather repair invoices, insurance correspondence, photographs, permits and any elevation survey. Mention sump, backwater valve or foundation work. In Constance Bay or Britannia, that record lets the appraiser compare your house with others that were raised, repaired or left as they were."
+      },
+      {
+        "q": "Can one report cover my Ottawa house and my place in Gatineau?",
+        "a": "Treat them as two assignments. The properties lie in different provinces, with separate land records, buyers and professional rules. Mention both when you write and state which one is in Ontario, so that each request can be handled on its own terms."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Ottawa",
+    "at": "à Ottawa",
+    "blurb": "De Centretown et du Glebe à Kanata, Barrhaven et Orléans, nous vous mettons en relation avec un évaluateur désigné pour les condos, les maisons, les petits immeubles locatifs et les propriétés commerciales d’Ottawa.",
+    "market": "Le parc résidentiel d’Ottawa va des bungalows en brique d’après-guerre d’Alta Vista et de Carlington aux jumelés de redéveloppement de Westboro et Hintonburg, jusqu’aux propriétés rurales et aux terrains morcelés vers Osgoode, Manotick et North Gower. Les mutations fédérales et militaires donnent lieu à des dossiers de réinstallation, et la question du logement secondaire ou du petit multiplex revient souvent près des stations de l’O-Train. Une même limite municipale englobe des tours, d’anciens villages et des terres cultivées : il faut cerner le bon sous-marché avant de choisir les comparables.",
+    "areas": [
+      "Centretown",
+      "Le Glebe",
+      "Côte-de-Sable",
+      "Basse-Ville",
+      "Westboro",
+      "Hintonburg",
+      "Alta Vista",
+      "Vanier",
+      "Rockcliffe Park",
+      "Orléans",
+      "Kanata",
+      "Stittsville",
+      "Barrhaven",
+      "Riverside-Sud"
+    ],
+    "areasText": "Ancien village autonome, Rockcliffe Park se distingue par ses grands terrains et ses maisons d’architecte, avec peu de ventes à comparer. La Côte-de-Sable, voisine de l’Université d’Ottawa, mêle maisons familiales et logements étudiants dans un même pâté de maisons. À Hintonburg et Westboro, une petite maison s’achète parfois pour son terrain. Kanata, Orléans, Stittsville et Riverside-Sud comptent beaucoup de maisons semblables : améliorations, emplacement du lot et modèle du constructeur y font la différence.",
+    "types": [
+      {
+        "t": "Condos en immeuble",
+        "d": "Les tours du centre-ville diffèrent par leur âge, le stationnement et ce que couvrent les frais mensuels. L’évaluateur lit le certificat d’information, compare d’abord les ventes du même immeuble, puis élargit à ceux dont le fonds de réserve, l’orientation et la distance de l’O-Train se ressemblent."
+      },
+      {
+        "t": "Jumelés intercalaires et triplex",
+        "d": "Dans les vieilles rues centrales, un bungalow cède souvent la place à deux longs jumelés. L’évaluateur distingue les maisons d’origine des remplacements, vérifie le zonage réel plutôt que la densité espérée et demande si le logement au sous-sol a été aménagé avec permis."
+      },
+      {
+        "t": "Maisons en rangée de banlieue",
+        "d": "Elles sont partout à Kanata, Barrhaven et Orléans. Unité de coin, largeur du garage, sous-sol fini et voisinage arrière expliquent l’essentiel des écarts. Certaines rues comportent des frais pour un chemin ou des éléments communs, que les comparables doivent aussi refléter."
+      }
+    ],
+    "context": [
+      "Une bonne partie d’Ottawa repose sur l’argile à Leda, un dépôt marin sensible laissé par la mer de Champlain. Elle peut se contracter, se tasser ou, sur les berges, glisser : fissures de fondation et talus méritent un examen attentif. La rivière des Outaouais a inondé des secteurs bas comme Britannia, Constance Bay et Cumberland en 2017 et en 2019. L’évaluateur consulte les cartes de l’office de protection de la nature, puis cherche des ventes soumises au même risque plutôt que d’appliquer une déduction toute faite.",
+      "La Ceinture de verdure, sous gestion fédérale, sépare la vieille ville des banlieues et marque une coupure nette dans l’âge des maisons. À l’intérieur, les districts de conservation du patrimoine de Rockcliffe Park, New Edinburgh, la Côte-de-Sable, la Basse-Ville et Centretown influent sur les transformations possibles. Ministères, universités, hôpitaux et entreprises technologiques de Kanata stimulent la demande, mais pas dans les mêmes quartiers. Un bon rapport précise quels acheteurs se disputeraient réellement la propriété."
+    ],
+    "faq": [
+      {
+        "q": "La proximité d’une station de l’O-Train augmente-t-elle d’office la valeur de ma propriété?",
+        "a": "Non. L’évaluateur cherche des ventes montrant ce que les acheteurs paient réellement pour habiter à distance de marche de cette ligne. Le bruit, l’accès à la station et le zonage comptent aussi. Un condo à Hintonburg et une maison à Blossom Park ne réagissent pas forcément de la même façon."
+      },
+      {
+        "q": "Comment traite-t-on un logement au sous-sol ou une annexe résidentielle à Ottawa?",
+        "a": "Le logement est décrit tel qu’il existe, et l’évaluateur demande permis, baux et preuve de services distincts. Si des maisons semblables avec logement se sont vendues à proximité, ces ventes guident l’ajustement. Sans documents, l’espace peut être traité comme une simple surface finie."
+      },
+      {
+        "q": "Ma maison a été inondée près de la rivière des Outaouais. Que dois-je remettre?",
+        "a": "Rassemblez factures de réparation, échanges avec l’assureur, photos, permis et relevés d’élévation. Signalez les travaux de pompe, de clapet antiretour ou de fondation. À Constance Bay ou à Britannia, ce dossier permet de comparer votre maison à celles qui ont été surélevées, réparées ou laissées telles quelles."
+      },
+      {
+        "q": "Un seul rapport peut-il couvrir ma maison à Ottawa et ma propriété à Gatineau?",
+        "a": "Mieux vaut prévoir deux mandats. Les propriétés se trouvent dans deux provinces, avec des registres fonciers, des acheteurs et des règles professionnelles distincts. Mentionnez les deux dans votre demande et précisez laquelle est en Ontario, afin que chacune soit traitée selon ses propres paramètres."
+      }
+    ]
+  }
+}

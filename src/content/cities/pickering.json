@@ -1,0 +1,139 @@
+{
+  "slug": "pickering",
+  "province": "ontario",
+  "region": "durham-york",
+  "published": false,
+  "near": [
+    "ajax",
+    "scarborough",
+    "whitby",
+    "markham",
+    "oshawa",
+    "toronto"
+  ],
+  "en": {
+    "name": "Pickering",
+    "blurb": "From Frenchman's Bay and Bay Ridges to the City Centre towers, Seaton and the hamlets of Claremont, Whitevale and Brougham: independent appraisers for Pickering homes, condos, farmland and commercial property.",
+    "market": "Pickering's southern edge is shaped by Lake Ontario: waterfront homes around Frenchman's Bay, established Bay Ridges streets and the Pickering Nuclear Generating Station on the shoreline. The blocks around Pickering Town Centre are being redeveloped with condo towers, creating a pool of units with limited resale history. Inland, on both sides of Taunton Road and south of Highway 7, the large Seaton community is turning former farmland into subdivisions, while the Duffins Rouge Agricultural Preserve and federally owned land keep much of the north rural. Heritage hamlets, Greenbelt farms and the edge of Rouge National Urban Park all call for land, rural and heritage knowledge that a typical suburban appraisal does not.",
+    "areas": [
+      "Bay Ridges",
+      "West Shore",
+      "Rosebank",
+      "Amberlea",
+      "Rougemount",
+      "Dunbarton",
+      "Highbush",
+      "Liverpool",
+      "Seaton",
+      "Whitevale",
+      "Brougham",
+      "Claremont",
+      "Greenwood",
+      "Cherrywood"
+    ],
+    "areasText": "South of Highway 401, Rosebank, West Shore and Bay Ridges combine original mid-century homes with custom replacements, so land often matters more than the building. Amberlea, Highbush and Liverpool hold later two-storeys with steadier comparables, while Rougemount and Dunbarton have deep older lots open to redevelopment questions. Seaton is new construction. Past it, each hamlet is a small market of its own, with few transactions in any year.",
+    "types": [
+      {
+        "t": "City Centre condos",
+        "d": "Floor, exposure, parking and locker are the usual variables. In a new tower the appraiser also has to separate assignment sales, first closings and genuine resales, because each reflects a different moment and a different kind of buyer."
+      },
+      {
+        "t": "Homes by the bay",
+        "d": "Around Frenchman's Bay, the questions are whether the parcel actually reaches the water, what dockage exists, how the bank or shoreline is holding, and whether a modest house is now mainly a building site."
+      },
+      {
+        "t": "New builds in Seaton",
+        "d": "Purchase agreements signed long before closing can drift from current evidence. A valuation there relies on recent closings of the same model type, with builder extras, unfinished surroundings and freehold or common-element status considered individually."
+      },
+      {
+        "t": "Farms and hamlet properties",
+        "d": "North Pickering parcels carry layers of planning policy: Greenbelt, agricultural preserve, moraine. The highest and best use may be exactly the present one. Soil, tile drainage, tenancy and the condition of house and barns then lead the analysis."
+      }
+    ],
+    "context": [
+      "Much of the land north of Highway 7 was assembled by the federal government in the 1970s for an airport that was never built, and Ottawa announced in 2025 that it will not be. Tenanted farms and houses remain on that land, leaving unusually few private sales in the area. An appraiser valuing a nearby freehold parcel must therefore reach toward Uxbridge, Markham or north Ajax for evidence and explain why the location still compares.",
+      "Whitevale is a heritage conservation district in the West Duffins valley, with a mill-village layout that newer housing cannot reproduce. Farther south, Petticoat Creek, the Rouge River and Duffins Creek cut through or beside residential areas, and the Toronto and Region Conservation Authority regulates their slopes and flood plains. The nuclear station is another local fact: some purchasers disregard it, others do not, and the only sound way to judge its influence is through sales at different distances."
+    ],
+    "faq": [
+      {
+        "q": "Our Rosebank bungalow could be a teardown. How is that handled?",
+        "a": "The appraiser examines highest and best use, which means asking whether the site is worth more with the present house or cleared for a new one. Frontage, slope, trees, conservation limits and recent custom builds on the same streets inform the answer, and the report states it plainly."
+      },
+      {
+        "q": "I bought in Seaton before construction. Can the appraisal come in at another figure?",
+        "a": "It can, because the report reflects the market on its effective date and not the day you signed. Closings of similar homes are the main evidence. Provide the full agreement with schedules, so upgrades, credits and lot premiums are clear from the beginning."
+      },
+      {
+        "q": "Is it harder to appraise a new tower unit beside the GO station?",
+        "a": "Limited resale history is the challenge. Sales within the same building are preferred, then competing towers near Pickering Town Centre. If those are scarce, units in Ajax or east Scarborough might be used, provided differences in transit access, building age and amenities are addressed."
+      },
+      {
+        "q": "What affects the value of a house in Claremont or Greenwood?",
+        "a": "Private services, lot depth, the age of the original structure and how much of it has been modernized. Buyers also weigh the distance to shops and schools. Since the hamlets see little turnover, sales from comparable villages elsewhere in north Durham are commonly needed."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Pickering",
+    "at": "à Pickering",
+    "blurb": "De Frenchman’s Bay et Bay Ridges aux tours du centre-ville, à Seaton et aux hameaux de Claremont, Whitevale et Brougham : des évaluateurs indépendants pour maisons, condos, terres agricoles et immeubles commerciaux à Pickering.",
+    "market": "Le sud de Pickering est façonné par le lac Ontario : maisons autour de Frenchman’s Bay, rues établies de Bay Ridges et centrale nucléaire sur la rive. Le secteur de Pickering Town Centre se redéveloppe avec des tours de condos, dont l’historique de revente est limité. Plus au nord, de part et d’autre du chemin Taunton et au sud de la route 7, la vaste communauté de Seaton remplace d’anciennes terres agricoles, tandis que la réserve agricole Duffins Rouge et des terrains fédéraux gardent une grande partie du nord en milieu rural. Hameaux patrimoniaux, fermes de la ceinture de verdure et abords du parc urbain national de la Rouge exigent des connaissances qui dépassent l’évaluation de banlieue.",
+    "areas": [
+      "Bay Ridges",
+      "West Shore",
+      "Rosebank",
+      "Amberlea",
+      "Rougemount",
+      "Dunbarton",
+      "Highbush",
+      "Liverpool",
+      "Seaton",
+      "Whitevale",
+      "Brougham",
+      "Claremont",
+      "Greenwood",
+      "Cherrywood"
+    ],
+    "areasText": "Au sud de la 401, Rosebank, West Shore et Bay Ridges mêlent maisons du milieu du XXe siècle et reconstructions sur mesure : le terrain y pèse souvent plus que le bâtiment. Amberlea, Highbush et Liverpool offrent des comparables plus réguliers, alors que Rougemount et Dunbarton ont de profonds terrains anciens. Seaton est neuf. Au-delà, chaque hameau est un petit marché où les transactions sont rares.",
+    "types": [
+      {
+        "t": "Condos du centre-ville",
+        "d": "Étage, orientation, stationnement et casier sont les variables habituelles. Dans une tour neuve, il faut aussi distinguer cessions de contrat, premières clôtures et vraies reventes, car chacune correspond à un moment et à un acheteur différents."
+      },
+      {
+        "t": "Maisons près de la baie",
+        "d": "Autour de Frenchman’s Bay, on vérifie si le terrain atteint réellement l’eau, quel amarrage existe, comment tient la rive et si la maison modeste n’est plus, au fond, qu’un emplacement à bâtir."
+      },
+      {
+        "t": "Constructions neuves de Seaton",
+        "d": "Un contrat signé longtemps avant la clôture peut s’écarter du marché actuel. On s’appuie sur les clôtures récentes du même type de modèle, en examinant les extras, le voisinage inachevé et la présence de parties communes."
+      },
+      {
+        "t": "Fermes et hameaux",
+        "d": "Au nord, les politiques se superposent : ceinture de verdure, réserve agricole, moraine. Le meilleur usage peut être l’usage actuel. Sol, drainage, location des terres et état de la maison et des granges guident alors l’analyse."
+      }
+    ],
+    "context": [
+      "Une grande partie des terres au nord de la route 7 a été réunie par le gouvernement fédéral dans les années 1970 pour un aéroport jamais construit, projet qu’Ottawa a écarté en 2025. Des fermes et des maisons louées s’y trouvent encore, si bien que les ventes privées sont exceptionnellement rares. Pour une propriété voisine, l’évaluateur doit chercher vers Uxbridge, Markham ou le nord d’Ajax et expliquer la comparaison.",
+      "Whitevale est un district de conservation du patrimoine dans la vallée du ruisseau West Duffins, avec un plan de village de moulin impossible à reproduire. Plus au sud, le ruisseau Petticoat, la rivière Rouge et le ruisseau Duffins traversent ou longent des quartiers habités, et l’office de protection de la nature réglemente leurs pentes et plaines inondables. La centrale nucléaire laisse certains acheteurs indifférents et d’autres non : seules des ventes à diverses distances permettent d’en juger."
+    ],
+    "faq": [
+      {
+        "q": "Notre bungalow de Rosebank pourrait être démoli. Comment en tient-on compte?",
+        "a": "L’évaluateur étudie l’usage le meilleur et le plus profitable : le terrain vaut-il plus avec la maison actuelle ou libéré pour une neuve? Façade, pente, arbres, limites de conservation et constructions récentes dans les mêmes rues orientent la réponse, exposée clairement dans le rapport."
+      },
+      {
+        "q": "J’ai acheté sur plan à Seaton. Le résultat peut-il différer du prix du contrat?",
+        "a": "Oui, car le rapport reflète le marché à sa date de prise d’effet et non le jour de la signature. Les clôtures de maisons semblables sont la preuve principale. Fournissez le contrat complet avec ses annexes pour que crédits, options et primes de terrain soient clairs."
+      },
+      {
+        "q": "Un appartement dans une tour neuve près de la gare GO est-il plus difficile à évaluer?",
+        "a": "Le manque de reventes est le vrai défi. On préfère les ventes du même immeuble, puis celles des tours concurrentes du secteur. À défaut, des condos d’Ajax ou de l’est de Scarborough peuvent servir si l’on traite les écarts de transport, d’âge et de services."
+      },
+      {
+        "q": "Qu’est-ce qui influence la valeur d’une maison à Claremont ou à Greenwood?",
+        "a": "Les services privés, la profondeur du terrain, l’âge de la structure et l’ampleur de la modernisation. La distance des écoles et des commerces compte aussi. Comme il se vend peu de maisons dans ces hameaux, on recourt souvent à des villages comparables du nord de Durham."
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "slug": "windsor",
+  "province": "ontario",
+  "region": null,
+  "published": true,
+  "near": [
+    "london",
+    "cambridge",
+    "kitchener-waterloo",
+    "guelph",
+    "hamilton"
+  ],
+  "en": {
+    "name": "Windsor",
+    "blurb": "Walkerville, South Windsor, Riverside and LaSalle: residential and commercial appraisals across Windsor–Essex on the Detroit border.",
+    "market": "Windsor's stock spans Sandwich Towne's early housing, Olde Walkerville's century homes and the compact streets that early auto workers filled in Ford City, alongside 1960s ranch houses in South Windsor and newer builds in Tecumseh and LaSalle. Owners living across the river in Michigan are part of the market too. Essex County adds a distinct layer: greenhouse operations around Leamington and Kingsville, farmland, and industrial space tied to the automotive and battery supply chain.",
+    "areas": [
+      "Olde Walkerville",
+      "Sandwich Towne",
+      "Ford City",
+      "Riverside",
+      "Forest Glade",
+      "South Windsor",
+      "South Walkerville",
+      "Remington Park",
+      "Tecumseh",
+      "LaSalle",
+      "Amherstburg",
+      "Lakeshore",
+      "Kingsville",
+      "Leamington"
+    ],
+    "areasText": "Windsor absorbed several separate border towns, which explains why Walkerville, Sandwich, Ford City and Riverside each have their own main street and lot pattern. South Windsor and Forest Glade came later, with wider lots and attached garages. Tecumseh, LaSalle and Lakeshore are independent municipalities whose newer subdivisions compete with the city for the same families. Amherstburg trades on its historic river setting, while Leamington and Kingsville follow the farm and greenhouse economy more than the car plants.",
+    "types": [
+      {
+        "t": "Brick houses from the auto boom",
+        "d": "Many streets were built quickly between the 1910s and the 1950s for factory workers. Lots are narrow, garages often sit on a rear alley and upper bedrooms can be low. Updated wiring, dry basements and replaced sewer laterals distinguish the better examples from the rest."
+      },
+      {
+        "t": "Riverfront houses and condos",
+        "d": "Along Riverside Drive, the draw is water and the Detroit skyline. Whether a property fronts directly on the river, faces it across the road or merely glimpses it is critical. For direct frontage, the breakwall, dock and flood history deserve as much attention as the kitchen."
+      },
+      {
+        "t": "Greenhouses, farms and plants",
+        "d": "Glasshouses near Leamington are valued with their boilers, water supply, power capacity and worker housing in view, separating equipment from real property. City industrial buildings depend on clear height, cranes, loading, and whether a former single-user plant can be divided."
+      }
+    ],
+    "context": [
+      "Essex County is very flat and largely underlain by clay, so drainage is a practical concern almost everywhere. Municipal drains, pumping stations and backwater valves matter to houses that would sit high and dry in hillier parts of Ontario. Heavy storms have caused basement flooding in the city and eastern suburbs, and the Essex Region Conservation Authority regulates land near the lakes, the Detroit River and inland creeks. An appraiser will ask about past water, sump pumps and any protective work.",
+      "The border is an economic fact rather than a slogan. Bridge and tunnel traffic, commuters to Michigan, auto assembly, parts makers and the University of Windsor all feed housing demand, and conditions near truck approaches differ from those a few blocks away. Sandwich, one of the oldest settled places in the province, is a heritage conservation district. For Walkerville houses built under Hiram Walker's influence, the heritage rules in force on the valuation date should be confirmed with the city."
+    ],
+    "faq": [
+      {
+        "q": "I live in Michigan and own a house in Riverside. Must I be there for the inspection?",
+        "a": "No, provided someone can open the house and answer basic questions. Send the survey, renovation list, tax bill and any lease ahead of time. The appraiser values the property in Canadian dollars using local sales, so prices on the Detroit side do not serve as comparables."
+      },
+      {
+        "q": "My basement flooded a few years ago. How is that treated?",
+        "a": "Tell the appraiser when it happened, how deep the water was and what has been done since. A backflow valve, new sump system or disconnected downspouts can be noted with invoices. The finished level is then compared with other Windsor basements having a similar record and similar protection."
+      },
+      {
+        "q": "Is a rear-lane garage in Walkerville worth less than an attached one?",
+        "a": "Not necessarily. In a neighbourhood laid out with alleys, buyers expect parking at the back and value the uninterrupted front gardens. What counts is condition, width for a modern vehicle and access. Taking a figure from a South Windsor subdivision would misread local preferences."
+      },
+      {
+        "q": "Can one appraiser handle a greenhouse and the farmhouse beside it?",
+        "a": "Possibly, but the assignment calls for experience with specialized agricultural property as well as housing. The parts work as one operation, yet the house, bare land, glass structures and production equipment draw on different data. Defining what is included is the first conversation to have."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Windsor",
+    "at": "à Windsor",
+    "blurb": "Walkerville, South Windsor, Riverside et LaSalle : évaluations résidentielles et commerciales dans Windsor–Essex, à la frontière de Détroit.",
+    "market": "Le parc résidentiel de Windsor s’étend des premières maisons de Sandwich Towne aux demeures centenaires d’Olde Walkerville et aux rues compactes de Ford City, peuplées par les premiers ouvriers de l’automobile, sans oublier les maisons de plain-pied des années 1960 de South Windsor et les constructions récentes de Tecumseh et LaSalle. Des propriétaires établis au Michigan font aussi partie du marché. Le comté d’Essex ajoute les serres de Leamington et Kingsville, les terres agricoles et les bâtiments industriels liés à l’automobile et aux batteries.",
+    "areas": [
+      "Olde Walkerville",
+      "Sandwich Towne",
+      "Ford City",
+      "Riverside",
+      "Forest Glade",
+      "South Windsor",
+      "South Walkerville",
+      "Remington Park",
+      "Tecumseh",
+      "LaSalle",
+      "Amherstburg",
+      "Lakeshore",
+      "Kingsville",
+      "Leamington"
+    ],
+    "areasText": "Windsor a absorbé plusieurs villes frontalières distinctes, d’où la rue principale et le découpage propres à Walkerville, Sandwich, Ford City et Riverside. South Windsor et Forest Glade sont venus ensuite, avec des lots plus larges et des garages attenants. Tecumseh, LaSalle et Lakeshore sont des municipalités autonomes dont les lotissements récents visent les mêmes familles. Amherstburg mise sur son cadre historique au bord de la rivière, tandis que Leamington et Kingsville suivent l’économie des champs et des serres plus que celle des usines.",
+    "types": [
+      {
+        "t": "Maisons de brique de l’essor automobile",
+        "d": "Bien des rues ont été bâties rapidement entre les années 1910 et 1950 pour les ouvriers. Terrains étroits, garage sur ruelle et chambres basses à l’étage sont courants. Un filage refait, un sous-sol sec et un branchement d’égout remplacé distinguent les meilleurs exemples."
+      },
+      {
+        "t": "Maisons et condos au bord de l’eau",
+        "d": "Le long de Riverside Drive, on vient pour la rivière et la silhouette de Détroit. Terrain directement riverain, vue de l’autre côté de la rue ou simple échappée : la nuance est capitale. En façade directe, le mur de soutènement, le quai et l’historique d’inondation méritent autant d’attention que la cuisine."
+      },
+      {
+        "t": "Serres, fermes et usines",
+        "d": "Les serres de la région de Leamington s’évaluent en tenant compte des chaudières, de l’eau, de la puissance électrique et du logement des travailleurs, l’équipement étant distingué de l’immeuble. En ville, un bâtiment industriel dépend de la hauteur libre, des ponts roulants, des quais et de la possibilité de le diviser."
+      }
+    ],
+    "context": [
+      "Le comté d’Essex est très plat et repose en grande partie sur l’argile : le drainage est une question concrète presque partout. Drains municipaux, stations de pompage et clapets antiretour comptent pour des maisons qui seraient au sec dans une région plus vallonnée. De fortes pluies ont inondé des sous-sols en ville et dans les banlieues de l’est, et l’office de protection de la nature de la région d’Essex régit les terrains près des lacs, de la rivière Détroit et des ruisseaux. L’évaluateur s’informera des infiltrations, des pompes et des travaux de protection.",
+      "La frontière est une réalité économique. Circulation du pont et du tunnel, travailleurs qui traversent au Michigan, assemblage automobile, fabricants de pièces et Université de Windsor alimentent la demande de logements, et les abords des voies de camionnage diffèrent des rues voisines. Sandwich, l’un des plus anciens lieux de peuplement de la province, est un district de conservation du patrimoine. Pour les maisons de Walkerville nées sous l’influence de Hiram Walker, il faut vérifier auprès de la ville les règles patrimoniales en vigueur à la date d’évaluation."
+    ],
+    "faq": [
+      {
+        "q": "J’habite au Michigan et je possède une maison à Riverside. Dois-je assister à la visite?",
+        "a": "Non, si quelqu’un peut ouvrir et répondre aux questions de base. Envoyez d’avance le plan d’arpentage, la liste des rénovations, le compte de taxes et le bail, s’il y en a un. La propriété est évaluée en dollars canadiens d’après des ventes locales; les prix de Détroit ne servent pas de comparables."
+      },
+      {
+        "q": "Mon sous-sol a été inondé il y a quelques années. Quelle en est l’incidence?",
+        "a": "Précisez la date, la hauteur de l’eau et les travaux réalisés depuis. Clapet antiretour, nouvelle pompe ou gouttières débranchées peuvent être notés, factures à l’appui. Le sous-sol est ensuite comparé à d’autres, à Windsor, qui ont un passé et une protection semblables."
+      },
+      {
+        "q": "Un garage sur ruelle à Walkerville vaut-il moins qu’un garage attenant?",
+        "a": "Pas nécessairement. Dans un quartier conçu avec des ruelles, l’acheteur s’attend à se stationner derrière et apprécie les jardins avant continus. L’état, la largeur pour un véhicule actuel et l’accès comptent davantage. Reprendre un chiffre tiré d’un lotissement de South Windsor fausserait la lecture."
+      },
+      {
+        "q": "Le même évaluateur peut-il traiter une serre et la maison de ferme voisine?",
+        "a": "C’est possible, mais il faut de l’expérience des propriétés agricoles spécialisées autant que de l’habitation. L’ensemble fonctionne comme une seule exploitation, alors que la maison, la terre nue, les serres et l’équipement reposent sur des données différentes. Définir ce qui est inclus est la première étape."
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "st-johns",
+  "province": "newfoundland-and-labrador",
+  "region": null,
+  "published": true,
+  "near": [
+    "halifax",
+    "moncton",
+    "quebec-city"
+  ],
+  "en": {
+    "name": "St. John's",
+    "blurb": "Downtown St. John's, Mount Pearl, Paradise and the wider Avalon Peninsula: residential and commercial appraisals in Newfoundland and Labrador.",
+    "market": "St. John's older housing rarely matches a standard template: downtown row houses on narrow lots, saltbox and two-storey wood frames in the Battery and Georgestown, some set directly on rock and enlarged piece by piece over a century. Mount Pearl, Paradise and Conception Bay South supply the conventional subdivision stock, and Torbay and Portugal Cove–St. Philip's the larger rural lots. Offshore oil employment, out-of-province owners and estate settlements are common backdrops to an appraisal request.",
+    "areas": [
+      "Downtown",
+      "The Battery",
+      "Georgestown",
+      "Rabbittown",
+      "Quidi Vidi",
+      "Churchill Park",
+      "Airport Heights",
+      "Kilbride",
+      "Goulds",
+      "Mount Pearl",
+      "Paradise",
+      "Conception Bay South",
+      "Torbay",
+      "Portugal Cove–St. Philip's"
+    ],
+    "areasText": "Distance on a map misleads here; what counts is exposure, slope and era. Georgestown and Rabbittown sit side by side but differ in house size and street character. Churchill Park was laid out in the 1940s as a planned suburb, with curving roads and generous greens. Kilbride and Goulds keep a farming background inside city limits. Paradise and Conception Bay South follow commuting patterns, while Torbay adds open ocean and older family land.",
+    "types": [
+      {
+        "t": "Downtown row houses",
+        "d": "Behind the bright clapboard, party walls, sloping floors and rubble or concrete foundations tell the real story. Appraisers record ceiling height in the lowest level, rear access, on-street parking in snow season and whether earlier renovations respected heritage area requirements for the façade."
+      },
+      {
+        "t": "Houses with a basement apartment",
+        "d": "In subdivisions across the metro area, a lower-level unit is almost a standard feature. Registration, ceiling height, window size, separate entrance and electric heat costs decide whether the rent persuades a buyer or the space is treated as ordinary finished area."
+      },
+      {
+        "t": "Oceanview and outport-style property",
+        "d": "From the Battery to Portugal Cove, a view arrives with wind, salt spray and sometimes a footpath instead of a driveway. The analysis covers siding, retaining walls, rockfall or slope concerns, and how winter access compares with that of the sales selected."
+      },
+      {
+        "t": "Commercial and industrial buildings",
+        "d": "Harbour-related premises, offices downtown and the business parks toward Mount Pearl depend on different tenants. Lease expiry, yard area, crane or loading capacity and exposure to the offshore supply sector are studied before rents elsewhere in the city are applied."
+      }
+    ],
+    "context": [
+      "Much of downtown was rebuilt after the Great Fire of 1892, which explains the long runs of similar three-storey wood houses climbing from Water Street and Duckworth Street. Heritage areas now guide exterior changes to many of them. The rebuilding was quick and the ground uneven, so two adjoining houses may have different foundations, floor levels and lot depths. For that reason, recorded area is checked on site. Memorial University, to the north, supports another market altogether, made up of rented bungalows and shared houses.",
+      "Weather leaves marks that an inspection has to read. Freeze and thaw, driving rain and heavy snow wear out roofing, decks and siding on the windward face sooner than on the sheltered one. Heating also varies widely, from oil furnaces to baseboards and heat pumps, and operating cost influences buyers. Outside the serviced area, wells, septic fields and boggy or rocky soil come into play. In long-settled coastal communities, a parcel may have passed through a family with little paperwork; a recent survey then becomes one of the most useful documents available."
+    ],
+    "faq": [
+      {
+        "q": "I live in Alberta and inherited a house in Georgestown. Can this be arranged from away?",
+        "a": "Yes. A relative, neighbour or lawyer can give access, and documents may travel by email. Share the date of death, known repairs, the heating type and any photos taken before the house was cleared. Tell the appraiser about frozen pipes or a long vacancy, since both alter condition."
+      },
+      {
+        "q": "Why does the City's assessed value not match what an appraiser concludes?",
+        "a": "St. John's runs its own assessment division, separate from the agency serving other municipalities. Its work covers all properties as of a shared base date. A private appraisal concerns one address, on the date you need, after somebody has actually seen the crooked floor and the new roof."
+      },
+      {
+        "q": "Will the basement apartment in my Paradise home be counted?",
+        "a": "It will be described in every case. Whether its rent influences the conclusion depends on municipal approval, safe exits, and evidence that purchasers nearby pay for that income. Bring the permit and current rental agreement. A comparable house with an equivalent unit is stronger support than a formula."
+      },
+      {
+        "q": "There is no driveway at my house in the Battery. Is that a problem?",
+        "a": "It is a characteristic to be measured, not a verdict. Some buyers accept stairs and a walk in exchange for the harbour entrance at their window; others will not consider it. The best evidence comes from properties with similarly awkward access, even when that means using somewhat older sales."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Saint-Jean de Terre-Neuve",
+    "at": "à Saint-Jean de Terre-Neuve",
+    "blurb": "Le centre-ville de Saint-Jean, Mount Pearl, Paradise et la péninsule d’Avalon : évaluations résidentielles et commerciales à Terre-Neuve-et-Labrador.",
+    "market": "Le parc ancien de Saint-Jean entre rarement dans les cases habituelles : maisons en rangée sur lots étroits au centre-ville, saltbox et maisons à ossature de bois de deux étages dans le Battery et Georgestown, parfois posées à même le roc et agrandies par morceaux pendant un siècle. Mount Pearl, Paradise et Conception Bay South fournissent les quartiers de banlieue classiques, et Torbay et Portugal Cove–St. Philip’s les grands terrains ruraux. Emplois du pétrole extracôtier, propriétaires établis hors province et successions sont des contextes fréquents.",
+    "areas": [
+      "Centre-ville",
+      "The Battery",
+      "Georgestown",
+      "Rabbittown",
+      "Quidi Vidi",
+      "Churchill Park",
+      "Airport Heights",
+      "Kilbride",
+      "Goulds",
+      "Mount Pearl",
+      "Paradise",
+      "Conception Bay South",
+      "Torbay",
+      "Portugal Cove–St. Philip’s"
+    ],
+    "areasText": "La distance sur une carte est trompeuse ; ce qui compte, c’est l’exposition au vent, la pente et l’époque. Georgestown et Rabbittown se touchent, mais la taille des maisons et l’allure des rues diffèrent. Churchill Park a été tracé dans les années 1940 comme banlieue planifiée, avec rues courbes et grands espaces verts. Kilbride et Goulds gardent un fond agricole. Paradise et Conception Bay South vivent au rythme des navetteurs ; Torbay ajoute le large et de vieilles terres familiales.",
+    "types": [
+      {
+        "t": "Maisons en rangée du centre-ville",
+        "d": "Derrière le bois peint de couleurs vives, murs mitoyens, planchers en pente et fondations de moellons ou de béton racontent la vraie histoire. On note la hauteur du niveau le plus bas, l’accès arrière, le stationnement hivernal et le respect des exigences patrimoniales."
+      },
+      {
+        "t": "Maisons avec appartement au sous-sol",
+        "d": "Dans les lotissements de la région, le logement au niveau inférieur est presque la norme. Enregistrement, hauteur libre, dimension des fenêtres, entrée distincte et coût du chauffage électrique déterminent si le loyer convainc un acheteur ou si l’espace compte comme une simple aire finie."
+      },
+      {
+        "t": "Propriétés avec vue sur l’océan",
+        "d": "Du Battery à Portugal Cove, la vue vient avec le vent, les embruns et parfois un sentier au lieu d’une allée. L’analyse porte sur le revêtement, les murs de soutènement, les risques liés à la pente et l’accès en hiver, comparé à celui des ventes choisies."
+      },
+      {
+        "t": "Bâtiments commerciaux et industriels",
+        "d": "Locaux liés au port, bureaux du centre-ville et parcs d’affaires vers Mount Pearl dépendent de locataires différents. Échéance des baux, surface de cour, capacité de levage et dépendance au secteur extracôtier sont étudiées avant d’appliquer des loyers observés ailleurs."
+      }
+    ],
+    "context": [
+      "Une grande partie du centre a été rebâtie après le grand incendie de 1892, d’où ces suites de maisons de bois à trois étages qui montent depuis les rues Water et Duckworth. Des secteurs patrimoniaux y encadrent aujourd’hui les travaux extérieurs. La reconstruction fut rapide et le terrain inégal : deux maisons collées peuvent avoir des fondations, des niveaux de plancher et des profondeurs de lot différents. La superficie inscrite est donc vérifiée sur place. Plus au nord, l’Université Memorial alimente un tout autre marché, fait de bungalows loués et de maisons partagées.",
+      "Le climat laisse des traces que l’inspection doit savoir lire. Gel et dégel, pluie battante et neige lourde usent la toiture, les terrasses et le revêtement plus vite du côté du vent que du côté abrité. Mazout, plinthes ou thermopompe : le coût du chauffage influence les acheteurs. Hors des secteurs desservis, puits, champ d’épuration et sol tourbeux ou rocheux entrent en jeu. Dans les vieilles communautés côtières, où les papiers manquent parfois, un arpentage récent est précieux."
+    ],
+    "faq": [
+      {
+        "q": "Je vis en Alberta et j’ai hérité d’une maison à Georgestown. Peut-on tout organiser à distance?",
+        "a": "Oui. Un parent, un voisin ou l’avocat peut donner accès, et les documents circulent par courriel. Transmettez la date du décès, les réparations connues, le type de chauffage et les photos prises avant de vider la maison. Signalez tout gel de tuyaux ou une longue inoccupation."
+      },
+      {
+        "q": "Pourquoi la valeur établie par la Ville ne correspond-elle pas à celle de l’évaluateur?",
+        "a": "Saint-Jean a sa propre division de l’évaluation foncière, distincte de l’agence qui dessert les autres municipalités. Son travail vise toutes les propriétés à une même date de base. Une évaluation privée porte sur une seule adresse, à la date voulue, après que quelqu’un a vu le plancher croche et le toit neuf."
+      },
+      {
+        "q": "L’appartement au sous-sol de ma maison de Paradise sera-t-il compté?",
+        "a": "Il sera décrit dans tous les cas. L’influence de son loyer dépend de l’autorisation municipale, de la sécurité des issues et de ventes montrant que les acheteurs du coin paient pour ce revenu. Apportez le permis et le bail en cours. Une vente avec logement équivalent vaut mieux qu’une formule."
+      },
+      {
+        "q": "Ma maison du Battery n’a pas d’allée de stationnement. Est-ce un problème?",
+        "a": "C’est une caractéristique à mesurer, pas un verdict. Certains acceptent l’escalier et la marche en échange de l’entrée du port à leur fenêtre ; d’autres refusent net. Les meilleures preuves viennent de propriétés à l’accès tout aussi difficile, quitte à remonter un peu plus loin dans le temps."
+      }
+    ]
+  }
+}

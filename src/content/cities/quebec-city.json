@@ -1,0 +1,137 @@
+{
+  "slug": "quebec-city",
+  "province": "quebec",
+  "region": null,
+  "published": true,
+  "near": [
+    "sherbrooke",
+    "longueuil",
+    "laval",
+    "montreal"
+  ],
+  "en": {
+    "name": "Québec City",
+    "blurb": "From Old Québec and Sainte-Foy to Beauport, Charlesbourg and Lévis: residential and commercial valuations across the greater Québec City area, in French and English.",
+    "market": "Inside the fortifications and along rue Saint-Louis, heritage status and permitted use (home, shop, tourist lodging) weigh on what a property is worth, and comparables are scarce enough to require careful adjustment. Limoilou and Saint-Roch offer walk-up flats and commercial ground floors, while Sainte-Foy has many of the newer condo buildings within reach of Université Laval. Île d'Orléans and the south shore at Lévis bring farmland and rural residential assignments.",
+    "areas": [
+      "Old Québec",
+      "Montcalm",
+      "Saint-Jean-Baptiste",
+      "Saint-Roch",
+      "Saint-Sauveur",
+      "Limoilou",
+      "Sillery",
+      "Sainte-Foy",
+      "Cap-Rouge",
+      "Beauport",
+      "Charlesbourg",
+      "Val-Bélair",
+      "L'Ancienne-Lorette",
+      "Lévis"
+    ],
+    "areasText": "The cliff divides two worlds: above it, Montcalm and Saint-Jean-Baptiste, with their stacked apartments and shopping streets; below it, Saint-Roch, Saint-Sauveur and Limoilou, which began as working-class districts. Sillery and Cap-Rouge stand out for wooded lots and the occasional river view. Val-Bélair is mainly single-family territory. Lévis is a different city, linked by the bridges and the ferry, and sales are borrowed from it only for good reason.",
+    "types": [
+      {
+        "t": "Old Québec houses",
+        "d": "Shared stone walls, vaulted cellars and storeys added over the centuries make every building a one-off. The appraiser documents floor area level by level, approvals obtained for past work, parking (often there is none) and any portion given over to a business."
+      },
+      {
+        "t": "Lower Town plexes",
+        "d": "Limoilou's grid of streets and avenues is lined with three-storey buildings and their exterior stairs. Unit layout, age of the building systems, the amounts written in the leases and any conversion to co-ownership are checked, since a conversion changes the pool of sales to draw on."
+      },
+      {
+        "t": "Sainte-Foy and Montcalm condos",
+        "d": "A recent tower near boulevard Laurier cannot be measured against four units carved out of a grand old house. Floor level, exposure, indoor parking, monthly fees and the health of the syndicate steer the analysis, as do resales within the very same building."
+      },
+      {
+        "t": "Île d'Orléans farms and homes",
+        "d": "The whole island is a heritage site, and a good share of its soil is devoted to agriculture. House, farm buildings and cultivable land are treated separately; the well, septic system and access to the river are noted before any sales are selected."
+      }
+    ],
+    "context": [
+      "Old Québec is on the UNESCO World Heritage List, but it is not the only protected core: Charlesbourg's Trait-Carré, the old village of Beauport and part of Sillery also have heritage status. Windows, roofs and additions there may need authorization before work starts. The appraiser's job is not to decide whether that status is good or bad. It is to observe, sale by sale, how buyers have responded to both the restrictions and the character that comes with them.",
+      "To the north, toward Lac-Beauport and Stoneham, slopes, lakes and private roads form a market of houses and chalets that has nothing urban about it. Within the watershed of Lac Saint-Charles, a drinking water source, building is more tightly controlled. The Lorette River has overflowed into inhabited streets in L'Ancienne-Lorette. Then there are the Valcartier military base, government departments, Université Laval and the hospitals, which draw people from elsewhere: arrivals and departures lead to relocation appraisals."
+    ],
+    "faq": [
+      {
+        "q": "My house is in a heritage sector. Should I mention it at the outset?",
+        "a": "Yes. Include permits, heritage approvals and invoices, especially for the roof, masonry and windows. The appraiser will know what was authorized and can look for sales subject to the same requirements, rather than relying on houses whose owners were free to renovate as they pleased."
+      },
+      {
+        "q": "Can Lévis sales be used for a property in Québec City?",
+        "a": "Possibly, but never automatically. The river and bridge traffic separate the two shores. For an industrial building or a parcel of land, widening the search is reasonable; for a Sainte-Foy condo, sales on the same side will usually be more convincing."
+      },
+      {
+        "q": "My Old Québec apartment was used for tourist rentals. Is that considered?",
+        "a": "The first check is which use is permitted at that address and whether a buyer could continue it. If not, nightly revenue is no support and the unit is compared with ordinary residences. Keep the authorizations, building rules and operating history within reach."
+      },
+      {
+        "q": "Can a Beauport house be valued as of a death that happened some years ago?",
+        "a": "Yes, that is a retrospective appraisal. Only data relevant to that date counts, and the condition of the house is reconstructed from photos, invoices or what relatives remember. Renovations made since are set aside. An old certificate of location confirms dimensions and outbuildings."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Québec",
+    "at": "à Québec",
+    "blurb": "Du Vieux-Québec et de Sainte-Foy à Beauport, Charlesbourg et Lévis : évaluations résidentielles et commerciales dans la grande région de Québec, en français et en anglais.",
+    "market": "À l’intérieur des fortifications et le long de la rue Saint-Louis, le statut patrimonial et l’usage permis (résidence, commerce, hébergement touristique) pèsent sur la valeur, et les comparables sont assez rares pour exiger des ajustements soignés. Limoilou et Saint-Roch offrent des logements superposés et des rez-de-chaussée commerciaux, tandis que Sainte-Foy compte bon nombre d’immeubles de copropriété récents non loin de l’Université Laval. L’île d’Orléans et la rive sud, à Lévis, amènent des mandats agricoles et ruraux.",
+    "areas": [
+      "Vieux-Québec",
+      "Montcalm",
+      "Saint-Jean-Baptiste",
+      "Saint-Roch",
+      "Saint-Sauveur",
+      "Limoilou",
+      "Sillery",
+      "Sainte-Foy",
+      "Cap-Rouge",
+      "Beauport",
+      "Charlesbourg",
+      "Val-Bélair",
+      "L’Ancienne-Lorette",
+      "Lévis"
+    ],
+    "areasText": "La falaise sépare deux mondes : en haut, Montcalm et Saint-Jean-Baptiste, avec leurs appartements à étages et leurs rues commerçantes ; en bas, Saint-Roch, Saint-Sauveur et Limoilou, d’origine ouvrière. Sillery et Cap-Rouge se distinguent par des terrains boisés et, parfois, une vue sur le fleuve. Val-Bélair est surtout un secteur d’unifamiliales. Lévis est une autre ville, reliée par les ponts et la traverse ; on n’y puise des ventes que pour une bonne raison.",
+    "types": [
+      {
+        "t": "Maisons anciennes du Vieux-Québec",
+        "d": "Murs de pierre mitoyens, caves voûtées et étages ajoutés au fil des siècles rendent chaque bâtiment unique. L’évaluateur documente la superficie par niveau, les autorisations obtenues pour les travaux, le stationnement, souvent absent, et la part consacrée à un commerce."
+      },
+      {
+        "t": "Plex de la basse-ville",
+        "d": "À Limoilou, un quadrillage de rues et d’avenues aligne des immeubles de trois étages à escaliers extérieurs. On y vérifie la distribution des logements, l’âge des systèmes, les montants inscrits aux baux et une éventuelle conversion en copropriété, qui change le bassin de ventes à consulter."
+      },
+      {
+        "t": "Condos de Sainte-Foy et de Montcalm",
+        "d": "Une tour récente près du boulevard Laurier ne se compare pas à quatre unités aménagées dans une maison bourgeoise. Étage, orientation, garage intérieur, frais mensuels et santé du syndicat guident l’analyse, tout comme les reventes survenues dans l’immeuble même."
+      },
+      {
+        "t": "Terres et maisons de l’île d’Orléans",
+        "d": "L’île entière est un site patrimonial, et une bonne part de son sol est vouée à l’agriculture. La résidence, les bâtiments de ferme et la terre cultivable sont distingués ; puits, installation septique et accès au fleuve sont notés avant le choix des ventes."
+      }
+    ],
+    "context": [
+      "Le Vieux-Québec figure sur la Liste du patrimoine mondial de l’UNESCO, mais ce n’est pas le seul noyau protégé : le Trait-Carré de Charlesbourg, l’ancien village de Beauport et une partie de Sillery ont aussi un statut patrimonial. Fenêtres, toitures et agrandissements peuvent y exiger une autorisation avant les travaux. Pour l’évaluateur, il ne s’agit pas de décider si ce statut est bon ou mauvais, mais d’observer, vente par vente, comment les acheteurs ont réagi à ses contraintes et à son cachet.",
+      "Au nord, vers Lac-Beauport et Stoneham, pentes, lacs et chemins privés composent un marché de résidences et de chalets qui n’a rien d’urbain. Dans le bassin versant du lac Saint-Charles, source d’eau potable, la construction est plus étroitement encadrée. La rivière Lorette, elle, a déjà débordé dans des rues habitées de L’Ancienne-Lorette. Enfin, la base de Valcartier, les ministères, l’Université Laval et les hôpitaux attirent des gens de l’extérieur : arrivées et départs donnent lieu à des évaluations de relocalisation."
+    ],
+    "faq": [
+      {
+        "q": "Ma maison est dans un secteur patrimonial. Faut-il le signaler dès le départ?",
+        "a": "Oui. Joignez les permis, les autorisations patrimoniales et les factures, surtout pour la toiture, la maçonnerie et les fenêtres. L’évaluateur saura ce qui a été approuvé et pourra chercher des ventes soumises aux mêmes exigences plutôt que des maisons libres de toute contrainte."
+      },
+      {
+        "q": "Peut-on utiliser des ventes de Lévis pour une propriété de Québec?",
+        "a": "C’est possible, jamais automatique. Le fleuve et la circulation sur les ponts séparent les deux rives. Pour un bâtiment industriel ou une terre, la recherche s’élargit volontiers ; pour un condo de Sainte-Foy, des ventes du même côté seront généralement plus convaincantes."
+      },
+      {
+        "q": "Mon logement du Vieux-Québec a servi à la location touristique. En tient-on compte?",
+        "a": "L’évaluateur vérifie d’abord quel usage est permis à cette adresse et si un acheteur pourrait le poursuivre. Sinon, les revenus de nuitées ne servent pas d’appui et le logement est comparé à des résidences ordinaires. Gardez à portée de main les autorisations, le règlement de l’immeuble et l’historique d’exploitation."
+      },
+      {
+        "q": "Peut-on établir la valeur d’une maison de Beauport à la date d’un décès survenu il y a quelques années?",
+        "a": "Oui, c’est une évaluation rétrospective. Seules comptent les données pertinentes à cette date, et l’état de la maison est reconstitué à partir de photos, de factures ou du témoignage des proches. Les rénovations faites depuis sont écartées. Un ancien certificat de localisation confirme les dimensions et les dépendances."
+      }
+    ]
+  }
+}

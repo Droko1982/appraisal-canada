@@ -1,0 +1,132 @@
+{
+  "slug": "ajax",
+  "province": "ontario",
+  "region": "durham-york",
+  "published": false,
+  "near": [
+    "pickering",
+    "whitby",
+    "scarborough",
+    "oshawa",
+    "markham"
+  ],
+  "en": {
+    "name": "Ajax",
+    "blurb": "Need a home, townhouse or commercial property valued in Ajax? From the Lake Ontario waterfront and Pickering Village to the wartime streets and the newer north end, we connect you with an independent appraiser.",
+    "market": "Ajax grew out of a Second World War munitions plant, and the modest wartime and early postwar houses south of Highway 401 still form a distinct pocket where additions, rebuilds and lot size drive value. Pickering Village, confusingly located inside Ajax along Kingston Road, keeps the town's oldest homes. Most of Ajax, though, is subdivision housing built from the 1970s onward, with detached homes, semis and freehold townhouses that give appraisers dense comparable data. The public Lake Ontario waterfront, Duffins and Carruthers creeks and the GO station all influence location. Apart from a farmed strip in the far north, the town is urban, so rural assignments are the exception.",
+    "areas": [
+      "Pickering Village",
+      "Downtown Ajax",
+      "South Ajax",
+      "Discovery Bay",
+      "Lakeside",
+      "Westney Heights",
+      "Hermitage",
+      "Applecroft",
+      "Nottingham",
+      "Carruthers Creek",
+      "Audley"
+    ],
+    "areasText": "A few minutes' drive separates very different comparables. South of Bayly Street, streets run toward the lake and proximity to the shoreline trail is worth testing. Westney Heights, Hermitage and Applecroft are established family areas with similar two-storeys. Nottingham and the blocks north of Rossland Road are later and denser, with a wider mix of townhouse formats. Pickering Village stands apart for its age, irregular lots and small shops.",
+    "types": [
+      {
+        "t": "Wartime and postwar houses",
+        "d": "Small homes near the original townsite rarely remain as built. Dormers, rear extensions, new foundations and full replacements mean two neighbours may share only a lot width. Living area has to be measured, not copied from an old listing."
+      },
+      {
+        "t": "Semis and freehold townhouses",
+        "d": "These are the everyday Ajax file. Comparable sales are numerous, which lets the appraiser be strict: same number of storeys, linked or attached walls, garage type, and whether a road-maintenance fee applies despite freehold title."
+      },
+      {
+        "t": "Two-storey detached homes",
+        "d": "From the 1980s phases to recent ones, the spread comes from kitchens, basements with separate entrances, corner lots and backing onto greenspace. A basement suite is reviewed for permits before its rent is given any weight."
+      },
+      {
+        "t": "Condos and mixed-use",
+        "d": "Apartment condominiums cluster near downtown and Harwood Avenue, some of them older buildings with ample suites. Status certificates, reserve planning and parking matter there, along with the plans for redevelopment on neighbouring commercial blocks."
+      }
+    ],
+    "context": [
+      "The town takes its name from HMS Ajax, and many streets honour members of that ship's crew. The first houses and plant buildings date from the war years, when Defence Industries Limited ran a shell-filling factory on former farmland. Industrial property still occupies the blocks around the railway and Highway 401. For a house near that edge, an appraiser looks at truck routes, buffers and noise, and for the industrial buildings themselves at age, clear height and past use.",
+      "Unlike much of the Toronto-area lakefront, the Ajax shoreline is largely public parkland, so few homes own the water's edge and most of the benefit is view or walking distance. Duffins Creek on the west side and Carruthers Creek on the east have flood plains and marshes overseen by the Toronto and Region Conservation Authority. A lot touching either valley deserves a check of the regulated area before its size is taken at face value."
+    ],
+    "faq": [
+      {
+        "q": "My address says Ajax but everyone calls it Pickering Village. Which sales apply?",
+        "a": "Sales in the village come first. Its older homes sit within a heritage conservation district and beside a small commercial strip, which newer Ajax streets do not offer. Similar vintage houses in Pickering, Whitby or other old village cores can fill gaps when local turnover is low."
+      },
+      {
+        "q": "Do lakeside streets in South Ajax get treated as waterfront?",
+        "a": "Rarely in the strict sense, because parkland generally lies between the houses and Lake Ontario. The appraiser considers what a buyer really gets: an unobstructed view, a short walk to the trail or simply a quiet location. Each is supported with sales on comparable streets."
+      },
+      {
+        "q": "We rebuilt most of a wartime bungalow. Should it be compared with new homes?",
+        "a": "Partly. The finished size and quality may resemble a newer house, while the lot and surroundings remain those of the older pocket. Good evidence includes other rebuilds nearby, and the report should say what was kept, because an original foundation can influence buyers."
+      },
+      {
+        "q": "For a separation, can the value be set at a past date in a neighbourhood like Nottingham?",
+        "a": "Yes, a retrospective appraisal is feasible, and tract housing makes it easier since sales near almost any date can be found. Photos, renovation invoices and an account of the home's condition at that time are what the appraiser will most need from both parties."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Ajax",
+    "at": "à Ajax",
+    "blurb": "Une maison, une maison en rangée ou un commerce à faire évaluer à Ajax? De la rive du lac Ontario et de Pickering Village aux rues d’époque de guerre et au nord plus récent, nous vous mettons en contact avec un évaluateur indépendant.",
+    "market": "Ajax est née d’une usine de munitions de la Seconde Guerre mondiale, et les modestes maisons d’époque au sud de l’autoroute 401 forment encore un secteur distinct où agrandissements, reconstructions et taille du terrain déterminent la valeur. Pickering Village, situé à l’intérieur d’Ajax malgré son nom, conserve les plus anciennes maisons de la ville. Le reste se compose surtout de quartiers bâtis depuis les années 1970, avec maisons individuelles, jumelés et maisons en rangée qui offrent de nombreux comparables. La rive publique du lac Ontario, les ruisseaux Duffins et Carruthers et la gare GO influencent l’emplacement. À part une bande agricole tout au nord, la ville est urbaine.",
+    "areas": [
+      "Pickering Village",
+      "Centre-ville d’Ajax",
+      "South Ajax",
+      "Discovery Bay",
+      "Lakeside",
+      "Westney Heights",
+      "Hermitage",
+      "Applecroft",
+      "Nottingham",
+      "Carruthers Creek",
+      "Audley"
+    ],
+    "areasText": "Quelques minutes de route séparent des comparables très différents. Au sud de la rue Bayly, les rues descendent vers le lac et la proximité du sentier riverain mérite d’être mesurée. Westney Heights, Hermitage et Applecroft sont des secteurs familiaux établis. Nottingham et les îlots au nord du chemin Rossland sont plus récents et plus denses. Pickering Village se démarque par son âge, ses terrains irréguliers et ses petits commerces.",
+    "types": [
+      {
+        "t": "Maisons de guerre et d’après-guerre",
+        "d": "Près du noyau d’origine, peu de petites maisons sont restées intactes. Lucarnes, rallonges, nouvelles fondations et reconstructions font que deux voisines ne partagent parfois que la largeur du terrain. La superficie se mesure sur place."
+      },
+      {
+        "t": "Jumelés et maisons en rangée",
+        "d": "C’est le dossier courant à Ajax. L’abondance de ventes permet d’être exigeant : même nombre d’étages, murs mitoyens ou non, type de garage, et frais d’entretien de voie privée malgré la pleine propriété."
+      },
+      {
+        "t": "Maisons individuelles à étage",
+        "d": "Des phases des années 1980 aux plus récentes, l’écart vient de la cuisine, du sous-sol avec entrée séparée, du terrain d’angle ou de l’espace vert à l’arrière. Un logement au sous-sol est vérifié avant d’en retenir le loyer."
+      },
+      {
+        "t": "Condos et usage mixte",
+        "d": "Les immeubles en copropriété se concentrent près du centre-ville et de l’avenue Harwood, certains plus anciens avec de grands appartements. Certificat d’information, fonds de réserve, stationnement et projets sur les îlots commerciaux voisins y comptent."
+      }
+    ],
+    "context": [
+      "La ville porte le nom du navire HMS Ajax, et plusieurs rues rappellent des membres de son équipage. Les premières maisons et les bâtiments d’usine datent de la guerre, quand Defence Industries Limited remplissait des obus sur d’anciennes terres agricoles. L’industrie occupe toujours les îlots proches de la voie ferrée et de la 401. Pour une maison voisine, on regarde le camionnage, les zones tampons et le bruit. Pour les bâtiments industriels, l’âge, la hauteur libre et les usages passés.",
+      "Contrairement à une bonne partie de la rive torontoise, celle d’Ajax est surtout un parc public. Peu de maisons touchent donc l’eau, et l’avantage tient à la vue ou à la marche. Le ruisseau Duffins, à l’ouest, et le ruisseau Carruthers, à l’est, ont des plaines inondables et des marais surveillés par l’Office de protection de la nature de Toronto et de la région. Un terrain qui touche l’une de ces vallées appelle une vérification de la zone réglementée."
+    ],
+    "faq": [
+      {
+        "q": "Mon adresse est à Ajax, mais tout le monde dit Pickering Village. Quelles ventes utilise-t-on?",
+        "a": "D’abord celles du village. Ses maisons anciennes font partie d’un district de conservation du patrimoine et côtoient une petite artère commerçante, ce que les rues récentes n’offrent pas. Au besoin, on ajoute des maisons d’époque de Pickering, de Whitby ou d’autres vieux noyaux villageois."
+      },
+      {
+        "q": "Les rues près du lac à South Ajax sont-elles considérées comme riveraines?",
+        "a": "Rarement au sens strict, puisqu’un parc sépare généralement les maisons du lac Ontario. L’évaluateur s’attache à ce que l’acheteur obtient vraiment : une vue dégagée, un sentier à deux pas ou un coin tranquille, chaque élément étant appuyé par des ventes sur des rues semblables."
+      },
+      {
+        "q": "Nous avons presque reconstruit un bungalow de guerre. Se compare-t-il au neuf?",
+        "a": "En partie. La taille et la finition peuvent rappeler une maison récente, mais le terrain et le voisinage restent ceux du vieux secteur. D’autres reconstructions proches sont les meilleures preuves, et le rapport devrait préciser ce qui a été gardé, comme les fondations."
+      },
+      {
+        "q": "En cas de séparation, peut-on fixer la valeur à une date passée dans un quartier comme Nottingham?",
+        "a": "Oui, une évaluation rétrospective est possible, et les lotissements s’y prêtent bien, car on y trouve des ventes autour de presque toute date. Photos, factures de rénovation et description de l’état de la maison à l’époque sont les pièces les plus utiles."
+      }
+    ]
+  }
+}

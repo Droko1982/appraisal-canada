@@ -1,0 +1,123 @@
+{
+  "slug": "kemptville",
+  "province": "ontario",
+  "region": "ottawa-valley",
+  "published": false,
+  "near": [
+    "manotick",
+    "prescott",
+    "smiths-falls",
+    "nepean",
+    "brockville",
+    "ottawa"
+  ],
+  "en": {
+    "name": "Kemptville",
+    "blurb": "From old Kemptville along the South Branch of the Rideau to new subdivisions near Highway 416, plus Oxford Mills, Bishops Mills and rural North Grenville, we match you with a designated appraiser for homes, farms and land.",
+    "market": "Kemptville is the main urban centre of the Municipality of North Grenville, and Highway 416 has made it a commuter town for south Ottawa: detached homes and townhouses on the edges of town now sit beside older brick houses along the South Branch of the Rideau River. Beyond the town, North Grenville is a patchwork of farms, rural estate lots and hamlets such as Oxford Mills and Bishops Mills, nearly all on private wells and septic systems. The former agricultural college campus and the commercial strip add non-residential work.",
+    "areas": [
+      "Old Kemptville",
+      "eQuinelle",
+      "Oxford Mills",
+      "Bishops Mills",
+      "Burritts Rapids",
+      "Oxford Station",
+      "Heckston",
+      "South Gower",
+      "Merrickville",
+      "Spencerville"
+    ],
+    "areasText": "eQuinelle is a planned golf community by the Rideau, so its homes compete mostly with one another. Old Kemptville offers walkable streets, irregular lots and houses with a century of alterations. Oxford Mills and Burritts Rapids are small stone-and-frame villages where charm outruns sales volume. South Gower, toward the 416, suits commuters wanting acreage. Bishops Mills, Heckston and Oxford Station are farming districts, and Merrickville or Spencerville sales need an adjustment for a different municipality.",
+    "types": [
+      {
+        "t": "Commuter subdivisions",
+        "d": "Two-storey homes, bungalows and townhouses close to County Road 43 are compared by model, finished basement, lot and completion date. The appraiser also confirms whether the street is fully finished, because buyers discount mud, missing sidewalks and an uncertain view."
+      },
+      {
+        "t": "Rural houses on one to ten acres",
+        "d": "Trees, privacy and a detached garage often sell these properties. A long lane, a wet back corner or an aging septic bed pulls the other way. Aerial images are checked against the survey so that a neighbour's field is not mistaken for the yard."
+      },
+      {
+        "t": "Farms and severed farmhouses",
+        "d": "Tile drainage, soil class, field shape and barn utility describe the land; kitchens and bathrooms describe the house. Once a farmhouse is separated from its fields, it joins the rural residential market and needs a fresh set of comparables."
+      }
+    ],
+    "context": [
+      "Kemptville Creek, the South Branch, winds through the old town before joining the main Rideau. It gives some backyards a paddling route and others a flood question. Rideau Valley Conservation Authority mapping is the place to start, followed by the actual height of the house above the bank. Creek frontage is quieter and shallower than the canal route, so sales at Burritts Rapids or along the main river should not be transferred to it without comment.",
+      "The agricultural college closed, but its grounds survived as Kemptville Campus, now in community hands and used for schools, training and events. A local hospital, a municipal arena, a tree nursery with wooded trails and full-size grocery stores mean residents do not need Ottawa for every errand. That independence counts with retirees. Commuters focus instead on the drive up the 416, and an appraiser reading a North Grenville sale tries to learn which of the two was buying."
+    ],
+    "faq": [
+      {
+        "q": "Would you compare my Kemptville home with houses in Barrhaven?",
+        "a": "An appraiser would try to avoid it. Barrhaven has city transit, Ottawa taxes and a shorter commute. Sales in North Grenville come first; Carleton Place, Prescott or Winchester may help if a style is uncommon. Any Ottawa sale would need a visible location adjustment."
+      },
+      {
+        "q": "Is an eQuinelle house valued differently because of the golf course?",
+        "a": "The course, clubhouse and trails are part of the setting, but only some lots face a fairway. An appraiser distinguishes fairway, conservation and interior lots, and checks what memberships or community charges the buyer accepted. Similar floor plans within eQuinelle generally give the clearest evidence."
+      },
+      {
+        "q": "We want to sever a lot from our Oxford Station farm. What can be valued?",
+        "a": "The farm as it stands, the proposed parcel and the remaining land can each be examined, depending on your purpose. Bring any sketch or municipal correspondence. An appraiser will say clearly whether a value assumes that approvals are already in place."
+      },
+      {
+        "q": "My well has hard water and a treatment system. Is that a defect?",
+        "a": "Treatment equipment is common in the countryside here. What helps is a recent test, proof of maintenance and an indication of flow through dry months. A buyer reacts more strongly to low yield or bacteria than to a softener sitting in the basement."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Kemptville",
+    "at": "à Kemptville",
+    "blurb": "Du vieux Kemptville le long de la branche sud de la Rideau aux nouveaux lotissements près de l’autoroute 416, jusqu’à Oxford Mills, Bishops Mills et la campagne de North Grenville, nous vous mettons en relation avec un évaluateur désigné pour maisons, fermes et terrains.",
+    "market": "Kemptville est le principal centre urbain de la municipalité de North Grenville, et l’autoroute 416 en a fait une ville-dortoir pour le sud d’Ottawa : des maisons individuelles et en rangée côtoient désormais, en périphérie, les maisons de brique anciennes de la branche sud de la rivière Rideau. Au-delà, North Grenville forme une mosaïque de fermes, de terrains résidentiels ruraux et de hameaux comme Oxford Mills et Bishops Mills, presque tous desservis par puits et fosse septique. L’ancien campus du collège agricole et l’artère commerciale ajoutent des mandats non résidentiels.",
+    "areas": [
+      "Vieux Kemptville",
+      "eQuinelle",
+      "Oxford Mills",
+      "Bishops Mills",
+      "Burritts Rapids",
+      "Oxford Station",
+      "Heckston",
+      "South Gower",
+      "Merrickville",
+      "Spencerville"
+    ],
+    "areasText": "eQuinelle est une communauté de golf planifiée près de la Rideau, dont les maisons se concurrencent surtout entre elles. Le vieux Kemptville propose des rues où l’on marche, des lots irréguliers et des maisons modifiées depuis un siècle. Oxford Mills et Burritts Rapids sont de petits villages de pierre et de bois au charme certain, mais aux ventes rares. South Gower, vers la 416, convient aux navetteurs en quête d’espace. Bishops Mills, Heckston et Oxford Station restent des secteurs agricoles.",
+    "types": [
+      {
+        "t": "Lotissements de navetteurs",
+        "d": "Maisons à deux étages, bungalows et maisons en rangée près du chemin de comté 43 se comparent par modèle, sous-sol fini, lot et date d’achèvement. L’évaluateur vérifie aussi si la rue est terminée, car la boue, les trottoirs absents et une vue incertaine refroidissent les acheteurs."
+      },
+      {
+        "t": "Maisons rurales sur un à dix acres",
+        "d": "Arbres, intimité et garage détaché font souvent vendre ces propriétés. Une longue entrée, un coin arrière détrempé ou un champ d’épuration vieillissant jouent en sens inverse. Les images aériennes sont confrontées à l’arpentage pour ne pas confondre le champ du voisin avec la cour."
+      },
+      {
+        "t": "Fermes et maisons de ferme morcelées",
+        "d": "Drainage souterrain, classe de sol, forme des champs et utilité des granges décrivent la terre; cuisine et salles de bain décrivent la maison. Une fois séparée de ses champs, la maison rejoint le marché résidentiel rural et réclame de nouveaux comparables."
+      }
+    ],
+    "context": [
+      "Le ruisseau Kemptville, ou branche sud, serpente dans la vieille ville avant de rejoindre la Rideau. Il offre à certaines cours un parcours de canot et à d’autres une question d’inondation. La cartographie de l’office de protection de la nature de la vallée Rideau est le point de départ, suivie de la hauteur réelle de la maison par rapport à la berge. Cette rive est plus tranquille et moins profonde que la voie du canal : on n’y transpose pas sans commentaire une vente de Burritts Rapids.",
+      "Le collège agricole a fermé, mais ses terrains vivent toujours sous le nom de Kemptville Campus, aux mains de la collectivité, avec écoles, formations et événements. Un hôpital, un aréna, une pépinière forestière sillonnée de sentiers et de vrais supermarchés évitent d’aller à Ottawa pour chaque course. Cette autonomie compte pour les retraités. Les navetteurs, eux, pensent au trajet sur la 416, et l’évaluateur qui lit une vente de North Grenville tente de savoir lequel des deux achetait."
+    ],
+    "faq": [
+      {
+        "q": "Comparerait-on ma maison de Kemptville à des maisons de Barrhaven?",
+        "a": "L’évaluateur tentera de l’éviter. Barrhaven a le transport en commun, les taxes d’Ottawa et un trajet plus court. Les ventes de North Grenville passent d’abord; Carleton Place, Prescott ou Winchester peuvent aider pour un style peu courant. Toute vente d’Ottawa exigerait un ajustement d’emplacement bien visible."
+      },
+      {
+        "q": "Le golf change-t-il l’évaluation d’une maison d’eQuinelle?",
+        "a": "Le parcours, le pavillon et les sentiers font partie du cadre, mais seuls certains lots donnent sur une allée. L’évaluateur distingue les lots sur le golf, près d’un milieu naturel ou à l’intérieur, et vérifie les frais acceptés par l’acheteur. Les plans semblables d’eQuinelle offrent en général la meilleure preuve."
+      },
+      {
+        "q": "Nous voulons détacher un lot de notre ferme d’Oxford Station. Que peut-on évaluer?",
+        "a": "La ferme actuelle, la parcelle proposée et le reste de la terre peuvent chacun être étudiés, selon votre objectif. Apportez tout croquis ou échange avec la municipalité. L’évaluateur précisera si la valeur suppose que les approbations sont déjà obtenues."
+      },
+      {
+        "q": "Mon puits donne une eau dure et j’ai un système de traitement. Est-ce un défaut?",
+        "a": "Ces appareils sont courants dans la campagne d’ici. Une analyse récente, des preuves d’entretien et une idée du débit en période sèche sont utiles. L’acheteur réagit davantage à un faible rendement ou à des bactéries qu’à un adoucisseur installé au sous-sol."
+      }
+    ]
+  }
+}

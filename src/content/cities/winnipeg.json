@@ -1,0 +1,131 @@
+{
+  "slug": "winnipeg",
+  "province": "manitoba",
+  "region": null,
+  "published": true,
+  "near": [
+    "yorkton",
+    "estevan",
+    "weyburn",
+    "regina",
+    "moose-jaw",
+    "saskatoon"
+  ],
+  "en": {
+    "name": "Winnipeg",
+    "blurb": "From River Heights, Wolseley and St. Boniface to Transcona, Charleswood and the newer southern suburbs, plus acreages beyond the Perimeter Highway.",
+    "market": "Character housing defines much of Winnipeg: Crescentwood, Wolseley and Armstrong's Point hold early-century wood-frame homes whose additions, dormers and finished attics require careful measurement, while Transcona and East Kildonan run to post-war bungalows. Sage Creek, Bridgwater and Waverley West supply the newer detached and townhouse stock. Riverfront lots in St. Norbert and Charleswood raise a separate question, since bank stability and flood protection affect value.",
+    "areas": [
+      "River Heights",
+      "Crescentwood",
+      "Wolseley",
+      "Armstrong's Point",
+      "Tuxedo",
+      "St. Boniface",
+      "St. Vital",
+      "Exchange District",
+      "North End",
+      "East Kildonan",
+      "Transcona",
+      "St. James",
+      "Charleswood",
+      "Headingley"
+    ],
+    "areasText": "The Red and Assiniboine rivers divide the city, but history divides it too. St. Boniface keeps a francophone core east of the Red; the North End grew beside the railway yards with compact immigrant-era houses. River Heights has mature, tree-lined streets, and Tuxedo larger lots near Assiniboine Park. St. James mixes postwar homes with airport industry. Headingley, just beyond the Perimeter, offers bigger parcels under another municipal council. Price evidence crosses these lines only when buyers do.",
+    "types": [
+      {
+        "t": "Character houses",
+        "d": "Oak trim and wide verandas attract attention, yet wall insulation, wiring, plaster and foundation movement influence the outcome just as much. A house opened up during renovation needs a clear record of structural work. Finished basements are considered separately from the storeys above ground."
+      },
+      {
+        "t": "Postwar bungalows",
+        "d": "In Transcona, St. James or East Kildonan, a rear lane, detached garage and basement suite are common talking points. Appraisers check window size and permits for lower bedrooms, along with sewer backup protection, additions and any levelling performed on the main beam."
+      },
+      {
+        "t": "Condominiums and warehouse lofts",
+        "d": "The Exchange District contains residential conversions in early commercial buildings, while suburban complexes offer elevators and surface parking. Reserve planning, heating costs, sound separation, parking tenure and rental policy help distinguish them. A distinctive brick loft may have few true counterparts."
+      }
+    ],
+    "context": [
+      "Winnipeg sits on the clay bed of former Lake Agassiz. The soil shrinks and swells with moisture, which is why cracks, sloping floors, adjustable basement posts and piled additions receive close attention. River lots add bank movement, and work close to the water may require municipal review. The Red River Floodway and other defences reduce flood exposure, but location still matters, especially south of the city and beside smaller waterways. An engineer's report can be valuable evidence without replacing the appraisal.",
+      "Armstrong's Point and Crescentwood-Enderton Park are heritage conservation districts, while the Exchange District is a national historic site. These recognitions work differently, so a report should identify which controls apply. Government, health care, two major universities, manufacturing, the airport and CentrePort sustain varied housing and commercial demand. Around the city, East St. Paul, West St. Paul, Headingley and Springfield mix commuter homes with acreages where private wells, drainage and access deserve their own inspection."
+    ],
+    "faq": [
+      {
+        "q": "The floors in my Wolseley house slope. Will that ruin the appraisal?",
+        "a": "Not by itself. Some movement is familiar in older Winnipeg houses built on clay. The key questions are whether it is ongoing, how doors and walls have responded, and what repairs were made. Supply engineering or contractor records so ordinary settlement is not confused with an active defect."
+      },
+      {
+        "q": "What should I bring for an appraisal of a riverbank property?",
+        "a": "A survey, geotechnical report, retaining-wall plans, permits and photographs from several years are useful. The appraiser considers usable yard, distance to the bank and the experience of nearby sales. A scenic backyard can lose practical value if part of it cannot safely be built upon."
+      },
+      {
+        "q": "Does a rear-lane garage count against a home in Transcona?",
+        "a": "Usually it is judged against the street's normal layout. Many buyers expect lane parking, and a sound double garage may be preferred to an awkward front drive. Lane condition, winter clearing, security and the remaining size of the yard give a more useful answer."
+      },
+      {
+        "q": "Can a St. Boniface house be compared with one across the river?",
+        "a": "It can when size, period, setting and buyer appeal line up. French schools, local shops, bridges and access to downtown may shape demand differently on either side. The appraiser first looks within St. Boniface or nearby St. Vital, then explains any wider selection."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Winnipeg",
+    "at": "à Winnipeg",
+    "blurb": "De River Heights, Wolseley et Saint-Boniface à Transcona, Charleswood et aux nouvelles banlieues du sud, sans oublier les propriétés de campagne au-delà de la route périphérique.",
+    "market": "Le bâti ancien marque une grande partie de Winnipeg : Crescentwood, Wolseley et Armstrong’s Point regroupent des maisons à ossature de bois du début du XXe siècle dont les rallonges, lucarnes et combles aménagés exigent un mesurage minutieux, tandis que Transcona et East Kildonan alignent des bungalows d’après-guerre. Sage Creek, Bridgwater et Waverley West fournissent le stock récent, unifamilial et en rangée. Les terrains riverains de Saint-Norbert et de Charleswood posent une autre question : la stabilité des berges et la protection contre les crues influent sur la valeur.",
+    "areas": [
+      "River Heights",
+      "Crescentwood",
+      "Wolseley",
+      "Armstrong’s Point",
+      "Tuxedo",
+      "Saint-Boniface",
+      "Saint-Vital",
+      "Quartier de la Bourse",
+      "North End",
+      "East Kildonan",
+      "Transcona",
+      "St. James",
+      "Charleswood",
+      "Headingley"
+    ],
+    "areasText": "Les rivières Rouge et Assiniboine divisent la ville, et l’histoire aussi. Saint-Boniface garde un cœur francophone à l’est de la Rouge; le North End s’est développé près des gares de triage, avec les maisons compactes des immigrants. River Heights a de grands arbres, Tuxedo de vastes lots près du parc Assiniboine. St. James mêle maisons d’après-guerre et industries de l’aéroport. Headingley, juste au-delà de la périphérique, offre de plus grands terrains sous une autre administration. Les comparables ne franchissent ces lignes que si les acheteurs le font.",
+    "types": [
+      {
+        "t": "Maisons de caractère",
+        "d": "Boiseries de chêne et grandes galeries attirent l’œil, mais isolation, filage, plâtre et mouvement des fondations pèsent autant. Si des murs ont été retirés, les travaux de structure doivent être documentés. Un sous-sol fini est considéré à part des étages hors sol."
+      },
+      {
+        "t": "Bungalows d’après-guerre",
+        "d": "À Transcona, à St. James ou à East Kildonan, on parle souvent de la ruelle, du garage détaché et du logement au sous-sol. L’évaluateur vérifie fenêtres et permis des chambres du bas, protection contre le refoulement d’égout, rallonges et tout redressement de la poutre principale."
+      },
+      {
+        "t": "Condos et lofts d’entrepôt",
+        "d": "Le quartier de la Bourse compte des logements dans d’anciens immeubles commerciaux; les ensembles de banlieue offrent plutôt ascenseur et stationnement extérieur. Fonds de réserve, chauffage, insonorisation, droit au stationnement et règles de location les distinguent. Un loft de brique singulier peut avoir peu d’équivalents."
+      }
+    ],
+    "context": [
+      "Winnipeg repose sur l’argile de l’ancien lac Agassiz. Le sol gonfle et se rétracte selon l’humidité : fissures, planchers en pente, poteaux de sous-sol réglables et rallonges sur pieux sont donc examinés de près. Au bord de l’eau s’ajoute le mouvement des berges, et des travaux peuvent exiger un examen municipal. Le canal de dérivation de la rivière Rouge et d’autres ouvrages réduisent le risque de crue, mais l’emplacement compte encore, surtout au sud de la ville. Un rapport d’ingénieur est une preuve utile, sans remplacer l’évaluation.",
+      "Armstrong’s Point et Crescentwood-Enderton Park sont des districts de conservation du patrimoine, et le quartier de la Bourse est un lieu historique national. Ces statuts n’ont pas les mêmes effets : le rapport doit préciser les règles applicables. Gouvernement, santé, universités, fabrication, aéroport et CentrePort soutiennent une demande variée. Autour de la ville, East St. Paul, West St. Paul, Headingley et Springfield mêlent maisons de navetteurs et grands terrains, où puits privé, drainage et accès méritent leur propre inspection."
+    ],
+    "faq": [
+      {
+        "q": "Les planchers de ma maison de Wolseley sont en pente. L’évaluation en souffrira-t-elle?",
+        "a": "Pas à cause de cela seul. Un certain mouvement est courant dans les vieilles maisons bâties sur l’argile. Il faut savoir s’il se poursuit, comment portes et murs ont réagi et quelles réparations ont été faites. Des rapports d’ingénieur ou d’entrepreneur évitent de confondre tassement ordinaire et défaut actif."
+      },
+      {
+        "q": "Que fournir pour l’évaluation d’une propriété au bord de la rivière?",
+        "a": "Plan d’arpentage, étude géotechnique, plans du mur de soutènement, permis et photos de plusieurs années sont utiles. On considère la cour utilisable, la distance jusqu’à la berge et les ventes voisines. Un beau terrain perd de son intérêt pratique si une partie n’est pas constructible en sécurité."
+      },
+      {
+        "q": "Un garage donnant sur la ruelle nuit-il à une maison de Transcona?",
+        "a": "On le juge plutôt selon l’aménagement habituel de la rue. Bien des acheteurs s’attendent à se garer derrière, et un bon garage double vaut parfois mieux qu’une entrée avant malcommode. État de la ruelle, déneigement, sécurité et espace restant dans la cour donnent une réponse plus utile."
+      },
+      {
+        "q": "Peut-on comparer une maison de Saint-Boniface à une autre de l’autre côté de la rivière?",
+        "a": "Oui, si taille, époque, cadre et clientèle concordent. Écoles françaises, commerces, ponts et accès au centre-ville peuvent orienter la demande différemment sur chaque rive. L’évaluateur regarde d’abord à Saint-Boniface ou à Saint-Vital, puis explique pourquoi il élargit la recherche."
+      }
+    ]
+  }
+}

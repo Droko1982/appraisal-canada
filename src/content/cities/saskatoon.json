@@ -1,0 +1,137 @@
+{
+  "slug": "saskatoon",
+  "province": "saskatchewan",
+  "region": null,
+  "published": true,
+  "near": [
+    "moose-jaw",
+    "swift-current",
+    "regina",
+    "yorkton"
+  ],
+  "en": {
+    "name": "Saskatoon",
+    "blurb": "Nutana, Stonebridge, Lawson Heights and beyond: residential, commercial and agricultural valuations across the Saskatoon region.",
+    "market": "The South Saskatchewan River runs through the middle of Saskatoon's market. Nutana and Varsity View on the east bank and City Park on the west hold older character homes and student rentals near the university, while Stonebridge, Evergreen, Rosewood and Aspen Ridge are post-2005 subdivisions where almost every comparable is a recent build. Riversdale and Broadway add mixed-use commercial stock. Commuter homes in Warman and Martensville, generational farmland transfers and probate valuations on long-held family homes account for much of the request volume.",
+    "areas": [
+      "Nutana",
+      "Varsity View",
+      "City Park",
+      "Caswell Hill",
+      "Riversdale",
+      "Sutherland",
+      "River Heights",
+      "Lawson Heights",
+      "Silverwood Heights",
+      "Stonebridge",
+      "Evergreen",
+      "Brighton",
+      "Warman",
+      "Martensville"
+    ],
+    "areasText": "Nutana began as a temperance colony and still has the city's best-known walking street, Broadway. Sutherland was a railway town of its own, which explains its separate main street and modest homes. Across the water, Caswell Hill and Riversdale have small early houses at various stages of renewal. River Heights, Lawson Heights and Silverwood follow the bank northward with larger postwar and later homes. Warman and Martensville are separate cities in the commuter belt, with newer housing and bigger garages.",
+    "types": [
+      {
+        "t": "Early homes near the river",
+        "d": "Lots in Nutana and Varsity View are narrow and well located, so the appraiser judges both the house and its appeal for infill. Foundation type, headroom below grade, past suites and a garage off the lane all enter the comparison."
+      },
+      {
+        "t": "Newer subdivision houses",
+        "d": "In Evergreen or Brighton, buyers can choose between a resale and a builder's next project. Finished basement, landscaping, driveway, deck and the remaining warranty therefore deserve line-by-line treatment, because show homes rarely include all of these."
+      },
+      {
+        "t": "Student and small multi-unit rentals",
+        "d": "Basement suites in Varsity View, fourplexes in Sutherland and walk-up apartments near the hospital are judged on condition and income. Legal suite status, individual meters, parking and rent actually collected provide a firmer basis than an advertised figure."
+      },
+      {
+        "t": "Corman Park acreages and farmland",
+        "d": "The rural municipality wraps around the city, so country residential plots, market gardens and grain land meet there. Water line, well or cistern, access road, soil and future-growth designations are checked before a parcel is compared with one farther out."
+      }
+    ],
+    "context": [
+      "Water below ground matters as much as the river itself. Several east-side areas have a high water table, and sump pumps, weeping tile and damp-proofing come up in many inspections. Along parts of the Nutana bank, slope movement has damaged streets and yards, so a river view should be read together with any geotechnical information. The Meewasin Valley Authority guides conservation along the shoreline, and its trails are an amenity that homes a block or two away enjoy as well.",
+      "The University of Saskatchewan, its hospital and the Innovation Place research park pull staff, residents and graduate students toward the east bank. Potash and uranium companies manage operations from here, and equipment dealers and food processors fill the North Industrial area. Those employers bring transfers in and out, which can require a report on a firm timetable. Neighbourhood schools and bridges also influence choices: a location that is near on the map may be a detour away by car."
+    ],
+    "faq": [
+      {
+        "q": "My house in Nutana has a view of the river. How is that valued?",
+        "a": "By looking at sales along Saskatchewan Crescent and other bank-side streets, then at similar houses one street back. The appraiser considers how open the view is through the seasons, the condition of the slope and whether any part of the yard has shifted or been stabilized."
+      },
+      {
+        "q": "Would a home in Warman or Martensville appraise the same as one in Stonebridge?",
+        "a": "No, even with an identical floor plan. Commuting, taxes, school options and lot sizes differ, and each place has enough sales to be analysed by itself. Stonebridge evidence may support the conclusion but should not be used as a direct substitute."
+      },
+      {
+        "q": "Do I need the tenants' leases for my rental near the university?",
+        "a": "They help considerably. Student leases can cover eight or twelve months, by room or for the entire house, and utilities may be included. The appraiser converts them to a comparable basis and checks the market rent, so an empty summer or a furnished room does not distort the outcome."
+      },
+      {
+        "q": "Our farmland touches the city limits. Is it farmland or development land?",
+        "a": "That is the main question to resolve. Annexation plans, servicing, sector planning and how long development may take are reviewed. If growth is remote, soil and productivity prevail. If purchasers are already paying for potential, sales of similar edge-of-city parcels must be included."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Saskatoon",
+    "at": "à Saskatoon",
+    "blurb": "Nutana, Stonebridge, Lawson Heights et au-delà : évaluations résidentielles, commerciales et agricoles dans la région de Saskatoon.",
+    "market": "La rivière Saskatchewan Sud traverse le marché de Saskatoon. Nutana et Varsity View sur la rive est, City Park sur la rive ouest comptent des maisons anciennes de caractère et des logements étudiants près de l’université, alors que Stonebridge, Evergreen, Rosewood et Aspen Ridge sont des quartiers postérieurs à 2005 où presque tous les comparables sont récents. Riversdale et Broadway ajoutent du commercial à usage mixte. Les maisons de navetteurs à Warman et Martensville, les transferts de terres agricoles entre générations et les successions représentent une grande part des mandats.",
+    "areas": [
+      "Nutana",
+      "Varsity View",
+      "City Park",
+      "Caswell Hill",
+      "Riversdale",
+      "Sutherland",
+      "River Heights",
+      "Lawson Heights",
+      "Silverwood Heights",
+      "Stonebridge",
+      "Evergreen",
+      "Brighton",
+      "Warman",
+      "Martensville"
+    ],
+    "areasText": "Nutana est née d’une colonie de tempérance et garde la rue commerçante la plus connue, Broadway. Sutherland était une ville ferroviaire distincte, d’où sa propre rue principale et ses maisons modestes. De l’autre côté de l’eau, Caswell Hill et Riversdale ont de petites maisons anciennes à divers stades de rénovation. River Heights, Lawson Heights et Silverwood suivent la berge vers le nord avec des maisons plus grandes. Warman et Martensville sont des villes à part, au parc plus récent.",
+    "types": [
+      {
+        "t": "Maisons anciennes près de la rivière",
+        "d": "À Nutana et Varsity View, les lots sont étroits et bien situés ; on juge à la fois la maison et son attrait pour une construction intercalaire. Type de fondation, hauteur du sous-sol, anciens logements et garage sur ruelle entrent dans la comparaison."
+      },
+      {
+        "t": "Maisons des nouveaux quartiers",
+        "d": "À Evergreen ou Brighton, l’acheteur choisit entre une revente et le prochain projet d’un constructeur. Sous-sol fini, aménagement paysager, allée, terrasse et garantie restante méritent un examen poste par poste, car les maisons modèles incluent rarement tout cela."
+      },
+      {
+        "t": "Logements étudiants et petits immeubles",
+        "d": "Sous-sols loués de Varsity View, quadruplex de Sutherland et petits immeubles près de l’hôpital se jugent selon l’état et le revenu. Statut légal, compteurs séparés, stationnement et loyers réellement perçus sont plus solides qu’un montant annoncé."
+      },
+      {
+        "t": "Corman Park et terres agricoles",
+        "d": "La municipalité rurale entoure la ville ; résidences de campagne, jardins maraîchers et terres à grain s’y rencontrent. Conduite d’eau, puits ou citerne, chemin, sol et désignation pour la croissance future se vérifient avant de comparer avec une parcelle plus éloignée."
+      }
+    ],
+    "context": [
+      "L’eau souterraine compte autant que la rivière. Plusieurs secteurs de l’est ont une nappe élevée, et pompes de puisard, drains et étanchéité reviennent souvent lors des visites. Le long de certaines parties de la berge de Nutana, des glissements ont endommagé rues et cours ; une vue sur la rivière se lit donc avec l’information géotechnique disponible. La Meewasin Valley Authority encadre la conservation des rives, et ses sentiers profitent aussi aux maisons situées une ou deux rues plus loin.",
+      "L’Université de la Saskatchewan, son hôpital et le parc de recherche Innovation Place attirent employés, résidents et étudiants vers la rive est. Des sociétés de potasse et d’uranium dirigent leurs activités d’ici, et concessionnaires de machinerie et transformateurs alimentaires occupent le secteur industriel du nord. Ces employeurs entraînent des mutations, avec parfois une échéance ferme pour le rapport. Écoles et ponts pèsent aussi : un lieu proche sur la carte peut exiger un détour en voiture."
+    ],
+    "faq": [
+      {
+        "q": "Ma maison de Nutana a vue sur la rivière. Comment en tient-on compte?",
+        "a": "On examine les ventes de Saskatchewan Crescent et d’autres rues en bordure de berge, puis des maisons semblables une rue en retrait. L’évaluateur considère l’ouverture de la vue au fil des saisons, l’état du talus et tout déplacement ou travail de stabilisation dans la cour."
+      },
+      {
+        "q": "Une maison de Warman ou Martensville vaut-elle autant qu’à Stonebridge?",
+        "a": "Non, même avec un plan identique. Trajet, taxes, écoles et taille des lots diffèrent, et chaque endroit compte assez de ventes pour être analysé à part. Les ventes de Stonebridge peuvent appuyer la conclusion, mais ne devraient pas servir de substitut direct."
+      },
+      {
+        "q": "Faut-il fournir les baux de mon logement près de l’université?",
+        "a": "Ils aident beaucoup. Un bail étudiant peut couvrir huit ou douze mois, par chambre ou pour toute la maison, services compris ou non. L’évaluateur les ramène à une base commune et vérifie le loyer du marché, pour qu’un été vacant ou une chambre meublée ne fausse pas le résultat."
+      },
+      {
+        "q": "Notre terre touche aux limites de la ville. Terre agricole ou terrain à développer?",
+        "a": "C’est la première question à trancher. On examine les projets d’annexion, les services, la planification du secteur et l’échéance probable. Si la croissance est lointaine, le sol et la productivité dominent. Si des acheteurs paient déjà pour le potentiel, il faut inclure des ventes de parcelles semblables en périphérie."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "slug": "montreal",
+  "province": "quebec",
+  "region": null,
+  "published": true,
+  "near": [
+    "longueuil",
+    "laval",
+    "hawkesbury",
+    "sherbrooke",
+    "gatineau",
+    "ottawa"
+  ],
+  "en": {
+    "name": "Montréal",
+    "blurb": "From the Plateau, Westmount and NDG to the West Island and off-island suburbs, in English and French.",
+    "market": "Montréal's defining asset is the plex: duplexes and triplexes lining Rosemont, Villeray and the Plateau, valued on rental income as much as on sales of similar buildings. Undivided co-ownership, still common in the central boroughs, is treated differently by lenders than divided condominiums, and the appraiser has to establish which applies. Elsewhere the range is wide: Griffintown and Ville-Marie towers, Westmount and Outremont heritage properties, and 1960s West Island bungalows in Pointe-Claire and Dollard-des-Ormeaux.",
+    "areas": [
+      "Plateau-Mont-Royal",
+      "Rosemont",
+      "Villeray",
+      "Notre-Dame-de-Grâce",
+      "Westmount",
+      "Outremont",
+      "Verdun",
+      "Griffintown",
+      "Hochelaga-Maisonneuve",
+      "Ahuntsic",
+      "Saint-Laurent",
+      "Lachine",
+      "Pointe-Claire",
+      "Dollard-des-Ormeaux"
+    ],
+    "areasText": "The same triplex is not compared the same way from one borough to the next. On the Plateau and in Rosemont, the tight street grid supplies sales of stacked flats a few blocks away; in Verdun, distance to the river and the métro creates differences between one avenue and another. Westmount, Pointe-Claire and Dollard-des-Ormeaux are separate municipalities with their own by-laws. Saint-Laurent and Lachine combine residential streets with large industrial districts.",
+    "types": [
+      {
+        "t": "Duplexes, triplexes and fourplexes",
+        "d": "The appraiser records actual rents, the owner-occupied unit, how the basement is used and the condition of the expensive components: roof, balconies, outside staircases, plumbing and wiring. A floor that will be vacant for the buyer is not analysed like one rented for decades."
+      },
+      {
+        "t": "Divided and undivided co-ownership",
+        "d": "For a divided condo, the declaration of co-ownership, contingency fund and voted work are reviewed. For an undivided share, the agreement among co-owners and the percentage held matter as much as the dwelling, and the sales chosen should come from the same form of ownership."
+      },
+      {
+        "t": "Heritage houses",
+        "d": "In Outremont, Westmount or the Golden Square Mile, original woodwork, masonry and stained glass have an appeal that replacement cost captures poorly. Restrictions on façades also have to be weighed, along with the small number of sales that are truly alike."
+      },
+      {
+        "t": "Mixed-use buildings",
+        "d": "On Saint-Laurent, Masson or Wellington, a shop at street level with flats above puts two markets under one roof. Commercial leases, costs recovered from the tenant and the use allowed by zoning are all read before any income calculation begins."
+      }
+    ],
+    "context": [
+      "Much of the central city was built before the Second World War, in brick and solid timber, on narrow lots backing onto lanes. Part of the island sits on clay that shrinks as it dries: stepped cracks, sloping floors and piles added later are familiar findings in several districts. An appraiser does not replace an engineer or a building inspector, but a foundation report or an invoice for piling helps place the building properly among the sales.",
+      "Mount Royal and Old Montréal are heritage sites protected by the province, which governs visible work and sometimes what can be built. Farther west, parts of Pierrefonds and L'Île-Bizard along the Rivière des Prairies went through the 2017 and 2019 floods. Around McGill, Concordia and the Université de Montréal, student renting weighs on demand for small units. Identical floor areas can therefore tell very different stories depending on the address."
+    ],
+    "faq": [
+      {
+        "q": "I live on one floor of my Rosemont duplex. Is it valued as a home or as a rental building?",
+        "a": "Both views are used. The appraiser first compares your duplex with others sold nearby, then checks what the rented unit brings in and what yours could earn. How much weight each method receives depends on the typical buyer: someone moving in, or an investor."
+      },
+      {
+        "q": "My tenants have paid very low rent for years. Does that change the value?",
+        "a": "Often, yes. A buyer looks at the rents in place, not only at the listings around the corner. Gather the leases, renewal notices and a list of expenses; the report will state whether it relies on actual rents, market rents or a combination."
+      },
+      {
+        "q": "What should I hand over for an undivided share on the Plateau?",
+        "a": "The co-ownership agreement, your percentage, the space assigned to you, shared expenses and details of the existing financing. Add the building's certificate of location if you have it. Because undivided sales are fewer, some of the comparables may come from a neighbouring borough."
+      },
+      {
+        "q": "My house is in Pointe-Claire, not the City of Montréal. Does that matter?",
+        "a": "Planning rules, services and taxes differ between the on-island towns and Montréal's boroughs, and buyers know it. The appraiser looks for West Island sales first, among bungalows and two-storey homes of similar age, and explains any use of Kirkland or Beaconsfield."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Montréal",
+    "at": "à Montréal",
+    "blurb": "Du Plateau, de Westmount et NDG à l’Ouest-de-l’Île et aux banlieues hors île, en français et en anglais.",
+    "market": "L’actif emblématique de Montréal demeure le plex : duplex et triplex de Rosemont, Villeray et du Plateau, dont la valeur repose autant sur les revenus de location que sur les ventes d’immeubles semblables. La copropriété indivise, encore courante dans les arrondissements centraux, n’est pas traitée comme la copropriété divise par les prêteurs, et l’évaluateur désigné doit établir clairement de quel régime il s’agit. Le reste va des tours de Griffintown aux propriétés patrimoniales de Westmount et d’Outremont, jusqu’aux bungalows des années 1960 de Pointe-Claire et Dollard-des-Ormeaux.",
+    "areas": [
+      "Le Plateau-Mont-Royal",
+      "Rosemont",
+      "Villeray",
+      "Notre-Dame-de-Grâce",
+      "Westmount",
+      "Outremont",
+      "Verdun",
+      "Griffintown",
+      "Hochelaga-Maisonneuve",
+      "Ahuntsic",
+      "Saint-Laurent",
+      "Lachine",
+      "Pointe-Claire",
+      "Dollard-des-Ormeaux"
+    ],
+    "areasText": "Un même triplex ne se compare pas de la même façon d’un arrondissement à l’autre. Au Plateau et à Rosemont, la trame serrée fournit des ventes de logements superposés à quelques rues de distance ; à Verdun, la proximité du fleuve et du métro crée des écarts d’une avenue à l’autre. Westmount, Pointe-Claire et Dollard-des-Ormeaux sont des municipalités distinctes, avec leurs propres règlements. Saint-Laurent et Lachine mêlent rues résidentielles et grands secteurs industriels.",
+    "types": [
+      {
+        "t": "Duplex, triplex et quadruplex",
+        "d": "L’évaluateur relève les loyers réels, le logement occupé par le propriétaire, l’aménagement du sous-sol et l’état des éléments coûteux : toiture, galeries, escaliers extérieurs, plomberie, électricité. Un étage libre à l’achat ne s’analyse pas comme un étage loué depuis longtemps."
+      },
+      {
+        "t": "Copropriété divise et indivise",
+        "d": "En divise, on examine la déclaration de copropriété, le fonds de prévoyance et les travaux votés. En indivise, la convention entre copropriétaires et la quote-part comptent autant que le logement, et les ventes retenues devraient provenir du même régime."
+      },
+      {
+        "t": "Maisons patrimoniales",
+        "d": "À Outremont, à Westmount ou dans le Mille carré doré, les boiseries, la maçonnerie et les vitraux d’origine ont un attrait que le coût de remplacement traduit mal. Il faut aussi peser les contraintes sur les façades et le petit nombre de ventes réellement semblables."
+      },
+      {
+        "t": "Immeubles mixtes",
+        "d": "Sur le boulevard Saint-Laurent, la rue Masson ou la rue Wellington, un commerce au rez-de-chaussée et des logements à l’étage réunissent deux marchés sous un même toit. Baux commerciaux, frais refacturés au locataire et usage permis par le zonage sont lus avant tout calcul de revenu."
+      }
+    ],
+    "context": [
+      "Les quartiers centraux ont été bâtis en grande partie avant la Seconde Guerre mondiale, en brique et en bois massif, sur des lots étroits desservis par des ruelles. Une partie de l’île repose sur des sols argileux sensibles au dessèchement : fissures en escalier, planchers inclinés et pieux installés après coup sont des constats connus dans plusieurs quartiers. L’évaluateur ne remplace ni l’ingénieur ni l’inspecteur, mais un rapport de fondation ou une facture de pieux l’aide à situer l’immeuble parmi les ventes.",
+      "Le mont Royal et le Vieux-Montréal sont des sites patrimoniaux protégés par Québec, ce qui encadre les travaux visibles et parfois le potentiel de construction. Plus à l’ouest, des secteurs de Pierrefonds et de L’Île-Bizard, le long de la rivière des Prairies, ont connu les inondations de 2017 et de 2019. Autour de McGill, de Concordia et de l’Université de Montréal, la location étudiante pèse dans la demande de petits logements. Une même superficie raconte donc des histoires bien différentes selon son adresse."
+    ],
+    "faq": [
+      {
+        "q": "J’habite un étage de mon duplex à Rosemont. Est-il évalué comme une maison ou comme un immeuble locatif?",
+        "a": "Les deux angles servent. L’évaluateur compare d’abord votre duplex à d’autres duplex vendus dans le secteur, puis vérifie ce que rapporte le logement loué et ce que le vôtre pourrait rapporter. Le poids de chaque méthode dépend de l’acheteur type : occupant ou investisseur."
+      },
+      {
+        "q": "Mes locataires paient un loyer très bas depuis des années. Est-ce que cela change la valeur?",
+        "a": "Souvent, oui. Un acheteur regarde les loyers en place, pas seulement ceux des annonces du quartier. Préparez les baux, les avis de renouvellement et la liste des dépenses ; le rapport précisera s’il s’appuie sur les loyers réels, sur ceux du marché ou sur les deux."
+      },
+      {
+        "q": "Que faut-il remettre à l’évaluateur pour une part indivise sur le Plateau?",
+        "a": "La convention d’indivision, votre quote-part, l’espace qui vous est attribué, les dépenses communes et les détails du financement existant. Ajoutez le certificat de localisation de l’immeuble si vous l’avez. Les ventes d’indivises étant moins nombreuses, certaines peuvent venir d’un arrondissement voisin."
+      },
+      {
+        "q": "Ma maison est à Pointe-Claire et non dans la ville de Montréal. Quelle différence?",
+        "a": "Urbanisme, services et taxes varient entre les villes liées et les arrondissements montréalais, et les acheteurs le savent. L’évaluateur cherche donc ses ventes dans l’Ouest-de-l’Île, parmi des bungalows et des cottages d’époque semblable, et justifie tout recours à Kirkland ou à Beaconsfield."
+      }
+    ]
+  }
+}

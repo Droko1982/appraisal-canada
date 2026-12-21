@@ -1,0 +1,23 @@
+{
+  "slug": "british-columbia",
+  "slugFr": "colombie-britannique",
+  "en": {
+    "name": "British Columbia",
+    "at": "in British Columbia",
+    "intro": "Strata towers, lots under redevelopment pressure, Okanagan orchards and island waterfront: value here depends heavily on land. Start with your city.",
+    "note": "BC Assessment values every property in the province at market value as of July 1 of the year in which the roll is completed, and records its physical condition as of October 31. Owners receive the notice in January, when the valuation date is already about six months old. The notice is built by mass appraisal, so a loan, a separation or an estate usually needs a separate appraisal, with its own effective date and an inspection of the property."
+  },
+  "fr": {
+    "name": "Colombie-Britannique",
+    "at": "en Colombie-Britannique",
+    "intro": "Tours en copropriété (strata), terrains convoités pour la densification, vergers de l’Okanagan, rivages insulaires : ici, le terrain pèse lourd dans la valeur. Commencez par votre ville.",
+    "note": "BC Assessment établit la valeur marchande de chaque propriété de la province au 1er juillet de l’année où le rôle est dressé, et constate son état physique au 31 octobre. Le propriétaire reçoit l’avis en janvier, alors que la date d’évaluation remonte déjà à environ six mois. Il s’agit d’une évaluation de masse. Un prêt, une séparation ou une succession demande donc généralement une évaluation distincte, avec sa propre date de référence et une inspection de la propriété."
+  },
+  "sources": [
+    {
+      "en": "BC Assessment, valuation date and physical condition date",
+      "fr": "BC Assessment, date d’évaluation et date de l’état physique (en anglais)",
+      "url": "https://info.bcassessment.ca/services-and-products/Pages/Valuation-Date-Physical-Condition-Date.aspx"
+    }
+  ]
+}
