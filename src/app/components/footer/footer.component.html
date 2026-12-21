@@ -12,6 +12,7 @@
       <h2>{{ L.t('nav_contact') }}</h2>
       <a [href]="'tel:' + phoneTel">{{ phoneDisplay }}</a>
       <a [href]="'mailto:' + email">{{ email }}</a>
+      @if (address) { <address class="foot-address">{{ address }}</address> }
       <a [href]="L.whatsappUrl()" target="_blank" rel="noopener">WhatsApp</a>
       <a [routerLink]="L.other().path" [attr.hreflang]="L.other().lang + '-CA'" [attr.lang]="L.other().lang">{{ L.other().label }}</a>
     </div>

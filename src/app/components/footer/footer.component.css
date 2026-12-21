@@ -3,6 +3,7 @@
 .footer h2 { color: #ffffff; font-size: 1rem; margin: 0 0 10px; }
 .footer-cols a { display: block; color: #cdd8e8; padding: 5px 0; font-size: .95rem; }
 .footer-cols a:hover { color: #ffffff; text-decoration: underline; }
+.foot-address { font-style: normal; padding: 5px 0; font-size: .95rem; }
 .footer-legal {
   max-width: 1000px; margin: 28px auto 0; padding-top: 18px; text-align: center;
   font-size: .9rem; color: #a9b9d1; border-top: 1px solid rgba(255, 255, 255, .12);

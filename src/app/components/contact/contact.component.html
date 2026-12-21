@@ -13,6 +13,10 @@
         </a>
       </div>
 
+      @if (address) {
+        <p class="text-center text-muted mb-4">{{ L.t('mailing_address') }}{{ L.fr ? ' : ' : ': ' }}<span>{{ address }}</span></p>
+      }
+
       <form #f="ngForm" (ngSubmit)="sendEmail($event, f)" class="needs-validation" novalidate>
         <div class="mb-3 row">
           <label class="col-sm-4 col-form-label" for="firstName">{{ L.t('ct_first') }} *</label>
