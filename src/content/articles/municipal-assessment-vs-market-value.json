@@ -1,0 +1,268 @@
+{
+  "slug": "municipal-assessment-vs-market-value",
+  "slugFr": "evaluation-municipale-ou-valeur-marchande",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "minutes": 5,
+  "en": {
+    "title": "Municipal Assessment vs Market Value: Why They Differ",
+    "description": "Why the value on your property tax notice rarely matches what your home would sell for, how each province sets its date, and when you need an appraisal instead.",
+    "intro": "Your tax notice says one thing. The house next door sold for something else. An online tool offers a third number, and now a lawyer or lender is asking what the property is worth. It is tempting to reach for the notice, because it looks official. It is official, but for a different job. This article explains what an assessed value measures, how old it may be in your province, and when it will not do.",
+    "sections": [
+      {
+        "h": "The definitions are close. The method is not.",
+        "p": [
+          "The surprise is how similar the two ideas are on paper. Quebec describes the “real value” on its assessment rolls as the most probable price in a sale between an informed buyer and seller who are not forced to act. The national standards used by appraisers define market value in almost the same words: the most probable price, as of a specified date, in a fair and open sale.",
+          "So why do the numbers differ? Three things change: the date, the amount known about your property, and the purpose. An assessment exists to share the cost of public services among all owners, so it has to treat thousands of properties consistently. An appraisal exists to answer one question about one property, for a reader who will rely on the answer."
+        ]
+      },
+      {
+        "h": "Mass appraisal: your home as part of a group",
+        "p": [
+          "Assessors use mass appraisal. They value a large group of properties as of one date, using common data and standard methods. Calgary explains that a home’s assessment comes from reviewing many sales of similar properties in the area, along with facts such as age, size, lot and renovations.",
+          "The method is fair to the group and imprecise about the individual. Imagine two identical bungalows on the same crescent. One backs onto a park and has a basement apartment finished without a permit. The other backs onto a busy road. If the file does not hold those details, the two assessments may be nearly the same. Buyers would never treat them alike. An appraiser who visits sees the difference, picks sales that reflect it and explains the adjustment."
+        ]
+      },
+      {
+        "h": "The date: central and western provinces",
+        "p": [
+          "Every assessed value describes the market on a set day in the past. In Ontario, the Municipal Property Assessment Corporation (MPAC) based the last province-wide update on January 1, 2016. The figure on an Ontario notice describes that market, whatever year is printed on the bill. In Quebec, the roll reflects conditions on July 1, eighteen months before it takes effect, and serves for three years.",
+          "In British Columbia, BC Assessment uses July 1 each year for value and October 31 for physical condition. Alberta municipalities such as Calgary also use July 1, with the condition of the property at December 31. Manitoba reassesses every two years: the 2027 reassessment reflects the market of April 1, 2025. Saskatchewan revalues every four years, and the 2025 revaluation uses January 1, 2023."
+        ]
+      },
+      {
+        "h": "The date, and sometimes a cap: the Atlantic provinces and the North",
+        "p": [
+          "In St. John’s, notices for 2026 and 2027 are tied to January 1, 2024. The city says outright that the figure is not current market value.",
+          "Nova Scotia values property as of January 1 of the year before the roll, but its Capped Assessment Program limits how much the taxable amount can rise each year on eligible homes. Prince Edward Island limits the taxable value of owner-occupied homes in a similar way. A notice there can show two figures, and the one your bill is based on may sit well below the market. Quoting it in a separation or an estate would shortchange someone.",
+          "In the Northwest Territories, values stay at the last figure between general assessments, which can be years apart. In the territory’s General Taxation Area, land value is based on what it costs to develop a lot, not on what buyers pay. Our province pages cover the rest of the country."
+        ]
+      },
+      {
+        "h": "The shortcut that does not work",
+        "p": [
+          "People often apply a rule of thumb: homes around here sell for so much above assessment, so mine is worth the assessment plus that much. The ratio describes a crowd. Some houses sold for far more, others for less, and the average says nothing about where yours falls.",
+          "The rule breaks down completely when the house is unusual, when it has been renovated since the assessor last updated the file, or when the market for condos and the market for detached homes have gone separate ways since the valuation date. It also fails for a past date. A lawyer who needs the value on the day a couple separated cannot get there by adding a percentage to a tax bill."
+        ]
+      },
+      {
+        "h": "When the assessment is good enough, and when it is not",
+        "p": [
+          "Use it to check your taxes, to compare your home with similar ones on the roll, or to get a rough sense of a neighbourhood. It is also useful to an appraiser, who may consult it for lot size, year of construction and other recorded facts.",
+          "Do not lean on it to set an asking price, divide property, buy out a co-owner, report a capital gain or settle an estate. Each of those needs a value on a specific day, for the property in its actual condition, with reasoning that someone else can examine. Some offices accept an assessed value for a particular form. Ask the lawyer, notary, accountant or lender what they will take before you decide either way."
+        ]
+      },
+      {
+        "h": "If you think the assessment is wrong",
+        "p": [
+          "That is a separate path, with its own deadline printed on the notice. Read the notice as soon as it arrives. The question is not whether the figure matches today’s market, but whether it was right on the valuation date and whether the facts on file are correct. Check the size, the number of bathrooms, the finished basement, the garage.",
+          "In Quebec, a request for review must set out its grounds, and the amount of tax to be paid is not one of them. An appraisal can support a review, provided it uses the roll’s reference date. A report with today’s value answers the wrong question. Before paying for one, tell the appraiser that the purpose is an assessment appeal and ask whether the likely result justifies the cost."
+        ]
+      },
+      {
+        "h": "What to ask for instead",
+        "p": [
+          "When you do need an appraisal, three facts shape the request: the purpose, the date the value must apply to and the person who will read the report. Add the address, the type of property and anything the tax file would not show, such as a new kitchen, a leaking foundation or a tenant in the basement. In Quebec, ask the notary, lender or court whether a particular professional title is required.",
+          "Appraisal Canada is a matching service. Tell us these details and we will look for an independent appraiser designated by the Appraisal Institute of Canada who works with your type of property."
+        ]
+      }
+    ]
+  },
+  "fr": {
+    "title": "Évaluation municipale ou valeur marchande : pourquoi l’écart?",
+    "description": "Pourquoi la valeur de votre compte de taxes correspond rarement au prix de vente, à quelle date chaque province la fixe et quand il faut une vraie évaluation.",
+    "intro": "Votre compte de taxes donne un montant. La maison voisine s’est vendue à un autre. Un outil en ligne en propose un troisième, et voilà qu’un notaire ou un prêteur vous demande ce que vaut la propriété. On est tenté de sortir le compte de taxes, parce qu’il a l’air officiel. Il l’est, mais pour un autre usage. Voici ce que mesure la valeur au rôle, quel âge elle peut avoir dans votre province et quand elle ne suffit pas.",
+    "sections": [
+      {
+        "h": "Des définitions proches, des méthodes différentes",
+        "p": [
+          "Sur papier, les deux notions se ressemblent étonnamment. Le Québec décrit la « valeur réelle » inscrite au rôle comme le prix le plus probable d’une vente entre un acheteur et un vendeur bien informés, que rien n’oblige à conclure. Les normes nationales des évaluateurs définissent la valeur marchande presque dans les mêmes mots : le prix le plus probable, à une date précise, dans une vente libre et équitable.",
+          "Pourquoi alors les montants diffèrent-ils? Trois choses changent : la date, ce que l’on sait de votre propriété et le but. L’évaluation municipale sert à répartir le coût des services publics entre tous les propriétaires. Elle doit donc traiter des milliers d’immeubles de façon uniforme. L’évaluation immobilière répond à une seule question, sur une seule propriété, pour un lecteur qui s’appuiera sur la réponse."
+        ]
+      },
+      {
+        "h": "L’évaluation de masse : votre maison parmi d’autres",
+        "p": [
+          "Les services d’évaluation foncière travaillent en masse. Ils évaluent un grand groupe de propriétés à une même date, avec des données communes et des méthodes normalisées. La Ville de Calgary explique que la valeur d’une maison provient de l’examen de nombreuses ventes semblables dans le secteur, ainsi que de données comme l’âge, la superficie, le terrain et les rénovations.",
+          "La méthode est équitable pour le groupe et imprécise pour l’individu. Imaginez deux bungalows identiques dans le même croissant. L’un donne sur un parc et possède un logement au sous-sol aménagé sans permis. L’autre donne sur un boulevard passant. Si ces détails ne figurent pas au dossier, les deux valeurs peuvent être à peu près égales. Aucun acheteur ne les mettrait sur le même pied. L’évaluateur qui visite voit la différence et explique l’ajustement."
+        ]
+      },
+      {
+        "h": "La date : du Québec à la Colombie-Britannique",
+        "p": [
+          "Toute valeur municipale décrit le marché à une date passée. Au Québec, le rôle reflète les conditions du 1er juillet, dix-huit mois avant son entrée en vigueur, et sert pendant trois ans. En Ontario, la Société d’évaluation foncière des municipalités (SEFM, ou MPAC) a fondé la dernière mise à jour provinciale sur le 1er janvier 2016. Le montant d’un avis ontarien décrit ce marché-là, peu importe l’année imprimée sur la facture.",
+          "En Colombie-Britannique, BC Assessment retient le 1er juillet de chaque année pour la valeur et le 31 octobre pour l’état physique. En Alberta, des municipalités comme Calgary utilisent aussi le 1er juillet, avec l’état de la propriété au 31 décembre. Le Manitoba réévalue tous les deux ans : la réévaluation de 2027 reflète le marché du 1er avril 2025. La Saskatchewan le fait tous les quatre ans, et la réévaluation de 2025 retient le 1er janvier 2023."
+        ]
+      },
+      {
+        "h": "La date, et parfois un plafond : l’Atlantique et le Nord",
+        "p": [
+          "À Saint-Jean (Terre-Neuve-et-Labrador), les avis de 2026 et de 2027 sont liés au 1er janvier 2024. La Ville précise que le montant ne correspond pas à la valeur marchande actuelle.",
+          "La Nouvelle-Écosse établit la valeur au 1er janvier de l’année précédant le rôle, mais son programme de plafonnement (Capped Assessment Program) limite la hausse annuelle du montant imposable des maisons admissibles. L’Île-du-Prince-Édouard limite de façon semblable la valeur imposable des maisons occupées par leur propriétaire. Un avis peut y afficher deux montants, et celui qui sert à calculer la facture peut être bien inférieur au marché. L’utiliser dans une séparation ou une succession léserait quelqu’un.",
+          "Aux Territoires du Nord-Ouest, les valeurs restent les mêmes entre deux évaluations générales, parfois séparées de plusieurs années. Dans la zone d’imposition générale du territoire, la valeur du terrain repose sur le coût d’aménagement d’un lot et non sur ce que paient les acheteurs. Nos pages par province traitent du reste du pays."
+        ]
+      },
+      {
+        "h": "Le raccourci qui ne fonctionne pas",
+        "p": [
+          "On entend souvent une règle du pouce : par ici, les maisons se vendent tant au-dessus de l’évaluation municipale, donc la mienne vaut le rôle plus tant. Ce rapport décrit une foule. Certaines maisons se sont vendues beaucoup plus cher, d’autres moins, et la moyenne ne dit pas où se situe la vôtre.",
+          "La règle ne tient plus du tout quand la maison sort de l’ordinaire, quand elle a été rénovée depuis la dernière mise à jour du dossier, ou quand le marché des condos et celui des maisons unifamiliales ont pris des chemins différents depuis la date de référence. Elle échoue aussi pour une date passée. L’avocat qui a besoin de la valeur au jour d’une séparation ne peut pas l’obtenir en ajoutant un pourcentage à un compte de taxes."
+        ]
+      },
+      {
+        "h": "Quand le rôle suffit, et quand il ne suffit pas",
+        "p": [
+          "Servez-vous-en pour vérifier vos taxes, pour comparer votre maison à d’autres semblables ou pour vous faire une idée générale d’un quartier. L’évaluateur le consulte aussi pour la superficie du terrain, l’année de construction et d’autres données inscrites.",
+          "Ne vous y fiez pas pour fixer un prix de vente, partager des biens, racheter une part, déclarer un gain en capital ou régler une succession. Chacun de ces usages demande une valeur à un jour précis, pour la propriété dans son état réel, avec un raisonnement que quelqu’un d’autre peut examiner. Certains organismes acceptent la valeur au rôle pour un formulaire donné. Avant de trancher, demandez au notaire, à l’avocat, au comptable ou au prêteur ce qu’il acceptera."
+        ]
+      },
+      {
+        "h": "Si vous croyez que la valeur au rôle est erronée",
+        "p": [
+          "C’est une autre démarche, avec un délai indiqué sur l’avis. Lisez-le dès sa réception. La question n’est pas de savoir si le montant correspond au marché d’aujourd’hui, mais s’il était juste à la date de référence et si les données du dossier sont exactes. Vérifiez la superficie, le nombre de salles de bains, le sous-sol fini, le garage.",
+          "Au Québec, la demande de révision doit exposer ses motifs, et le montant des taxes à payer n’en est pas un. Une évaluation peut appuyer la demande, à condition de porter sur la date de référence du rôle. Un rapport établi à la valeur d’aujourd’hui répond à la mauvaise question. Avant d’en payer un, dites à l’évaluateur que le but est de contester le rôle et demandez-lui si le résultat probable justifie la dépense."
+        ]
+      },
+      {
+        "h": "Quoi demander à la place",
+        "p": [
+          "Quand il vous faut une évaluation, trois renseignements orientent la demande : le but, la date à laquelle la valeur doit s’appliquer et la personne qui lira le rapport. Ajoutez l’adresse, le type de propriété et tout ce que le dossier municipal ne montre pas, comme une cuisine neuve, des fondations qui coulent ou un locataire au sous-sol. Au Québec, demandez au notaire, au prêteur ou au tribunal si un titre professionnel particulier est exigé.",
+          "Appraisal Canada est un service de jumelage. Transmettez-nous ces détails, et nous chercherons un évaluateur indépendant désigné par l’Institut canadien des évaluateurs qui travaille avec votre type de propriété."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "en": "Gouvernement du Québec: municipal property assessment (in French)",
+      "fr": "Gouvernement du Québec : à propos de l’évaluation foncière municipale",
+      "url": "https://www.quebec.ca/habitation-territoire/information-fonciere/evaluation-fonciere/a-propos"
+    },
+    {
+      "en": "Gouvernement du Québec: requesting a review of the assessment roll (in French)",
+      "fr": "Gouvernement du Québec : demander la révision du rôle d’évaluation foncière",
+      "url": "https://www.quebec.ca/habitation-territoire/information-fonciere/evaluation-fonciere/demander-revision"
+    },
+    {
+      "en": "MPAC: Fact sheet (Ontario)",
+      "fr": "SEFM (MPAC) : feuillet d’information, Ontario (en anglais)",
+      "url": "https://mpac.ca/en/News/FactSheet/MPACFactSheet"
+    },
+    {
+      "en": "BC Assessment: valuation date and physical condition date",
+      "fr": "BC Assessment : date d’évaluation et date de l’état physique (en anglais)",
+      "url": "https://info.bcassessment.ca/services-and-products/Pages/Valuation-Date-Physical-Condition-Date.aspx"
+    },
+    {
+      "en": "City of Calgary: property assessment FAQ",
+      "fr": "Ville de Calgary : questions sur l’évaluation foncière (en anglais)",
+      "url": "https://www.calgary.ca/property-owners/assessment/faq.html"
+    },
+    {
+      "en": "Government of Manitoba: assessment FAQ",
+      "fr": "Gouvernement du Manitoba : questions sur l’évaluation (en anglais)",
+      "url": "https://www.gov.mb.ca/mao/public/faqs.aspx"
+    },
+    {
+      "en": "Government of Saskatchewan: revaluation",
+      "fr": "Gouvernement de la Saskatchewan : réévaluation (en anglais)",
+      "url": "https://www.saskatchewan.ca/residents/taxes-and-investments/property-taxes/revaluation"
+    },
+    {
+      "en": "PVSC (Nova Scotia): assessment cycle",
+      "fr": "PVSC (Nouvelle-Écosse) : cycle d’évaluation (en anglais)",
+      "url": "https://www.pvsc.ca/understand-your-assessment/assessment-cycle"
+    },
+    {
+      "en": "PVSC (Nova Scotia): Capped Assessment Program",
+      "fr": "PVSC (Nouvelle-Écosse) : programme de plafonnement (en anglais)",
+      "url": "https://pvsc.ca/understand-your-assessment/capped-assessment-program"
+    },
+    {
+      "en": "Government of Prince Edward Island: property assessment",
+      "fr": "Gouvernement de l’Île-du-Prince-Édouard : évaluation foncière (en anglais)",
+      "url": "https://www.princeedwardisland.ca/en/information/finance-and-affordability/property-assessment"
+    },
+    {
+      "en": "City of St. John’s: property assessments",
+      "fr": "Ville de Saint-Jean : évaluations foncières (en anglais)",
+      "url": "https://www.stjohns.ca/en/living-in-st-johns/assessment.aspx"
+    },
+    {
+      "en": "Government of the Northwest Territories: property assessment and taxation",
+      "fr": "Gouvernement des Territoires du Nord-Ouest : évaluation et impôt fonciers (en anglais)",
+      "url": "https://www.maca.gov.nt.ca/en/services/property-assessment-and-taxation"
+    },
+    {
+      "en": "Canadian Uniform Standards of Professional Appraisal Practice (CUSPAP)",
+      "fr": "Normes uniformes de pratique professionnelle en matière d’évaluation au Canada (NUPPEC)",
+      "url": "https://www.aicanada.ca/about-aic/cuspap/canadian-uniform-standards-of-professional-appraisal-practice-cuspap/",
+      "urlFr": "https://www.aicanada.ca/fr/a-propos-de-lice/cuspap/normes-uniformes-de-pratique-professionnelle-en-matiere-devaluation-au-canada-nuppec/"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Quebec: real value is the most probable price in a sale between informed parties not obliged to act; market conditions as of July 1, 18 months before the roll takes effect; the roll serves for three years.",
+      "url": "https://www.quebec.ca/habitation-territoire/information-fonciere/evaluation-fonciere/a-propos"
+    },
+    {
+      "claim": "Quebec: a review request must summarize its grounds; the amount of tax payable does not justify a change; the notice states how to request a review.",
+      "url": "https://www.quebec.ca/habitation-territoire/information-fonciere/evaluation-fonciere/demander-revision"
+    },
+    {
+      "claim": "CUSPAP definitions of market value (3.51) and mass appraisal (3.53).",
+      "url": "https://www.aicanada.ca/about-aic/cuspap/canadian-uniform-standards-of-professional-appraisal-practice-cuspap/"
+    },
+    {
+      "claim": "Ontario: last province-wide assessment update based on January 1, 2016.",
+      "url": "https://mpac.ca/en/News/FactSheet/MPACFactSheet"
+    },
+    {
+      "claim": "British Columbia: value as of July 1, physical condition as of October 31.",
+      "url": "https://info.bcassessment.ca/services-and-products/Pages/Valuation-Date-Physical-Condition-Date.aspx"
+    },
+    {
+      "claim": "Calgary: mass appraisal from many sales of similar properties; July 1 valuation date; condition as of December 31.",
+      "url": "https://www.calgary.ca/property-owners/assessment/faq.html"
+    },
+    {
+      "claim": "Manitoba: reassessment every two years; the 2027 reassessment reflects April 1, 2025 market values.",
+      "url": "https://www.gov.mb.ca/mao/public/faqs.aspx"
+    },
+    {
+      "claim": "Saskatchewan: revaluation every four years; the 2025 revaluation uses January 1, 2023.",
+      "url": "https://www.saskatchewan.ca/residents/taxes-and-investments/property-taxes/revaluation"
+    },
+    {
+      "claim": "Nova Scotia: roll reflects market value as of January 1 of the previous year.",
+      "url": "https://www.pvsc.ca/understand-your-assessment/assessment-cycle"
+    },
+    {
+      "claim": "Nova Scotia: the Capped Assessment Program limits yearly increases of the taxable assessment of eligible residential property.",
+      "url": "https://pvsc.ca/understand-your-assessment/capped-assessment-program"
+    },
+    {
+      "claim": "Prince Edward Island: taxable value increases are capped for owner-occupied residential property; other property is taxed on market value.",
+      "url": "https://www.princeedwardisland.ca/en/information/finance-and-affordability/property-assessment"
+    },
+    {
+      "claim": "St. John’s: 2026 and 2027 notices use a base date of January 1, 2024 and do not reflect current market value.",
+      "url": "https://www.stjohns.ca/en/living-in-st-johns/assessment.aspx"
+    },
+    {
+      "claim": "Northwest Territories: values stay at the last assessed value between general assessments; land value in the General Taxation Area is based on development costs.",
+      "url": "https://www.maca.gov.nt.ca/en/services/property-assessment-and-taxation"
+    }
+  ],
+  "services": [
+    "pre-listing-appraisal",
+    "estate-probate-appraisal",
+    "divorce-separation-appraisal"
+  ],
+  "cities": [
+    "toronto",
+    "vancouver",
+    "calgary",
+    "quebec-city"
+  ]
+}

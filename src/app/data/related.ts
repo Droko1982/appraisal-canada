@@ -18,6 +18,11 @@ export const ARTICLE_SERVICES: { [article: string]: string[] } = {
   'appraisal-came-in-low-what-to-do': [mortgage, relocation],
   'do-you-need-an-appraisal-to-refinance': [mortgage],
   'what-do-appraisers-look-for': [prelist, mortgage, insurance, relocation],
+  'desktop-vs-full-appraisal': [mortgage, divorce, prelist],
+  'home-appraisal-cost-montreal': [mortgage, divorce, commercial],
+  'estate-appraisal-quebec': [estate, gains, divorce],
+  'buying-out-co-owner-appraisal': [estate, mortgage, divorce],
+  'municipal-assessment-vs-market-value': [prelist, estate, divorce],
 };
 
 export const MAIN_CITIES = ['toronto', 'ottawa', 'mississauga', 'hamilton', 'montreal', 'quebec-city', 'gatineau', 'calgary', 'edmonton', 'vancouver', 'winnipeg', 'halifax'];
