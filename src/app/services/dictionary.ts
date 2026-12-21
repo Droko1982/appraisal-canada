@@ -88,6 +88,7 @@ const en: Dictionary = {
   footer_rights: 'All rights reserved.',
   footer_credit: 'Website by',
   privacy_link: 'Privacy Policy',
+  mailing_address: 'Mailing address',
   call_aria: 'Call Us',
   whatsapp_aria: 'WhatsApp Us',
 
@@ -301,6 +302,7 @@ const fr: Dictionary = {
   footer_rights: 'Tous droits réservés.',
   footer_credit: 'Site réalisé par',
   privacy_link: 'Politique de confidentialité',
+  mailing_address: 'Adresse postale',
   call_aria: 'Appelez-nous',
   whatsapp_aria: 'Écrivez-nous sur WhatsApp',
 

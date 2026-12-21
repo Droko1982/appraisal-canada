@@ -7,6 +7,7 @@ import { LanguageService } from '../../services/language.service';
 import { SeoService } from '../../services/seo.service';
 import { LEAD_EMAIL, LeadService } from '../../services/lead.service';
 import { PROPERTY_TYPES, PURPOSES, optionLabel } from '../../data/quote-options';
+import { MAILING_ADDRESS } from '../../data/business';
 
 @Component({
   selector: 'app-contact',
@@ -18,6 +19,7 @@ import { PROPERTY_TYPES, PURPOSES, optionLabel } from '../../data/quote-options'
 export class ContactComponent implements OnInit {
 
   public L = inject(LanguageService);
+  readonly address = MAILING_ADDRESS.trim();
   private leads = inject(LeadService);
 
   contacDto: ContacDTO = new ContacDTO();

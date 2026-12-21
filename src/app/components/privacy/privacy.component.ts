@@ -3,6 +3,7 @@ import { CommonModule } from '@angular/common';
 import { RouterLink } from '@angular/router';
 import { LanguageService, Lang } from '../../services/language.service';
 import { SeoService } from '../../services/seo.service';
+import { MAILING_ADDRESS } from '../../data/business';
 
 interface Section { h: string; p: string[]; }
 
@@ -74,7 +75,7 @@ export class PrivacyComponent {
         { h: 'Sécurité', p: [
           'Nous prenons des mesures raisonnables pour protéger vos renseignements. Aucune transmission sur Internet n’est totalement sécurisée.'] },
         { h: 'Nous joindre', p: [
-          'Pour toute question sur cette politique : info@appraisalcanada.ca.'] },
+          'Pour toute question sur cette politique : info@appraisalcanada.ca.', ...this.postal()] },
         { h: 'Modifications', p: [
           'Nous pouvons mettre à jour cette politique. La date « dernière mise à jour » indiquera tout changement.'] },
       ];
@@ -103,11 +104,18 @@ export class PrivacyComponent {
         { h: 'Security', p: [
           'We take reasonable measures to protect your information. No transmission over the internet is fully secure.'] },
         { h: 'Contact us', p: [
-          'For any questions about this policy: info@appraisalcanada.ca.'] },
+          'For any questions about this policy: info@appraisalcanada.ca.', ...this.postal()] },
         { h: 'Changes', p: [
           'We may update this policy. The "last updated" date will reflect any changes.'] },
       ];
     }
+  }
+
+  /** The mailing address line, only once one is set in data/business.ts. */
+  private postal(): string[] {
+    const a = MAILING_ADDRESS.trim();
+    if (!a) { return []; }
+    return [`${this.L.t('mailing_address')}${this.L.fr ? ' : ' : ': '}${a}`];
   }
 
   backHome(): string {
