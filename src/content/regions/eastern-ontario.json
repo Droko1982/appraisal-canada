@@ -1,14 +1,16 @@
 {
   "slug": "eastern-ontario",
-  "published": false,
+  "published": true,
   "en": {
     "name": "Eastern Ontario",
     "title": "Real Estate Appraisal in Eastern Ontario",
-    "intro": "Along the St. Lawrence and the Bay of Quinte, Eastern Ontario combines Kingston's university, hospital and military economy with Brockville's riverfront setting at the edge of the Thousand Islands, Belleville's role as the Quinte region's service centre, and Prince Edward County's vineyards, farms and long shoreline. Limestone and brick heritage homes, waterfront and island property, retirement purchases by buyers from Toronto and Ottawa, and farm parcels with severance potential all appear here. Postings to CFB Kingston and 8 Wing Trenton add relocation appraisals to the mix, and estate files on family-held waterfront are common."
+    "intro": "Along the St. Lawrence and the Bay of Quinte, Eastern Ontario combines Kingston's university, hospital and military economy with Brockville's riverfront setting at the edge of the Thousand Islands, Belleville's role as the Quinte region's service centre, and Prince Edward County's vineyards, farms and long shoreline. Limestone and brick heritage homes, waterfront and island property, retirement purchases by buyers from Toronto and Ottawa, and farm parcels with severance potential all appear here. CFB Kingston and 8 Wing Trenton bring military families in and out of the area.",
+    "sub": "Kingston, Brockville, Belleville and Prince Edward County, between the St. Lawrence and the Bay of Quinte."
   },
   "fr": {
     "name": "Est de l’Ontario",
     "title": "Évaluation immobilière dans l’Est de l’Ontario",
-    "intro": "Le long du Saint-Laurent et de la baie de Quinte, l'Est de l'Ontario réunit l'économie universitaire, hospitalière et militaire de Kingston, le cadre riverain de Brockville à l'entrée des Mille-Îles, le rôle de Belleville comme centre de services de la région de Quinte, et les vignobles, fermes et longues rives du comté de Prince Edward. Maisons patrimoniales en calcaire et en brique, propriétés riveraines et insulaires, achats de retraite par des acheteurs de Toronto et d'Ottawa et parcelles agricoles à potentiel de morcellement font partie du paysage. Les affectations à la BFC Kingston et à la 8e Escadre Trenton ajoutent des évaluations de relocalisation, et les successions sur des propriétés riveraines familiales sont fréquentes."
+    "intro": "Le long du Saint-Laurent et de la baie de Quinte, l’Est de l’Ontario réunit l’économie universitaire, hospitalière et militaire de Kingston, le cadre riverain de Brockville à l’entrée des Mille-Îles, le rôle de Belleville comme centre de services de la région de Quinte, et les vignobles, fermes et longues rives du comté de Prince Edward. Maisons patrimoniales en calcaire et en brique, propriétés riveraines et insulaires, achats de retraite par des acheteurs de Toronto et d’Ottawa et parcelles agricoles à potentiel de morcellement font partie du paysage. La BFC Kingston et la 8e Escadre Trenton font aussi circuler des familles militaires dans la région.",
+    "sub": "Kingston, Brockville, Belleville et le comté de Prince Edward, entre le Saint-Laurent et la baie de Quinte."
   }
 }

@@ -1,0 +1,22 @@
+{
+  "slug": "yukon",
+  "en": {
+    "name": "Yukon",
+    "at": "in Yukon",
+    "intro": "A small market with long distances, few comparable sales and buildings designed for deep cold. Start with your city.",
+    "note": "For property tax, the Government of Yukon values land at fair market value and buildings by a different method: what it would cost to replace them today, less depreciation. A tax notice therefore mixes two approaches and will not necessarily match a likely selling price. An appraisal for a loan, a separation or an estate looks at the whole property as a buyer would on a given date, and explains how far the appraiser had to search for comparable sales."
+  },
+  "fr": {
+    "name": "Yukon",
+    "at": "au Yukon",
+    "intro": "Un petit marché, de longues distances, peu de ventes comparables et des bâtiments conçus pour le grand froid. Commencez par votre ville.",
+    "note": "Aux fins de l’impôt foncier, le gouvernement du Yukon retient la juste valeur marchande pour le terrain, mais une autre méthode pour les bâtiments : leur coût de remplacement actuel, moins la dépréciation. L’avis combine donc deux approches et ne correspond pas forcément au prix de vente probable. Une évaluation pour un prêt, une séparation ou une succession considère l’ensemble de la propriété comme le ferait un acheteur à une date donnée, et précise jusqu’où il a fallu chercher des ventes comparables."
+  },
+  "sources": [
+    {
+      "en": "Government of Yukon, how your property is assessed",
+      "fr": "Gouvernement du Yukon, évaluation de votre propriété (en anglais)",
+      "url": "https://yukon.ca/en/housing-and-property/property-tax-and-assessments/find-out-how-your-property-assessed"
+    }
+  ]
+}

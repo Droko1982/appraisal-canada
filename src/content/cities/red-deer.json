@@ -1,0 +1,136 @@
+{
+  "slug": "red-deer",
+  "province": "alberta",
+  "region": null,
+  "published": true,
+  "near": [
+    "calgary",
+    "edmonton",
+    "lethbridge",
+    "swift-current",
+    "kelowna"
+  ],
+  "en": {
+    "name": "Red Deer",
+    "blurb": "Independent AIC-designated appraisers for homes, rentals, acreages and commercial property in Red Deer, from the older streets of Waskasoo and Parkvale to Timberlands, Sylvan Lake and the rural parcels of Red Deer County.",
+    "market": "Red Deer sits about midway between Calgary and Edmonton, yet it prices on its own evidence. Local wages come from the regional hospital, the polytechnic, oilfield service yards, farming and the petrochemical plants at Joffre, and buyers compare city houses with those in Blackfalds, Penhold, Lacombe and Sylvan Lake. An appraiser therefore starts with sales inside the city, then decides whether a neighbouring town truly draws the same purchaser.",
+    "areas": [
+      "Waskasoo",
+      "Woodlea",
+      "Parkvale",
+      "Riverside Meadows",
+      "West Park",
+      "Morrisroe",
+      "Normandeau",
+      "Timberlands",
+      "Laredo",
+      "Vanier Woods",
+      "Sylvan Lake",
+      "Blackfalds",
+      "Penhold"
+    ],
+    "areasText": "Waskasoo, Woodlea and Parkvale hold many of the oldest houses, on treed streets close to downtown. Riverside Meadows, across the river, belonged to North Red Deer until the 1948 amalgamation and mixes small houses with apartments and infill. Morrisroe, Normandeau and West Park are mainly post-war districts with rear lanes. Timberlands, Laredo and Vanier Woods are later subdivisions near the city's edges. Sylvan Lake, a resort town as well as a commuter one, adds another pricing layer: distance to the beach.",
+    "types": [
+      {
+        "t": "Bungalows and bi-levels",
+        "d": "Much of the post-war and 1970s stock has a finished basement, a detached garage on the lane and a mix of original and replaced components. Bi-level basements get more daylight than full ones, so below-grade space is compared with houses of the same design."
+      },
+      {
+        "t": "Suited houses and small rentals",
+        "d": "Students, hospital staff and trades workers support a rental market near downtown and the polytechnic. The report separates suites recognized by the City from informal ones and checks leases, entrances, parking and who pays utilities before relying on the income."
+      },
+      {
+        "t": "Acreages in Red Deer County",
+        "d": "A few acres outside the city may include a well, a septic field, a heated shop, corrals and a gravel approach. Pipeline or well-site rights-of-way need to be plotted too, because they can govern where anything new is built."
+      },
+      {
+        "t": "Highway and industrial property",
+        "d": "Gasoline Alley, the Queen Elizabeth II Highway interchanges and the Edgar and Queens business parks attract trucking, service and warehouse users. Yard area, crane capacity and highway exposure carry weight, and a slowdown in the oil patch changes the list of likely tenants."
+      }
+    ],
+    "context": [
+      "The Red Deer River bends through the city, joined by Waskasoo and Piper creeks. Provincial flood studies cover all three. Their maps separate the floodway from the flood fringe, and a creekside address can fall in either, or in neither. The appraiser checks the parcel's position and asks about past seepage or sewer backup. Park frontage is treated as its own feature, since a trail behind the fence brings both greenery and passers-by.",
+      "Central Alberta moves with several cycles at once. Drilling affects service companies and their employees, while health care, education and government jobs hold steadier. Sale dates therefore need care: a group of transactions from a busy oilfield year may say little about a quiet one. Summer hail is common, so the age of shingles and siding is recorded. Beside downtown, former industrial land at Riverlands is being redeveloped as Capstone, where new units have few established resales behind them."
+    ],
+    "faq": [
+      {
+        "q": "Will the appraiser use Calgary or Edmonton sales for my Red Deer house?",
+        "a": "Normally no. Those are larger markets with other employers and other buyers. Sales in your own part of the city come first, then similar Red Deer districts, then Blackfalds or Lacombe if the property is unusual. Any step outward should be explained."
+      },
+      {
+        "q": "My home is in Sylvan Lake. Is that the same assignment as one in the city?",
+        "a": "The method is the same; the evidence is not. Near the lake, walking distance to the shore, seasonal demand, dock or access rights and whether the building was designed for winter use all count. Farther from the water, the town's newer subdivisions compare more readily with Red Deer's."
+      },
+      {
+        "q": "We are separating and one of us keeps the house. What should be ready for the visit?",
+        "a": "Access to every level, including the basement development many Red Deer bi-levels have, plus the garage and yard. List the work done, with approximate years. Settle the effective date with your lawyers beforehand, because the day you separated and today can give different figures."
+      },
+      {
+        "q": "Does a heated shop on an acreage add what it cost to build?",
+        "a": "Not necessarily. Its contribution is drawn from acreage sales with and without one, never from invoices alone. Floor thickness, door height, power supply, permits and the type of heating help place yours on that scale."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Red Deer",
+    "at": "à Red Deer",
+    "blurb": "Des évaluateurs indépendants désignés par l’ICE pour maisons, immeubles locatifs, acreages et propriétés commerciales à Red Deer, des rues anciennes de Waskasoo et Parkvale jusqu’à Timberlands, Sylvan Lake et aux terrains ruraux de Red Deer County.",
+    "market": "Red Deer se trouve à peu près à mi-chemin entre Calgary et Edmonton, mais ses prix reposent sur ses propres ventes. Les salaires viennent de l’hôpital régional, de l’école polytechnique, des services pétroliers, de l’agriculture et des usines pétrochimiques de Joffre, et les acheteurs comparent la ville avec Blackfalds, Penhold, Lacombe et Sylvan Lake. L’évaluateur part donc des ventes locales, puis vérifie si une ville voisine attire vraiment le même acheteur.",
+    "areas": [
+      "Waskasoo",
+      "Woodlea",
+      "Parkvale",
+      "Riverside Meadows",
+      "West Park",
+      "Morrisroe",
+      "Normandeau",
+      "Timberlands",
+      "Laredo",
+      "Vanier Woods",
+      "Sylvan Lake",
+      "Blackfalds",
+      "Penhold"
+    ],
+    "areasText": "Waskasoo, Woodlea et Parkvale regroupent bon nombre des plus vieilles maisons, sur des rues arborées près du centre-ville. Sur l’autre rive, Riverside Meadows appartenait à North Red Deer jusqu’à la fusion de 1948 et mêle petites maisons, appartements et constructions neuves. Morrisroe, Normandeau et West Park datent surtout de l’après-guerre et ont des ruelles. Timberlands, Laredo et Vanier Woods sont des lotissements plus récents, en périphérie. À Sylvan Lake, ville de villégiature, s’ajoute la distance de la plage.",
+    "types": [
+      {
+        "t": "Bungalows et maisons à demi-niveaux",
+        "d": "Beaucoup de maisons d’après-guerre et des années 1970 ont un sous-sol fini, un garage sur la ruelle et des composantes tantôt d’origine, tantôt remplacées. Le bas d’une maison à demi-niveaux reçoit plus de lumière ; on le compare donc à des maisons du même type."
+      },
+      {
+        "t": "Maisons avec logement et petits locatifs",
+        "d": "Étudiants, personnel hospitalier et gens de métier soutiennent la location près du centre et de l’école polytechnique. Avant de retenir le revenu, le rapport distingue les logements reconnus par la Ville des autres et vérifie baux, entrées, stationnement et répartition des services publics."
+      },
+      {
+        "t": "Acreages de Red Deer County",
+        "d": "Quelques acres hors de la ville peuvent comprendre un puits, un champ d’épuration, un atelier chauffé, des enclos et une entrée en gravier. Il faut aussi repérer les emprises de pipeline ou de puits pétrolier, qui déterminent parfois où l’on peut construire."
+      },
+      {
+        "t": "Immeubles industriels et routiers",
+        "d": "Gasoline Alley, les échangeurs de l’autoroute Queen Elizabeth II et les parcs d’affaires Edgar et Queens attirent camionnage, services et entrepôts. Cour, pont roulant et visibilité comptent, et un ralentissement pétrolier modifie la liste des locataires probables."
+      }
+    ],
+    "context": [
+      "La rivière Red Deer serpente dans la ville, rejointe par les ruisseaux Waskasoo et Piper. Des études provinciales sur les inondations visent les trois cours d’eau. Leurs cartes distinguent le canal de crue de sa bordure, et une adresse près d’un ruisseau peut se trouver dans l’un, dans l’autre ou en dehors. L’évaluateur vérifie la position du terrain et s’informe des infiltrations ou refoulements passés. La proximité d’un parc s’analyse à part : un sentier derrière la clôture amène verdure et passants.",
+      "Le centre de l’Alberta suit plusieurs cycles à la fois. Le forage touche les entreprises de services et leurs employés, tandis que la santé, l’éducation et l’administration publique restent plus stables. Les dates de vente demandent donc du soin : une série de transactions d’une bonne année pétrolière renseigne mal sur une année calme. La grêle estivale est fréquente : on note donc l’âge des bardeaux et du revêtement. Près du centre, l’ancien secteur industriel de Riverlands devient Capstone, où les logements neufs ont encore peu de reventes pour les appuyer."
+    ],
+    "faq": [
+      {
+        "q": "L’évaluateur utilisera-t-il des ventes de Calgary ou d’Edmonton pour ma maison?",
+        "a": "En principe, non. Ce sont de plus grands marchés, avec d’autres employeurs et d’autres acheteurs. On privilégie votre secteur, puis des quartiers semblables de Red Deer, puis des villes comme Blackfalds ou Lacombe si la propriété sort de l’ordinaire. Tout élargissement doit être justifié."
+      },
+      {
+        "q": "J’habite Sylvan Lake. Le mandat est-il le même qu’en ville?",
+        "a": "La méthode, oui ; la preuve, non. Près du lac, on considère la distance à pied de la rive, la demande saisonnière, les droits de quai ou d’accès et la conception du bâtiment pour l’hiver. Plus loin de l’eau, les lotissements récents se comparent plus facilement à ceux de Red Deer."
+      },
+      {
+        "q": "Nous nous séparons et l’un de nous garde la maison. Que préparer pour la visite?",
+        "a": "L’accès à tous les niveaux, sous-sol aménagé compris, ainsi qu’au garage et à la cour. Dressez la liste des travaux et de leurs années. Convenez d’abord de la date de référence avec vos avocats, car le montant peut changer selon le jour retenu."
+      },
+      {
+        "q": "Un atelier chauffé sur un acreage ajoute-t-il ce qu’il a coûté?",
+        "a": "Pas forcément. Son apport se mesure à partir de ventes d’acreages avec et sans atelier, non à partir des factures. Épaisseur de la dalle, hauteur des portes, électricité, permis et chauffage aident à situer le vôtre."
+      }
+    ]
+  }
+}

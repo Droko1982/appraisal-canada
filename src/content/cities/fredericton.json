@@ -1,0 +1,137 @@
+{
+  "slug": "fredericton",
+  "province": "new-brunswick",
+  "region": null,
+  "published": true,
+  "near": [
+    "saint-john",
+    "moncton",
+    "charlottetown",
+    "halifax"
+  ],
+  "en": {
+    "name": "Fredericton",
+    "blurb": "A house near the river downtown, a rental by the universities, a bungalow in Nashwaaksis or an acreage toward Hanwell: tell us what you own and we match you with an independent appraiser.",
+    "market": "Government, two universities and the army base at Gagetown keep people moving in and out of Fredericton. Some arrive for a posting, some for a degree, some for a public service job that turns into thirty years on the same street. The river divides the city into a south side and a north side, and residents treat the choice as a real one. A buyer often settles on the bank, the bridge and the school before comparing floor plans, and good comparables respect that order.",
+    "areas": [
+      "Downtown",
+      "Sunshine Gardens",
+      "College Hill",
+      "Skyline Acres",
+      "Southwood Park",
+      "Silverwood",
+      "Nashwaaksis",
+      "Devon",
+      "Barkers Point",
+      "Marysville",
+      "New Maryland",
+      "Hanwell",
+      "Lincoln",
+      "Oromocto"
+    ],
+    "areasText": "South of the river, a flat downtown grid holds large old wooden houses, then the ground climbs to the campuses and to post-war streets such as those of Skyline Acres. Silverwood follows the water upstream. On the opposite bank, Nashwaaksis is largely suburban, Devon and Barkers Point are older and lower, and Marysville still has the plan of a mill town. New Maryland, Hanwell and Lincoln offer more land. Oromocto lives by the military calendar.",
+    "types": [
+      {
+        "t": "Old houses on the downtown flat",
+        "d": "Verandas, tall ceilings and stone foundations are the attraction and the expense. The appraiser looks at basement moisture, insulation, wiring and whether the house remains a single home, holds offices or was split into flats."
+      },
+      {
+        "t": "Rentals near the campuses",
+        "d": "Around UNB and St. Thomas, a plain house can earn more from students than its finishes suggest. Lease length, bedrooms with proper windows, parking and wear are examined, along with what the property would mean to an ordinary family."
+      },
+      {
+        "t": "North-side and suburban houses",
+        "d": "Split-levels, bungalows and newer two-storeys make up most of Nashwaaksis and the outer subdivisions. Heat pumps, finished basements, garages, lot shape and the walk to a school help rank sales that look alike on paper."
+      },
+      {
+        "t": "Homes on unserviced lots",
+        "d": "Outside the pipes, in parts of Hanwell or Lincoln, land area is only the beginning. Well yield, septic age, wet ground, driveway length and how much of the woodlot is usable all influence what buyers will pay."
+      }
+    ],
+    "context": [
+      "Every spring people here watch the river gauge. In 2018 and again in 2019 the water closed downtown streets and reached low-lying parts of the north side, while houses up the hill saw nothing of it. Provincial flood hazard maps, elevation and the owner's own account are therefore considered together. The appraiser also notes what was changed afterward: a raised electrical panel, a backwater valve or an emptied basement tells buyers something.",
+      "Two places need particular care. East of the core, the St. Anne's Point Heritage Preservation Area puts exterior changes under municipal review. Across the river, Marysville was planned in the nineteenth century around Alexander Gibson's cotton mill, with brick housing for its workers, and it is recognized as a national historic district. The two labels do not ask the same things of an owner, so the rules for the exact address are confirmed before sales are chosen."
+    ],
+    "faq": [
+      {
+        "q": "Water came into my basement in 2018 but never since. Do I need to mention it?",
+        "a": "Yes. Neighbours, insurers and flood maps may tell the story anyway, and a clear account helps you. Say how high it came, what was damaged and what you changed. The appraiser can then look for sales with similar exposure instead of guessing at the effect."
+      },
+      {
+        "q": "Four UNB students rent my house by the room. Is it valued by the room too?",
+        "a": "No, the property is valued as a whole. Room rents are one piece of evidence, adjusted for utilities, furniture, empty summers and the work of managing them. If most local buyers would be families, comparable house sales will count for more than the monthly income."
+      },
+      {
+        "q": "I own part of an old brick row in Marysville. What could it possibly be compared with?",
+        "a": "First with other mill-era housing in Marysville, even if the sale is a few years old. After that, with attached homes of similar size elsewhere on the north side, adjusted for age, party walls, parking and charm. The report should explain that compromise in plain words."
+      },
+      {
+        "q": "Can a sale in Oromocto support the value of a house in Lincoln?",
+        "a": "It can, since Lincoln lies between the city and the base and draws buyers from both. Military moves may produce many sales at the same time of year in Oromocto, however, so the appraiser checks how long each home was exposed and whether municipal services differ."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Fredericton",
+    "at": "à Fredericton",
+    "blurb": "Une maison du centre-ville près du fleuve, un logement locatif voisin des universités, un bungalow à Nashwaaksis ou un grand terrain vers Hanwell : décrivez votre propriété et nous vous jumelons à un évaluateur indépendant.",
+    "market": "La fonction publique, deux universités et la base militaire de Gagetown font circuler les gens à Fredericton. On y vient pour une affectation, pour un diplôme ou pour un poste au gouvernement qui se transforme en trente ans dans la même rue. Le fleuve partage la ville en une rive sud et une rive nord, et les résidents prennent ce choix au sérieux. Un acheteur retient souvent la rive, le pont et l’école avant de comparer les plans ; de bons comparables respectent cet ordre.",
+    "areas": [
+      "Centre-ville",
+      "Sunshine Gardens",
+      "College Hill",
+      "Skyline Acres",
+      "Southwood Park",
+      "Silverwood",
+      "Nashwaaksis",
+      "Devon",
+      "Barkers Point",
+      "Marysville",
+      "New Maryland",
+      "Hanwell",
+      "Lincoln",
+      "Oromocto"
+    ],
+    "areasText": "Au sud du fleuve, le quadrillage plat du centre abrite de grandes maisons de bois, puis le terrain monte vers les campus et les rues d’après-guerre comme celles de Skyline Acres. Silverwood suit l’eau vers l’amont. Sur l’autre rive, Nashwaaksis est surtout une banlieue, Devon et Barkers Point sont plus anciens et plus bas, et Marysville garde un plan de ville ouvrière. New Maryland, Hanwell et Lincoln offrent plus d’espace. Oromocto vit au rythme des mutations militaires.",
+    "types": [
+      {
+        "t": "Maisons anciennes du bas de la ville",
+        "d": "Vérandas, hauts plafonds et fondations de pierre font le charme et la dépense. L’évaluateur regarde l’humidité du sous-sol, l’isolation, l’électricité, et si la maison est restée unifamiliale, loge des bureaux ou a été divisée en logements."
+      },
+      {
+        "t": "Logements près des campus",
+        "d": "Autour de l’UNB et de l’Université St. Thomas, une maison toute simple peut rapporter plus que ses finis ne le laissent croire. On examine la durée des baux, les fenêtres des chambres, le stationnement, l’usure et l’intérêt pour une famille."
+      },
+      {
+        "t": "Maisons de la rive nord et de banlieue",
+        "d": "Demi-niveaux, bungalows et maisons à étage plus récentes dominent à Nashwaaksis et dans les lotissements. Thermopompe, sous-sol fini, garage, forme du lot et école accessible à pied aident à classer des ventes qui se ressemblent sur papier."
+      },
+      {
+        "t": "Résidences sans services municipaux",
+        "d": "Hors du réseau, dans certaines parties de Hanwell ou de Lincoln, la superficie n’est qu’un début. Débit du puits, âge de la fosse septique, sol humide, longueur de l’allée et portion utilisable du boisé influencent le prix."
+      }
+    ],
+    "context": [
+      "Chaque printemps, on surveille ici le niveau du fleuve Saint-Jean. En 2018, puis en 2019, l’eau a fermé des rues du centre-ville et atteint des secteurs bas de la rive nord, alors que les maisons de la colline n’en ont rien vu. On croise donc les cartes provinciales des zones inondables, l’altitude et le récit du propriétaire. L’évaluateur note aussi les correctifs : panneau électrique surélevé, clapet antiretour ou sous-sol dégarni parlent aux acheteurs.",
+      "Deux endroits demandent une attention particulière. À l’est du centre, l’aire de préservation du patrimoine de St. Anne’s Point soumet les changements extérieurs à un examen municipal. De l’autre côté du fleuve, Marysville a été planifiée au XIXe siècle autour de la filature de coton d’Alexander Gibson, avec des logements ouvriers en brique, et elle est reconnue comme district historique national. Ces deux titres n’imposent pas les mêmes obligations : on confirme les règles de l’adresse avant de choisir les ventes."
+    ],
+    "faq": [
+      {
+        "q": "L’eau est entrée dans mon sous-sol en 2018, mais jamais depuis. Dois-je en parler?",
+        "a": "Oui. Les voisins, l’assureur et les cartes risquent de le révéler, et un récit clair joue en votre faveur. Indiquez la hauteur atteinte, les dommages et les correctifs. L’évaluateur pourra chercher des ventes exposées au même risque au lieu de deviner l’effet."
+      },
+      {
+        "q": "Quatre étudiants de l’UNB louent ma maison à la chambre. L’évalue-t-on aussi à la chambre?",
+        "a": "Non, la propriété est évaluée comme un tout. Les loyers sont un indice parmi d’autres, corrigé selon les services inclus, les meubles, les étés creux et le temps de gestion. Si l’acheteur probable est une famille, les ventes de maisons semblables pèseront plus que le revenu mensuel."
+      },
+      {
+        "q": "Je possède une partie d’une ancienne rangée de brique à Marysville. À quoi peut-on la comparer?",
+        "a": "D’abord à d’autres logements de l’époque de la filature, même si la vente remonte à quelques années. Ensuite, à des maisons en rangée de même taille sur la rive nord, en tenant compte de l’âge, des murs mitoyens, du stationnement et du cachet. Le rapport doit expliquer ce compromis simplement."
+      },
+      {
+        "q": "Une vente à Oromocto peut-elle appuyer la valeur d’une maison à Lincoln?",
+        "a": "Oui, car Lincoln se trouve entre la ville et la base et attire des acheteurs des deux côtés. À Oromocto, les mutations peuvent toutefois concentrer les ventes à la même période ; l’évaluateur vérifie la durée de mise en marché et les différences de services municipaux."
+      }
+    ]
+  }
+}

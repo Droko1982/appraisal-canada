@@ -14,6 +14,7 @@
     </ul>
   </section>
 
+  <p class="prose center meta">{{ L.t('city_promise') }}</p>
   <app-quote-form [city]="c.name" [heading]="L.t('qf_title_in') + ' ' + c.name" />
 
   <section class="block">
@@ -25,7 +26,7 @@
   <app-faq [items]="faq" />
 
   <section class="block prose">
-    <h2>{{ L.fr ? 'Bon à savoir : ' + prov.name : 'Good to know in ' + prov.name }}</h2>
+    <h2>{{ L.fr ? 'Bon à savoir : ' + prov.name : 'Good to know ' + prov.at }}</h2>
     <p>{{ prov.note }}</p>
     <p class="sources">{{ L.t('sources_title') }}{{ L.fr ? ' : ' : ': ' }}@for (s of provinceDoc.sources; track s.url; let last = $last) {<a [href]="(L.fr && s.urlFr) || s.url" target="_blank" rel="noopener">{{ L.fr ? s.fr : s.en }}</a>{{ last ? '' : ', ' }}}</p>
   </section>

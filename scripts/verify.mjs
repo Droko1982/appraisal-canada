@@ -72,7 +72,8 @@ for (const [p, e] of expected) {
   }
   for (const m of h.matchAll(/(?:src|srcset)="(assets\/[^" ]+)/g)) if (!fs.existsSync(path.join(DIST, m[1]))) bad(p, `missing ${m[1]}`);
   if (/español|espagnol|Spanish/i.test(text(h))) bad(p, 'mentions Spanish');
-  if (/évaluat(eur|rice)s? agréée?s?/i.test(text(h))) bad(p, 'évaluateur agréé');
+  // Correct only inside the name of Quebec's professional order.
+  if (/évaluat(eur|rice)s? agréée?s?/i.test(text(h).replace(/Ordre des évaluateurs agréés du Québec/gi, ''))) bad(p, 'évaluateur agréé');
 }
 for (const p of expected.keys()) if (!linked.has(p)) bad(p, 'orphan page (no internal link)');
 

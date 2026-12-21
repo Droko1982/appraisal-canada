@@ -33,7 +33,7 @@
 
   @if (note) {
   <section class="block prose">
-    <h2>{{ L.fr ? 'Bon à savoir : ' + name : 'Good to know in ' + name }}</h2>
+    <h2>{{ L.fr ? 'Bon à savoir : ' + name : 'Good to know ' + at }}</h2>
     <p>{{ note }}</p>
     <ul class="sources">@for (s of sources; track s.url) { <li><a [href]="(L.fr && s.urlFr) || s.url" target="_blank" rel="noopener">{{ L.fr ? s.fr : s.en }}</a></li> }</ul>
   </section>

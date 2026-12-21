@@ -26,7 +26,7 @@ export class AppraisersComponent {
   sending = false;
   dto: AppDto = this.blank();
 
-  readonly designations = ['AACI', 'CRA', 'Candidate Member', 'P.App / Other'];
+  readonly designations = ['AACI', 'CRA', 'É.A. (OEAQ, Quebec)', 'Candidate Member', 'P.App / Other'];
   readonly provinces = ['Ontario', 'Quebec', 'British Columbia', 'Alberta', 'Manitoba', 'Saskatchewan', 'Nova Scotia', 'New Brunswick', 'Newfoundland and Labrador', 'Prince Edward Island', 'Territories'];
 
   constructor() {
@@ -95,6 +95,7 @@ interface Content {
   heroTitle: string; heroSub: string; heroCta: string;
   benefitsTitle: string; benefits: string[];
   howTitle: string; steps: { h: string; d: string }[];
+  whereTitle: string; whereText: string;
   feeTitle: string; feeText: string;
   formTitle: string; formIntro: string; reqNote: string;
   f_first: string; f_last: string; f_email: string; f_phone: string; f_company: string;
@@ -125,8 +126,10 @@ const CONTENT: Record<Lang, Content> = {
       { h: '2. We verify', d: 'We confirm your AIC designation / licence to keep our network trusted.' },
       { h: '3. Get matched', d: 'When a client needs an appraisal in your area and specialty, we send it to you.' },
     ],
+    whereTitle: 'Where we need you',
+    whereText: 'We want to serve every province and territory. New members are especially welcome in Quebec, Alberta, Manitoba, Saskatchewan, Atlantic Canada and the North, and in Ontario outside the Greater Toronto Area. In Quebec, members of the Ordre des évaluateurs agréés du Québec (É.A.) can apply too.',
     feeTitle: 'Simple, fair terms',
-    feeText: 'A 10% referral fee applies per completed job — no upfront cost and no monthly fees. You only pay when you get paid.',
+    feeText: 'A 10% referral fee applies per completed job, with no upfront cost and no monthly fees. You only pay when you get paid, and you disclose the referral fee to the client in writing, as your professional standards require.',
     formTitle: 'Apply to the network',
     formIntro: 'Open to licensed and AIC-designated (AACI / CRA / Candidate) appraisers in Canada.',
     reqNote: 'Fields marked * are required. We verify credentials before assigning any work.',
@@ -159,8 +162,10 @@ const CONTENT: Record<Lang, Content> = {
       { h: '2. Vérification', d: 'Nous confirmons votre désignation de l’ICE ou votre permis pour garder un réseau de confiance.' },
       { h: '3. Jumelage', d: 'Quand un client a besoin d’une évaluation dans votre région et spécialité, nous vous l’envoyons.' },
     ],
+    whereTitle: 'Où nous avons besoin de vous',
+    whereText: 'Nous voulons servir chaque province et territoire. Les nouveaux membres sont particulièrement bienvenus au Québec, en Alberta, au Manitoba, en Saskatchewan, au Canada atlantique et dans le Nord, ainsi qu’en Ontario hors du Grand Toronto. Au Québec, les membres de l’OEAQ (É.A.) peuvent aussi poser leur candidature.',
     feeTitle: 'Des conditions simples et justes',
-    feeText: 'Des frais de référence de 10 % s’appliquent par mandat réalisé — aucun coût initial ni frais mensuels. Vous payez uniquement quand vous êtes payé.',
+    feeText: 'Des frais de référence de 10 % s’appliquent par mandat réalisé — aucun coût initial ni frais mensuels. Vous payez uniquement quand vous êtes payé, et vous divulguez ces frais au client par écrit, comme l’exigent vos normes professionnelles.',
     formTitle: 'Postuler au réseau',
     formIntro: 'Ouvert aux évaluateurs désignés par l’ICE (AACI, CRA ou stagiaire) et aux évaluateurs titulaires d’un permis au Canada.',
     reqNote: 'Les champs marqués * sont obligatoires. Nous vérifions les qualifications avant d’attribuer un mandat.',

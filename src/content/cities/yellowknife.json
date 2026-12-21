@@ -1,0 +1,134 @@
+{
+  "slug": "yellowknife",
+  "province": "northwest-territories",
+  "region": null,
+  "published": true,
+  "near": [
+    "edmonton",
+    "whitehorse",
+    "red-deer",
+    "saskatoon",
+    "calgary"
+  ],
+  "en": {
+    "name": "Yellowknife",
+    "blurb": "Homes on bedrock in Old Town, family houses in Range Lake, units in Northlands, shops in Kam Lake: we match each Yellowknife request with an independent appraiser designated by the Appraisal Institute of Canada.",
+    "market": "In Yellowknife, two questions come before square footage: who owns the land, and what does the building stand on? Public administration, mining and air transport bring people in and out, and a transfer or a mine decision can shift demand quickly. Sales are few enough that each one is studied closely. No similar city lies within an easy drive, which leaves little outside evidence.",
+    "areas": [
+      "Downtown",
+      "Old Town",
+      "Latham Island",
+      "School Draw",
+      "Peace River Flats",
+      "Niven Lake",
+      "Frame Lake",
+      "Range Lake",
+      "Northlands",
+      "Kam Lake",
+      "Grace Lake",
+      "Ndılǫ"
+    ],
+    "areasText": "Old Town and Latham Island climb over bare rock beside Great Slave Lake, with cabins, custom houses and small businesses on irregular lots. School Draw and Peace River Flats lie between that shore and downtown. Niven Lake is a newer district of detached houses and multi-unit buildings. Frame Lake and Range Lake supply most of the conventional family homes. Kam Lake is mainly industrial, and Grace Lake is a small residential pocket on larger parcels. Ndılǫ, a Dene community, is at the tip of Latham Island.",
+    "types": [
+      {
+        "t": "Houses and duplexes",
+        "d": "The foundation is the first topic: pinned to bedrock, set on steel piles, or bearing on soil that may contain ice. Levelness, earlier re-levelling, insulation, heating equipment and the crawl space follow. Two look-alike homes can be quite different underneath."
+      },
+      {
+        "t": "Manufactured homes",
+        "d": "Northlands is organized as a condominium, so the common services, fees and any levies must be understood along with the home itself. Elsewhere the pad may be rented. Age, additions, skirting, roof and the history of water and sewer lines all enter the comparison."
+      },
+      {
+        "t": "Apartment and townhouse condos",
+        "d": "Resales come from a limited set of buildings. Heating costs, the reserve fund, past foundation work, plug-in parking and the share of rented units are checked, and a sale in the same complex usually says more than a newer project across town."
+      },
+      {
+        "t": "Shops, offices and industrial sites",
+        "d": "In Kam Lake and the Engle Business District, buyers look at yard size, heated space, overhead doors, water service and the tenure of the lot. Downtown offices lean on government tenants, so lease terms and vacancy are examined with particular care."
+      }
+    ],
+    "context": [
+      "Land tenure needs checking at the start. Some parcels are owned in fee simple; others are leased from the City or held under leases of Commissioner's land administered by the territorial government. The term, rent, permitted use and renewal options influence what a buyer can finance. Along the Ingraham Trail, cabins and year-round homes raise the same question. A sale of titled land therefore cannot simply be matched with a leased lot.",
+      "Ground conditions change within a few metres here. Bedrock makes a stable base, while low pockets of peat and clay between outcrops may hold ice-rich permafrost that settles as it warms. Services vary as well. Most of the city is piped, but Old Town, Latham Island, Kam Lake and Grace Lake are among the areas with water delivery and sewage pump-out by truck; Old Town also has summer surface lines. Past gold mining left arsenic in some local soils, so any available test results belong in the file."
+    ],
+    "faq": [
+      {
+        "q": "My floors slope. Will permafrost ruin the appraisal?",
+        "a": "A slope is a symptom, not a verdict. Poor drainage, aging supports or thawing ground can each be involved, and an engineer may be recommended. With a repair estimate or proof of re-levelling, the effect can be judged against other Yellowknife homes with known foundation histories."
+      },
+      {
+        "q": "Does trucked water make an Old Town house worth less?",
+        "a": "Not by rule. Delivery costs and tank capacity matter to buyers, yet many choose Old Town for the lake, the rock and its character. The appraiser favours sales with the same service and looks at tank location, winter access and summer lines."
+      },
+      {
+        "q": "What papers help with a cabin on the Ingraham Trail?",
+        "a": "Start with the lease or title, the survey and a sketch showing every building. Add proof that rent is paid, any sewage and wood-stove permits, and a description of winter access. Some leases are recreational, so year-round occupancy should not be assumed when comparable properties are chosen."
+      },
+      {
+        "q": "We are being transferred south in January. Can the house still be inspected properly?",
+        "a": "Yes, with limits stated in the report. Short days, snow and deep cold restrict what can be seen of the roof, siding and grading. Clear the exits, fuel tank and crawl-space hatch, and share summer photos plus heating bills, which hint at insulation quality."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Yellowknife",
+    "at": "à Yellowknife",
+    "blurb": "Maisons sur le roc à Old Town, résidences familiales de Range Lake, unités de Northlands, ateliers de Kam Lake : nous jumelons chaque demande de Yellowknife avec un évaluateur indépendant désigné par l’Institut canadien des évaluateurs.",
+    "market": "À Yellowknife, deux questions passent avant la superficie : à qui appartient le sol, et sur quoi repose le bâtiment? L’administration publique, les mines et le transport aérien font aller et venir les gens ; une mutation ou une décision minière peut vite déplacer la demande. Les ventes, peu nombreuses, s’étudient une à une. Aucune ville de taille semblable n’est à courte distance, ce qui laisse peu de preuves extérieures.",
+    "areas": [
+      "Centre-ville",
+      "Old Town",
+      "Latham Island",
+      "School Draw",
+      "Peace River Flats",
+      "Niven Lake",
+      "Frame Lake",
+      "Range Lake",
+      "Northlands",
+      "Kam Lake",
+      "Grace Lake",
+      "Ndılǫ"
+    ],
+    "areasText": "Old Town et Latham Island grimpent sur le roc au bord du Grand lac des Esclaves, avec cabanes, maisons sur mesure et petits commerces sur des lots irréguliers. School Draw et Peace River Flats s’étendent entre cette rive et le centre-ville. Niven Lake, plus récent, réunit maisons isolées et immeubles à logements. Frame Lake et Range Lake fournissent la plupart des maisons familiales classiques. Kam Lake est surtout industriel, et Grace Lake, résidentiel, a des terrains plus grands. Ndılǫ, communauté dénée, occupe la pointe de Latham Island.",
+    "types": [
+      {
+        "t": "Maisons isolées et duplex",
+        "d": "La fondation vient en premier : ancrée au roc, posée sur des pieux d’acier ou appuyée sur un sol qui peut contenir de la glace. Suivent le niveau des planchers, l’isolation, le chauffage et le vide sanitaire. Deux maisons d’allure identique peuvent différer beaucoup en dessous."
+      },
+      {
+        "t": "Maisons préfabriquées",
+        "d": "Northlands est constitué en copropriété ; il faut donc comprendre les services communs, les frais et les contributions en plus de la maison. Ailleurs, l’emplacement peut être loué. Âge, ajouts, jupe, toiture et historique des conduites entrent dans la comparaison."
+      },
+      {
+        "t": "Condos en immeuble ou en rangée",
+        "d": "Les reventes proviennent d’un nombre limité d’immeubles. On vérifie chauffage, fonds de réserve, travaux de fondation, stationnement avec prise et proportion d’unités louées. Une vente dans le même ensemble en dit d’ordinaire plus qu’un projet neuf ailleurs."
+      },
+      {
+        "t": "Ateliers, bureaux et sites industriels",
+        "d": "À Kam Lake et dans l’Engle Business District, on regarde la cour, l’espace chauffé, les portes de garage, l’alimentation en eau et la tenure du lot. Les bureaux du centre dépendent beaucoup de locataires gouvernementaux ; baux et inoccupation s’examinent donc avec soin."
+      }
+    ],
+    "context": [
+      "La tenure se vérifie dès le départ. Certains terrains sont détenus en fief simple ; d’autres sont loués de la Ville ou font l’objet d’un bail sur des terres domaniales, dites Commissioner’s land, administrées par le gouvernement territorial. Durée, loyer, usage permis et option de renouvellement ou d’achat influent sur ce qu’un acheteur peut financer. Le long de l’Ingraham Trail, chalets et résidences à l’année soulèvent la même question. La vente d’un terrain titré ne peut donc servir telle quelle pour un lot loué.",
+      "Ici, le sol change en quelques mètres. Le roc offre une base stable, alors que les creux de tourbe et d’argile entre les affleurements peuvent contenir un pergélisol riche en glace, qui s’affaisse en se réchauffant. Les services varient aussi. La plupart des secteurs ont l’aqueduc, mais à Old Town, Latham Island, Kam Lake et Grace Lake, entre autres, l’eau est livrée et les eaux usées pompées par camion ; Old Town a en plus des conduites de surface l’été. L’exploitation passée de l’or a laissé de l’arsenic dans certains sols : joignez tout résultat d’analyse."
+    ],
+    "faq": [
+      {
+        "q": "Mes planchers penchent. Le pergélisol va-t-il ruiner l’évaluation?",
+        "a": "Une pente est un symptôme, pas un verdict. Mauvais drainage, supports usés ou dégel du sol peuvent être en cause. L’avis d’un ingénieur est parfois recommandé. Avec un devis ou la preuve d’une remise à niveau, on compare avec d’autres maisons de Yellowknife à l’historique connu."
+      },
+      {
+        "q": "L’eau livrée par camion fait-elle baisser la valeur à Old Town?",
+        "a": "Pas systématiquement. Le coût des livraisons compte, mais bien des gens choisissent Old Town pour le lac, le roc et son caractère. On privilégie des ventes ayant le même service et on vérifie l’accès hivernal, le réservoir et la présence de conduites d’été."
+      },
+      {
+        "q": "Quels documents préparer pour un chalet de l’Ingraham Trail?",
+        "a": "Le bail ou le titre, l’arpentage, un croquis des bâtiments, la preuve du loyer payé, les permis pour les eaux usées ou le poêle à bois et une description de l’accès hivernal. Certains baux sont récréatifs : l’occupation à l’année ne se présume pas."
+      },
+      {
+        "q": "Nous sommes mutés vers le sud en janvier. L’inspection est-elle encore possible?",
+        "a": "Oui, avec des limites indiquées au rapport. Jours courts, neige et grand froid réduisent ce qu’on voit du toit, du revêtement et du terrain. Dégagez les issues, le réservoir et la trappe du vide sanitaire, et fournissez photos d’été et factures de chauffage."
+      }
+    ]
+  }
+}

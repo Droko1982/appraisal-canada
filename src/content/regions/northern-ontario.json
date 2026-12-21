@@ -1,14 +1,16 @@
 {
   "slug": "northern-ontario",
-  "published": false,
+  "published": true,
   "en": {
     "name": "Northern Ontario",
     "title": "Real Estate Appraisal in Northern Ontario",
-    "intro": "Northern Ontario appraisal work spans Greater Sudbury's mining-built neighbourhoods and the many lakes inside its city limits, North Bay between Lake Nipissing and Trout Lake, and the Georgian Bay and North Channel coast at Killarney and Manitoulin Island. Comparable sales are thinner than in the south, so valuations rely on a wider search area and careful adjustment for water frontage, road versus water access, seasonal versus year-round use, and private well and septic systems. Mining and health-care employment, camp and cottage sales, and estate settlements on family property account for most requests."
+    "intro": "Northern Ontario appraisal work spans Greater Sudbury's mining-built neighbourhoods and the many lakes inside its city limits, North Bay between Lake Nipissing and Trout Lake, and the Georgian Bay and North Channel coast at Killarney and Manitoulin Island. Comparable sales are thinner than in the south, so valuations rely on a wider search area and careful adjustment for water frontage, road versus water access, seasonal versus year-round use, and private well and septic systems.",
+    "sub": "Sudbury, North Bay, Killarney and Manitoulin Island: lakes, camps and fewer comparable sales."
   },
   "fr": {
     "name": "Nord de l’Ontario",
     "title": "Évaluation immobilière dans le Nord de l’Ontario",
-    "intro": "Dans le Nord de l'Ontario, les évaluations vont des quartiers bâtis par l'industrie minière du Grand Sudbury et des nombreux lacs situés à l'intérieur de ses limites, à North Bay entre le lac Nipissing et le lac Trout, jusqu'à la côte de la baie Georgienne et du chenal du Nord à Killarney et sur l'île Manitoulin. Les ventes comparables y sont plus rares que dans le Sud : l'évaluation s'appuie donc sur un territoire de recherche plus vaste et sur des ajustements soignés pour la façade sur l'eau, l'accès par route ou par bateau, l'usage saisonnier ou annuel, et les puits et fosses septiques. L'emploi minier et hospitalier, la vente de camps et de chalets et les successions sur des propriétés familiales représentent l'essentiel des demandes."
+    "intro": "Dans le Nord de l’Ontario, les évaluations vont des quartiers bâtis par l’industrie minière du Grand Sudbury et des nombreux lacs situés à l’intérieur de ses limites, à North Bay entre le lac Nipissing et le lac Trout, jusqu’à la côte de la baie Georgienne et du chenal du Nord à Killarney et sur l’île Manitoulin. Les ventes comparables y sont plus rares que dans le Sud : l’évaluation s’appuie donc sur un territoire de recherche plus vaste et sur des ajustements soignés pour la façade sur l’eau, l’accès par route ou par bateau, l’usage saisonnier ou annuel, et les puits et fosses septiques.",
+    "sub": "Sudbury, North Bay, Killarney et l’île Manitoulin : des lacs, des camps et moins de ventes comparables."
   }
 }

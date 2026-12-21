@@ -210,6 +210,7 @@ const en: Dictionary = {
   related_services: 'Related services',
   related_articles: 'Guides',
   related_cities: 'Appraisals by city',
+  city_promise: 'We look for a designated appraiser who works in your area. If we cannot find the right one, we tell you before you commit to anything.',
 };
 
 const fr: Dictionary = {
@@ -422,6 +423,7 @@ const fr: Dictionary = {
   related_services: 'Services connexes',
   related_articles: 'Guides',
   related_cities: 'Évaluations par ville',
+  city_promise: 'Nous cherchons un évaluateur désigné qui travaille dans votre secteur. Si nous ne trouvons pas la bonne personne, nous vous le disons avant tout engagement.',
 };
 
 export const DICT = { en, fr };

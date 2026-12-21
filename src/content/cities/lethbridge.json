@@ -1,0 +1,138 @@
+{
+  "slug": "lethbridge",
+  "province": "alberta",
+  "region": null,
+  "published": true,
+  "near": [
+    "calgary",
+    "red-deer",
+    "swift-current",
+    "edmonton",
+    "kelowna"
+  ],
+  "en": {
+    "name": "Lethbridge",
+    "blurb": "From character houses in London Road to West Lethbridge subdivisions, coulee-edge lots and irrigated land in the county: we match you with an independent AIC-designated appraiser suited to the property and the purpose.",
+    "market": "The Oldman River valley splits Lethbridge in two. The west side, home to the university, was developed largely from the 1970s on; the south and north sides contain the original town and the districts that grew beside the railway and the coal mines. Buyers often choose a side before they choose a house, because of the river crossing, schools or work. Sales from the opposite bank can be used, but the difference has to be shown.",
+    "areas": [
+      "Downtown",
+      "London Road",
+      "Victoria Park",
+      "Lakeview",
+      "Henderson Lake",
+      "Staffordville",
+      "Hardieville",
+      "Legacy Ridge",
+      "Varsity Village",
+      "Indian Battle Heights",
+      "Copperwood",
+      "Garry Station",
+      "Coaldale",
+      "Coalhurst"
+    ],
+    "areasText": "London Road and Victoria Park combine early twentieth-century houses, big trees and later infill near downtown. Lakeview and the Henderson Lake area are largely mid-century. On the north side, Staffordville was once a separate village and Hardieville a hamlet, so lots and house sizes are less uniform. Varsity Village and Indian Battle Heights are established west-side districts, whereas Copperwood and Garry Station follow recent builder plans. Coaldale and Coalhurst, outside the city, have smaller sales pools of their own.",
+    "types": [
+      {
+        "t": "Character houses",
+        "d": "A good porch may hide old wiring, a shallow foundation or a fine restoration. The appraiser compares the work actually done on London Road houses and considers how close the home stands to commercial streets."
+      },
+      {
+        "t": "West-side family homes",
+        "d": "Builders repeat floor plans, so differences come from orientation, a walkout basement, the garage and what lies behind the fence. A pond or coulee path is described carefully, together with wind exposure on the open western edges."
+      },
+      {
+        "t": "Student and basement rentals",
+        "d": "Houses near the University of Lethbridge and Lethbridge Polytechnic are often bought with rent in mind. Room-by-room income follows the academic year, so it is tested against what an ordinary lease would produce and against the approval status of any suite."
+      },
+      {
+        "t": "Farm and agri-food property",
+        "d": "Around the city, irrigation changes the whole analysis: water rights, pivots, soil class and access to processors can outweigh the farmhouse. In the industrial parks, food plants may contain cold storage or specialized equipment that has to be separated from the real estate."
+      }
+    ],
+    "context": [
+      "Coulees, the steep ravines running down to the Oldman, give Lethbridge its best-known views and its main geotechnical question. The City uses a setback line near the top of the bank, and groundwater, drainage and old coal workings can all affect stability. For an edge lot, the appraiser asks for any engineering report, notes cracks or lawn irrigation close to the slope, and finds out whether an addition or rebuild would be limited. View and constraint are then weighed together.",
+      "Chinook winds are part of daily life. They bring winter thaws, lift shingles, wear out fences and make a sheltered yard worth noticing. The city serves a wide farming region through food processing, two post-secondary schools, a regional hospital and government offices. In Lethbridge County, homes may rely on a rural water co-op or on water hauled from a truck fill, along with private sewage treatment, and each arrangement changes which sales are truly comparable."
+    ],
+    "faq": [
+      {
+        "q": "Is a coulee-view home worth more than the one across the street?",
+        "a": "Often buyers do pay extra for an open view, but not in every case. The comparison looks at lot depth, distance to the edge, wind, public paths below the yard and any slope report. Edge and non-edge sales on the same streets give the most reliable measure."
+      },
+      {
+        "q": "Can a north-side sale be used to value my house on the west side?",
+        "a": "It can support the analysis when age, size and style match, for instance two newer homes in Legacy Ridge and Copperwood. The appraiser would still look for west-side sales first and comment on location, since the daily valley crossing matters to some households."
+      },
+      {
+        "q": "My parents rented land to a farmer near Coaldale. What will an estate appraisal require?",
+        "a": "Gather the land titles, irrigation district account, farm lease or a note of any verbal arrangement, and a map of fields, yard site and canals. If the value is needed as of the date of death, a record of what was planted, fenced or built by then is useful."
+      },
+      {
+        "q": "Our rental has a basement suite with no paperwork. Should we mention it?",
+        "a": "Yes. The appraiser has to describe the property as it is. Ask the City what its records show before the visit. If approval cannot be confirmed, the area may be treated as finished basement space, with limited reliance on the rent."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Lethbridge",
+    "at": "à Lethbridge",
+    "blurb": "Maisons de caractère de London Road, lotissements de West Lethbridge, terrains au bord des coulées, terres irriguées du comté : nous vous jumelons avec un évaluateur indépendant désigné par l’ICE, selon la propriété et le but du rapport.",
+    "market": "La vallée de la rivière Oldman coupe Lethbridge en deux. L’ouest, où se trouve l’université, s’est développé surtout à partir des années 1970 ; le sud et le nord comprennent la ville d’origine et les quartiers nés près du chemin de fer et des mines de charbon. Bien des acheteurs choisissent leur rive avant leur maison, pour l’école ou le trajet. Une vente de l’autre côté peut servir, à condition de démontrer l’écart.",
+    "areas": [
+      "Centre-ville",
+      "London Road",
+      "Victoria Park",
+      "Lakeview",
+      "Henderson Lake",
+      "Staffordville",
+      "Hardieville",
+      "Legacy Ridge",
+      "Varsity Village",
+      "Indian Battle Heights",
+      "Copperwood",
+      "Garry Station",
+      "Coaldale",
+      "Coalhurst"
+    ],
+    "areasText": "London Road et Victoria Park réunissent des maisons du début du XXe siècle, de grands arbres et des constructions plus récentes près du centre. Lakeview et les rues voisines du lac Henderson datent surtout du milieu du siècle. Au nord, Staffordville fut un village et Hardieville un hameau : lots et maisons y sont moins uniformes. Varsity Village et Indian Battle Heights sont des quartiers établis de l’ouest ; Copperwood et Garry Station suivent des plans de constructeurs récents. Coaldale et Coalhurst, hors de la ville, comptent moins de ventes.",
+    "types": [
+      {
+        "t": "Maisons de caractère",
+        "d": "Derrière une belle galerie peuvent se cacher un vieux câblage, une fondation peu profonde ou une restauration très soignée. L’évaluateur compare les travaux réellement faits dans les maisons de London Road et tient compte de la proximité des rues commerçantes."
+      },
+      {
+        "t": "Maisons familiales de l’ouest",
+        "d": "Les constructeurs répètent leurs plans ; ce sont donc l’orientation, le sous-sol de plain-pied, le garage et ce qu’il y a derrière la clôture qui distinguent les maisons. Un étang ou un sentier de coulée est décrit avec soin, tout comme l’exposition au vent."
+      },
+      {
+        "t": "Logements étudiants et sous-sols loués",
+        "d": "Près de l’Université de Lethbridge et de Lethbridge Polytechnic, on achète souvent en pensant au loyer. Le revenu à la chambre suit l’année scolaire ; on le compare donc à celui d’un bail ordinaire et on vérifie si le logement est autorisé."
+      },
+      {
+        "t": "Fermes et agroalimentaire",
+        "d": "Autour de la ville, l’irrigation change toute l’analyse : droits d’eau, pivots, classe de sol et accès aux transformateurs peuvent peser plus que la maison. Dans les parcs industriels, il faut séparer de l’immobilier les équipements spécialisés des usines alimentaires."
+      }
+    ],
+    "context": [
+      "Les coulées, ces ravins abrupts qui descendent vers l’Oldman, donnent à Lethbridge ses plus belles vues et sa principale question géotechnique. La Ville applique une ligne de recul près du haut du talus ; l’eau souterraine, le drainage et les anciennes galeries de charbon peuvent influer sur la stabilité. Pour une maison en bordure, l’évaluateur demande tout rapport d’ingénieur, note les fissures ou l’arrosage près de la pente et vérifie si un agrandissement serait limité. Vue et contrainte se pèsent ensemble.",
+      "Le chinook fait partie du quotidien. Il apporte des redoux, soulève les bardeaux, use les clôtures et donne du prix à une cour abritée. La ville dessert une vaste région agricole par ses usines alimentaires, ses deux établissements postsecondaires, son hôpital régional et ses bureaux gouvernementaux. Dans Lethbridge County, une maison peut dépendre d’une coopérative d’eau ou d’eau transportée par camion, avec traitement privé des eaux usées ; chaque formule change les ventes réellement comparables."
+    ],
+    "faq": [
+      {
+        "q": "Une maison avec vue sur les coulées vaut-elle plus que celle d’en face?",
+        "a": "Souvent, les acheteurs paient davantage pour une vue dégagée, mais pas toujours. On examine la profondeur du lot, la distance du bord, le vent, les sentiers publics en contrebas et tout rapport sur la pente. Des ventes en bordure et en retrait, dans les mêmes rues, donnent la meilleure mesure."
+      },
+      {
+        "q": "Une vente du nord peut-elle servir pour ma maison de l’ouest?",
+        "a": "Elle peut appuyer l’analyse si l’âge, la taille et le style concordent, par exemple entre deux maisons récentes de Legacy Ridge et de Copperwood. L’évaluateur cherche tout de même d’abord dans l’ouest et commente l’emplacement, car traverser la vallée chaque jour compte pour certains ménages."
+      },
+      {
+        "q": "Mes parents louaient des terres près de Coaldale. Que faut-il pour la succession?",
+        "a": "Réunissez les titres, le compte du district d’irrigation, le bail agricole ou une note sur l’entente verbale, et un plan des champs, de la cour et des canaux. Si la valeur est demandée à la date du décès, précisez ce qui était alors semé, clôturé ou construit."
+      },
+      {
+        "q": "Le logement au sous-sol n’a aucun document. Faut-il en parler?",
+        "a": "Oui. L’évaluateur doit décrire les lieux tels qu’ils sont. Demandez avant la visite ce que contient le dossier municipal. Si l’autorisation ne peut être confirmée, l’espace peut être traité comme un sous-sol fini, et le loyer pèsera peu."
+      }
+    ]
+  }
+}

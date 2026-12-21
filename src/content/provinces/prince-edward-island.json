@@ -1,0 +1,23 @@
+{
+  "slug": "prince-edward-island",
+  "slugFr": "ile-du-prince-edouard",
+  "en": {
+    "name": "Prince Edward Island",
+    "at": "in Prince Edward Island",
+    "intro": "Charlottetown heritage streets, shoreline cottages and working farmland sit within an hour of each other. Start with your city.",
+    "note": "Every property tax bill in Prince Edward Island can show two figures. All property is assessed at market value, but for owner-occupied homes the province limits how much the taxable value may rise each year. That second figure can fall well below the first, and it is not a measure of what the home would sell for. A lender, a court or an executor who needs a value on a precise date needs an appraisal of the property itself."
+  },
+  "fr": {
+    "name": "Île-du-Prince-Édouard",
+    "at": "à l’Île-du-Prince-Édouard",
+    "intro": "Rues patrimoniales de Charlottetown, chalets du littoral et terres agricoles se trouvent à moins d’une heure les uns des autres. Commencez par votre ville.",
+    "note": "À l’Île-du-Prince-Édouard, une facture d’impôt foncier peut afficher deux montants. Toutes les propriétés sont évaluées à leur valeur marchande, mais la province limite la hausse annuelle de la valeur imposable des maisons occupées par leur propriétaire. Ce second montant peut être nettement inférieur au premier et n’indique pas le prix de vente probable. Un prêteur, un tribunal ou un exécuteur testamentaire qui a besoin d’une valeur à une date précise doit obtenir une évaluation de la propriété elle-même."
+  },
+  "sources": [
+    {
+      "en": "Government of Prince Edward Island, property assessment",
+      "fr": "Gouvernement de l’Île-du-Prince-Édouard, évaluation foncière (en anglais)",
+      "url": "https://www.princeedwardisland.ca/en/information/finance-and-affordability/property-assessment"
+    }
+  ]
+}

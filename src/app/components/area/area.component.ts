@@ -28,7 +28,7 @@ export class AreaComponent {
   readonly services = SERVICE_INDEX;
   readonly blurbs = CITY_BLURBS;
   readonly groups = PROVINCES.map(p => ({ slug: p.slug, copy: p[this.L.lang()], cities: CITY_INDEX.filter(c => c.province === p.slug) }));
-  title = ''; sub = ''; name = ''; note = ''; overview = '';
+  at = ''; title = ''; sub = ''; name = ''; note = ''; overview = '';
   /** Regional pages to link to: those of this province, or every other one. */
   regions = REGION_LINKS.filter(r => r.slug !== this.data['slug']);
   sources: Source[] = [];
@@ -42,15 +42,15 @@ export class AreaComponent {
     if (this.kind === 'province') {
       const p = PROVINCES.find(x => x.slug === slug)!;
       const c = p[lang];
-      this.name = c.name; this.note = c.note; this.sub = c.intro; this.sources = p.sources;
+      this.name = c.name; this.at = c.at; this.note = c.note; this.sub = c.intro; this.sources = p.sources;
       this.regions = REGION_LINKS.filter(r => r.province === slug);
       this.cities = CITY_INDEX.filter(x => x.province === slug);
-      this.title = fr ? `Évaluation immobilière ${c.at}` : `Real Estate Appraisal in ${c.name}`;
+      this.title = fr ? `Évaluation immobilière ${c.at}` : `Real Estate Appraisal ${c.at}`;
       this.crumbs = [{ name: root, path: '/appraisal' }, { name: c.name }];
       const list = this.cities.slice(0, 4).map(x => x[lang]).join(', ');
       desc = fr
         ? `Évaluation immobilière ${c.at} : ${list}. Évaluateurs désignés AACI et CRA, soumission gratuite.`
-        : `Real estate appraisals in ${c.name}: ${list}. Independent AACI and CRA designated appraisers. Free quote, no obligation.`;
+        : `Real estate appraisals ${c.at}: ${list}. Independent AACI and CRA designated appraisers. Free quote, no obligation.`;
     } else if (this.kind === 'region') {
       const c = REGIONS.find(x => x.slug === slug)![lang];
       this.name = c.name; this.title = c.title; this.sub = c.sub ?? ''; this.overview = c.intro;

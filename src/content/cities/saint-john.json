@@ -1,0 +1,135 @@
+{
+  "slug": "saint-john",
+  "province": "new-brunswick",
+  "region": null,
+  "published": true,
+  "near": [
+    "fredericton",
+    "moncton",
+    "halifax",
+    "charlottetown"
+  ],
+  "en": {
+    "name": "Saint John",
+    "blurb": "Uptown brick, wooden walk-ups on the West Side, family homes in Millidgeville and the Kennebecasis Valley: a matching service that puts Saint John, New Brunswick owners in touch with independent appraisers.",
+    "market": "Saint John is a port built on rock, and it rarely repeats itself from one block to the next. A merchant's townhouse, a three-storey wooden walk-up, a post-war bungalow and an industrial yard can all lie within a few minutes' drive. Families, small landlords and newcomers drawn by the architecture look at very different things in the same building. The first job is to decide which of them would really be bidding, then to find sales to that kind of buyer.",
+    "areas": [
+      "Uptown",
+      "South End",
+      "North End",
+      "Lower West Side",
+      "Millidgeville",
+      "Forest Hills",
+      "Champlain Heights",
+      "Lakewood",
+      "Red Head",
+      "Lorneville",
+      "Rothesay",
+      "Quispamsis",
+      "Grand Bay-Westfield"
+    ],
+    "areasText": "Uptown and the South End share a peninsula where streets run straight over steep ground. Across the harbour, the Lower West Side has close-set wooden houses, and the North End mixes modest rentals with some grand addresses on Douglas Avenue. Millidgeville, near the university and the regional hospital, is a residential hill beside the Kennebecasis. The East Side spreads through Forest Hills to Lakewood. Rothesay and Quispamsis are separate towns with a suburban market of their own.",
+    "types": [
+      {
+        "t": "Uptown brick townhouses",
+        "d": "Carved stone, bay windows and high ceilings survive behind many façades, sometimes with offices or flats inside. Masonry condition, heating bills, the number of recognized units and the quality of the restoration explain more than floor area does."
+      },
+      {
+        "t": "Three-storey wooden walk-ups",
+        "d": "One flat per level, a shared back stair and little parking: this is the classic Saint John rental. The appraiser reviews leases, heating arrangements, fire exits, sills and cladding, and notes any storey that is closed or unfit to rent."
+      },
+      {
+        "t": "Suburban family homes",
+        "d": "On the east side and in the valley towns, houses from the 1960s onward sell on layout, garage and yard. Ledge under the lawn, drainage, a private well or a short drive to the hospital may decide between two similar listings."
+      },
+      {
+        "t": "Port and industrial property",
+        "d": "Shipping, oil refining and pulp have shaped large parts of the waterfront and the east end. Yard strength, rail or berth access, contamination reports and leased ground are clarified early, because so few truly similar sales exist."
+      }
+    ],
+    "context": [
+      "The Great Fire of 1877 wiped out much of the central peninsula. What owners rebuilt, in brick and stone, is now protected in the Trinity Royal Heritage Conservation Area; portions of Orange Street and Douglas Avenue have heritage status as well. Work on a protected exterior needs a heritage permit, which makes proper repairs slower and often dearer. Sales inside the same areas show whether buyers accept that for the setting.",
+      "Two kinds of water are in play. On the Bay of Fundy side there are huge tides, fog and shoreline erosion. Upstream of the Reversing Falls, the river can rise for days: in 2018 and 2019 flooding touched Dominion Park, Randolph Island and Westfield Road. Higher ground has another issue, bedrock close to the surface, which complicates basements, drains and new services."
+    ],
+    "faq": [
+      {
+        "q": "The bank's form says St. John's instead of Saint John. Does the mistake matter?",
+        "a": "Yes, have it fixed. St. John's is the capital of Newfoundland and Labrador, in another province with another market. Write out Saint John, New Brunswick, with the postal code and property identifier, so that the right appraiser is matched and the lender's file agrees with the report."
+      },
+      {
+        "q": "The top flat of my South End building has been empty for years. How is that treated?",
+        "a": "It is not counted as if it were rented. The appraiser considers what it would take to bring it back into use, the rent it might then command and how buyers discount that effort. Estimates for stairs, wiring or roof repairs make the reasoning much firmer."
+      },
+      {
+        "q": "I spent a great deal restoring stonework on Germain Street. Will I get it all back in value?",
+        "a": "Not necessarily. Cost and market value are different measures, and good masonry often protects a building more than it raises the price. Keep the permits and invoices anyway: they show that a large expense is already behind the next owner, which an unrestored neighbour cannot claim."
+      },
+      {
+        "q": "My house near Westfield Road stayed dry, but the road was cut off. Is that relevant?",
+        "a": "It is. A dry basement and reliable access are separate matters, and buyers ask about both. Explain how long the route was closed and what alternative existed. Sales from the same side of the closure are more telling than a similar house on higher ground in Millidgeville."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Saint John",
+    "at": "à Saint John",
+    "blurb": "Brique du centre-ville, immeubles de bois du West Side, maisons familiales de Millidgeville et de la vallée de la Kennebecasis : un service de jumelage entre propriétaires de Saint John, au Nouveau-Brunswick, et évaluateurs indépendants.",
+    "market": "Saint John est un port bâti sur le roc, et la ville se répète rarement d’un pâté de maisons à l’autre. Maison de marchand, immeuble de bois à trois étages, bungalow d’après-guerre et cour industrielle se côtoient à quelques minutes de route. Familles, petits propriétaires bailleurs et nouveaux venus séduits par l’architecture ne voient pas le même bâtiment. Il faut d’abord établir lequel ferait vraiment une offre, puis trouver des ventes à ce type d’acheteur.",
+    "areas": [
+      "Centre-ville (Uptown)",
+      "South End",
+      "North End",
+      "Lower West Side",
+      "Millidgeville",
+      "Forest Hills",
+      "Champlain Heights",
+      "Lakewood",
+      "Red Head",
+      "Lorneville",
+      "Rothesay",
+      "Quispamsis",
+      "Grand Bay-Westfield"
+    ],
+    "areasText": "Le centre et le South End partagent une péninsule où les rues filent droit sur un sol escarpé. De l’autre côté du port, le Lower West Side aligne des maisons de bois serrées ; le North End mêle logements modestes et belles adresses de l’avenue Douglas. Millidgeville, près de l’université et de l’hôpital régional, est une colline résidentielle au bord de la Kennebecasis. L’est s’étend de Forest Hills à Lakewood. Rothesay et Quispamsis sont des villes distinctes, avec leur propre marché.",
+    "types": [
+      {
+        "t": "Maisons de ville en brique",
+        "d": "Pierre sculptée, fenêtres en baie et hauts plafonds subsistent derrière bien des façades, parfois avec des bureaux ou des logements. L’état de la maçonnerie, le chauffage, le nombre d’unités reconnues et la qualité de la restauration en disent plus que la superficie."
+      },
+      {
+        "t": "Immeubles de bois à trois étages",
+        "d": "Un logement par étage, un escalier arrière commun, peu de stationnement : voilà le locatif typique de Saint John. On examine les baux, le chauffage, les issues, les lisses et le revêtement, et on signale tout étage fermé ou impropre à la location."
+      },
+      {
+        "t": "Maisons familiales de banlieue",
+        "d": "Dans l’est et dans la vallée, les maisons bâties depuis les années 1960 se vendent pour leur plan, leur garage et leur cour. Roc sous la pelouse, drainage, puits privé ou proximité de l’hôpital peuvent trancher entre deux annonces semblables."
+      },
+      {
+        "t": "Propriétés portuaires et industrielles",
+        "d": "Navigation, raffinage et pâte à papier ont façonné une bonne part des rives et de l’est. Capacité de la cour, accès au rail ou au quai, études de contamination et terrain loué se clarifient tôt, car les ventes vraiment semblables sont rares."
+      }
+    ],
+    "context": [
+      "L’incendie de 1877 a rasé une bonne partie de la péninsule. Ce que les propriétaires ont rebâti en brique et en pierre est aujourd’hui protégé dans l’aire de conservation du patrimoine Trinity Royal ; des portions de la rue Orange et de l’avenue Douglas ont aussi un statut patrimonial. Les travaux sur un extérieur protégé exigent un permis de patrimoine, ce qui les rend plus lents et souvent plus coûteux. Les ventes de ces mêmes secteurs montrent si les acheteurs l’acceptent pour le décor.",
+      "Deux types d’eau entrent en jeu. Côté baie de Fundy, ce sont les marées géantes, le brouillard et l’érosion. En amont des chutes réversibles, le fleuve peut monter pendant des jours : en 2018 et en 2019, les crues ont touché Dominion Park, l’île Randolph et le chemin Westfield. Les hauteurs ont un autre souci, le roc à fleur de sol, qui complique sous-sols, drains et raccordements."
+    ],
+    "faq": [
+      {
+        "q": "Le formulaire de la banque indique St. John’s plutôt que Saint John. Est-ce grave?",
+        "a": "Oui, faites-le corriger. St. John’s est la capitale de Terre-Neuve-et-Labrador, une autre province et un autre marché. Écrivez Saint John, Nouveau-Brunswick, avec le code postal et le numéro d’identification de la propriété, pour que le jumelage soit juste et que le dossier du prêteur concorde avec le rapport."
+      },
+      {
+        "q": "Le logement du haut de mon immeuble du South End est vide depuis des années. Qu’en fait-on?",
+        "a": "Il n’est pas compté comme s’il était loué. L’évaluateur considère ce qu’il faudrait pour le remettre en état, le loyer possible ensuite et le rabais que cet effort justifie. Des soumissions pour l’escalier, l’électricité ou le toit rendent le raisonnement plus solide."
+      },
+      {
+        "q": "J’ai beaucoup dépensé pour restaurer la pierre rue Germain. Vais-je tout récupérer dans la valeur?",
+        "a": "Pas forcément. Le coût et la valeur marchande sont deux mesures différentes, et une bonne maçonnerie protège souvent l’immeuble plus qu’elle n’en hausse le prix. Gardez tout de même permis et factures : ils prouvent qu’une grosse dépense est réglée, ce qu’un voisin non restauré ne peut offrir."
+      },
+      {
+        "q": "Ma maison près du chemin Westfield est restée au sec, mais la route était coupée. Faut-il le dire?",
+        "a": "Oui. Un sous-sol sec et un accès fiable sont deux choses distinctes, toutes deux importantes. Précisez la durée de la fermeture et le détour possible. Des ventes du même côté de la coupure seront plus parlantes qu’une maison semblable sur les hauteurs de Millidgeville."
+      }
+    ]
+  }
+}

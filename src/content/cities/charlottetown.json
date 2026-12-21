@@ -1,0 +1,131 @@
+{
+  "slug": "charlottetown",
+  "province": "prince-edward-island",
+  "region": null,
+  "published": true,
+  "near": [
+    "moncton",
+    "halifax",
+    "saint-john",
+    "fredericton"
+  ],
+  "en": {
+    "name": "Charlottetown",
+    "blurb": "Old houses near the harbour, apartment buildings, shops and nearby acreages, from the 500 Lots to Sherwood, Winsloe, Stratford and Cornwall. Describe the property and we introduce you to an independent appraiser.",
+    "market": "Charlottetown plays the part of a much larger place: provincial capital, home of the national office of Veterans Affairs Canada, university town, hospital centre and cruise stop. That brings tenants and buyers from off-Island, yet the number of sales in any one category stays modest. For a three-unit house downtown there may be only a handful of recent matches. The skill lies in explaining why an older sale, or one from across the city, still says something useful.",
+    "areas": [
+      "Downtown (500 Lots)",
+      "Brighton",
+      "Spring Park",
+      "Parkdale",
+      "Sherwood",
+      "East Royalty",
+      "West Royalty",
+      "Hillsborough Park",
+      "Winsloe",
+      "Stratford",
+      "Cornwall"
+    ],
+    "areasText": "The 500 Lots are the colonial town plan, a compact grid of wood and brick between the harbour and Euston Street. Brighton, beside Victoria Park, has roomier houses under mature trees. Parkdale and Sherwood were communities of their own until 1995 and still feel that way. West Royalty combines shopping, apartments and newer streets; Winsloe and East Royalty keep open fields at the edge. Stratford, over the Hillsborough Bridge, and Cornwall, to the west, are separate towns.",
+    "types": [
+      {
+        "t": "Old houses in the 500 Lots",
+        "d": "Shingled fronts, narrow side yards and additions piled on additions make measuring slow work. The appraiser establishes how many units are recognized, where cars can park, how low the basement sits and whether an inn or office use can carry on."
+      },
+      {
+        "t": "Small apartment buildings",
+        "d": "Demand comes from UPEI and Holland College students, hospital staff and newcomers. Leases and expense records matter, as does a clear split between long-term rent and summer visitors' income, which seldom follow the same rules or last the same months."
+      },
+      {
+        "t": "Bungalows, semis and newer subdivisions",
+        "d": "Sherwood and the Royalties have plenty of practical single-level homes. Oil tank or heat pump, finished basement, paved drive and municipal sewer connection are ordinary details that become decisive when only a few sales are available."
+      },
+      {
+        "t": "Fields and shoreline at the city's edge",
+        "d": "A parcel may be a potato field, a future street or somebody's view. Zoning, road frontage, soil, shoreline setback and access to municipal services tell the appraiser which of those markets it belongs to today."
+      }
+    ],
+    "context": [
+      "The harbour is close to almost everything here. Low downtown blocks are exposed to storm surge, and post-tropical storm Fiona in September 2022 showed Islanders what wind and sea can do together. Outside the city, banks of soft red sandstone and clay can retreat noticeably after one bad season. Waterfront is thus measured twice: once for the pleasure of it, once for elevation, protection works and the distance left between the building and the edge.",
+      "Islanders drink groundwater, whether from the city's wellfields or from a well beside the house. Beyond the serviced area, a water test, including nitrates in farming districts, belongs with the septic information. In the old centre the question is heritage. Individual properties are designated, but the entire 500 Lot Area is not a protected district, and the subject has been debated for years. The status of the exact address has to be confirmed with the City, not assumed from a plaque next door."
+    ],
+    "faq": [
+      {
+        "q": "Is every old house in the 500 Lots a protected heritage property?",
+        "a": "No. Protection follows the designated property, not the whole grid, although new construction downtown can face design review. Ask the City for the status of your address and keep any heritage permits. The appraiser will look for sales with the same status and explain any that differ."
+      },
+      {
+        "q": "Almost nothing like my house sold this year. How can its value be supported?",
+        "a": "By widening the search in steps. An appraiser may go back further in time, look at Stratford or Cornwall, or use a different style of house with similar appeal, adjusting each one openly. In a small market, a sound explanation is worth more than a long list of weak matches."
+      },
+      {
+        "q": "I live in Alberta and inherited a house in Parkdale. Do I have to travel for the visit?",
+        "a": "No, provided somebody trustworthy can open the door and knows the place. Send the will or proof of your authority, the date of death, old photos and utility bills. A neighbour's recollection of when the roof or furnace was replaced can fill gaps in the paperwork."
+      },
+      {
+        "q": "Is my land in Winsloe valued as a farm field or as future house lots?",
+        "a": "It depends on what is legally and practically possible at the date of value. Zoning, sewer capacity, road access and actual demand are weighed. Hoping for a subdivision is not enough; an approved plan, or sales of similar land to builders, would change the analysis."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Charlottetown",
+    "at": "à Charlottetown",
+    "blurb": "Maisons anciennes près du port, immeubles à logements, commerces et terrains des environs, des 500 Lots à Sherwood, Winsloe, Stratford et Cornwall. Décrivez la propriété et nous vous présentons un évaluateur indépendant.",
+    "market": "Charlottetown joue un rôle plus grand que sa taille : capitale provinciale, siège national d’Anciens Combattants Canada, ville universitaire, centre hospitalier et escale de croisières. Locataires et acheteurs y arrivent de l’extérieur de l’Île, mais les ventes de chaque catégorie restent peu nombreuses. Pour une maison de trois logements au centre-ville, il n’y a parfois qu’une poignée de cas récents. Tout l’art est d’expliquer pourquoi une vente plus ancienne, ou d’un autre secteur, demeure utile.",
+    "areas": [
+      "Centre-ville (500 Lots)",
+      "Brighton",
+      "Spring Park",
+      "Parkdale",
+      "Sherwood",
+      "East Royalty",
+      "West Royalty",
+      "Hillsborough Park",
+      "Winsloe",
+      "Stratford",
+      "Cornwall"
+    ],
+    "areasText": "Les 500 Lots correspondent au plan de la ville coloniale, un quadrillage compact de bois et de brique entre le port et la rue Euston. Brighton, à côté du parc Victoria, a des maisons plus vastes sous de grands arbres. Parkdale et Sherwood, autonomes jusqu’en 1995, ont gardé leur propre caractère. West Royalty réunit magasins, appartements et rues récentes ; Winsloe et East Royalty conservent des champs. Stratford, au bout du pont Hillsborough, et Cornwall, à l’ouest, sont des villes distinctes.",
+    "types": [
+      {
+        "t": "Maisons anciennes des 500 Lots",
+        "d": "Bardeaux, cours latérales étroites et rallonges successives compliquent le mesurage. L’évaluateur établit le nombre de logements reconnus, les places de stationnement, la profondeur du sous-sol et la possibilité de maintenir un usage d’auberge ou de bureau."
+      },
+      {
+        "t": "Petits immeubles à logements",
+        "d": "La demande vient des étudiants de l’UPEI et du Collège Holland, du personnel hospitalier et des nouveaux arrivants. Baux et dépenses comptent, comme la séparation nette entre loyer à l’année et revenus d’été, rarement soumis aux mêmes règles."
+      },
+      {
+        "t": "Bungalows, jumelés et lotissements récents",
+        "d": "Sherwood et les secteurs Royalty ont beaucoup de maisons pratiques de plain-pied. Mazout ou thermopompe, sous-sol fini, allée pavée et raccordement à l’égout sont des détails qui deviennent décisifs quand les ventes sont rares."
+      },
+      {
+        "t": "Champs et rivages en bordure de la ville",
+        "d": "Une parcelle peut être un champ de pommes de terre, une future rue ou la vue de quelqu’un. Zonage, façade sur le chemin, sol, marge riveraine et accès aux services disent à quel marché elle appartient aujourd’hui."
+      }
+    ],
+    "context": [
+      "Ici, le port n’est jamais bien loin. Les rues basses du centre sont exposées aux ondes de tempête, et la tempête post-tropicale Fiona, en septembre 2022, a montré ce que peuvent le vent et la mer réunis. Hors de la ville, les berges de grès rouge tendre et d’argile reculent parfois nettement après une seule mauvaise saison. Le bord de l’eau se mesure donc deux fois : pour son agrément, puis pour l’altitude, les ouvrages de protection et la distance qui reste avant le talus.",
+      "Les Insulaires boivent de l’eau souterraine, qu’elle vienne des champs de captage de la Ville ou d’un puits près de la maison. Hors du secteur desservi, une analyse d’eau, nitrates compris en zone agricole, accompagne les renseignements sur la fosse septique. Dans le vieux centre, la question est patrimoniale : des propriétés sont désignées une à une, mais l’ensemble des 500 Lots n’est pas un secteur protégé, et le sujet fait débat depuis des années. Le statut de l’adresse se confirme auprès de la Ville."
+    ],
+    "faq": [
+      {
+        "q": "Toutes les vieilles maisons des 500 Lots sont-elles protégées?",
+        "a": "Non. La protection suit la propriété désignée et non tout le quadrillage, même si une construction neuve au centre-ville peut passer par un examen de conception. Demandez à la Ville le statut de votre adresse et gardez vos permis. L’évaluateur cherchera des ventes de même statut et expliquera les autres."
+      },
+      {
+        "q": "Presque rien de semblable à ma maison ne s’est vendu cette année. Comment appuyer sa valeur?",
+        "a": "En élargissant la recherche par étapes. L’évaluateur peut remonter dans le temps, regarder Stratford ou Cornwall, ou retenir un autre style de maison d’attrait comparable, en montrant chaque ajustement. Une bonne explication vaut mieux qu’une longue liste de comparables faibles."
+      },
+      {
+        "q": "Je vis en Alberta et j’ai hérité d’une maison à Parkdale. Dois-je me déplacer pour la visite?",
+        "a": "Non, si une personne de confiance peut ouvrir et connaît les lieux. Envoyez le testament ou la preuve de votre mandat, la date du décès, d’anciennes photos et les factures de services. Un voisin qui se rappelle l’année du toit peut combler les trous du dossier."
+      },
+      {
+        "q": "Mon terrain à Winsloe est-il évalué comme un champ ou comme de futurs lots à bâtir?",
+        "a": "Tout dépend de ce qui est légalement et concrètement possible à la date de la valeur. On pèse le zonage, la capacité des égouts, l’accès au chemin et la demande réelle. Espérer un lotissement ne suffit pas ; un plan approuvé, ou des ventes de terrains semblables à des constructeurs, changerait l’analyse."
+      }
+    ]
+  }
+}

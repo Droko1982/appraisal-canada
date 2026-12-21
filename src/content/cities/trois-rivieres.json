@@ -1,0 +1,135 @@
+{
+  "slug": "trois-rivieres",
+  "province": "quebec",
+  "region": null,
+  "published": true,
+  "near": [
+    "quebec-city",
+    "levis",
+    "longueuil",
+    "sherbrooke",
+    "laval",
+    "montreal"
+  ],
+  "en": {
+    "name": "Trois-Rivières",
+    "blurb": "From the old streets by the St. Lawrence to Cap-de-la-Madeleine and Pointe-du-Lac: we introduce you to an independent appraiser for a house, plex, student rental or commercial building.",
+    "market": "In Trois-Rivières one question comes up before the neighbourhood does: what is known about the concrete in the foundation? Pyrrhotite, a mineral found in some aggregates, has damaged thousands of buildings in the region, mostly built between the late 1990s and 2008. For houses of that period, a laboratory result or proof of replacement can matter more than the kitchen. The rest of the stock is mixed: post-war bungalows, working-class plexes, condos near the river and hobby farms on the outskirts.",
+    "areas": [
+      "Downtown",
+      "Sainte-Cécile",
+      "Saint-Philippe",
+      "Normanville",
+      "Les Vieilles-Forges",
+      "Trois-Rivières-Ouest",
+      "Cap-de-la-Madeleine",
+      "Sainte-Marthe-du-Cap",
+      "Saint-Louis-de-France",
+      "Pointe-du-Lac",
+      "Bécancour",
+      "Shawinigan"
+    ],
+    "areasText": "Six municipalities merged in 2002, and each has kept its own feel. Next to downtown, Sainte-Cécile and Saint-Philippe grew up as workers' districts of stacked flats. Trois-Rivières-Ouest was largely built for the car, with detached houses, semis and big-box retail. East of the Saint-Maurice, the Cap has its own main streets and loyal buyers. Pointe-du-Lac, Sainte-Marthe and Saint-Louis-de-France lean toward the countryside, while Bécancour lies across the Laviolette Bridge.",
+    "types": [
+      {
+        "t": "Houses from the pyrrhotite years",
+        "d": "Pour date, visible cracking, the laboratory report and any invoices for a replaced foundation go into the file. A house tested clean, a repaired one and one never analysed are not interchangeable comparables, even on the same street."
+      },
+      {
+        "t": "Workers' plexes",
+        "d": "Around Sainte-Cécile and in the older part of the Cap, duplexes and triplexes sit close to the sidewalk. Rents written in the leases, who pays for heating, rear galleries, wiring and any vacant flat steer the choice between sales and income evidence."
+      },
+      {
+        "t": "Student rentals near UQTR",
+        "d": "Some houses near the university are let by the room. The appraiser separates furniture and services from the rent itself, checks how many rooms are permitted, and asks whether a family would buy the place too."
+      },
+      {
+        "t": "Industrial and port-side property",
+        "d": "Pulp and paper left large sites and heavy buildings behind. Ceiling height, truck or rail access, environmental studies and the cost of adapting a specialized plant to another use all come before the price per square foot."
+      }
+    ],
+    "context": [
+      "Fire destroyed most of the old town in 1908. The few French-regime buildings that survived, notably along rue des Ursulines, stand in a heritage site declared by the province, where exterior work is controlled. Neighbouring blocks were rebuilt in the brick of the following years. Within two corners you change century, material and constraints, so the nearest sale is not necessarily the most similar one.",
+      "The Saint-Maurice meets the St. Lawrence in the middle of the city, and Lake Saint-Pierre opens in front of Pointe-du-Lac. Spring floods in 2017 and 2019 reminded riverside owners that a small change in ground level counts, so flood mapping is checked for lots near the water. Away from the shore, the university, the regional hospital and the port bring in tenants and transferred workers, which supports demand for rentals on quite ordinary streets."
+    ],
+    "faq": [
+      {
+        "q": "My 2004 house was never tested for pyrrhotite. Can it still be appraised?",
+        "a": "Yes, but the report will say that no test was available, because local buyers and lenders ask. The appraiser does not analyse concrete; a laboratory does. If you hold a certificate, attach it. If not, ask your lender whether one is required before the visit."
+      },
+      {
+        "q": "The foundation has been completely replaced. Is the house now worth as much as an unaffected one?",
+        "a": "That cannot be assumed either way. The appraiser looks for resales of repaired homes and at what their buyers paid. An engineer's report, the contractor's warranty, site photos and proof that the drains, landscaping and basement were redone all help support the comparison."
+      },
+      {
+        "q": "Our parents left a duplex in Sainte-Cécile. Must both flats be visited for the estate?",
+        "a": "Ideally, yes, since one may have been renovated and the other untouched for decades. Give the tenant proper notice and gather the leases. If a flat cannot be opened, the appraiser states what was assumed about it and values the building as of the date of death."
+      },
+      {
+        "q": "Would a sale in Shawinigan help value a house in the Cap?",
+        "a": "Only as a last resort. Shawinigan has its own employers and price levels, and Bécancour is across a bridge. For a common bungalow, the Cap and Trois-Rivières-Ouest normally supply enough evidence. For a large workshop or a farm, a wider regional search makes sense."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Trois-Rivières",
+    "at": "à Trois-Rivières",
+    "blurb": "Des vieilles rues au bord du fleuve jusqu’au Cap-de-la-Madeleine et à Pointe-du-Lac : nous vous présentons un évaluateur indépendant pour une maison, un plex, un logement étudiant ou un immeuble commercial.",
+    "market": "À Trois-Rivières, une question passe avant celle du quartier : que sait-on du béton de la fondation? La pyrrhotite, un minéral présent dans certains granulats, a endommagé des milliers de bâtiments de la région, surtout construits entre la fin des années 1990 et 2008. Pour une maison de cette époque, un résultat de laboratoire ou une preuve de remplacement compte parfois plus que la cuisine. Le reste du parc est varié : bungalows d’après-guerre, plex ouvriers, condos près du fleuve et fermettes en périphérie.",
+    "areas": [
+      "Centre-ville",
+      "Sainte-Cécile",
+      "Saint-Philippe",
+      "Normanville",
+      "Les Vieilles-Forges",
+      "Trois-Rivières-Ouest",
+      "Cap-de-la-Madeleine",
+      "Sainte-Marthe-du-Cap",
+      "Saint-Louis-de-France",
+      "Pointe-du-Lac",
+      "Bécancour",
+      "Shawinigan"
+    ],
+    "areasText": "Six municipalités ont fusionné en 2002, et chacune a gardé son caractère. Près du centre, Sainte-Cécile et Saint-Philippe sont d’anciens quartiers ouvriers aux logements superposés. Trois-Rivières-Ouest s’est surtout bâtie pour l’auto : unifamiliales, jumelés et grandes surfaces. À l’est du Saint-Maurice, le Cap a ses propres artères et ses acheteurs fidèles. Pointe-du-Lac, Sainte-Marthe et Saint-Louis-de-France tirent vers la campagne ; Bécancour se trouve de l’autre côté du pont Laviolette.",
+    "types": [
+      {
+        "t": "Maisons des années pyrrhotite",
+        "d": "Date de coulage, fissures visibles, rapport de laboratoire et factures de remplacement du solage sont versés au dossier. Une maison déclarée saine, une maison réparée et une maison jamais analysée ne sont pas interchangeables, même dans la même rue."
+      },
+      {
+        "t": "Plex ouvriers",
+        "d": "À Sainte-Cécile et dans le vieux Cap, duplex et triplex s’élèvent près du trottoir. Loyers inscrits aux baux, chauffage inclus ou non, galeries arrière, filage électrique et logement vacant orientent le choix entre les ventes et l’analyse du revenu."
+      },
+      {
+        "t": "Logements étudiants près de l’UQTR",
+        "d": "Autour de l’université, certaines maisons se louent à la chambre. L’évaluateur distingue le loyer des meubles et des services, vérifie le nombre de chambres permis et se demande si une famille achèterait aussi la propriété."
+      },
+      {
+        "t": "Immeubles industriels et portuaires",
+        "d": "Les pâtes et papiers ont laissé de vastes terrains et des bâtiments massifs. Hauteur libre, accès aux camions ou au rail, études environnementales et coût d’adaptation d’une usine spécialisée passent avant le prix au pied carré."
+      }
+    ],
+    "context": [
+      "Un incendie a détruit la majeure partie de la vieille ville en 1908. Les rares bâtiments du Régime français qui ont survécu, notamment rue des Ursulines, se trouvent dans un site patrimonial déclaré par Québec, où les travaux extérieurs sont encadrés. Les pâtés de maisons voisins ont été rebâtis en brique dans les années suivantes. En deux coins de rue, on change de siècle, de matériaux et de contraintes : la vente la plus proche n’est pas forcément la plus semblable.",
+      "Le Saint-Maurice rejoint le fleuve en pleine ville, et le lac Saint-Pierre s’ouvre devant Pointe-du-Lac. Les crues de 2017 et de 2019 ont rappelé aux riverains qu’une faible différence de niveau compte ; près de l’eau, on consulte donc la cartographie des zones inondables. Loin des berges, l’université, l’hôpital régional et le port attirent des locataires et des travailleurs mutés, ce qui soutient la demande locative jusque dans des rues bien ordinaires."
+    ],
+    "faq": [
+      {
+        "q": "Ma maison de 2004 n’a jamais été testée pour la pyrrhotite. Peut-on l’évaluer quand même?",
+        "a": "Oui, mais le rapport précisera qu’aucun test n’était disponible, car les acheteurs et les prêteurs d’ici posent la question. L’évaluateur n’analyse pas le béton ; c’est le rôle d’un laboratoire. Joignez votre certificat si vous en avez un. Sinon, demandez au prêteur s’il en exige un avant la visite."
+      },
+      {
+        "q": "Le solage a été refait au complet. La maison vaut-elle autant qu’une maison saine?",
+        "a": "On ne peut le présumer ni dans un sens ni dans l’autre. L’évaluateur cherche des reventes de maisons réparées et regarde ce que les acheteurs ont payé. Rapport d’ingénieur, garantie de l’entrepreneur, photos du chantier et preuve que le drain, le terrassement et le sous-sol ont été refaits appuient la comparaison."
+      },
+      {
+        "q": "Nos parents ont laissé un duplex à Sainte-Cécile. Faut-il visiter les deux logements pour la succession?",
+        "a": "Idéalement, oui : l’un a pu être rénové et l’autre, rester intact depuis des décennies. Avisez le locataire dans les règles et rassemblez les baux. Si un logement reste fermé, l’évaluateur énonce l’hypothèse retenue et établit la valeur de l’immeuble à la date du décès."
+      },
+      {
+        "q": "Une vente à Shawinigan peut-elle servir pour une maison du Cap?",
+        "a": "En dernier recours seulement. Shawinigan a ses employeurs et ses niveaux de prix, et Bécancour est au bout d’un pont. Pour un bungalow courant, le Cap et Trois-Rivières-Ouest fournissent normalement assez de ventes. Pour un grand atelier ou une ferme, une recherche régionale se défend."
+      }
+    ]
+  }
+}

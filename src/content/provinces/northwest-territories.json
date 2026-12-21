@@ -1,0 +1,28 @@
+{
+  "slug": "northwest-territories",
+  "slugFr": "territoires-du-nord-ouest",
+  "en": {
+    "name": "Northwest Territories",
+    "at": "in the Northwest Territories",
+    "intro": "Yellowknife holds most of the market, and land tenure, foundations and services matter as much as floor area. Start with your city.",
+    "note": "In the Northwest Territories, assessed values are set in a general assessment tied to a base year, and between two general assessments the value of land and improvements used for taxation stays at the last figure. Yellowknife runs its own assessment and taxation. A notice can therefore lag the market by several years. When a file calls for a value on a specific day, an appraiser studies the property, the tenure of the land and the sales available around that date."
+  },
+  "fr": {
+    "name": "Territoires du Nord-Ouest",
+    "at": "aux Territoires du Nord-Ouest",
+    "intro": "Yellowknife concentre l’essentiel du marché, et le régime foncier, les fondations et les services comptent autant que la superficie. Commencez par votre ville.",
+    "note": "Aux Territoires du Nord-Ouest, les valeurs sont fixées lors d’une évaluation générale liée à une année de base. Entre deux évaluations générales, la valeur du terrain et des améliorations retenue pour l’impôt reste au dernier montant établi. Yellowknife gère sa propre évaluation et ses propres impôts. L’avis peut donc accuser plusieurs années de retard sur le marché. Lorsqu’un dossier exige une valeur à une date précise, l’évaluateur étudie la propriété, le régime foncier et les ventes disponibles autour de cette date."
+  },
+  "sources": [
+    {
+      "en": "Government of the Northwest Territories, property assessment and taxation",
+      "fr": "Gouvernement des Territoires du Nord-Ouest, évaluation et impôt fonciers (en anglais)",
+      "url": "https://www.maca.gov.nt.ca/en/services/property-assessment-and-taxation"
+    },
+    {
+      "en": "City of Yellowknife, property taxes FAQ",
+      "fr": "Ville de Yellowknife, questions sur l’impôt foncier (en anglais)",
+      "url": "https://www.yellowknife.ca/property-taxes-and-assessment/property-taxes-faq"
+    }
+  ]
+}
