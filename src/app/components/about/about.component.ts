@@ -53,7 +53,7 @@ const COPY: { en: Copy; fr: Copy } = {
       { h: 'Who the appraisers are', p: [
         'They are independent professionals designated by the Appraisal Institute of Canada (AIC): AACI for all types of property, CRA for residential property. They are not our employees. You can ask for the name and designation of your appraiser before you accept a quote, and check it with the Institute.'] },
       { h: 'How we are paid', p: [
-        'Asking for a quote is free and does not commit you to anything. When an appraiser from the network completes a job we referred, the appraiser pays us a referral fee. The terms are published on our page for appraisers.'] },
+        'Asking for a quote is free and does not commit you to anything. When an appraiser from the network completes a job we referred, the appraiser pays us a referral fee. Members of the Ordre des évaluateurs agréés du Québec (OEAQ) do not pay this fee. The terms are published on our page for appraisers.'] },
     ],
     faq: [
       { q: 'Is Appraisal Canada an appraisal firm?', a: 'No. We are a matching service. The appraisal is done, signed and backed by an independent appraiser designated by the Appraisal Institute of Canada.' },
@@ -75,7 +75,7 @@ const COPY: { en: Copy; fr: Copy } = {
       { h: 'Qui sont les évaluateurs', p: [
         'Ce sont des professionnels indépendants désignés par l’Institut canadien des évaluateurs (ICE) : AACI pour tous les types de biens, CRA pour les propriétés résidentielles. Ils ne sont pas nos employés. Vous pouvez demander le nom et la désignation de votre évaluateur avant d’accepter une soumission, puis les vérifier auprès de l’Institut.'] },
       { h: 'Comment nous sommes rémunérés', p: [
-        'La demande de soumission est gratuite et ne vous engage à rien. Lorsqu’un évaluateur du réseau réalise un mandat que nous lui avons confié, c’est lui qui nous verse des frais de référence. Les conditions sont publiées sur notre page destinée aux évaluateurs.'] },
+        'La demande de soumission est gratuite et ne vous engage à rien. Lorsqu’un évaluateur du réseau réalise un mandat que nous lui avons confié, c’est lui qui nous verse des frais de référence. Les membres de l’Ordre des évaluateurs agréés du Québec (OEAQ) ne versent pas ces frais. Les conditions sont publiées sur notre page destinée aux évaluateurs.'] },
     ],
     faq: [
       { q: 'Appraisal Canada est-elle une firme d’évaluation?', a: 'Non. Nous sommes un service de mise en relation. L’évaluation est réalisée et signée par un évaluateur indépendant désigné par l’Institut canadien des évaluateurs, qui en assume la responsabilité.' },
