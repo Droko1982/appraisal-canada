@@ -22,8 +22,6 @@ Everything editable is in `src/content/` (one JSON file per page, both languages
 
 The URL decides the language (`src/app/services/paths.ts`). A new section must also be added to `scripts/lib.mjs`.
 
-`CONTENT-TODO.md` lists what the owner has to confirm; `content-plan.md` is the editorial plan.
-
 ## Deploy
 
 Copy `dist/quote_appraisal/browser/` onto the `gh-pages` branch, keeping `CNAME` and `.nojekyll`. `firebase.json` is a leftover: never run `firebase deploy`.

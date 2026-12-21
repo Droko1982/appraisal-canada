@@ -1,14 +1,16 @@
 {
   "slug": "metro-vancouver",
-  "published": false,
+  "published": true,
   "en": {
     "name": "Metro Vancouver",
     "title": "Real Estate Appraisal in Metro Vancouver",
-    "intro": "Metro Vancouver is one housing market made of very different submarkets: Vancouver's condos, character homes and new multiplexes, Burnaby's SkyTrain town centres, Richmond's delta farmland and No. 3 Road towers, and Surrey's fast-growing City Centre alongside South Surrey acreages. Strata bylaws and depreciation reports, presale completions, secondary suites, laneway homes and Agricultural Land Reserve parcels each call for their own approach. Purchase and refinance appraisals, presale completion files, estate and divorce valuations and capital gains reporting make up most of the work."
+    "intro": "Metro Vancouver is one housing market made of very different submarkets: Vancouver's condos, character homes and new multiplexes, Burnaby's SkyTrain town centres, Richmond's delta farmland and No. 3 Road towers, and Surrey's City Centre alongside South Surrey acreages. Strata bylaws and depreciation reports, presale completions, secondary suites, laneway homes and Agricultural Land Reserve parcels each call for their own approach.",
+    "sub": "Vancouver, Burnaby, Richmond and Surrey: one housing market, several very different submarkets."
   },
   "fr": {
     "name": "Grand Vancouver",
     "title": "Évaluation immobilière dans le Grand Vancouver",
-    "intro": "Le Grand Vancouver forme un seul marché du logement composé de sous-marchés très différents : condos, maisons de caractère et nouveaux multiplex à Vancouver, centres urbains le long du SkyTrain à Burnaby, terres agricoles du delta et tours du chemin No. 3 à Richmond, et centre-ville en forte croissance de Surrey à côté des grands terrains de South Surrey. Règlements de copropriété (strata) et études de fonds de prévoyance, livraisons de préventes, logements accessoires, maisons de ruelle et parcelles de la réserve agricole (ALR) exigent chacun leur propre approche. Évaluations d'achat et de refinancement, livraisons de préventes, successions, divorces et déclarations de gain en capital constituent l'essentiel du travail."
+    "intro": "Le Grand Vancouver forme un seul marché du logement composé de sous-marchés très différents : condos, maisons de caractère et nouveaux multiplex à Vancouver, centres urbains le long du SkyTrain à Burnaby, terres agricoles du delta et tours du chemin No. 3 à Richmond, et centre-ville de Surrey à côté des grands terrains de South Surrey. Règlements de copropriété (strata) et études de fonds de prévoyance, livraisons de préventes, logements accessoires, maisons de ruelle et parcelles de la réserve agricole (ALR) exigent chacun leur propre approche.",
+    "sub": "Vancouver, Burnaby, Richmond et Surrey : un seul marché, des sous-marchés très différents."
   }
 }

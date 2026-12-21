@@ -1,14 +1,16 @@
 {
   "slug": "simcoe",
-  "published": false,
+  "published": true,
   "en": {
     "name": "Simcoe County",
     "title": "Real Estate Appraisal in Simcoe County",
-    "intro": "Simcoe County wraps Lake Simcoe's western shore and runs north to Georgian Bay. Barrie and Orillia anchor it; Innisfil and Bradford West Gwillimbury take in commuters coming up Highway 400; New Tecumseth and Essa mix farmland with growing towns like Alliston and Angus; and Wasaga Beach's long freshwater shoreline gives way to the ski hills and orchards of The Blue Mountains, just over the line in Grey County. Four-season and seasonal waterfront, recreational chalets, Holland Marsh market gardens, and rural homes on well and septic make valuation work here unusually varied — as do retirees converting cottages into year-round homes."
+    "intro": "Simcoe County wraps Lake Simcoe's western shore and runs north to Georgian Bay. Barrie and Orillia anchor it; Innisfil and Bradford West Gwillimbury take in commuters coming up Highway 400; New Tecumseth and Essa mix farmland with growing towns like Alliston and Angus; and Wasaga Beach's long freshwater shoreline leads west to Collingwood, its harbour and the foot of the escarpment. Four-season and seasonal waterfront, recreational chalets, Holland Marsh market gardens, and rural homes on well and septic make valuation work here unusually varied — as do retirees converting cottages into year-round homes.",
+    "sub": "Barrie, Orillia, Collingwood and the towns between Lake Simcoe and Georgian Bay."
   },
   "fr": {
     "name": "Comté de Simcoe",
     "title": "Évaluation immobilière dans le comté de Simcoe",
-    "intro": "Le comté de Simcoe entoure la rive ouest du lac Simcoe et monte jusqu'à la baie Georgienne. Barrie et Orillia en sont les pôles; Innisfil et Bradford West Gwillimbury accueillent les navetteurs qui remontent l'autoroute 400; New Tecumseth et Essa mêlent terres agricoles et villes en croissance comme Alliston et Angus; et la longue plage d'eau douce de Wasaga Beach cède la place aux pentes de ski et aux vergers de The Blue Mountains, juste de l'autre côté de la limite, dans le comté de Grey. Propriétés riveraines saisonnières ou quatre saisons, chalets de villégiature, jardins maraîchers du Holland Marsh et maisons rurales sur puits et fosse septique rendent les évaluations très variées — tout comme les retraités qui transforment leur chalet en résidence principale."
+    "intro": "Le comté de Simcoe entoure la rive ouest du lac Simcoe et monte jusqu’à la baie Georgienne. Barrie et Orillia en sont les pôles; Innisfil et Bradford West Gwillimbury accueillent les navetteurs qui remontent l’autoroute 400; New Tecumseth et Essa mêlent terres agricoles et villes en croissance comme Alliston et Angus; et la longue plage d’eau douce de Wasaga Beach mène vers l’ouest à Collingwood, à son port et au pied de l’escarpement. Propriétés riveraines saisonnières ou quatre saisons, chalets de villégiature, jardins maraîchers du Holland Marsh et maisons rurales sur puits et fosse septique rendent les évaluations très variées — tout comme les retraités qui transforment leur chalet en résidence principale.",
+    "sub": "Barrie, Orillia, Collingwood et les villes entre le lac Simcoe et la baie Georgienne."
   }
 }

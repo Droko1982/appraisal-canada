@@ -1,0 +1,133 @@
+{
+  "slug": "abbotsford",
+  "province": "british-columbia",
+  "region": null,
+  "published": true,
+  "near": [
+    "surrey",
+    "burnaby",
+    "richmond-bc",
+    "vancouver"
+  ],
+  "en": {
+    "name": "Abbotsford",
+    "blurb": "From Clearbrook apartments and Historic Downtown to Eagle Mountain, Auguston and the farms of Sumas and Matsqui Prairie, we match Abbotsford owners with independent appraisers for homes, farmland and industrial property.",
+    "market": "Few Canadian cities put so much farmland inside their limits. Berry fields, barns and greenhouses surround an urban core that climbs from flat streets in Clearbrook to view lots on the slopes of Sumas Mountain. A house with a suite on McCallum Road and a poultry farm on the prairie are a short drive apart, yet they share almost no evidence. The first job in any assignment is deciding which of those markets the property belongs to.",
+    "areas": [
+      "Historic Downtown",
+      "Clearbrook",
+      "Townline Hill",
+      "Eagle Mountain",
+      "Auguston",
+      "McMillan",
+      "Sumas Mountain",
+      "Sumas Prairie",
+      "Matsqui Village",
+      "Mt. Lehman",
+      "Bradner",
+      "Aberdeen"
+    ],
+    "areasText": "Clearbrook holds many low-rise strata buildings, several restricted by age, beside older ranchers. Townline Hill is newer, with houses often planned around a legal suite. Eagle Mountain and Auguston trade on views, trails and newer construction, but steep lots and retaining walls need a close look. Historic Downtown mixes character houses, shops and small apartment buildings. Bradner and Mt. Lehman are rural, where the parcel usually tells more than the house does.",
+    "types": [
+      {
+        "t": "Houses with suites",
+        "d": "Rental suites are part of many purchase decisions here. The appraiser confirms whether the suite is authorized, how it is accessed and metered, and compares it with sales of houses that had similar income, not with every detached home nearby."
+      },
+      {
+        "t": "Farms and rural acreages",
+        "d": "Soil, drainage, irrigation, outbuildings and supply-managed quota all come up. Quota is not real estate and is dealt with separately. Land in the Agricultural Land Reserve is valued for uses the reserve permits, not for a subdivision that might never be approved."
+      },
+      {
+        "t": "Strata apartments and townhouses",
+        "d": "Age of the building, depreciation report, roof and envelope repairs and contingency fund carry real weight. Two apartments with equal floor area can part ways once a special levy or an age restriction enters the picture."
+      },
+      {
+        "t": "Industrial and airport-area property",
+        "d": "Warehouses, shops and yards near the airport and Highway 1 are measured by clear height, loading, yard space and lease terms. Food processing buildings contain specialized fixtures that many other users would not pay for."
+      }
+    ],
+    "context": [
+      "Sumas Prairie was once a lake. It was drained in the 1920s and is kept dry by dykes and the Barrowtown pump station. In November 2021 a severe flood covered much of it. For property there, an appraiser asks what was damaged, what was repaired, with which permits, and how buyers have responded since. Elsewhere in the city, water has little to do with value, so one adjustment should never be spread across the whole map.",
+      "The present municipality was formed in 1995, when Abbotsford and Matsqui joined. Two former town centres explain the scattered pattern of older housing, and why a short distance can move a comparable from one planning history to another. The university campus, the hospital and the airport support rental demand in different pockets. Proximity to the United States border and to the freeway matters more for industrial land than for a cul-de-sac on the hillside."
+    ],
+    "faq": [
+      {
+        "q": "Our farm includes a dairy quota. Is it in the appraised value?",
+        "a": "A real estate appraisal covers land and buildings. Quota, livestock and movable equipment are separate assets and may need another specialist. Tell the appraiser what the lender or accountant expects, so the report states clearly what is included and what is not."
+      },
+      {
+        "q": "Our house on the prairie was flooded and rebuilt. How is that handled?",
+        "a": "Openly. Gather permits, contractor invoices, photos and any engineering or moisture reports. The appraiser describes the event and the repairs, then looks at how buyers have treated other rebuilt homes in the same area, without assuming a fixed penalty."
+      },
+      {
+        "q": "Does a view on Sumas Mountain always add value?",
+        "a": "Buyers often pay for one, though the premium depends on whether the outlook is protected, how usable the yard is and how steep the drive becomes in winter. A cheaper lot with a flat garden may suit more families than a dramatic one."
+      },
+      {
+        "q": "We hope the land will leave the ALR someday. Can that count?",
+        "a": "Hope alone is not evidence. The appraiser considers what the law allows on the effective date and whether change is reasonably probable. Unless there is solid documentation, the property is valued under its current agricultural status."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Abbotsford",
+    "at": "à Abbotsford",
+    "blurb": "Des appartements de Clearbrook et du centre-ville historique à Eagle Mountain, Auguston et aux fermes des prairies Sumas et Matsqui, nous mettons les propriétaires d’Abbotsford en relation avec des évaluateurs indépendants pour maisons, terres agricoles et immeubles industriels.",
+    "market": "Peu de villes canadiennes comptent autant de terres agricoles à l’intérieur de leurs limites. Champs de petits fruits, bâtiments d’élevage et serres entourent un noyau urbain qui grimpe des rues plates de Clearbrook aux terrains avec vue du mont Sumas. Une maison avec logement sur le chemin McCallum et une ferme avicole de la prairie sont à quelques minutes l’une de l’autre, mais presque aucune vente ne sert aux deux. Tout mandat commence donc par une question : à quel marché appartient la propriété?",
+    "areas": [
+      "Centre-ville historique",
+      "Clearbrook",
+      "Townline Hill",
+      "Eagle Mountain",
+      "Auguston",
+      "McMillan",
+      "Mont Sumas",
+      "Prairie Sumas",
+      "Matsqui Village",
+      "Mt. Lehman",
+      "Bradner",
+      "Aberdeen"
+    ],
+    "areasText": "Clearbrook réunit de nombreux petits immeubles en copropriété (strata), parfois réservés à un groupe d’âge, et des maisons de plain-pied plus anciennes. Townline Hill est plus récent, avec des maisons souvent conçues autour d’un logement autorisé. Eagle Mountain et Auguston misent sur la vue, les sentiers et la construction récente, mais les pentes et les murs de soutènement méritent un examen attentif. Le centre historique mêle maisons de caractère, commerces et petits immeubles. À Bradner et à Mt. Lehman, le terrain en dit souvent plus que la maison.",
+    "types": [
+      {
+        "t": "Maisons avec logement",
+        "d": "Le logement locatif entre dans bien des décisions d’achat. L’évaluateur vérifie s’il est autorisé, son accès et ses compteurs, puis le compare à des maisons vendues avec un revenu semblable, et non à toutes les maisons individuelles du voisinage."
+      },
+      {
+        "t": "Fermes et grands terrains ruraux",
+        "d": "Sol, drainage, irrigation, bâtiments et quotas de production entrent en jeu. Le quota n’est pas un bien immobilier et se traite à part. Une terre de la réserve agricole (ALR) est évaluée selon les usages permis, pas selon un lotissement qui ne sera peut-être jamais approuvé."
+      },
+      {
+        "t": "Appartements et maisons de ville en strata",
+        "d": "L’âge de l’immeuble, le rapport d’amortissement, les travaux de toiture et d’enveloppe et le fonds de prévoyance pèsent lourd. Deux appartements de même superficie s’éloignent dès qu’une cotisation spéciale ou une limite d’âge s’ajoute."
+      },
+      {
+        "t": "Industriel et secteur de l’aéroport",
+        "d": "Entrepôts, ateliers et cours près de l’aéroport et de la route 1 se mesurent à la hauteur libre, aux quais, à l’espace extérieur et aux baux. Les usines alimentaires contiennent des installations que bien d’autres occupants ne paieraient pas."
+      }
+    ],
+    "context": [
+      "La prairie Sumas était autrefois un lac. Asséchée dans les années 1920, elle dépend de digues et de la station de pompage Barrowtown. En novembre 2021, une grave inondation en a recouvert une bonne partie. L’évaluateur y demande ce qui a été endommagé, ce qui a été réparé, avec quels permis, et comment les acheteurs ont réagi depuis. Ailleurs en ville, l’eau joue un rôle mineur : on ne peut pas appliquer un même ajustement à toute la carte.",
+      "La municipalité actuelle est née en 1995 de la fusion d’Abbotsford et de Matsqui. Ces deux anciens centres expliquent la répartition éparse des vieux quartiers, et pourquoi quelques rues suffisent parfois pour changer d’histoire urbanistique. Le campus universitaire, l’hôpital et l’aéroport soutiennent la demande locative à des endroits différents. La proximité de la frontière américaine et de l’autoroute compte beaucoup pour un terrain industriel, bien moins pour une impasse à flanc de colline."
+    ],
+    "faq": [
+      {
+        "q": "Notre ferme possède un quota laitier. Est-il compris dans la valeur?",
+        "a": "Une évaluation immobilière porte sur le terrain et les bâtiments. Le quota, le troupeau et l’équipement mobile sont des actifs distincts, qui peuvent exiger un autre spécialiste. Précisez les attentes du prêteur ou du comptable pour que le rapport indique clairement ce qu’il comprend."
+      },
+      {
+        "q": "Notre maison de la prairie a été inondée, puis reconstruite. Comment en tient-on compte?",
+        "a": "En toute transparence. Réunissez permis, factures, photos et rapports d’ingénieur ou d’humidité. L’évaluateur décrit l’événement et les travaux, puis observe comment le marché a traité d’autres maisons reconstruites du même secteur, sans présumer d’une pénalité fixe."
+      },
+      {
+        "q": "Une vue sur le mont Sumas ajoute-t-elle toujours de la valeur?",
+        "a": "Les acheteurs paient souvent pour l’obtenir, mais la prime dépend de la protection de la vue, de l’utilité de la cour et de la pente de l’entrée en hiver. Un lot moins spectaculaire, avec un jardin plat, convient parfois à plus de familles."
+      },
+      {
+        "q": "Nous espérons que la terre sortira un jour de la réserve agricole. Est-ce pris en compte?",
+        "a": "Un espoir n’est pas une preuve. L’évaluateur retient ce que la loi permet à la date de référence et vérifie si un changement est raisonnablement probable. Sans documents solides, la propriété est évaluée selon son statut agricole actuel."
+      }
+    ]
+  }
+}

@@ -2,8 +2,9 @@
   "slug": "wasaga-beach",
   "province": "ontario",
   "region": "simcoe",
-  "published": false,
+  "published": true,
   "near": [
+    "collingwood",
     "essa",
     "barrie",
     "the-blue-mountains",

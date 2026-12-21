@@ -9,6 +9,9 @@
   </section>
   }
   } @else {
+  @if (overview) {
+  <section class="block prose"><h2>{{ L.fr ? 'Le marché : ' + name : 'The ' + name + ' market' }}</h2><p>{{ overview }}</p></section>
+  }
   <section class="block">
     <h2>{{ L.fr ? 'Villes desservies' : 'Cities we serve' }}</h2>
     <div class="cards2 linkcards">
@@ -16,6 +19,13 @@
       <a [routerLink]="L.link('/appraisal/' + c.slug)"><h3>{{ c[L.lang()] }}</h3><p>{{ blurbs[c.slug][L.lang()] }}</p></a>
       }
     </div>
+  </section>
+  }
+
+  @if (regions.length) {
+  <section class="block">
+    <h2>{{ L.fr ? 'Par région' : 'By region' }}</h2>
+    <div class="links">@for (r of regions; track r.slug) { <a [routerLink]="L.link('/areas/' + r.slug)">{{ r[L.lang()] }}</a> }</div>
   </section>
   }
 

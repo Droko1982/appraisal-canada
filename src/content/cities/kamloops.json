@@ -1,0 +1,137 @@
+{
+  "slug": "kamloops",
+  "province": "british-columbia",
+  "region": null,
+  "published": true,
+  "near": [
+    "kelowna",
+    "abbotsford",
+    "surrey",
+    "vancouver"
+  ],
+  "en": {
+    "name": "Kamloops",
+    "blurb": "From Sahali and Aberdeen to Brocklehurst, Westsyde and leasehold homes at Sun Rivers, we connect Kamloops owners with independent appraisers for houses, strata units, acreages and commercial property.",
+    "market": "Two rivers meet in the middle of Kamloops and split its housing into distinct shores and hillsides. The flat North Shore has many mid-century bungalows and small rental buildings. South of the river, streets climb past the university and hospital toward newer homes in Aberdeen and Juniper Ridge. Elevation, sun, snow and the view over the valley can change from one bench to the next, and so can the buyers.",
+    "areas": [
+      "Downtown",
+      "West End",
+      "Lower Sahali",
+      "Upper Sahali",
+      "Aberdeen",
+      "Dufferin",
+      "Juniper Ridge",
+      "Valleyview",
+      "Dallas",
+      "Barnhartvale",
+      "Brocklehurst",
+      "North Kamloops",
+      "Westsyde",
+      "Sun Rivers"
+    ],
+    "areasText": "The West End keeps the oldest houses, some with heritage character and tight parking. Sahali offers townhouses and apartments close to campus. Aberdeen, Dufferin and Juniper Ridge are hillside suburbs where outlook and driveway grade both count. Valleyview and Dallas stretch along the South Thompson, with highway and rail in earshot for some streets. Barnhartvale has space for horses. Brocklehurst and Westsyde give flatter lots, workshops and gardens near the river.",
+    "types": [
+      {
+        "t": "Hillside family homes",
+        "d": "Walkout basements, retaining walls, drainage and view corridors are part of the inspection. The appraiser compares lots on a similar slope, because a level street at the foot of the hill may attract another kind of household."
+      },
+      {
+        "t": "North Shore bungalows and small rentals",
+        "d": "Many have basement suites or have been divided. Legal status, separate services and condition of older plumbing or wiring influence the result. Income is analysed when investors are the likely buyers."
+      },
+      {
+        "t": "Leasehold homes",
+        "d": "At Sun Rivers, houses stand on land leased from Tk’emlúps te Secwépemc. The remaining term, lease conditions and fees must be read carefully, and the best comparables are other leasehold sales in the same community."
+      },
+      {
+        "t": "Acreages and ranch land",
+        "d": "Water rights, wells, grazing, access and fire protection drive rural files. A few irrigated hectares by the river cannot be compared directly with dry grassland on the hills above."
+      }
+    ],
+    "context": [
+      "The climate is semi-arid, and that shows up in reports. Grassland and pine slopes meet back fences in several neighbourhoods, so appraisers note defensible space, roofing material, road access and whether owners have had trouble obtaining insurance. In parts of the valley, steep silt banks call for geotechnical information before a building site can be treated as usable. Along the rivers, the question is reversed: flood protection, dykes and high-water history.",
+      "Thompson Rivers University, Royal Inland Hospital, the railways and regional mines bring people to the city on different timelines. A nurse on a transfer, a student’s parents and a mine contractor do not look for the same property. Kamloops also absorbed several neighbouring communities in the 1960s and 1970s, which is why some districts inside city limits still feel rural and rely on other services. The report should identify the district precisely instead of quoting a citywide average."
+    ],
+    "faq": [
+      {
+        "q": "Can a lender finance a house on leased land at Sun Rivers?",
+        "a": "Some do, each with its own rules on the length of the lease. An appraiser does not decide on the loan, but the report will identify the interest being valued, the term left and comparable leasehold sales. Have the lease and any amendments available."
+      },
+      {
+        "q": "Our street was on evacuation alert during a wildfire. Does that lower the value?",
+        "a": "There is no automatic deduction. The appraiser checks whether later sales nearby show a reaction, and notes any real effect on insurance, access or neighbouring vegetation. An alert that passed without damage may leave no trace in prices."
+      },
+      {
+        "q": "I own a duplex near the university. Which approach is used?",
+        "a": "Usually more than one. Sales of similar duplexes come first, followed by the rent the units can support after expenses. Leases, suite permits and utility bills make the income side far more reliable than advertised student rents."
+      },
+      {
+        "q": "Is a workshop in Brocklehurst worth what it cost me?",
+        "a": "It is worth what local buyers add for it. A heated, permitted shop with alley access may be sought after; an oversized one that fills the yard may not. Keep the permit and photos of the construction."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Kamloops",
+    "at": "à Kamloops",
+    "blurb": "De Sahali et Aberdeen à Brocklehurst, Westsyde et aux maisons sur terrain loué de Sun Rivers, nous mettons les propriétaires de Kamloops en relation avec des évaluateurs indépendants pour maisons, copropriétés, grands terrains et immeubles commerciaux.",
+    "market": "Deux rivières se rejoignent au cœur de Kamloops et partagent ses quartiers entre rives et versants. La rive nord, plate, compte beaucoup de bungalows du milieu du XXe siècle et de petits immeubles locatifs. Au sud, les rues montent au-delà de l’université et de l’hôpital vers les maisons plus récentes d’Aberdeen et de Juniper Ridge. Altitude, ensoleillement, neige et vue sur la vallée changent d’un palier à l’autre, et les acheteurs aussi.",
+    "areas": [
+      "Centre-ville",
+      "West End",
+      "Lower Sahali",
+      "Upper Sahali",
+      "Aberdeen",
+      "Dufferin",
+      "Juniper Ridge",
+      "Valleyview",
+      "Dallas",
+      "Barnhartvale",
+      "Brocklehurst",
+      "North Kamloops",
+      "Westsyde",
+      "Sun Rivers"
+    ],
+    "areasText": "Le West End conserve les plus vieilles maisons, certaines de caractère, avec peu de stationnement. Sahali offre maisons de ville et appartements près du campus. Aberdeen, Dufferin et Juniper Ridge sont des banlieues à flanc de colline où comptent la vue et la pente de l’entrée. Valleyview et Dallas longent la Thompson Sud, avec la route et le chemin de fer à portée d’oreille pour quelques rues. Barnhartvale a de la place pour des chevaux. Brocklehurst et Westsyde proposent des lots plus plats, des ateliers et des jardins près de la rivière.",
+    "types": [
+      {
+        "t": "Maisons à flanc de colline",
+        "d": "Sous-sols de plain-pied, murs de soutènement, drainage et percées visuelles font partie de l’inspection. L’évaluateur compare des terrains de pente semblable, car une rue plate au pied de la colline peut attirer un tout autre ménage."
+      },
+      {
+        "t": "Bungalows et petits locatifs de la rive nord",
+        "d": "Beaucoup ont un logement au sous-sol ou ont été divisés. Statut légal, services séparés et état de la plomberie ou de l’électricité influent sur le résultat. On analyse les revenus lorsque l’acheteur probable est un investisseur."
+      },
+      {
+        "t": "Maisons sur terrain loué",
+        "d": "À Sun Rivers, les maisons occupent des terres louées de Tk’emlúps te Secwépemc. Il faut lire attentivement la durée restante, les conditions et les frais du bail, et les meilleurs comparables sont d’autres ventes à bail de la même communauté."
+      },
+      {
+        "t": "Grands terrains et ranchs",
+        "d": "Droits d’eau, puits, pâturages, accès et protection contre le feu dominent les dossiers ruraux. Quelques hectares irrigués près de la rivière ne se comparent pas directement aux prairies sèches des hauteurs."
+      }
+    ],
+    "context": [
+      "Le climat semi-aride laisse sa marque dans les rapports. Prairies et pentes de pins touchent aux clôtures de plusieurs quartiers : l’évaluateur note l’espace dégagé, le type de toiture, l’accès routier et les difficultés d’assurance signalées. Dans certaines parties de la vallée, des talus de limon abrupts exigent des données géotechniques avant de considérer un terrain comme constructible. Au bord des rivières, la question s’inverse : protection contre les crues, digues et historique des hautes eaux.",
+      "L’Université Thompson Rivers, l’hôpital Royal Inland, les chemins de fer et les mines de la région amènent des gens à des rythmes différents. Une infirmière mutée, les parents d’un étudiant et un entrepreneur minier ne cherchent pas la même propriété. Kamloops a aussi absorbé plusieurs localités voisines dans les années 1960 et 1970 : certains secteurs de la ville restent donc ruraux et dépendent d’autres services. Le rapport doit nommer le secteur avec précision au lieu de citer une moyenne municipale."
+    ],
+    "faq": [
+      {
+        "q": "Un prêteur peut-il financer une maison sur terrain loué à Sun Rivers?",
+        "a": "Certains le font, chacun avec ses règles sur la durée du bail. L’évaluateur ne décide pas du prêt, mais son rapport précise le droit évalué, la durée restante et les ventes à bail comparables. Ayez le bail et ses modifications sous la main."
+      },
+      {
+        "q": "Notre rue a fait l’objet d’une alerte d’évacuation pendant un feu de forêt. La valeur baisse-t-elle?",
+        "a": "Aucune déduction n’est automatique. L’évaluateur vérifie si les ventes suivantes montrent une réaction et note tout effet réel sur l’assurance, l’accès ou la végétation voisine. Une alerte passée sans dommage peut ne laisser aucune trace dans les prix."
+      },
+      {
+        "q": "J’ai un duplex près de l’université. Quelle méthode utilise-t-on?",
+        "a": "Habituellement plus d’une. On regarde d’abord les ventes de duplex semblables, puis le loyer que les logements peuvent soutenir après dépenses. Baux, permis du logement et factures de services rendent l’analyse des revenus bien plus fiable que les loyers étudiants affichés."
+      },
+      {
+        "q": "Mon atelier de Brocklehurst vaut-il ce qu’il m’a coûté?",
+        "a": "Il vaut ce que les acheteurs du secteur ajoutent pour l’obtenir. Un atelier chauffé, avec permis et accès par la ruelle, peut être recherché; un bâtiment trop grand qui remplit la cour, beaucoup moins. Gardez le permis et les photos du chantier."
+      }
+    ]
+  }
+}

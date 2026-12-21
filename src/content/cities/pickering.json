@@ -2,7 +2,7 @@
   "slug": "pickering",
   "province": "ontario",
   "region": "durham-york",
-  "published": false,
+  "published": true,
   "near": [
     "ajax",
     "scarborough",

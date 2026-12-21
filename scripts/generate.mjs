@@ -17,7 +17,7 @@ const J = o => JSON.stringify(o);
 const emit = (dir, list) => {
   fs.rmSync(`${OUT}/${dir}`, { recursive: true, force: true });
   fs.mkdirSync(`${OUT}/${dir}`, { recursive: true });
-  for (const { claims, order, region, ...x } of list) {
+  for (const { claims, order, ...x } of list) {
     if (dir === 'cities') { delete x.published; }
     fs.writeFileSync(`${OUT}/${dir}/${x.slug}.json`, J(x));
   }
@@ -40,7 +40,7 @@ write('slugs.ts', `export const SLUG_FR = {
   resources: ${J(diff(articles))},
 } as { [section: string]: { [slug: string]: string } };
 export const PROVINCE_LINKS: { slug: string; en: string; fr: string }[] = ${J(provinces.map(p => ({ slug: p.slug, en: p.en.name, fr: p.fr.name })))};
-export const REGION_SLUGS: string[] = ${J(regions.map(r => r.slug))};`);
+export const REGION_LINKS: { slug: string; province: string; en: string; fr: string }[] = ${J(regions.map(r => ({ slug: r.slug, province: cities.find(c => c.region === r.slug)?.province ?? '', en: r.en.name, fr: r.fr.name })))};`);
 
 write('cities.ts', `import type { CityDoc, CityRef } from '../types';
 export const CITY_INDEX: CityRef[] = ${J(cities.map(c => ({ slug: c.slug, province: c.province, region: c.region, en: c.en.name, fr: c.fr.name })))};
@@ -52,7 +52,7 @@ write('city-blurbs.ts', `export const CITY_BLURBS: { [slug: string]: { en: strin
 write('provinces.ts', `import type { ProvinceDoc } from '../types';
 export const PROVINCES: ProvinceDoc[] = ${J(provinces)};`);
 write('regions.ts', `import type { RegionDoc } from '../types';
-export const REGIONS: RegionDoc[] = ${J(regions)};`);
+export const REGIONS: RegionDoc[] = ${J(regions.map(({ published, ...r }) => r))};`);
 
 const docIndex = (list, extra = () => ({})) => J(list.map(x => ({
   slug: x.slug,
@@ -90,7 +90,7 @@ const pages = [
   { path: '/appraisal', files: ['src/content/provinces', ...cities.map(x => c('cities', x))] },
   ...provinces.map(p => ({ path: `/appraisal/${p.slug}`, files: [c('provinces', p), ...cities.filter(x => x.province === p.slug).map(x => c('cities', x))] })),
   ...cities.map(x => ({ path: `/appraisal/${x.slug}`, files: [c('cities', x)] })),
-  ...regions.map(r => ({ path: `/areas/${r.slug}`, files: [c('regions', r)] })),
+  ...regions.map(r => ({ path: `/areas/${r.slug}`, files: [c('regions', r), ...cities.filter(x => x.region === r.slug).map(x => c('cities', x))] })),
   { path: '/privacy', files: [`${C}/privacy`] },
 ];
 fs.mkdirSync('.angular', { recursive: true });

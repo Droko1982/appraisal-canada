@@ -4,6 +4,7 @@ import { LanguageService } from '../../services/language.service';
 import { ORG, SeoService } from '../../services/seo.service';
 import type { CityCopy, CityDoc, CityRef, Faq, ProvinceCopy, ProvinceDoc } from '../../data/types';
 import { CITY_INDEX } from '../../data/generated/cities';
+import { REGION_LINKS } from '../../data/generated/slugs';
 import { PROVINCES } from '../../data/generated/provinces';
 import { SERVICE_INDEX } from '../../data/generated/services';
 import { FaqComponent } from '../shared/faq.component';
@@ -23,6 +24,7 @@ export class CityComponent {
   readonly c: CityCopy = this.city[this.L.lang()];
   readonly provinceDoc: ProvinceDoc = PROVINCES.find(p => p.slug === this.city.province)!;
   readonly prov: ProvinceCopy = this.provinceDoc[this.L.lang()];
+  readonly region = REGION_LINKS.find(r => r.slug === this.city.region);
   readonly services = SERVICE_INDEX;
   readonly nearby: CityRef[];
   readonly faq: Faq[];

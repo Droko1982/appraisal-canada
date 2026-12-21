@@ -1,0 +1,137 @@
+{
+  "slug": "nanaimo",
+  "province": "british-columbia",
+  "region": null,
+  "published": true,
+  "near": [
+    "victoria",
+    "vancouver",
+    "richmond-bc",
+    "burnaby"
+  ],
+  "en": {
+    "name": "Nanaimo",
+    "blurb": "From the Old City Quarter and Departure Bay to Harewood, Hammond Bay and Lantzville, we match Nanaimo owners with independent appraisers for ocean-view homes, rentals, strata units and rural land.",
+    "market": "Nanaimo runs long and narrow beside the Strait of Georgia, so the drive from Chase River to the north end crosses several markets. Coal built the first streets, and ferries later tied the harbour to the mainland. Today a miner’s cottage in the Old City, a student rental in Harewood and a bluff-top house on Hammond Bay all belong to one municipality and need three separate sets of evidence.",
+    "areas": [
+      "Old City Quarter",
+      "Departure Bay",
+      "Brechin Hill",
+      "Hammond Bay",
+      "North Nanaimo",
+      "Uplands",
+      "Long Lake",
+      "Harewood",
+      "University District",
+      "Chase River",
+      "Cinnabar Valley",
+      "Protection Island",
+      "Lantzville",
+      "Cedar"
+    ],
+    "areasText": "In the Old City Quarter, small lots hold early houses close to shops. Departure Bay and Brechin Hill look toward the ferry traffic and the islands, and prices follow the sightline. Harewood has larger old parcels and many suites near the university. The north end is newer and closer to big stores. Protection Island is part of the city but reached by boat. Lantzville and Cedar, next door, bring rural lots with their own water and septic questions.",
+    "types": [
+      {
+        "t": "Ocean-view and waterfront houses",
+        "d": "A glimpse between roofs is not the same as an open horizon. The appraiser describes the view, the bluff or beach, stairs and foreshore, and looks for evidence of erosion or shoreline protection before turning to finishes."
+      },
+      {
+        "t": "Houses with rental suites",
+        "d": "Around Harewood and the university, suites influence what buyers can afford. Authorization, ceiling height, parking and recent leases are reviewed. An unregistered basement room is not counted as if it were a second dwelling."
+      },
+      {
+        "t": "Strata apartments and patio homes",
+        "d": "Retirees and first-time buyers often compete for the same units. Elevator access, building envelope history, bylaws and the depreciation report help explain why two similar floor plans sold differently."
+      },
+      {
+        "t": "Rural and small-island property",
+        "d": "Wells, septic fields, road or boat access, tree cover and accessory buildings matter more than interior style. Sales can be few, so the search may extend along the coast, with each difference explained."
+      }
+    ],
+    "context": [
+      "Beneath parts of the city lie old coal workings, which the City maps as a hazard area for development permits. Most owners never notice them, yet a mine map or an engineer’s letter can answer a lender’s question about a site in the south end. Ground conditions also vary between rock outcrops, which make excavation costly, and softer fill near the harbour. An appraiser is not an engineer, but will report what is known and what assumption has been made.",
+      "Being on Vancouver Island affects supply and timing. Building materials and trades may cost more than on the mainland, and some purchasers arrive after selling a home in another region. They may see value differently from long-time residents. The hospital, Vancouver Island University and the port anchor local demand, while the two ferry terminals influence noise, traffic and convenience street by street. Sales from Parksville or Ladysmith can help, although neither should replace evidence from within Nanaimo."
+    ],
+    "faq": [
+      {
+        "q": "Do I need a mine report before the appraisal?",
+        "a": "Not usually. If you already have a geotechnical letter, share it. If the lender or buyer has raised the question, tell the appraiser at the start, because the report may need a stated assumption until an engineer has looked at the site."
+      },
+      {
+        "q": "How is a home on Protection Island compared?",
+        "a": "First with other sales on the island, even if some are older. Boat access changes daily life, building costs and the pool of buyers. Sales in the rest of Nanaimo can support the size or quality adjustments, but not the location by itself."
+      },
+      {
+        "q": "Our view may be blocked by a new building. Does that count?",
+        "a": "It depends on what is approved and visible to the market on the effective date. A rumour carries little weight; an issued permit can matter. Provide any notice you received so the appraiser can check the file."
+      },
+      {
+        "q": "Can one appraisal serve both my refinance and a buyout with my brother?",
+        "a": "Sometimes, if both uses are named from the outset and the same date works. A lender normally wants its own instructions followed, so ask before ordering. Two purposes discovered after the report is finished often mean new work."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Nanaimo",
+    "at": "à Nanaimo",
+    "blurb": "Du Old City Quarter et de Departure Bay à Harewood, Hammond Bay et Lantzville, nous mettons les propriétaires de Nanaimo en relation avec des évaluateurs indépendants pour maisons avec vue sur l’océan, locatifs, copropriétés et terrains ruraux.",
+    "market": "Nanaimo s’étire en longueur le long du détroit de Georgia : de Chase River à l’extrémité nord, on traverse plusieurs marchés. Le charbon a tracé les premières rues, puis les traversiers ont lié le port au continent. Aujourd’hui, une maison de mineur de la vieille ville, un locatif étudiant de Harewood et une maison perchée au-dessus de Hammond Bay relèvent d’une même municipalité, mais demandent trois ensembles de preuves distincts.",
+    "areas": [
+      "Old City Quarter",
+      "Departure Bay",
+      "Brechin Hill",
+      "Hammond Bay",
+      "North Nanaimo",
+      "Uplands",
+      "Long Lake",
+      "Harewood",
+      "University District",
+      "Chase River",
+      "Cinnabar Valley",
+      "Île Protection",
+      "Lantzville",
+      "Cedar"
+    ],
+    "areasText": "Dans le Old City Quarter, de petits lots portent des maisons anciennes à deux pas des commerces. Departure Bay et Brechin Hill regardent les traversiers et les îles, et les prix suivent la ligne de vue. Harewood offre de vieux terrains plus grands et beaucoup de logements près de l’université. L’extrémité nord est plus récente et proche des grandes surfaces. L’île Protection fait partie de la ville, mais on y va en bateau. À côté, Lantzville et Cedar ajoutent des terrains ruraux avec leurs questions d’eau et de fosse septique.",
+    "types": [
+      {
+        "t": "Maisons avec vue et riveraines",
+        "d": "Une échappée entre deux toits ne vaut pas un horizon dégagé. L’évaluateur décrit la vue, la falaise ou la plage, les escaliers et l’estran, et cherche des signes d’érosion ou de protection de la rive avant de s’attarder aux finis."
+      },
+      {
+        "t": "Maisons avec logement locatif",
+        "d": "Autour de Harewood et de l’université, le logement secondaire influe sur ce que l’acheteur peut payer. On examine l’autorisation, la hauteur des plafonds, le stationnement et les baux récents. Une pièce au sous-sol sans permis ne compte pas comme un deuxième logement."
+      },
+      {
+        "t": "Appartements et maisons de plain-pied en strata",
+        "d": "Retraités et premiers acheteurs convoitent souvent les mêmes unités. Ascenseur, historique de l’enveloppe, règlements et rapport d’amortissement aident à comprendre pourquoi deux plans semblables se sont vendus à des prix différents."
+      },
+      {
+        "t": "Propriétés rurales et insulaires",
+        "d": "Puits, champ d’épuration, accès par route ou par bateau, boisé et bâtiments accessoires comptent plus que la décoration. Les ventes étant parfois rares, la recherche peut s’étendre le long de la côte, chaque écart étant expliqué."
+      }
+    ],
+    "context": [
+      "Sous une partie de la ville se trouvent d’anciennes galeries de charbon, que la Ville cartographie comme zone de danger pour les permis d’aménagement. La plupart des propriétaires ne s’en aperçoivent jamais, mais un plan minier ou une lettre d’ingénieur peut répondre à la question d’un prêteur sur un terrain du sud de la ville. Le sol varie aussi entre le roc affleurant, coûteux à excaver, et des remblais plus mous près du port. L’évaluateur n’est pas ingénieur : il rapporte ce qui est connu et l’hypothèse retenue.",
+      "La situation sur l’île de Vancouver joue sur l’offre et les délais. Matériaux et main-d’œuvre peuvent coûter plus cher que sur le continent, et certains acheteurs arrivent après avoir vendu ailleurs. Leur perception de la valeur diffère parfois de celle des résidents de longue date. L’hôpital, l’Université de l’île de Vancouver et le port ancrent la demande locale, tandis que les deux gares maritimes influent sur le bruit, la circulation et la commodité, rue par rue. Des ventes de Parksville ou de Ladysmith peuvent aider, sans remplacer celles de Nanaimo."
+    ],
+    "faq": [
+      {
+        "q": "Me faut-il un rapport minier avant l’évaluation?",
+        "a": "En général, non. Si vous avez déjà une lettre géotechnique, transmettez-la. Si le prêteur ou l’acheteur a soulevé la question, dites-le dès le départ : le rapport pourrait devoir énoncer une hypothèse en attendant l’avis d’un ingénieur."
+      },
+      {
+        "q": "Comment compare-t-on une maison de l’île Protection?",
+        "a": "D’abord avec d’autres ventes de l’île, même un peu anciennes. L’accès par bateau change le quotidien, le coût des travaux et le bassin d’acheteurs. Les ventes du reste de Nanaimo peuvent appuyer les ajustements de taille ou de qualité, mais pas l’emplacement à lui seul."
+      },
+      {
+        "q": "Un nouvel immeuble pourrait bloquer notre vue. En tient-on compte?",
+        "a": "Tout dépend de ce qui est approuvé et connu du marché à la date de référence. Une rumeur pèse peu; un permis délivré peut compter. Fournissez tout avis reçu pour que l’évaluateur consulte le dossier."
+      },
+      {
+        "q": "Une seule évaluation peut-elle servir à mon refinancement et au rachat de la part de mon frère?",
+        "a": "Parfois, si les deux usages sont nommés dès le départ et que la même date convient. Le prêteur impose normalement ses propres instructions : posez la question avant de commander. Un second usage découvert après coup entraîne souvent un nouveau mandat."
+      }
+    ]
+  }
+}

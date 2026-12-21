@@ -43,3 +43,7 @@ Thumbs.db
 
 # Built from src/content by scripts/generate.mjs
 /src/app/data/generated/
+
+# Internal notes: this repository is public. Kept on disk only.
+/CONTENT-TODO.md
+/content-plan.md

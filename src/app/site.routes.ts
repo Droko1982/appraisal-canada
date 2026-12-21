@@ -2,7 +2,7 @@ import { Route, Routes } from '@angular/router';
 import { CITY_INDEX, CITY_LOADERS } from './data/generated/cities';
 import { SERVICE_INDEX, SERVICE_LOADERS } from './data/generated/services';
 import { ARTICLE_INDEX, ARTICLE_LOADERS } from './data/generated/articles';
-import { PROVINCE_LINKS, REGION_SLUGS } from './data/generated/slugs';
+import { PROVINCE_LINKS, REGION_LINKS } from './data/generated/slugs';
 import { toFrench } from './services/paths';
 
 /** One static route per language, so each URL is prerendered. */
@@ -30,5 +30,5 @@ export const SITE_ROUTES: Routes = [
     resolve: { city: CITY_LOADERS[c.slug] },
   })),
   // Regional hubs: only those with "published": true in src/content/regions.
-  ...REGION_SLUGS.flatMap(r => both(`/areas/${r}`, { loadComponent: area, data: { kind: 'region', slug: r } })),
+  ...REGION_LINKS.flatMap(r => both(`/areas/${r.slug}`, { loadComponent: area, data: { kind: 'region', slug: r.slug } })),
 ];

@@ -1,14 +1,16 @@
 {
   "slug": "gta",
-  "published": false,
+  "published": true,
   "en": {
     "name": "Greater Toronto Area",
     "title": "Real Estate Appraisal in the Greater Toronto Area",
-    "intro": "Toronto's former boroughs — North York, Scarborough and Etobicoke — still trade like separate markets, and the 905 belt around them adds another layer: Mississauga and Brampton in Peel, Oakville, Burlington and Milton in Halton, and Vaughan, Markham, Richmond Hill, Aurora and Newmarket in York Region. Condo towers, postwar bungalows rebuilt as custom homes, new-build subdivisions financed through progress draws and investment houses with basement suites all sit inside one commuter shed, so comparables have to be chosen street by street rather than town by town. Divorce, estate, capital gains and refinance files are as common here as purchase appraisals."
+    "intro": "Toronto's former boroughs — North York, Scarborough and Etobicoke — still trade like separate markets, and the 905 belt around them adds another layer: Mississauga and Brampton in Peel, Oakville, Burlington and Milton in Halton, and Vaughan, Markham, Richmond Hill, Aurora and Newmarket in York Region. Condo towers, postwar bungalows rebuilt as custom homes, new-build subdivisions financed through progress draws and investment houses with basement suites all sit inside one commuter shed, so comparables have to be chosen street by street rather than town by town.",
+    "sub": "Toronto and the 905: condos, bungalows, new subdivisions and investment houses, valued street by street."
   },
   "fr": {
     "name": "Région du Grand Toronto",
     "title": "Évaluation immobilière dans la région du Grand Toronto",
-    "intro": "Les anciens arrondissements de Toronto — North York, Scarborough et Etobicoke — fonctionnent encore comme des marchés distincts, et la couronne du 905 ajoute une autre couche : Mississauga et Brampton dans Peel, Oakville, Burlington et Milton dans Halton, puis Vaughan, Markham, Richmond Hill, Aurora et Newmarket dans la région de York. Tours de condos, bungalows d'après-guerre reconstruits sur mesure, lotissements neufs financés par avances progressives et maisons de placement avec logement au sous-sol cohabitent dans un même bassin de navetteurs; les comparables doivent donc se choisir rue par rue plutôt que ville par ville. Les dossiers de divorce, de succession, de gain en capital et de refinancement y sont aussi fréquents que les évaluations d'achat."
+    "intro": "Les anciens arrondissements de Toronto — North York, Scarborough et Etobicoke — fonctionnent encore comme des marchés distincts, et la couronne du 905 ajoute une autre couche : Mississauga et Brampton dans Peel, Oakville, Burlington et Milton dans Halton, puis Vaughan, Markham, Richmond Hill, Aurora et Newmarket dans la région de York. Tours de condos, bungalows d’après-guerre reconstruits sur mesure, lotissements neufs financés par avances progressives et maisons de placement avec logement au sous-sol cohabitent dans un même bassin de navetteurs; les comparables doivent donc se choisir rue par rue plutôt que ville par ville.",
+    "sub": "Toronto et la couronne du 905 : condos, bungalows, lotissements neufs et maisons de placement, évalués rue par rue."
   }
 }

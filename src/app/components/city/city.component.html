@@ -39,6 +39,7 @@
     <h2>{{ L.fr ? 'Autres villes' : 'Other cities' }}</h2>
     <div class="links">
       @for (x of nearby; track x.slug) { <a [routerLink]="L.link('/appraisal/' + x.slug)">{{ x[L.lang()] }}</a> }
+      @if (region; as r) { <a [routerLink]="L.link('/areas/' + r.slug)">{{ r[L.lang()] }}</a> }
       <a [routerLink]="L.link('/appraisal/' + city.province)">{{ prov.name }}{{ L.fr ? ' : toutes les villes' : ': all cities' }}</a>
     </div>
   </section>

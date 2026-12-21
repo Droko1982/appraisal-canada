@@ -1,14 +1,16 @@
 {
   "slug": "ottawa-valley",
-  "published": false,
+  "published": true,
   "en": {
     "name": "Ottawa & Ottawa Valley",
     "title": "Real Estate Appraisal in Ottawa & the Ottawa Valley",
-    "intro": "The capital region reaches well beyond Ottawa's city limits: suburban Nepean and riverside Manotick, Arnprior up the Ottawa River, the Lanark County mill towns of Almonte, Carleton Place, Perth and Smiths Falls, Kemptville in North Grenville, Prescott on the St. Lawrence and Hawkesbury on the Ottawa River in Prescott-Russell. Within an hour's drive an appraiser can go from a Barrhaven townhouse to a Rideau Canal waterfront lot, a stone heritage home on a Lanark main street or a hobby farm on private well and septic. Federal relocations, commuters moving out of the city and estate settlements on long-held rural property drive much of the work."
+    "intro": "The capital region reaches well beyond Ottawa's city limits: suburban Nepean and riverside Manotick, Arnprior up the Ottawa River, the Lanark County mill towns of Almonte, Carleton Place, Perth and Smiths Falls, and Kemptville in North Grenville. Within an hour's drive an appraiser can go from a Barrhaven townhouse to a Rideau Canal waterfront lot, a stone heritage home on a Lanark main street or a hobby farm on private well and septic.",
+    "sub": "The capital, its rural edge and the mill towns of Lanark County."
   },
   "fr": {
     "name": "Ottawa et vallée de l’Outaouais",
     "title": "Évaluation immobilière à Ottawa et dans la vallée de l’Outaouais",
-    "intro": "La région de la capitale déborde largement des limites d'Ottawa : Nepean en banlieue et Manotick au bord de la Rideau, Arnprior en amont sur la rivière des Outaouais, les anciennes villes de moulins du comté de Lanark — Almonte, Carleton Place, Perth et Smiths Falls —, Kemptville dans North Grenville, Prescott sur le Saint-Laurent et Hawkesbury sur l'Outaouais, dans Prescott-Russell. En moins d'une heure de route, un évaluateur passe d'une maison en rangée de Barrhaven à un terrain riverain du canal Rideau, d'une maison patrimoniale en pierre d'une rue principale de Lanark à une fermette sur puits et fosse septique. Les mutations fédérales, les ménages qui quittent la ville et les successions sur des propriétés rurales détenues depuis longtemps génèrent une grande partie des mandats."
+    "intro": "La région de la capitale déborde largement des limites d’Ottawa : Nepean en banlieue et Manotick au bord de la Rideau, Arnprior en amont sur la rivière des Outaouais, les anciennes villes de moulins du comté de Lanark — Almonte, Carleton Place, Perth et Smiths Falls — et Kemptville, dans North Grenville. En moins d’une heure de route, un évaluateur passe d’une maison en rangée de Barrhaven à un terrain riverain du canal Rideau, d’une maison patrimoniale en pierre d’une rue principale de Lanark à une fermette sur puits et fosse septique.",
+    "sub": "La capitale, sa couronne rurale et les anciennes villes de moulins du comté de Lanark."
   }
 }

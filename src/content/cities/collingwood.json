@@ -1,0 +1,135 @@
+{
+  "slug": "collingwood",
+  "province": "ontario",
+  "region": "simcoe",
+  "published": true,
+  "near": [
+    "wasaga-beach",
+    "barrie",
+    "essa",
+    "new-tecumseth",
+    "innisfil",
+    "orillia"
+  ],
+  "en": {
+    "name": "Collingwood",
+    "blurb": "From the Shipyards condos and the brick streets around Hurontario to Mountaincroft, Cranberry and the farms beyond Nottawa: independent appraisers for year-round homes, weekend places and small commercial property.",
+    "market": "Collingwood is two markets sharing one main street. Some buyers live and work here all year; others want a base near the ski clubs, the trails and Georgian Bay. The same three-bedroom townhouse can appeal to both, and an appraiser has to work out which group is setting the price. The town built ships until the yard closed in the 1980s, and the harbour lands have since become condominiums and townhomes with water views.",
+    "areas": [
+      "Downtown",
+      "The Shipyards",
+      "Sunset Point",
+      "Cranberry",
+      "Lighthouse Point",
+      "Mountaincroft",
+      "Georgian Meadows",
+      "Pretty River Estates",
+      "Lockhart",
+      "Nottawa",
+      "Stayner",
+      "Duntroon"
+    ],
+    "areasText": "Close to Hurontario Street, Victorian and Edwardian houses sit on deep lots where a coach house or rear addition may matter as much as the front rooms. West of downtown, Cranberry and Lighthouse Point are mostly condominium, with shared pools, docks or tennis courts. Mountaincroft and Georgian Meadows are recent subdivisions with repeat models. Past the town limits, Nottawa and Duntroon bring larger parcels, private services and views toward the escarpment.",
+    "types": [
+      {
+        "t": "Resort-area condominiums",
+        "d": "Two units on the same floor can differ by view, garage, storage and what the monthly fee includes. The appraiser also checks whether furniture was part of a comparable sale, since a turnkey weekend unit does not sell like an empty one."
+      },
+      {
+        "t": "Older homes near the core",
+        "d": "Brick houses from the shipbuilding years vary widely behind similar fronts. Foundations, wiring, insulation and the quality of past additions are compared, along with any heritage controls on exterior work around the main street."
+      },
+      {
+        "t": "Subdivision houses",
+        "d": "Model names help find matches, but lot depth, walkout basements, finished lower levels and distance from the highway still separate prices. Builder extras are credited only as far as resale buyers have paid for them."
+      },
+      {
+        "t": "Rural and escarpment parcels",
+        "d": "Acreages toward the Niagara Escarpment raise questions of permitted building envelopes, slopes, wells and septic systems. A long view has value, but only on land where a house can stand."
+      }
+    ],
+    "context": [
+      "Water shapes much of the file here. The Pretty River and Black Ash Creek cross the town on their way to the bay, and some land beside them is regulated by the Nottawasaga Valley Conservation Authority. On the shoreline, the appraiser records whether the property truly fronts on the bay or only looks at it, how the shore is protected, and how changing lake levels affect the usable beach or dock.",
+      "Season matters in a town that lives by skiing in winter and boating in summer. Listings cluster at certain times of year, and a sale closed in the middle of ski season may reflect a different buyer than one in November. Looking across a full year of sales, instead of the latest two or three, gives a steadier picture. Neighbouring resort properties in The Blue Mountains are considered when they compete for the same purchaser, and set aside when club access or village rental programs explain the price."
+    ],
+    "faq": [
+      {
+        "q": "Is a chalet at Blue Mountain a fair comparable for my house in town?",
+        "a": "Sometimes. Collingwood and the resort village attract some of the same people, but the village has its own rental programs, fees and municipality. The appraiser will prefer sales inside Collingwood and explain any use of resort sales, including what was adjusted for."
+      },
+      {
+        "q": "We rent our condo to skiers. Will the income raise its value?",
+        "a": "Only if typical buyers would pay for it and the use is allowed. Bring the condominium rules, any municipal licence and a record of actual rentals. If the building or the town restricts short stays, the unit is usually compared with ordinary residential sales."
+      },
+      {
+        "q": "My lot backs onto a creek. What should I have ready?",
+        "a": "A survey, any past permit or letter from the conservation authority, and photos of high water if you have them. These show how much of the lot can be used or built on, which affects value more than its total area does."
+      },
+      {
+        "q": "Can you value the family weekend home as of the day my father died?",
+        "a": "Yes, a retrospective appraisal can do that. The appraiser relies on sales from around that date and on the condition of the home then. Old listings, winter photos and renovation invoices are especially helpful if the place has been updated since."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Collingwood",
+    "at": "à Collingwood",
+    "blurb": "Des condos du secteur The Shipyards et des rues de brique autour de Hurontario jusqu’à Mountaincroft, Cranberry et aux fermes au-delà de Nottawa : des évaluateurs indépendants pour résidences principales, propriétés de fin de semaine et petits immeubles commerciaux.",
+    "market": "Collingwood, ce sont deux marchés qui partagent une même rue principale. Certains acheteurs y vivent et y travaillent à l’année; d’autres cherchent un pied-à-terre près des clubs de ski, des sentiers et de la baie Georgienne. La même maison en rangée de trois chambres peut plaire aux deux, et l’évaluateur doit déterminer quel groupe fixe le prix. La ville a construit des navires jusqu’à la fermeture du chantier dans les années 1980, et les terrains du port accueillent depuis des condos et des maisons de ville avec vue sur l’eau.",
+    "areas": [
+      "Centre-ville",
+      "The Shipyards",
+      "Sunset Point",
+      "Cranberry",
+      "Lighthouse Point",
+      "Mountaincroft",
+      "Georgian Meadows",
+      "Pretty River Estates",
+      "Lockhart",
+      "Nottawa",
+      "Stayner",
+      "Duntroon"
+    ],
+    "areasText": "Près de la rue Hurontario, des maisons victoriennes et édouardiennes occupent des lots profonds où une remise à calèches ou un agrandissement arrière compte parfois autant que les pièces de devant. À l’ouest du centre, Cranberry et Lighthouse Point sont surtout en copropriété, avec piscines, quais ou courts de tennis partagés. Mountaincroft et Georgian Meadows sont des lotissements récents aux modèles répétés. Hors de la ville, Nottawa et Duntroon offrent de grands terrains, des services privés et des vues vers l’escarpement.",
+    "types": [
+      {
+        "t": "Copropriétés de villégiature",
+        "d": "Deux logements du même étage peuvent se distinguer par la vue, le garage, le rangement et ce que couvrent les frais mensuels. L’évaluateur vérifie aussi si une vente comparable incluait les meubles, car un condo prêt à occuper ne se vend pas comme un condo vide."
+      },
+      {
+        "t": "Maisons anciennes près du centre",
+        "d": "Derrière des façades semblables, les maisons de brique de l’époque des chantiers navals varient beaucoup. On compare les fondations, l’électricité, l’isolation et la qualité des agrandissements, ainsi que les règles patrimoniales visant l’extérieur près de la rue principale."
+      },
+      {
+        "t": "Maisons de lotissement",
+        "d": "Le nom du modèle aide à trouver des ventes semblables, mais la profondeur du lot, le sous-sol de plain-pied, les niveaux finis et la distance de la route créent encore des écarts. Les options du constructeur ne comptent que si le marché de la revente les a payées."
+      },
+      {
+        "t": "Terrains ruraux et d’escarpement",
+        "d": "Vers l’escarpement du Niagara, il faut examiner la zone constructible, les pentes, le puits et la fosse septique. Une belle vue a une valeur, à condition qu’on puisse bâtir une maison sur le terrain."
+      }
+    ],
+    "context": [
+      "L’eau occupe une grande place dans les dossiers. La rivière Pretty et le ruisseau Black Ash traversent la ville avant de se jeter dans la baie, et une partie des terrains voisins est réglementée par l’office de protection de la nature de la vallée de la Nottawasaga. Sur la rive, l’évaluateur note si la propriété touche réellement à la baie ou si elle ne fait que la regarder, comment la berge est protégée et l’effet des variations du niveau de l’eau sur la plage ou le quai.",
+      "La saison pèse dans une ville qui vit du ski l’hiver et du nautisme l’été. Les inscriptions se concentrent à certains moments, et une vente conclue en pleine saison de ski peut refléter un autre acheteur qu’une vente de novembre. Une année complète de transactions donne une image plus stable que les deux ou trois dernières. Les propriétés de The Blue Mountains sont retenues lorsqu’elles visent le même acheteur, et écartées lorsque l’accès à un club ou un programme de location explique le prix."
+    ],
+    "faq": [
+      {
+        "q": "Un chalet à Blue Mountain est-il un bon comparable pour ma maison en ville?",
+        "a": "Parfois. Collingwood et le village touristique attirent en partie les mêmes gens, mais le village a ses programmes de location, ses frais et sa propre municipalité. L’évaluateur privilégie les ventes de Collingwood et justifie tout recours à celles du village, ajustements compris."
+      },
+      {
+        "q": "Nous louons notre condo à des skieurs. Ce revenu augmente-t-il sa valeur?",
+        "a": "Seulement si l’acheteur type est prêt à le payer et si l’usage est permis. Préparez le règlement de copropriété, le permis municipal, s’il y en a un, et le relevé des locations réelles. Si l’immeuble ou la ville limite les courts séjours, on compare plutôt avec des ventes résidentielles ordinaires."
+      },
+      {
+        "q": "Mon terrain donne sur un ruisseau. Que dois-je préparer?",
+        "a": "Un arpentage, tout permis ou lettre de l’office de protection de la nature et, si possible, des photos des crues. Ces documents montrent quelle partie du lot est utilisable ou constructible, ce qui influe davantage sur la valeur que la superficie totale."
+      },
+      {
+        "q": "Peut-on évaluer la maison de fin de semaine à la date du décès de mon père?",
+        "a": "Oui, au moyen d’une évaluation rétrospective. L’évaluateur s’appuie sur les ventes survenues autour de cette date et sur l’état de la maison à l’époque. Anciennes annonces, photos d’hiver et factures de rénovation sont très utiles si les lieux ont changé depuis."
+      }
+    ]
+  }
+}

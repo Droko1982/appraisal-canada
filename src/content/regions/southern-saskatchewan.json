@@ -1,14 +1,16 @@
 {
   "slug": "southern-saskatchewan",
-  "published": false,
+  "published": true,
   "en": {
     "name": "Southern Saskatchewan",
     "title": "Real Estate Appraisal in Southern Saskatchewan",
-    "intro": "Southern Saskatchewan's markets are small, spread out and tied to the land: Regina as the capital and service hub, Moose Jaw on the Trans-Canada with 15 Wing and nearby potash, Swift Current serving the southwest grain belt, Yorkton anchoring the east-central parkland, and Weyburn and Estevan in the oil and farm country of the southeast. With fewer sales in each town, appraisers matched through us draw on wider comparable areas and know how to treat acreages, farmyards, quarter sections and homes built in different resource cycles. Farm transfers, estate settlements, mortgage financing and capital gains reporting drive most files."
+    "intro": "Southern Saskatchewan's markets are small, spread out and tied to the land: Regina as the capital and service hub, Moose Jaw on the Trans-Canada with 15 Wing and nearby potash, Swift Current serving the southwest grain belt, Yorkton anchoring the east-central parkland, and Weyburn and Estevan in the oil and farm country of the southeast. With fewer sales in each town, an appraiser has to draw on a wider area and know how to treat acreages, farmyards, quarter sections and homes built in different resource cycles.",
+    "sub": "Regina, Moose Jaw, Swift Current, Yorkton, Weyburn and Estevan."
   },
   "fr": {
     "name": "Sud de la Saskatchewan",
     "title": "Évaluation immobilière dans le sud de la Saskatchewan",
-    "intro": "Les marchés du sud de la Saskatchewan sont petits, dispersés et liés à la terre : Regina comme capitale et centre de services, Moose Jaw sur la Transcanadienne avec la 15e Escadre et la potasse à proximité, Swift Current au service de la zone céréalière du sud-ouest, Yorkton au cœur de la région boisée du centre-est, et Weyburn et Estevan dans le pays pétrolier et agricole du sud-est. Comme chaque ville compte peu de ventes, les évaluateurs auxquels nous vous référons élargissent leur zone de comparables et savent traiter les acreages, les cours de ferme, les quarts de section et les maisons construites au fil de différents cycles économiques. Transferts de ferme, successions, financement hypothécaire et déclarations de gain en capital représentent l'essentiel des dossiers."
+    "intro": "Les marchés du sud de la Saskatchewan sont petits, dispersés et liés à la terre : Regina comme capitale et centre de services, Moose Jaw sur la Transcanadienne avec la 15e Escadre et la potasse à proximité, Swift Current au service de la zone céréalière du sud-ouest, Yorkton au cœur de la région boisée du centre-est, et Weyburn et Estevan dans le pays pétrolier et agricole du sud-est. Comme chaque ville compte peu de ventes, l’évaluateur doit élargir sa zone de comparables et savoir traiter les acreages, les cours de ferme, les quarts de section et les maisons construites au fil de différents cycles économiques.",
+    "sub": "Regina, Moose Jaw, Swift Current, Yorkton, Weyburn et Estevan."
   }
 }

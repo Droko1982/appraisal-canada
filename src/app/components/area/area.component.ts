@@ -6,6 +6,7 @@ import { absolute, localize } from '../../services/paths';
 import type { CityRef, Source } from '../../data/types';
 import { CITY_INDEX } from '../../data/generated/cities';
 import { CITY_BLURBS } from '../../data/generated/city-blurbs';
+import { REGION_LINKS } from '../../data/generated/slugs';
 import { PROVINCES } from '../../data/generated/provinces';
 import { REGIONS } from '../../data/generated/regions';
 import { SERVICE_INDEX } from '../../data/generated/services';
@@ -27,7 +28,9 @@ export class AreaComponent {
   readonly services = SERVICE_INDEX;
   readonly blurbs = CITY_BLURBS;
   readonly groups = PROVINCES.map(p => ({ slug: p.slug, copy: p[this.L.lang()], cities: CITY_INDEX.filter(c => c.province === p.slug) }));
-  title = ''; sub = ''; name = ''; note = '';
+  title = ''; sub = ''; name = ''; note = ''; overview = '';
+  /** Regional pages to link to: those of this province, or every other one. */
+  regions = REGION_LINKS.filter(r => r.slug !== this.data['slug']);
   sources: Source[] = [];
   crumbs: { name: string; path?: string }[] = [];
   cities: CityRef[] = CITY_INDEX;
@@ -40,6 +43,7 @@ export class AreaComponent {
       const p = PROVINCES.find(x => x.slug === slug)!;
       const c = p[lang];
       this.name = c.name; this.note = c.note; this.sub = c.intro; this.sources = p.sources;
+      this.regions = REGION_LINKS.filter(r => r.province === slug);
       this.cities = CITY_INDEX.filter(x => x.province === slug);
       this.title = fr ? `Évaluation immobilière ${c.at}` : `Real Estate Appraisal in ${c.name}`;
       this.crumbs = [{ name: root, path: '/appraisal' }, { name: c.name }];
@@ -49,11 +53,12 @@ export class AreaComponent {
         : `Real estate appraisals in ${c.name}: ${list}. Independent AACI and CRA designated appraisers. Free quote, no obligation.`;
     } else if (this.kind === 'region') {
       const c = REGIONS.find(x => x.slug === slug)![lang];
-      this.name = c.name; this.title = c.title; this.sub = c.intro;
+      this.name = c.name; this.title = c.title; this.sub = c.sub ?? ''; this.overview = c.intro;
       this.cities = CITY_INDEX.filter(x => x.region === slug);
-      this.crumbs = [{ name: root, path: '/appraisal' }, { name: c.name }];
+      const prov = PROVINCES.find(x => x.slug === this.cities[0].province)!;
+      this.crumbs = [{ name: root, path: '/appraisal' }, { name: prov[lang].name, path: `/appraisal/${prov.slug}` }, { name: c.name }];
       desc = fr
-        ? `${c.title} : ${this.cities.slice(0, 5).map(x => x.fr).join(', ')}. Évaluateurs désignés AACI et CRA. Soumission gratuite.`
+        ? `${c.title} : ${this.cities.slice(0, 3).map(x => x.fr).join(', ')}. Évaluateurs désignés AACI et CRA. Soumission gratuite.`
         : `${c.title}: ${this.cities.slice(0, 5).map(x => x.en).join(', ')}. AACI and CRA designated appraisers. Free quote.`;
     } else {
       this.title = fr ? 'Évaluation immobilière par ville et par province' : 'Real Estate Appraisals by City and Province';
@@ -66,7 +71,7 @@ export class AreaComponent {
         : `Local appraisal pages for ${CITY_INDEX.length} Canadian cities, grouped by province. AACI and CRA designated appraisers, free quote.`;
     }
     inject(SeoService).page({
-      title: `${this.title} | Appraisal Canada`, desc, crumbs: this.crumbs,
+      title: this.title.length <= 48 ? `${this.title} | Appraisal Canada` : this.title, desc, crumbs: this.crumbs,
       graph: [
         ...(this.kind === 'all' ? [] : [{
           '@type': 'Service', name: this.title, serviceType: fr ? 'Évaluation immobilière' : 'Real estate appraisal', provider: ORG,

@@ -10,7 +10,7 @@ export interface Source { en: string; fr: string; url: string; urlFr?: string; }
 export interface ProvinceCopy { name: string; at: string; intro: string; note: string; }
 export interface ProvinceDoc { slug: string; slugFr?: string; en: ProvinceCopy; fr: ProvinceCopy; sources: Source[]; }
 
-export interface RegionCopy { name: string; title: string; intro: string; }
+export interface RegionCopy { name: string; title: string; sub?: string; intro: string; }
 export interface RegionDoc { slug: string; en: RegionCopy; fr: RegionCopy; }
 
 export interface DocCopy {
