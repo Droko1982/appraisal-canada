@@ -1,0 +1,214 @@
+{
+  "slug": "insurance-replacement-cost-appraisal",
+  "slugFr": "evaluation-cout-de-remplacement-assurance",
+  "purpose": "",
+  "propertyType": "",
+  "en": {
+    "name": "Insurance replacement cost",
+    "title": "Insurance Replacement Cost Appraisals",
+    "metaTitle": "Replacement Cost Appraisal | Appraisal Canada",
+    "description": "Why the cost to rebuild is not market value, who needs an insurance appraisal, and what condo boards in Ontario, British Columbia and Quebec should check.",
+    "intro": "If a fire destroyed your building tomorrow, the land would still be there. What you would need is enough money to clear the site and build again. An insurance appraisal estimates that cost. It can land well above or well below what the property would sell for, and using one figure in place of the other leaves you with the wrong coverage.",
+    "sections": [
+      {
+        "h": "Rebuilding cost is not market value",
+        "p": [
+          "Market value includes the land, the neighbourhood and what buyers are willing to pay this month. Replacement cost looks only at the structure. The Insurance Bureau of Canada advises owners to insure a home for what it would cost to rebuild with like-quality materials and to leave out the price of the underlying land. It also cautions that replacement value may differ from both market value and the municipal tax assessment.",
+          "The gap runs in both directions. A small bungalow on costly city land may be worth far more on the market than it would take to rebuild. A solid brick commercial block in a small town may cost much more to rebuild than anyone would pay for it. Copying either the purchase price or the tax assessment onto an insurance form ignores this."
+        ]
+      },
+      {
+        "h": "Who should ask for one",
+        "p": [
+          "Condominium corporations and strata councils, owners of rental and commercial buildings, churches, clubs and schools, farms with several structures, and owners of custom or heritage houses. Standard insurer calculators work reasonably well for an ordinary house. They struggle with curved stairs, plaster mouldings, heavy timber, or five additions built in five different decades.",
+          "Ask your broker first. Some insurers run their own valuation, some accept an outside report, and some set conditions on the form it must take. If the broker’s software already covers your home properly, you may not need to hire anyone."
+        ]
+      },
+      {
+        "h": "Replacement, reproduction and actual cash value",
+        "p": [
+          "Replacement cost means a new building of similar use and quality, using current materials and methods. Reproduction cost means an exact copy, with the same craftsmanship, which matters for a heritage building. Actual cash value takes age and wear into account. The policy decides which of these applies, so send the appraiser the relevant wording and not only the policy number.",
+          "The effective date is normally current, because construction prices move. If a loss has already occurred, the question changes. The appraiser may be asked for the cost at the date of loss, or for the value of the property immediately before it. Tell the appraiser at once if there is an open claim, and let the insurer or your lawyer confirm what the policy calls for."
+        ]
+      },
+      {
+        "h": "What goes into the estimate",
+        "p": [
+          "The appraiser measures the building, records the structure, exterior, mechanical systems and finishes, and prices them from cost data adjusted to the local market. The report should say whether it includes demolition and debris removal, professional fees, sales taxes, building code upgrades, and the premium for working in a remote place. These items are often the ones left out.",
+          "Have plans, prior appraisals, a list of upgrades with dates, and details of elevators, sprinklers, solar equipment and detached structures. Point out what is behind the walls if you know it. Contents, inventory and business interruption are not part of a building appraisal and need their own review with your broker."
+        ]
+      },
+      {
+        "h": "Condominiums: the province sets the rules",
+        "p": [
+          "Shared buildings follow provincial legislation as well as the policy. In British Columbia, the Strata Property Act requires the strata corporation’s property insurance to be on the basis of full replacement value, apart from any exceptions set by regulation. In Ontario, the insurance required under section 99 of the Condominium Act, 1998 must cover the replacement cost of the property damaged, subject to a reasonable deductible.",
+          "Quebec goes further. According to the province’s professional order of appraisers, the OEAQ, a divided co-ownership syndicate must have its insurance amount evaluated at least every five years by one of the order’s members. A designation from the Appraisal Institute of Canada (AIC) does not replace that requirement. If you sit on a Quebec syndicate’s board, start with the order’s directory and not with us.",
+          "Everywhere, read the declaration and bylaws to see what counts as a standard unit. Owners’ improvements may fall outside the corporation’s coverage, and that is where disputes after a loss tend to begin."
+        ]
+      },
+      {
+        "h": "Choosing the appraiser and avoiding shortfalls",
+        "p": [
+          "For a detached house or a building of up to four units, an AIC appraiser with the CRA designation (Canadian Residential Appraiser) or an AACI can be suitable. Condominium towers, institutions, industrial plants and farms call for an AACI. In every case, ask specifically about replacement cost work, because many appraisers focus on market value and do not take it on.",
+          "The usual errors are simple: a mortgage appraisal sent to the insurer because it contains a cost section, a value kept unchanged through years of renovations, floor area copied from a listing, and a forgotten garage. A cost section prepared to support a lender’s market value was not written to set your coverage. Tell us the type of building, its size and who asked for the figure, and we will look for a suitable designated appraiser."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How often should the value be updated?",
+        "a": "The Insurance Bureau of Canada suggests reviewing coverage every year so it reflects upgrades and renovations. Ask your broker when a new appraisal is needed, and check whether your province or your bylaws set a frequency."
+      },
+      {
+        "q": "Does the appraiser decide my coverage limit?",
+        "a": "No. The report gives a cost estimate. You and your broker set the limit, deductible and endorsements, including any guaranteed replacement cost option."
+      },
+      {
+        "q": "Why is the rebuilding cost higher than what I paid?",
+        "a": "Because you bought an existing building in a market, while a rebuild happens at today’s prices for labour and materials, one structure at a time, often with demolition first."
+      },
+      {
+        "q": "Is a heritage building treated differently?",
+        "a": "Often. Specialized trades, rarer materials and approval requirements add to cost, and insurers may limit the options they offer. Clarify with the insurer whether it wants replacement or reproduction cost."
+      }
+    ],
+    "allow": [
+      "years-in-business claim"
+    ]
+  },
+  "fr": {
+    "name": "Coût de remplacement (assurance)",
+    "title": "Évaluation du coût de remplacement aux fins d’assurance",
+    "metaTitle": "Coût de remplacement, assurance | Appraisal Canada",
+    "description": "Pourquoi le coût de reconstruction n’est pas la valeur marchande, qui a besoin de l’évaluation et ce que les copropriétés doivent vérifier selon la province.",
+    "intro": "Si un incendie détruisait votre bâtiment demain, le terrain serait encore là. Il vous faudrait l’argent nécessaire pour déblayer et reconstruire. C’est ce coût qu’estime une évaluation aux fins d’assurance. Il peut être bien supérieur ou bien inférieur au prix de vente, et confondre les deux chiffres vous laisse avec une mauvaise couverture.",
+    "sections": [
+      {
+        "h": "Reconstruire n’est pas vendre",
+        "p": [
+          "La valeur marchande comprend le terrain, le quartier et ce que les acheteurs acceptent de payer en ce moment. Le coût de remplacement ne porte que sur le bâtiment. Le Bureau d’assurance du Canada conseille d’assurer la maison pour ce qu’il en coûterait de la reconstruire avec des matériaux de qualité semblable, sans compter le prix du terrain. Il rappelle aussi que la valeur de remplacement peut différer de la valeur marchande et de l’évaluation municipale.",
+          "L’écart joue dans les deux sens. Un petit bungalow sur un terrain de grande ville peut se vendre bien plus cher que ce que coûterait sa reconstruction. Un solide immeuble commercial en brique dans une petite ville peut coûter beaucoup plus à reconstruire que ce que quiconque paierait pour l’acheter. Recopier le prix d’achat ou l’évaluation municipale dans un formulaire d’assurance fait oublier cette réalité."
+        ]
+      },
+      {
+        "h": "Qui devrait en demander une",
+        "p": [
+          "Les copropriétés et leurs conseils d’administration, les propriétaires d’immeubles locatifs et commerciaux, les églises, clubs et écoles, les fermes comptant plusieurs bâtiments et les propriétaires de maisons patrimoniales ou construites sur mesure. Les calculateurs des assureurs conviennent assez bien à une maison ordinaire. Ils peinent devant un escalier courbe, des moulures de plâtre, une charpente en bois massif ou une série d’agrandissements d’époques différentes.",
+          "Parlez-en d’abord à votre courtier d’assurance. Certains assureurs font leur propre estimation, d’autres acceptent un rapport externe et d’autres encore en imposent la forme. Si l’outil du courtier couvre déjà correctement votre maison, vous n’avez peut-être besoin de personne."
+        ]
+      },
+      {
+        "h": "Remplacement, reproduction et valeur au jour du sinistre",
+        "p": [
+          "Le coût de remplacement vise un bâtiment neuf d’usage et de qualité semblables, avec les matériaux et les méthodes d’aujourd’hui. Le coût de reproduction vise une copie exacte, avec le même savoir-faire, ce qui compte pour un bâtiment patrimonial. La valeur au jour du sinistre tient compte de l’âge et de l’usure. C’est la police qui détermine laquelle s’applique : transmettez à l’évaluateur le texte pertinent, et pas seulement le numéro du contrat.",
+          "La date de valeur est normalement actuelle, car les prix de la construction bougent. Si un sinistre a déjà eu lieu, la question change. On peut demander le coût à la date du sinistre ou la valeur de la propriété juste avant. Signalez tout de suite une réclamation en cours et laissez l’assureur ou votre avocat confirmer ce que prévoit la police."
+        ]
+      },
+      {
+        "h": "Ce que comprend l’estimation",
+        "p": [
+          "L’évaluateur mesure le bâtiment, note la structure, l’enveloppe, les systèmes mécaniques et les finitions, puis établit leur prix à partir de données de coûts adaptées au marché local. Le rapport devrait préciser s’il inclut la démolition et l’enlèvement des débris, les honoraires professionnels, les taxes de vente, la mise aux normes et le supplément lié à un endroit éloigné. Ce sont souvent ces éléments qu’on oublie.",
+          "Préparez les plans, les évaluations antérieures, la liste datée des améliorations et les détails sur les ascenseurs, les gicleurs, les panneaux solaires et les bâtiments détachés. Dites ce qui se trouve derrière les murs si vous le savez. Le contenu, les stocks et les pertes d’exploitation ne font pas partie de l’évaluation d’un bâtiment et doivent être examinés avec votre courtier."
+        ]
+      },
+      {
+        "h": "Copropriété : la province fixe les règles",
+        "p": [
+          "Les immeubles partagés suivent la loi provinciale en plus de la police. Au Québec, selon l’ordre professionnel des évaluateurs de la province (OEAQ), le syndicat d’une copropriété divise doit faire évaluer le montant de son assurance au moins tous les cinq ans par un membre de cet ordre. Une désignation de l’Institut canadien des évaluateurs (ICE) ne remplace pas cette exigence. Si vous siégez au conseil d’un syndicat québécois, commencez par le répertoire de l’ordre plutôt que par nous.",
+          "En Colombie-Britannique, la Strata Property Act exige que l’assurance des biens de la copropriété soit établie sur la pleine valeur de remplacement, sous réserve des exceptions réglementaires. En Ontario, l’assurance exigée par l’article 99 de la Loi de 1998 sur les condominiums doit couvrir le coût de remplacement des biens endommagés, sous réserve d’une franchise raisonnable.",
+          "Partout, lisez la déclaration et les règlements pour savoir ce qui constitue une unité standard ou de référence. Les améliorations faites par les propriétaires peuvent échapper à la couverture commune, et c’est souvent là que naissent les litiges après un sinistre."
+        ]
+      },
+      {
+        "h": "Choisir l’évaluateur et éviter le manque à gagner",
+        "p": [
+          "Pour une maison ou un immeuble d’au plus quatre logements, un évaluateur de l’ICE portant la désignation CRA (évaluateur résidentiel canadien) ou un AACI peut convenir. Les tours en copropriété, les établissements, les usines et les fermes demandent un AACI. Dans tous les cas, renseignez-vous sur son expérience du coût de remplacement, car bien des évaluateurs se concentrent sur la valeur marchande et n’acceptent pas ce type de mandat.",
+          "Les erreurs classiques sont simples : une évaluation hypothécaire envoyée à l’assureur parce qu’elle contient une section sur le coût, un montant inchangé malgré des années de rénovations, une superficie recopiée d’une annonce ou un garage oublié. Une section préparée pour appuyer la valeur marchande d’un prêteur n’a pas été écrite pour fixer votre couverture. Indiquez-nous le type de bâtiment, sa taille et qui demande le chiffre, et nous chercherons un évaluateur désigné qui convient."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "À quelle fréquence mettre la valeur à jour?",
+        "a": "Le Bureau d’assurance du Canada suggère de revoir la couverture chaque année pour tenir compte des améliorations et des rénovations. Demandez à votre courtier quand une nouvelle évaluation s’impose et vérifiez si votre province ou vos règlements fixent une fréquence."
+      },
+      {
+        "q": "L’évaluateur fixe-t-il mon montant d’assurance?",
+        "a": "Non. Le rapport donne une estimation du coût. Vous établissez avec votre courtier le montant, la franchise et les avenants, y compris une éventuelle garantie de coût de remplacement sans limite."
+      },
+      {
+        "q": "Pourquoi reconstruire coûte-t-il plus que ce que j’ai payé?",
+        "a": "Parce que vous avez acheté un bâtiment existant dans un marché, alors qu’une reconstruction se fait aux prix actuels de la main-d’œuvre et des matériaux, un bâtiment à la fois, souvent après une démolition."
+      },
+      {
+        "q": "Un bâtiment patrimonial est-il traité autrement?",
+        "a": "Souvent. Les métiers spécialisés, les matériaux rares et les autorisations ajoutent au coût, et les assureurs peuvent limiter les options offertes. Demandez à l’assureur s’il veut le coût de remplacement ou de reproduction."
+      }
+    ],
+    "allow": [
+      "years-in-business claim"
+    ]
+  },
+  "sources": [
+    {
+      "en": "Insurance Bureau of Canada: Home insurance rates",
+      "fr": "Bureau d’assurance du Canada : primes d’assurance habitation (en anglais)",
+      "url": "https://www.ibc.ca/insurance-basics/home/how-to-drive-down-your-home-insurance-rates"
+    },
+    {
+      "en": "Insurance Bureau of Canada: Types of home coverage",
+      "fr": "Bureau d’assurance du Canada : types de protection habitation (en anglais)",
+      "url": "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage"
+    },
+    {
+      "en": "British Columbia: Strata Property Act, Part 9 (Insurance)",
+      "fr": "Colombie-Britannique : Strata Property Act, partie 9 (en anglais)",
+      "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_09"
+    },
+    {
+      "en": "Ontario: Condominium Act, 1998, section 99",
+      "fr": "Ontario : Loi de 1998 sur les condominiums, article 99",
+      "url": "https://www.ontario.ca/laws/statute/98c19",
+      "urlFr": "https://www.ontario.ca/lois/loi/98c19"
+    },
+    {
+      "en": "OEAQ: Questions and answers on co-ownership (in French)",
+      "fr": "OEAQ : questions et réponses sur la copropriété",
+      "url": "https://oeaq.qc.ca/protection-du-public/la-copropriete-questions-et-reponses/",
+      "urlFr": "https://oeaq.qc.ca/protection-du-public/la-copropriete-questions-et-reponses/"
+    },
+    {
+      "en": "Appraisal Institute of Canada: What appraisers do",
+      "fr": "Institut canadien des évaluateurs : ce que font les évaluateurs",
+      "url": "https://www.aicanada.ca/need-an-appraiser/what-appraisers-do/",
+      "urlFr": "https://www.aicanada.ca/fr/need-an-appraiser/ce-que-font-les-evaluateurs/"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "The Insurance Bureau of Canada advises owners to insure a home for what it would cost to rebuild with like-quality materials and to leave out the price of the underlying land; it suggests evaluating coverage every year.",
+      "url": "https://www.ibc.ca/insurance-basics/home/how-to-drive-down-your-home-insurance-rates"
+    },
+    {
+      "claim": "Replacement value may differ from both market value and the municipal tax assessment.",
+      "url": "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage"
+    },
+    {
+      "claim": "In British Columbia, the Strata Property Act requires the strata corporation’s property insurance to be on the basis of full replacement value, apart from any exceptions set by regulation.",
+      "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_09"
+    },
+    {
+      "claim": "In Ontario, the insurance required under section 99 of the Condominium Act, 1998 must cover the replacement cost of the property damaged, subject to a reasonable deductible.",
+      "url": "https://www.ontario.ca/laws/docs/98c19_e.doc"
+    },
+    {
+      "claim": "In Quebec, according to the OEAQ, a divided co-ownership syndicate must have its insurance amount evaluated at least every five years by one of the order’s members.",
+      "url": "https://oeaq.qc.ca/protection-du-public/la-copropriete-questions-et-reponses/"
+    },
+    {
+      "claim": "AACI members may appraise any property type; CRA members may appraise dwellings of up to four self-contained units and individual undeveloped residential sites.",
+      "url": "https://www.aicanada.ca/need-an-appraiser/what-appraisers-do/"
+    }
+  ],
+  "order": 8
+}

@@ -1,0 +1,195 @@
+{
+  "slug": "mortgage-refinance-appraisal",
+  "slugFr": "evaluation-hypothecaire-refinancement",
+  "purpose": "Refinance",
+  "propertyType": "",
+  "en": {
+    "name": "Mortgage and refinance",
+    "title": "Mortgage, Refinance and Private Lending Appraisals",
+    "metaTitle": "Mortgage and Refinance Appraisal | Appraisal Canada",
+    "description": "What a lender looks for in a mortgage, refinance or private loan appraisal, who should order the report, and what to have ready before the inspection.",
+    "intro": "A lender wants to know what the property would bring if the loan went wrong, not what you hope it is worth. That is why a financing appraisal is written for the lender as much as for you, and why the first question is never about square footage. It is whether your lender will accept a report ordered by someone else.",
+    "sections": [
+      {
+        "h": "Who needs a financing appraisal",
+        "p": [
+          "Buyers, owners refinancing to pay out debts or fund a renovation, borrowers arranging a second mortgage or a home equity line of credit, and anyone moving to a private or alternative lender may be asked for one. The Financial Consumer Agency of Canada notes that borrowing against home equity may require an appraisal, because equity is the gap between the appraised value and what you still owe.",
+          "Not every file gets a full report. The federal guideline on residential mortgage underwriting lets institutions combine on-site inspections, third-party appraisals and automated valuation tools, according to the risk. A standard house in a busy market may pass on a model. An unusual house, a rural property or a high loan relative to value is more likely to be inspected."
+        ]
+      },
+      {
+        "h": "Ask the lender before you order",
+        "p": [
+          "Many lenders order the appraisal themselves or work from their own list of appraisers. A good report from somebody outside that process can still be turned down. Before you request a quote, ask four things: may the borrower order the report, must the appraiser be on an approved list, what report type is required, and whose name goes on it as client and authorized user.",
+          "The names matter. The client is the party who orders the report, not necessarily the one who pays, and the appraiser needs the client’s permission to give a copy to anyone else. A report addressed to one lender cannot simply be forwarded to the next. The second lender normally needs a letter from the appraiser, or a new assignment."
+        ]
+      },
+      {
+        "h": "Current market value, as of the inspection",
+        "p": [
+          "A mortgage appraisal almost always gives current market value, with an effective date at or near the inspection. The appraiser asks what a typical buyer would pay for the property as it stands that day. A half-finished kitchen is valued as a half-finished kitchen. If the loan pays for construction or a major renovation, the lender may also want a value on the assumption that the work is complete, followed by progress inspections as money is released.",
+          "On a refinance there is no purchase price to lean on, so recent comparable sales carry the whole argument. The federal guideline tells institutions to recalculate loan-to-value at any refinancing using an appropriate valuation method, so a figure from your original purchase will not usually do. For a rental, ask whether the lender also wants an opinion of market rent."
+        ]
+      },
+      {
+        "h": "Banks and private lenders read the same report differently",
+        "p": [
+          "The federal guideline, known as B-20, is addressed to federally regulated financial institutions. It asks that third-party appraisers be designated, licensed or certified, and independent of the people who arrange and approve the loan. A private lender outside that group sets its own policy, and often relies more on the property than on the borrower’s income.",
+          "In practice, private lenders pay close attention to how easily the property could be resold: access, condition, zoning, water and septic systems, and how long comparable homes took to sell. Second-mortgage lenders also look at what ranks ahead of them. If you are lending your own money, you should be the client, so that the appraiser is answering to you and not to the borrower."
+        ]
+      },
+      {
+        "h": "What to have ready",
+        "p": [
+          "Gather the lender’s written instructions, the latest property tax bill, a survey or site plan if you have one, floor plans, a dated list of renovations with permits, and leases if any part is rented. For a condominium, add the parking and locker details and the monthly fees. For a purchase, include the full agreement with its amendments, so the appraiser can see what is included in the price.",
+          "Give access to every room, the basement, the garage and any secondary suite. Rooms that cannot be seen become assumptions, and lenders dislike assumptions. Tell the appraiser about a secondary suite whether or not it is legal, because it will surface anyway."
+        ]
+      },
+      {
+        "h": "What usually goes wrong, and which designation to ask for",
+        "p": [
+          "The common failures are avoidable: the wrong lender named, a drive-by report where the lender required a full interior inspection, a report that has aged past the lender’s limit, or an old report prepared for a divorce or an estate offered as proof of today’s value. Asking an appraiser to reach a target number is another. An independent appraiser will decline, and the lender is relying on that independence.",
+          "For a house, a condominium unit or a building of up to four self-contained units, an appraiser with either designation of the Appraisal Institute of Canada (AIC) can do the work: CRA (Canadian Residential Appraiser) or AACI. From five units up, or where there is commercial space, ask for an AACI. Tell us which lender is involved, and we match you with a designated appraiser suited to the property."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I use one appraisal for several lenders?",
+        "a": "Only if each lender agrees and the appraiser names them or issues a letter allowing them to rely on it. Raise it before the report is written. Adding a lender afterward is slower and is not always possible."
+      },
+      {
+        "q": "Is the appraisal the same as the municipal assessment?",
+        "a": "No. An assessment is set for property tax across thousands of properties, usually with a fixed valuation date. A mortgage appraisal looks at one property, its condition and its recent comparable sales on a specific date."
+      },
+      {
+        "q": "What if the value comes in lower than expected?",
+        "a": "Read the report first. If a fact is wrong, such as living area or a missed renovation, send the correction with evidence through the client named in the report. Otherwise, talk to your lender or broker about borrowing less or trying another product."
+      },
+      {
+        "q": "Do I receive a copy of the report?",
+        "a": "Not automatically. When the lender is the client, the lender decides. Ask for a copy when you apply, not after the file is closed."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Hypothèque et refinancement",
+    "title": "Évaluation pour une hypothèque, un refinancement ou un prêt privé",
+    "metaTitle": "Évaluation hypothécaire | Appraisal Canada",
+    "description": "Ce que le prêteur cherche dans une évaluation pour une hypothèque, un refinancement ou un prêt privé, qui doit la commander et quels documents préparer.",
+    "intro": "Le prêteur veut savoir ce que la propriété rapporterait si le prêt tournait mal, et non ce que vous espérez qu’elle vaut. Le rapport est donc rédigé pour lui autant que pour vous. La première question à poser ne porte pas sur la superficie : votre prêteur acceptera-t-il un rapport commandé par quelqu’un d’autre que lui?",
+    "sections": [
+      {
+        "h": "Qui a besoin d’une évaluation aux fins de financement",
+        "p": [
+          "Les acheteurs, les propriétaires qui refinancent pour rembourser des dettes ou payer des rénovations, les emprunteurs qui demandent une deuxième hypothèque ou une marge de crédit hypothécaire et ceux qui se tournent vers un prêteur privé ou alternatif peuvent s’en faire demander une. L’Agence de la consommation en matière financière du Canada rappelle qu’emprunter sur la valeur nette de la maison peut exiger une évaluation, puisque cette valeur nette est l’écart entre la valeur établie et ce que vous devez encore.",
+          "Tous les dossiers ne donnent pas lieu à un rapport complet. La ligne directrice fédérale sur la souscription de prêts hypothécaires résidentiels permet aux institutions de combiner visites sur place, évaluations par des tiers et outils automatisés, selon le risque. Une maison courante dans un marché actif peut passer par un modèle. Une maison atypique, une propriété rurale ou un prêt élevé par rapport à la valeur mènera plus souvent à une visite."
+        ]
+      },
+      {
+        "h": "Consultez le prêteur avant de commander",
+        "p": [
+          "Beaucoup de prêteurs commandent eux-mêmes l’évaluation ou travaillent avec leur propre liste d’évaluateurs. Un bon rapport préparé en dehors de ce processus peut quand même être refusé. Avant de demander une soumission, posez quatre questions : l’emprunteur peut-il commander le rapport, l’évaluateur doit-il figurer sur une liste, quel type de rapport faut-il, et quels noms doivent y apparaître comme client et comme utilisateur autorisé.",
+          "Ces noms comptent. Le client est celui qui commande le rapport, pas nécessairement celui qui le paie, et l’évaluateur a besoin de sa permission pour en remettre une copie à quelqu’un d’autre. On ne peut donc pas simplement transférer à un prêteur un rapport adressé à un autre. Le second demande normalement une lettre de l’évaluateur ou un nouveau mandat."
+        ]
+      },
+      {
+        "h": "La valeur marchande actuelle, à la date de la visite",
+        "p": [
+          "L’évaluation hypothécaire donne presque toujours la valeur marchande actuelle, à la date de la visite ou à une date très proche. L’évaluateur se demande ce qu’un acheteur type paierait pour la propriété dans l’état où elle se trouve ce jour-là. Une cuisine à moitié refaite est évaluée comme une cuisine à moitié refaite. Si le prêt finance une construction ou des travaux majeurs, le prêteur peut aussi vouloir une valeur dans l’hypothèse où les travaux sont terminés, puis des visites d’avancement à mesure que les fonds sont versés.",
+          "Dans un refinancement, il n’y a pas de prix d’achat sur lequel s’appuyer : les ventes comparables récentes portent toute la démonstration. La ligne directrice fédérale demande de recalculer le rapport prêt-valeur à tout refinancement selon une méthode d’évaluation appropriée. Le chiffre de l’achat initial ne suffit donc généralement pas. Pour un immeuble locatif, vérifiez si le prêteur veut aussi une opinion sur le loyer du marché."
+        ]
+      },
+      {
+        "h": "Banque ou prêteur privé : une lecture différente",
+        "p": [
+          "La ligne directrice fédérale, dite B-20, s’adresse aux institutions financières sous réglementation fédérale. Elle demande que les évaluateurs externes soient désignés, autorisés ou certifiés, et indépendants des personnes qui montent et approuvent le prêt. Un prêteur privé qui n’en fait pas partie fixe sa propre politique et s’appuie souvent davantage sur la propriété que sur le revenu de l’emprunteur.",
+          "En pratique, le prêteur privé regarde de près la facilité de revente : accès, état, zonage, puits, installation septique et délai de vente des maisons comparables. Le prêteur de deuxième rang s’intéresse aussi aux créances qui passent avant la sienne. Si c’est votre argent que vous prêtez, soyez vous-même le client, pour que l’évaluateur réponde à vous et non à l’emprunteur."
+        ]
+      },
+      {
+        "h": "Les documents à préparer",
+        "p": [
+          "Rassemblez les directives écrites du prêteur, le dernier compte de taxes, un certificat de localisation ou un plan d’arpentage si vous en avez un, les plans, la liste datée des rénovations avec les permis et les baux si une partie est louée. Pour une copropriété, ajoutez les détails sur le stationnement et le rangement ainsi que les charges mensuelles. Pour un achat, fournissez la promesse ou la convention d’achat complète avec ses modifications, afin que l’évaluateur voie ce qui est compris dans le prix.",
+          "Donnez accès à toutes les pièces, au sous-sol, au garage et à tout logement accessoire. Ce qui ne peut pas être vu devient une hypothèse, et les prêteurs n’aiment pas les hypothèses. Signalez un logement accessoire, qu’il soit conforme ou non : il finira par apparaître au dossier."
+        ]
+      },
+      {
+        "h": "Les erreurs fréquentes et la désignation à demander",
+        "p": [
+          "Les problèmes courants s’évitent : mauvais prêteur inscrit au rapport, évaluation de l’extérieur seulement alors qu’une visite complète était exigée, rapport trop ancien selon la règle du prêteur, ou vieux rapport de divorce ou de succession présenté comme preuve de la valeur d’aujourd’hui. Demander à l’évaluateur d’atteindre un chiffre en est un autre. Un évaluateur indépendant refusera, et c’est justement sur cette indépendance que le prêteur compte.",
+          "Pour une maison, une copropriété ou un immeuble d’au plus quatre logements autonomes, les deux désignations de l’Institut canadien des évaluateurs (ICE) conviennent : CRA (évaluateur résidentiel canadien) ou AACI. À partir de cinq logements, ou s’il y a un local commercial, demandez un évaluateur AACI. Indiquez-nous le prêteur en cause : nous vous jumelons avec un évaluateur désigné qui convient à la propriété."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Une même évaluation peut-elle servir à plusieurs prêteurs?",
+        "a": "Seulement si chaque prêteur est d’accord et que l’évaluateur le nomme dans le rapport ou lui remet une lettre l’autorisant à s’y fier. Parlez-en avant la rédaction. Ajouter un prêteur après coup est plus long et n’est pas toujours possible."
+      },
+      {
+        "q": "Est-ce la même chose que l’évaluation municipale?",
+        "a": "Non. L’évaluation municipale sert à répartir les taxes entre des milliers de propriétés, en général à une date fixe. L’évaluation hypothécaire porte sur une seule propriété, son état et ses ventes comparables récentes, à une date précise."
+      },
+      {
+        "q": "Que faire si la valeur est plus basse que prévu?",
+        "a": "Lisez d’abord le rapport. Si un fait est inexact, comme la superficie habitable ou une rénovation oubliée, transmettez la correction avec preuve par l’entremise du client nommé au rapport. Sinon, voyez avec votre prêteur ou votre courtier s’il faut emprunter moins ou choisir un autre produit."
+      },
+      {
+        "q": "Vais-je recevoir une copie du rapport?",
+        "a": "Pas automatiquement. Lorsque le prêteur est le client, c’est lui qui décide. Demandez votre copie au moment de la demande de prêt, et non une fois le dossier fermé."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "en": "OSFI: Residential mortgage underwriting guideline (B-20)",
+      "fr": "BSIF : ligne directrice sur la souscription de prêts hypothécaires résidentiels (B-20)",
+      "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/residential-mortgage-underwriting-practices-procedures-guideline-2017",
+      "urlFr": "https://www.osfi-bsif.gc.ca/fr/consignes/repertoire-consignes/pratiques-procedures-souscription-prets-hypothecaires-residentiels-ligne-directrice-2017"
+    },
+    {
+      "en": "Financial Consumer Agency of Canada: Borrowing against home equity",
+      "fr": "Agence de la consommation en matière financière du Canada : emprunter sur la valeur nette (en anglais)",
+      "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html"
+    },
+    {
+      "en": "Appraisal Institute of Canada: What appraisers do",
+      "fr": "Institut canadien des évaluateurs : ce que font les évaluateurs",
+      "url": "https://www.aicanada.ca/need-an-appraiser/what-appraisers-do/",
+      "urlFr": "https://www.aicanada.ca/fr/need-an-appraiser/ce-que-font-les-evaluateurs/"
+    },
+    {
+      "en": "Appraisal Institute of Canada: Industry guide to real estate appraisal (PDF)",
+      "fr": "Institut canadien des évaluateurs : guide de l’évaluation immobilière (PDF, en anglais)",
+      "url": "https://www.aicanada.ca/wp-content/uploads/AIC_Industry_Guide_2023.pdf"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "The Financial Consumer Agency of Canada notes that borrowing against home equity may require an appraisal, because equity is the gap between the appraised value and what you still owe.",
+      "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html"
+    },
+    {
+      "claim": "The federal guideline on residential mortgage underwriting lets institutions combine on-site inspections, third-party appraisals and automated valuation tools, according to the risk.",
+      "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/residential-mortgage-underwriting-practices-procedures-guideline-2017"
+    },
+    {
+      "claim": "The federal guideline tells institutions to recalculate loan-to-value at any refinancing using an appropriate valuation method.",
+      "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/residential-mortgage-underwriting-practices-procedures-guideline-2017"
+    },
+    {
+      "claim": "The federal guideline, known as B-20, is addressed to federally regulated financial institutions. It asks that third-party appraisers be designated, licensed or certified, and independent of the people who arrange and approve the loan.",
+      "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/residential-mortgage-underwriting-practices-procedures-guideline-2017"
+    },
+    {
+      "claim": "The client is the party who orders the report, not necessarily the one who pays, and the appraiser needs the client’s permission to give a copy to anyone else.",
+      "url": "https://www.aicanada.ca/wp-content/uploads/AIC_Industry_Guide_2023.pdf"
+    },
+    {
+      "claim": "AACI members may appraise any property type; CRA members may appraise dwellings of up to four self-contained units and individual undeveloped residential sites.",
+      "url": "https://www.aicanada.ca/need-an-appraiser/what-appraisers-do/"
+    }
+  ],
+  "order": 1
+}

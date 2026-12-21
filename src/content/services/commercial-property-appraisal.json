@@ -1,0 +1,194 @@
+{
+  "slug": "commercial-property-appraisal",
+  "slugFr": "evaluation-immeuble-commercial",
+  "purpose": "",
+  "propertyType": "Commercial",
+  "en": {
+    "name": "Commercial property",
+    "title": "Commercial Property Appraisals",
+    "metaTitle": "Commercial Property Appraisal | Appraisal Canada",
+    "description": "How offices, stores, warehouses, apartment and mixed-use buildings are appraised in Canada: leases, income, cost, and the documents your appraiser will ask for.",
+    "intro": "A commercial building is worth what its income, its location and its possible uses can support. Two similar plazas on the same street can have very different values because of what is written in their leases. That is why a commercial appraisal starts with your rent roll, and why it takes more paper than a house appraisal does.",
+    "sections": [
+      {
+        "h": "Who orders a commercial appraisal",
+        "p": [
+          "Owners arranging or renewing a loan, buyers testing a price, partners buying one another out, landlords and tenants settling a renewal rent, families passing on a business building, and companies that must report the value of real estate in their financial statements. Governments and owners also use appraisals when land is expropriated.",
+          "Each reader has a different concern. A lender asks how safe the income is. A buyer asks what could be earned after the current leases end. A partner asks for a fair price with nobody forced to sell. Say who will read the report, because that answer shapes how deeply the appraiser looks at each issue."
+        ]
+      },
+      {
+        "h": "Which interest is being valued",
+        "p": [
+          "Before the date, settle the interest. The Appraisal Institute of Canada (AIC) distinguishes fee simple, which is ownership free of any other interest, from the leased fee, which is the landlord’s position with leases in place, and from the leasehold, which is the tenant’s. A building rented well below market is worth less to its landlord than the same building empty and ready to lease, and the tenant may hold something of value.",
+          "Market value as of a current date suits most loans and purchases. A shareholder dispute may need the day a partner left. A project under construction may need a value as if complete, and another once it is leased. The appraiser will ask for the intended use first, then suggest the interest and the date."
+        ]
+      },
+      {
+        "h": "Three ways to reach a value",
+        "p": [
+          "In the income approach, the appraiser compares actual rents with market rents, allows for vacancy and expenses, and converts net income into value. For offices, plazas and apartment buildings it often carries the most weight. A longer analysis may project cash flow year by year when leases expire at different times.",
+          "The direct comparison approach looks at sales of similar buildings, adjusted for size, age, location and tenancy. Good comparables can be scarce, so the search may extend to other cities. The cost approach estimates the land plus what it would cost to build the improvements, less depreciation. It is most helpful for newer or special-purpose buildings such as a cold-storage plant or a place of worship, where neither rent nor sales tell much.",
+          "The appraiser then reconciles the results. A careful report explains why one method deserves more trust. It does not simply average them."
+        ]
+      },
+      {
+        "h": "What the lease file tells the appraiser",
+        "p": [
+          "Have ready a current rent roll, full copies of the leases with amendments, operating statements for recent years, property tax and insurance bills, a list of capital work, floor plans with rentable areas, a survey, and any environmental or building condition report. If you occupy the building yourself, say so. The appraiser will substitute a market rent for what your company pays.",
+          "Mention rent-free periods, renewal options, a right of first refusal, arrears and side agreements. A signed lease that hides six months of free rent will mislead everyone. Possible contamination, unpermitted space and roof or elevator work should be raised at the outset, since they affect scope as well as value."
+        ]
+      },
+      {
+        "h": "Provinces, permits and taxes",
+        "p": [
+          "Zoning and building rules are local, so the appraiser needs the municipal designation and not only the postal address. Some provinces also license appraisers. AIC names Alberta, Nova Scotia and New Brunswick as provinces where its members face a provincial licensing requirement on top of the designation. If the property is in Quebec, ask your notary or lender which professional title it requires.",
+          "A purchase price sometimes has to be divided between land and building. The Canada Revenue Agency treats land as generally not depreciable, so your accountant may ask for a breakdown. A sale between related parties below fair market value can also be treated as made at fair market value. If either point applies, tell the appraiser before the work starts and let the accountant confirm the tax side."
+        ]
+      },
+      {
+        "h": "Choosing an AACI and avoiding the wrong report",
+        "p": [
+          "Commercial, industrial, institutional and multi-unit work calls for an AACI, the AIC designation that covers all property types. A CRA, or Canadian Residential Appraiser, works on dwellings of up to four units and individual undeveloped residential sites. Within the AACI group, ask about experience with your type of asset. A hotel, a gas station and a medical office each have their own market.",
+          "Trouble tends to come from a short form report where the lender expected a full narrative, a value based on the rent you hope to charge, a business sold with the real estate and never separated from it, or a lender that was not consulted on the choice of appraiser. Tell us the building type, size, tenancy and purpose. We match you with a designated appraiser who works with that kind of property."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is a building with stores below and apartments above commercial?",
+        "a": "For appraisal purposes, treat it as such. A building with commercial space or more than four dwelling units should go to an AACI, even if most of the floor area is residential."
+      },
+      {
+        "q": "Will the appraiser value my business too?",
+        "a": "Not as part of a standard real estate appraisal. Goodwill, inventory and licences are separate. Machinery and equipment can be valued in a distinct assignment if you need it."
+      },
+      {
+        "q": "Do tenants have to be disturbed?",
+        "a": "Usually the visit covers common areas, mechanical rooms and a sample of units. Give tenants whatever notice their leases or local law require, and tell the appraiser about secure areas."
+      },
+      {
+        "q": "Can an owner-occupied building use the income approach?",
+        "a": "Yes. The appraiser estimates the rent the space would bring on the market, then checks the outcome against sales. Your own company’s lease is information, not proof of market rent."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Immeuble commercial",
+    "title": "Évaluation d’un immeuble commercial",
+    "metaTitle": "Évaluation d’immeuble commercial | Appraisal Canada",
+    "description": "Comment on évalue bureaux, commerces, entrepôts, immeubles d’appartements et à usage mixte au Canada : baux, revenus, coûts et documents à fournir.",
+    "intro": "Un immeuble commercial vaut ce que ses revenus, son emplacement et ses usages possibles peuvent justifier. Deux centres commerciaux semblables, sur la même rue, peuvent avoir des valeurs très différentes à cause de ce qui est écrit dans les baux. L’évaluation commence donc par votre état des loyers, et elle demande plus de documents que celle d’une maison.",
+    "sections": [
+      {
+        "h": "Qui commande une évaluation commerciale",
+        "p": [
+          "Le propriétaire qui obtient ou renouvelle un prêt, l’acheteur qui vérifie un prix, les associés qui se rachètent, le locateur et le locataire qui fixent un loyer de renouvellement, la famille qui transmet l’immeuble de l’entreprise et la société qui doit présenter la valeur de ses immeubles dans ses états financiers. L’expropriation est un autre cas où gouvernements et propriétaires y recourent.",
+          "Chaque lecteur a sa préoccupation. Le prêteur se demande si le revenu est sûr. L’acheteur veut savoir ce que l’immeuble rapportera après la fin des baux. L’associé cherche un prix juste sans vente forcée. Dites qui lira le rapport : cette réponse détermine jusqu’où l’évaluateur approfondira chaque question."
+        ]
+      },
+      {
+        "h": "Quel droit évalue-t-on?",
+        "p": [
+          "Avant même la date, précisez le droit en cause. L’Institut canadien des évaluateurs (ICE) distingue la pleine propriété, libre de tout autre intérêt, le droit du locateur lorsque des baux sont en vigueur et celui du locataire. Un immeuble loué bien au-dessous du marché vaut moins pour son propriétaire que le même immeuble vide et prêt à louer, et le locataire peut détenir quelque chose de précieux.",
+          "La valeur marchande à une date actuelle convient à la plupart des prêts et des achats. Un conflit entre actionnaires peut exiger la date du départ d’un associé. Un projet en construction peut nécessiter une valeur à l’achèvement, puis une autre une fois loué. L’évaluateur demandera d’abord l’usage prévu du rapport et proposera ensuite le droit et la date."
+        ]
+      },
+      {
+        "h": "Trois chemins vers la valeur",
+        "p": [
+          "Dans la méthode du revenu, l’évaluateur compare les loyers réels à ceux du marché, tient compte de l’inoccupation et des dépenses, puis convertit le revenu net en valeur. Pour les bureaux, les centres commerciaux et les immeubles d’appartements, c’est souvent elle qui pèse le plus. Une analyse plus poussée peut projeter les flux de trésorerie année par année lorsque les baux expirent à des moments différents.",
+          "La méthode de comparaison directe examine les ventes d’immeubles semblables, ajustées pour la taille, l’âge, l’emplacement et l’occupation. Les bons comparables sont parfois rares, et la recherche peut s’étendre à d’autres villes. La méthode du coût additionne le terrain et ce qu’il en coûterait pour construire les bâtiments, moins la dépréciation. Elle est surtout utile pour un immeuble récent ou à vocation particulière, comme un entrepôt frigorifique ou un lieu de culte, où ni les loyers ni les ventes n’en disent long.",
+          "L’évaluateur concilie ensuite les résultats. Un bon rapport explique pourquoi une méthode mérite davantage de confiance. Il ne se contente pas d’en faire la moyenne."
+        ]
+      },
+      {
+        "h": "Ce que les baux révèlent",
+        "p": [
+          "Préparez l’état des loyers à jour, les baux complets avec leurs modifications, les états d’exploitation des dernières années, les comptes de taxes et d’assurance, la liste des travaux majeurs, les plans avec les superficies locatives, un plan d’arpentage et tout rapport environnemental ou d’état du bâtiment. Si vous occupez vous-même l’immeuble, dites-le. L’évaluateur utilisera un loyer du marché plutôt que celui que paie votre société.",
+          "Mentionnez les mois gratuits, les options de renouvellement, les droits de premier refus, les arriérés et les ententes parallèles. Un bail signé qui cache six mois de gratuité trompera tout le monde. Une contamination possible, des locaux aménagés sans permis ou des travaux de toiture ou d’ascenseur doivent être signalés dès le départ, car ils touchent l’étendue du mandat autant que la valeur."
+        ]
+      },
+      {
+        "h": "Provinces, permis et fiscalité",
+        "p": [
+          "Le zonage et les règles de construction sont locaux : l’évaluateur a besoin de l’affectation municipale, et pas seulement de l’adresse. Certaines provinces encadrent aussi l’exercice de la profession. L’ICE cite l’Alberta, la Nouvelle-Écosse et le Nouveau-Brunswick comme provinces où ses membres sont soumis à une exigence de permis en plus de leur désignation. Si l’immeuble est au Québec, demandez à votre notaire ou à votre prêteur quel titre professionnel il exige.",
+          "Il faut parfois répartir un prix d’achat entre le terrain et le bâtiment. Pour l’Agence du revenu du Canada (ARC), le terrain n’est généralement pas un bien amortissable, et votre comptable peut donc demander une ventilation. Une vente entre personnes liées sous la juste valeur marchande peut aussi être traitée comme si elle avait été faite à cette valeur. Si l’un de ces points vous concerne, dites-le avant le début du mandat et laissez le comptable confirmer le volet fiscal."
+        ]
+      },
+      {
+        "h": "Choisir un AACI et éviter le mauvais rapport",
+        "p": [
+          "Les immeubles commerciaux, industriels, institutionnels et à logements multiples relèvent d’un évaluateur AACI, la désignation de l’ICE qui couvre tous les types de propriétés. Un évaluateur CRA, soit évaluateur résidentiel canadien, travaille sur les habitations d’au plus quatre logements et les terrains résidentiels individuels non aménagés. Parmi les AACI, renseignez-vous sur l’expérience propre à votre type d’actif. Un hôtel, une station-service et une clinique médicale ont chacun leur marché.",
+          "Les ennuis viennent souvent d’un formulaire abrégé alors que le prêteur attendait un rapport narratif, d’une valeur fondée sur le loyer espéré, d’une entreprise vendue avec l’immeuble sans qu’on ait séparé les deux, ou d’un prêteur qui n’a pas été consulté sur le choix de l’évaluateur. Indiquez-nous le type d’immeuble, sa taille, son occupation et le but du rapport. Nous vous jumelons avec un évaluateur désigné qui travaille avec ce genre de propriété."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Un immeuble avec commerces au rez-de-chaussée et logements à l’étage est-il commercial?",
+        "a": "Aux fins de l’évaluation, considérez-le ainsi. Un immeuble qui comprend un local commercial ou plus de quatre logements devrait être confié à un AACI, même si la majeure partie de la superficie est résidentielle."
+      },
+      {
+        "q": "L’évaluateur évaluera-t-il aussi mon entreprise?",
+        "a": "Pas dans une évaluation immobilière courante. L’achalandage, les stocks et les permis sont à part. La machinerie et l’équipement peuvent faire l’objet d’un mandat distinct au besoin."
+      },
+      {
+        "q": "Faut-il déranger les locataires?",
+        "a": "En général, la visite porte sur les aires communes, les salles mécaniques et un échantillon de locaux. Donnez aux locataires le préavis exigé par leur bail ou par la loi, et signalez les zones à accès restreint."
+      },
+      {
+        "q": "La méthode du revenu convient-elle à un immeuble occupé par son propriétaire?",
+        "a": "Oui. L’évaluateur estime le loyer que les locaux obtiendraient sur le marché, puis compare le résultat aux ventes. Le bail de votre propre société est une information, pas une preuve du loyer du marché."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "en": "Appraisal Institute of Canada: What appraisers do",
+      "fr": "Institut canadien des évaluateurs : ce que font les évaluateurs",
+      "url": "https://www.aicanada.ca/need-an-appraiser/what-appraisers-do/",
+      "urlFr": "https://www.aicanada.ca/fr/need-an-appraiser/ce-que-font-les-evaluateurs/"
+    },
+    {
+      "en": "Appraisal Institute of Canada: Industry guide to real estate appraisal (PDF)",
+      "fr": "Institut canadien des évaluateurs : guide de l’évaluation immobilière (PDF, en anglais)",
+      "url": "https://www.aicanada.ca/wp-content/uploads/AIC_Industry_Guide_2023.pdf"
+    },
+    {
+      "en": "Canada Revenue Agency: Guide T4036, Rental Income",
+      "fr": "Agence du revenu du Canada : guide T4036, Revenus de location",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+      "urlFr": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4036/revenus-location.html"
+    },
+    {
+      "en": "Canada Revenue Agency: Guide T4037, Capital Gains",
+      "fr": "Agence du revenu du Canada : guide T4037, Gains en capital",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+      "urlFr": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4037/gains-capital.html"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "AIC names Alberta, Nova Scotia and New Brunswick as provinces where its members face a provincial licensing requirement on top of the designation.",
+      "url": "https://www.aicanada.ca/wp-content/uploads/AIC_Industry_Guide_2023.pdf"
+    },
+    {
+      "claim": "AIC distinguishes fee simple, leased fee and leasehold interests.",
+      "url": "https://www.aicanada.ca/wp-content/uploads/AIC_Industry_Guide_2023.pdf"
+    },
+    {
+      "claim": "The Canada Revenue Agency treats land as generally not depreciable.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html"
+    },
+    {
+      "claim": "A sale between related parties below fair market value can be treated as made at fair market value.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html"
+    },
+    {
+      "claim": "AACI members may appraise any property type; CRA members may appraise dwellings of up to four self-contained units and individual undeveloped residential sites.",
+      "url": "https://www.aicanada.ca/need-an-appraiser/what-appraisers-do/"
+    }
+  ],
+  "order": 5
+}

@@ -1,0 +1,226 @@
+{
+  "slug": "capital-gains-retrospective-appraisal",
+  "slugFr": "evaluation-gains-en-capital-retrospective",
+  "purpose": "Capital Gains",
+  "propertyType": "",
+  "en": {
+    "name": "Capital gains and retrospective",
+    "title": "Capital Gains and Retrospective Appraisals",
+    "metaTitle": "Capital Gains Appraisal | Appraisal Canada",
+    "description": "When the Canada Revenue Agency treats a property as sold without a sale, which past date to appraise, and what evidence supports a retrospective value.",
+    "intro": "Tax on real estate does not always wait for a sale. Turning a home into a rental, giving a cottage to your children or selling to a relative can all call for a fair market value on a particular day, sometimes years in the past. A retrospective appraisal rebuilds the market as it stood on that day and explains the result.",
+    "sections": [
+      {
+        "h": "When a property counts as sold",
+        "p": [
+          "The Canada Revenue Agency uses the term deemed disposition when you are considered to have disposed of property even though you did not actually sell it. Each time you change the use of a property, you are generally considered to have sold it at fair market value and to have reacquired it for the same amount. A gift of real estate is likewise treated as a sale at fair market value when it is given.",
+          "A sale to a person with whom you do not deal at arm’s length, such as a relative, is also covered. If the price is below fair market value, the selling price is considered to be the fair market value. Writing a low number into the contract does not make the difference disappear.",
+          "There are exceptions and elections. For example, an owner who starts renting out a principal residence may be able to elect not to be treated as having changed its use. Whether an election helps is a question for your accountant, and it is worth asking before the return is due."
+        ]
+      },
+      {
+        "h": "Which date to appraise",
+        "p": [
+          "The date follows the event, not the day you happen to need the paperwork. For a change of use, it is the day the use changed. For a gift, it is the day of the gift. The Canada Revenue Agency advises keeping a record of fair market value on the date you inherit a property, receive it as a gift or change its use. An appraisal ordered around that time is the easiest kind to prepare.",
+          "Some files need two dates. A house that was a rental and then became your home has one value when the rental began and another when it ended. A family property that changed hands more than once may have a chain of dates. Ask your accountant for the list in writing, because each date is a separate valuation within the report."
+        ]
+      },
+      {
+        "h": "What fair market value means here",
+        "p": [
+          "The Agency describes fair market value as usually the highest dollar value you can get for a property in an open and unrestricted market, between a willing buyer and a willing seller acting independently of each other. It is not the price a relative agreed to, the balance of the mortgage, or the municipal assessment.",
+          "Sometimes only part of the property matters. When you convert part of a home to earn income, the value may need to be split between the two uses. When a home sits on a large parcel, land beyond half a hectare is generally outside the principal residence unless you can show you needed it to use and enjoy the home. The appraiser may then be asked to value the house with its site and the excess land separately."
+        ]
+      },
+      {
+        "h": "How an appraiser works backward",
+        "p": [
+          "A retrospective report uses sales that were known or could have been known around the effective date. Later sales are avoided or handled with caution, since a buyer at the time could not have seen them. The appraiser checks the zoning then in force, how long homes were taking to sell, and whether the building was the same size and in the same condition.",
+          "The report should state plainly that the property was inspected on one date and valued on another, and list the assumptions that connect the two. The professional standards of the Appraisal Institute of Canada (AIC), known as CUSPAP, apply to retrospective assignments as well as current ones."
+        ]
+      },
+      {
+        "h": "Records that make an old value believable",
+        "p": [
+          "Helpful material includes photographs with dates, the original listing, building permits, contractor invoices, old insurance or mortgage appraisals, leases showing when a rental began, and tax bills from the period. Former neighbours can sometimes confirm when an extension went up. If you no longer own the property, the appraiser may work from the exterior, public records and your documents.",
+          "Keep repairs and improvements apart in your notes. Your accountant deals with costs and exemptions, while the appraiser only needs to know what stood there on the date."
+        ]
+      },
+      {
+        "h": "Weak reports and the right appraiser",
+        "p": [
+          "The report most likely to be questioned is one that gives today’s value and then slides it back with an average percentage. Others name a lender rather than you as the client, rely on an agent’s letter with no comparable sales, or give one value for the whole property when the file needed two.",
+          "An appraiser with the CRA designation, meaning Canadian Residential Appraiser and unrelated to the tax agency, can value homes of up to four units and an individual undeveloped residential lot. Commercial buildings, larger rentals, farms and development land need an AACI. We match you with a designated appraiser on the basis of the property, the region and the dates your accountant has confirmed."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does the Canada Revenue Agency require an appraisal?",
+        "a": "The guidance we rely on for this page tells owners to keep a record of fair market value. It does not promise that any one document will be accepted. An independent report shows how the figure was reached. Ask your accountant what your file needs."
+      },
+      {
+        "q": "How far back can an appraiser go?",
+        "a": "It depends on the records for that market. Sales data for older dates may be thin, especially in rural areas, and the report will say so. Provide whatever you have from the period."
+      },
+      {
+        "q": "I changed the use years ago and kept no record. What now?",
+        "a": "Establish the date first, using a lease, a utility account or a permit. Then speak with your accountant about the return, and order a retrospective appraisal for the date you agree on."
+      },
+      {
+        "q": "Can the appraiser calculate my capital gain?",
+        "a": "No. The appraiser gives the value. The gain depends on your costs, exemptions, elections and other tax facts, which belong with your accountant."
+      },
+      {
+        "q": "Is one report enough for several owners?",
+        "a": "Often, if all owners share the same property and date. Name each owner as a user of the report when you order it."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Gains en capital et valeur rétrospective",
+    "title": "Évaluation pour gains en capital et évaluation rétrospective",
+    "metaTitle": "Évaluation pour gains en capital | Appraisal Canada",
+    "description": "Quand l’Agence du revenu du Canada considère un bien comme vendu sans vente, quelle date passée évaluer et quelles preuves appuient une valeur rétrospective.",
+    "intro": "L’impôt sur un immeuble n’attend pas toujours la vente. Louer votre maison, donner un chalet à vos enfants ou vendre à un proche peut exiger la juste valeur marchande à un jour précis, parfois des années en arrière. L’évaluation rétrospective reconstitue le marché tel qu’il était ce jour-là et explique le résultat.",
+    "sections": [
+      {
+        "h": "Quand un bien est considéré comme vendu",
+        "p": [
+          "L’Agence du revenu du Canada (ARC) parle de disposition réputée lorsque vous êtes considéré comme ayant disposé d’un bien sans l’avoir réellement vendu. Chaque fois que vous changez l’usage d’un immeuble, on considère généralement que vous l’avez vendu à sa juste valeur marchande, puis racheté au même montant. Un immeuble donné est aussi traité comme une vente à la juste valeur marchande au moment du don.",
+          "La vente à une personne avec qui vous avez un lien de dépendance, comme un membre de la famille, est également visée. Si le prix est inférieur à la juste valeur marchande, c’est cette dernière qui est considérée comme le prix de vente. Inscrire un petit montant au contrat ne fait pas disparaître l’écart.",
+          "Il existe des exceptions et des choix fiscaux. Par exemple, le propriétaire qui commence à louer sa résidence principale peut parfois choisir de ne pas être considéré comme en ayant changé l’usage. Votre comptable vous dira si ce choix est avantageux, et mieux vaut poser la question avant l’échéance de la déclaration."
+        ]
+      },
+      {
+        "h": "Quelle date évaluer",
+        "p": [
+          "La date suit l’événement, et non le jour où vous avez besoin du document. Pour un changement d’usage, c’est le jour du changement. Pour un don, c’est le jour du don. L’ARC conseille de conserver une trace de la juste valeur marchande à la date où vous héritez d’un bien, le recevez en don ou en changez l’usage. Une évaluation commandée à ce moment-là est la plus simple à préparer.",
+          "Certains dossiers comptent deux dates. Une maison d’abord louée, puis devenue votre résidence, a une valeur au début de la location et une autre à la fin. Un bien de famille transmis plus d’une fois peut avoir toute une série de dates. Demandez la liste écrite à votre comptable, car chaque date est une évaluation distincte dans le rapport."
+        ]
+      },
+      {
+        "h": "Le sens de la juste valeur marchande",
+        "p": [
+          "L’ARC la décrit comme étant généralement la valeur la plus élevée que vous pourriez obtenir pour votre bien sur un marché libre et sans restriction, entre un acheteur et un vendeur consentants et indépendants l’un de l’autre. Ce n’est ni le prix convenu avec un proche, ni le solde de l’hypothèque, ni l’évaluation municipale.",
+          "Parfois, seule une partie du bien compte. Si vous convertissez une partie de la maison pour gagner un revenu, il peut falloir répartir la valeur entre les deux usages. Si la maison occupe un grand terrain, la portion qui dépasse un demi-hectare est généralement exclue de la résidence principale, à moins que vous puissiez démontrer qu’elle était nécessaire à l’usage et à la jouissance de la maison. L’évaluateur peut alors devoir évaluer séparément la maison avec son emplacement et le terrain excédentaire."
+        ]
+      },
+      {
+        "h": "Comment l’évaluateur remonte dans le temps",
+        "p": [
+          "Le rapport rétrospectif s’appuie sur des ventes connues, ou qui pouvaient l’être, autour de la date visée. Les ventes ultérieures sont écartées ou traitées avec prudence, puisqu’un acheteur de l’époque ne pouvait pas les voir. L’évaluateur vérifie le zonage alors en vigueur, les délais de vente et si le bâtiment avait la même superficie et le même état.",
+          "Le rapport doit dire clairement que la propriété a été visitée à une date et évaluée à une autre, et énumérer les hypothèses qui relient les deux. Les normes de l’Institut canadien des évaluateurs (ICE), appelées NUPPEC, s’appliquent aux mandats rétrospectifs comme aux mandats courants."
+        ]
+      },
+      {
+        "h": "Les documents qui rendent crédible une valeur ancienne",
+        "p": [
+          "Sont utiles : photos datées, annonce de l’époque, permis de construction, factures d’entrepreneurs, anciennes évaluations d’assurance ou d’hypothèque, baux indiquant le début de la location et comptes de taxes de la période. D’anciens voisins peuvent parfois confirmer l’année d’un agrandissement. Si vous n’êtes plus propriétaire, l’évaluateur peut travailler à partir de l’extérieur, des registres publics et de vos documents.",
+          "Dans vos notes, séparez les réparations des améliorations. Votre comptable s’occupe des coûts et des exonérations, tandis que l’évaluateur a seulement besoin de savoir ce qui existait à la date visée."
+        ]
+      },
+      {
+        "h": "Les rapports fragiles et le bon évaluateur",
+        "p": [
+          "Le rapport le plus exposé aux questions est celui qui part de la valeur d’aujourd’hui et la ramène en arrière avec un pourcentage moyen. D’autres désignent un prêteur comme client au lieu de vous, reposent sur la lettre d’un courtier sans ventes comparables ou donnent une seule valeur globale alors que le dossier en exigeait deux.",
+          "Un évaluateur portant la désignation CRA, soit évaluateur résidentiel canadien et sans lien avec le fisc, peut évaluer les habitations d’au plus quatre logements et un terrain résidentiel individuel non aménagé. Les immeubles commerciaux, les immeubles locatifs plus grands, les fermes et les terrains à développer demandent un AACI. Nous vous jumelons avec un évaluateur désigné en fonction de la propriété, de la région et des dates confirmées par votre comptable."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "L’ARC exige-t-elle une évaluation?",
+        "a": "Les guides consultés pour cette page demandent de conserver une trace de la juste valeur marchande. Ils ne garantissent pas qu’un document en particulier sera accepté. Un rapport indépendant montre comment le chiffre a été établi. Demandez à votre comptable ce qu’il faut pour votre dossier."
+      },
+      {
+        "q": "Jusqu’où peut-on remonter?",
+        "a": "Cela dépend des données disponibles dans le marché en question. Les ventes anciennes sont parfois rares, surtout en milieu rural, et le rapport le dira. Fournissez tout ce que vous avez de cette période."
+      },
+      {
+        "q": "J’ai changé l’usage il y a des années sans rien conserver. Que faire?",
+        "a": "Établissez d’abord la date à l’aide d’un bail, d’un compte de services publics ou d’un permis. Parlez ensuite de la déclaration avec votre comptable, puis commandez une évaluation rétrospective à la date convenue."
+      },
+      {
+        "q": "L’évaluateur peut-il calculer mon gain en capital?",
+        "a": "Non. Il donne la valeur. Le gain dépend de vos coûts, des exonérations, des choix fiscaux et d’autres éléments qui relèvent de votre comptable."
+      },
+      {
+        "q": "Un seul rapport suffit-il pour plusieurs propriétaires?",
+        "a": "Souvent, si la propriété et la date sont les mêmes pour tous. Faites nommer chaque propriétaire comme utilisateur du rapport dès la commande."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "en": "Canada Revenue Agency: Guide T4037, Capital Gains",
+      "fr": "Agence du revenu du Canada : guide T4037, Gains en capital",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+      "urlFr": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4037/gains-capital.html"
+    },
+    {
+      "en": "Canada Revenue Agency: Principal residence and other real estate",
+      "fr": "Agence du revenu du Canada : résidence principale et autres biens immeubles (en anglais)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html"
+    },
+    {
+      "en": "Canada Revenue Agency: Folio S1-F3-C2, Principal Residence",
+      "fr": "Agence du revenu du Canada : folio S1-F3-C2, Résidence principale (en anglais)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html"
+    },
+    {
+      "en": "Appraisal Institute of Canada: CUSPAP",
+      "fr": "Institut canadien des évaluateurs : NUPPEC (en anglais)",
+      "url": "https://www.aicanada.ca/about-aic/cuspap/"
+    },
+    {
+      "en": "Appraisal Institute of Canada: What appraisers do",
+      "fr": "Institut canadien des évaluateurs : ce que font les évaluateurs",
+      "url": "https://www.aicanada.ca/need-an-appraiser/what-appraisers-do/",
+      "urlFr": "https://www.aicanada.ca/fr/need-an-appraiser/ce-que-font-les-evaluateurs/"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Deemed disposition: you are considered to have disposed of property even though you did not actually sell it.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html"
+    },
+    {
+      "claim": "Each time you change the use of a property, you are generally considered to have sold it at fair market value and to have reacquired it for the same amount.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html"
+    },
+    {
+      "claim": "A gift of real estate is treated as a sale at fair market value when it is given.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html"
+    },
+    {
+      "claim": "If you sell to someone with whom you do not deal at arm’s length for less than fair market value, the selling price is considered to be the fair market value.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html"
+    },
+    {
+      "claim": "An owner who starts renting out a principal residence may be able to elect not to be treated as having changed its use.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html"
+    },
+    {
+      "claim": "The Canada Revenue Agency advises keeping a record of fair market value on the date you inherit a property, receive it as a gift or change its use.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html"
+    },
+    {
+      "claim": "Fair market value is usually the highest dollar value you can get for a property in an open and unrestricted market, between a willing buyer and a willing seller acting independently of each other.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html"
+    },
+    {
+      "claim": "Land beyond half a hectare is generally outside the principal residence unless you can show you needed it to use and enjoy the home.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html"
+    },
+    {
+      "claim": "CUSPAP applies to retrospective assignments as well as current ones.",
+      "url": "https://www.aicanada.ca/about-aic/cuspap/"
+    },
+    {
+      "claim": "AACI members may appraise any property type; CRA members may appraise dwellings of up to four self-contained units and individual undeveloped residential sites.",
+      "url": "https://www.aicanada.ca/need-an-appraiser/what-appraisers-do/"
+    }
+  ],
+  "order": 4
+}

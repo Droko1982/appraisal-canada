@@ -1,0 +1,170 @@
+{
+  "slug": "do-you-need-an-appraisal-to-refinance",
+  "slugFr": "evaluation-refinancement-hypothecaire",
+  "published": "2026-08-10",
+  "updated": "2026-12-21",
+  "minutes": 5,
+  "en": {
+    "title": "Do You Need an Appraisal to Refinance Your Mortgage in Canada?",
+    "description": "Does refinancing in Canada require a home appraisal? When lenders accept an AVM or drive-by, how loan-to-value works, and who pays the fee.",
+    "intro": "Refinancing replaces your existing mortgage with a new one, usually a larger one, and before a lender advances additional funds it needs an independent answer to a simple question: what is the property worth today? Sometimes that answer comes from a full appraisal by a designated appraiser, and sometimes the lender will accept a computer-generated estimate instead. Here is how Canadian lenders make that call, and what it means for your loan amount and your timeline.",
+    "sections": [
+      {
+        "h": "Full appraisal, drive-by, or automated valuation?",
+        "p": [
+          "Canadian lenders work with three levels of valuation. An automated valuation model (AVM) is a statistical estimate built from sales data and property records, with nobody visiting the property. A drive-by, or exterior-only appraisal, has a designated appraiser inspect the outside of the property and the surrounding neighbourhood, then complete the analysis from records and comparable sales. A full appraisal adds an interior inspection, so the appraiser can verify size, layout, condition and any recent work.",
+          "Which one you get is the lender’s decision. The federal banking regulator expects lenders not to rely on any single valuation method, and the Financial Consumer Agency of Canada tells homeowners that they may need an appraisal to borrow against their equity. AVMs are most often accepted for standard urban properties where the requested loan-to-value is modest and recent comparable sales are plentiful, which is why a unit in a large condominium complex is a better AVM candidate than a rural acreage. Lenders escalate to a full appraisal when a property is rural or on a large lot, has unusual construction or a secondary suite, has been substantially renovated, is multi-unit or mixed-use, or when the borrower wants a high share of the value. Ask your broker or lender early which route applies, since it affects cost and timing."
+        ]
+      },
+      {
+        "h": "How loan-to-value is calculated on a refinance",
+        "p": [
+          "Loan-to-value (LTV) is the total mortgage debt registered against the property divided by its current market value. On a refinance, that value comes from whatever valuation the lender accepts, not from your municipal assessment or an online estimate. Municipal assessments use mass-appraisal methods and a set valuation date. In Quebec, for example, the values on the assessment roll reflect the market 18 months before the roll takes effect, so they can differ noticeably from today’s market value.",
+          "At federally regulated lenders, an uninsured mortgage cannot exceed 80 percent of the property’s value, which is why 80 percent is the usual ceiling on a refinance. There is a narrow exception: since January 15, 2025, insured refinancing of up to 90 percent of the post-renovation value has been allowed to add a secondary suite, under conditions. Your available funds are the appraised value times the lender’s maximum LTV, minus what you still owe. On a home appraised at $800,000 with an 80 percent cap and $520,000 outstanding, roughly $120,000 is available before fees. If the appraisal lands low, the amount available shrinks accordingly.",
+          "Where the new financing includes a readvanceable home equity line of credit, the federal guideline limits the revolving portion to 65 percent of the property’s value, with revolving and amortizing pieces together staying inside the 80 percent limit."
+        ]
+      },
+      {
+        "h": "Accessing equity, consolidating debt, buying out a co-owner",
+        "p": [
+          "Canadians most often refinance to fund renovations, to consolidate higher-interest unsecured debt into one lower-rate payment, to raise a down payment on a second property, or to fund a business. In every case the appraised value sets the ceiling on what is possible.",
+          "Separation and matrimonial buyouts are a special case. Refinancing to pay out a former spouse usually needs an appraisal that satisfies both the lender and the separation agreement, and the settlement may call for a value at a past date rather than today’s. Those are two separate valuation dates, so say so up front.",
+          "If the property is a rental, or you are changing its use, keep the report. The Canada Revenue Agency treats a change in use as a sale at fair market value and advises keeping a record of the value on that date, and a dated, professionally prepared report is useful support. Be aware that in appraisal circles the same initials, CRA, denote a professional designation, explained below."
+        ]
+      },
+      {
+        "h": "B-lenders, credit unions and private lenders",
+        "p": [
+          "Alternative and private lenders often ask for a full appraisal with an interior inspection, and their rules can differ from a chartered bank’s. Many keep an approved panel of appraisal firms and will not accept a report from outside it, many require the report to be recent, and most want to be named in it as an authorized user, so a report you ordered for your own purposes may not transfer. In some cases the appraiser can issue a reliance letter for another lender, but only with the original client’s written authorization.",
+          "With second mortgages and private financing, the appraisal carries more of the underwriting weight than it does at a bank. Expect comment on marketability and estimated exposure time, and rural or unusual properties may be held to a lower maximum LTV."
+        ]
+      },
+      {
+        "h": "Who does the appraisal, who pays, and what affects timing",
+        "p": [
+          "Refinance appraisals are commonly performed by appraisers designated by the Appraisal Institute of Canada (AIC). Two designations matter: CRA, the Canadian Residential Appraiser designation, covering dwellings of up to four units and individual undeveloped residential sites; and AACI, Accredited Appraiser Canadian Institute, covering all property types, including commercial, industrial, multi-residential and land. To settle a common confusion, here CRA is an appraiser designation; the federal tax authority, the Canada Revenue Agency, simply shares the initials. Both require work to the Canadian Uniform Standards of Professional Appraisal Practice (CUSPAP).",
+          "The borrower normally pays, either directly to the appraisal firm or as a closing cost, though some lenders and brokers cover or rebate the fee as part of an offer. The fee depends on the property type, the location, the scope the lender asks for and the deadline; a standard urban home is simpler to appraise than a rural, multi-unit or commercial property. Timing depends on access to the property, the availability of comparable sales and the lender’s own review. Book early if your rate hold or closing date is close, and expect rural, unique or thinly traded markets to take longer."
+        ]
+      },
+      {
+        "h": "Getting your refinance appraisal arranged",
+        "p": [
+          "If you are not sure whether your lender will require a full appraisal, it costs nothing to have a quote in hand. Appraisal Canada is a matching service: we connect you with an AIC-designated appraiser holding the right designation for your property, CRA or AACI for residential work of up to four units and AACI for commercial, larger multi-residential and development land, working under CUSPAP. Check with your lender first whether it will accept a report you arrange yourself.",
+          "Tell us the property type, the location and who the report is for, and we will send back a free, no-obligation quote. We work in English and French."
+        ]
+      }
+    ],
+    "allow": [
+      "dollar amount"
+    ]
+  },
+  "fr": {
+    "title": "Faut-il une évaluation pour refinancer son hypothèque au Canada?",
+    "description": "Le refinancement exige-t-il une évaluation de la maison? Valeur automatisée ou visite, calcul du ratio prêt-valeur, limite de 80 % et qui paie les honoraires.",
+    "intro": "Refinancer, c’est remplacer votre hypothèque par une nouvelle, généralement plus élevée. Avant d’avancer des fonds supplémentaires, le prêteur a besoin d’une réponse indépendante à une question simple : que vaut la propriété aujourd’hui? Parfois, la réponse vient d’une évaluation complète faite par un évaluateur désigné; parfois, le prêteur accepte plutôt une estimation informatisée. Voici comment les prêteurs canadiens tranchent, et ce que cela change pour le montant du prêt et votre échéancier.",
+    "sections": [
+      {
+        "h": "Évaluation complète, visite extérieure ou valeur automatisée?",
+        "p": [
+          "Les prêteurs canadiens travaillent avec trois niveaux d’évaluation. Le modèle d’évaluation automatisé (MEA) produit une estimation statistique à partir des ventes et des données immobilières, sans que personne visite la propriété. Dans une évaluation extérieure, un évaluateur désigné examine l’extérieur de la propriété et le secteur, puis termine l’analyse à partir des dossiers et des ventes comparables. L’évaluation complète ajoute une visite intérieure, ce qui permet de vérifier la superficie, la disposition, l’état et les travaux récents.",
+          "C’est le prêteur qui choisit. L’organisme fédéral qui surveille les banques s’attend à ce que les prêteurs ne s’en remettent pas à une seule méthode, et l’Agence de la consommation en matière financière du Canada avise les propriétaires qu’une évaluation peut être nécessaire pour emprunter sur la valeur de leur maison. Le MEA est surtout accepté pour les propriétés urbaines courantes, lorsque le ratio prêt-valeur demandé est modeste et que les ventes récentes abondent; une unité dans un grand immeuble en copropriété s’y prête donc mieux qu’une terre en campagne. Le prêteur passe à l’évaluation complète lorsque la propriété est rurale ou sur un grand terrain, qu’elle est de construction inhabituelle ou comprend un logement accessoire, qu’elle a été rénovée en profondeur, qu’elle est multilogement ou mixte, ou que l’emprunteur demande une part élevée de la valeur. Demandez tôt à votre courtier ou à votre prêteur quelle voie s’applique, car elle influe sur le coût et le délai."
+        ]
+      },
+      {
+        "h": "Comment se calcule le ratio prêt-valeur",
+        "p": [
+          "Le ratio prêt-valeur (RPV) est le total des dettes hypothécaires inscrites sur la propriété, divisé par sa valeur marchande actuelle. Lors d’un refinancement, cette valeur provient de l’évaluation acceptée par le prêteur, et non du rôle d’évaluation ou d’une estimation en ligne. L’évaluation municipale repose sur des méthodes de masse et une date fixée d’avance. Au Québec, par exemple, les valeurs du rôle reflètent le marché 18 mois avant son entrée en vigueur; elles peuvent donc s’écarter sensiblement de la valeur marchande d’aujourd’hui.",
+          "Chez les prêteurs sous réglementation fédérale, une hypothèque non assurée ne peut dépasser 80 % de la valeur de la propriété, d’où le plafond habituel de 80 % pour un refinancement. Il existe une exception étroite : depuis le 15 janvier 2025, un refinancement assuré allant jusqu’à 90 % de la valeur après travaux est permis pour ajouter un logement accessoire, sous certaines conditions. Les fonds disponibles correspondent à la valeur établie multipliée par le RPV maximal du prêteur, moins ce que vous devez encore. Pour une maison évaluée à 800 000 $, avec un plafond de 80 % et un solde de 520 000 $, il reste environ 120 000 $ avant les frais. Si l’évaluation est plus basse que prévu, la somme disponible diminue en conséquence.",
+          "Lorsque le nouveau financement comprend une marge de crédit hypothécaire réavançable, la ligne directrice fédérale limite la partie renouvelable à 65 % de la valeur de la propriété, l’ensemble des parties renouvelable et amortie devant rester sous la limite de 80 %."
+        ]
+      },
+      {
+        "h": "Accéder à la valeur nette, regrouper des dettes, racheter une part",
+        "p": [
+          "On refinance le plus souvent pour payer des rénovations, regrouper des dettes non garanties à taux élevé en un seul paiement à taux plus bas, réunir la mise de fonds d’une deuxième propriété ou financer une entreprise. Dans tous les cas, la valeur établie fixe le plafond.",
+          "La séparation et le rachat d’une part sont un cas particulier. Refinancer pour payer un ex-conjoint demande habituellement une évaluation qui convienne à la fois au prêteur et à l’entente de séparation, et le règlement peut exiger une valeur à une date passée plutôt qu’à aujourd’hui. Ce sont deux dates d’évaluation distinctes; dites-le dès le départ. Au Québec, votre notaire ou votre avocat peut confirmer la date à retenir.",
+          "Si la propriété est louée, ou si vous en changez l’usage, conservez le rapport. L’Agence du revenu du Canada (ARC) traite un changement d’usage comme une vente à la juste valeur marchande et recommande de garder une trace de la valeur à cette date; un rapport daté et préparé par un professionnel constitue un appui utile. Notez que, dans le milieu de l’évaluation, le sigle CRA désigne un titre professionnel, expliqué plus bas."
+        ]
+      },
+      {
+        "h": "Prêteurs alternatifs, coopératives de crédit et prêteurs privés",
+        "p": [
+          "Les prêteurs alternatifs et privés demandent souvent une évaluation complète avec visite intérieure, et leurs règles peuvent différer de celles d’une banque. Beaucoup tiennent une liste de firmes approuvées et refusent tout rapport qui n’en provient pas, beaucoup exigent un rapport récent, et la plupart veulent y être nommés comme utilisateur autorisé. Un rapport commandé pour vos propres besoins pourrait donc ne pas être transférable. Dans certains cas, l’évaluateur peut délivrer une lettre de fiabilité (reliance letter) à un autre prêteur, mais seulement avec l’autorisation écrite du client initial.",
+          "Pour une deuxième hypothèque ou un financement privé, l’évaluation pèse davantage dans la décision que dans une banque. Attendez-vous à des commentaires sur la facilité de revente et la durée d’exposition estimée; une propriété rurale ou inhabituelle peut être soumise à un RPV maximal plus bas."
+        ]
+      },
+      {
+        "h": "Qui évalue, qui paie et ce qui influe sur le délai",
+        "p": [
+          "Les évaluations de refinancement sont couramment confiées à des évaluateurs désignés par l’Institut canadien des évaluateurs (ICE). Deux désignations comptent : CRA (évaluateur résidentiel canadien), pour les résidences d’au plus quatre logements et les terrains résidentiels individuels non aménagés; et AACI (Accredited Appraiser Canadian Institute), pour tous les types de propriétés, y compris les immeubles commerciaux, industriels et multirésidentiels et les terrains. Pour dissiper une confusion fréquente, CRA est ici une désignation d’évaluateur; l’Agence du revenu du Canada partage simplement ces initiales en anglais. Les deux désignations obligent à suivre les Normes uniformes de pratique professionnelle en matière d’évaluation au Canada (NUPPEC).",
+          "C’est normalement l’emprunteur qui paie, soit directement à la firme d’évaluation, soit parmi les frais de clôture, bien que certains prêteurs et courtiers remboursent ou assument les honoraires dans le cadre d’une offre. Le montant dépend du type de propriété, de l’emplacement, de la portée demandée par le prêteur et de l’échéance; une maison urbaine courante est plus simple à évaluer qu’une propriété rurale, multilogement ou commerciale. Le délai dépend de l’accès aux lieux, des ventes comparables disponibles et de la vérification faite par le prêteur. Prenez rendez-vous tôt si votre garantie de taux ou votre date de clôture approche, et prévoyez plus de temps pour les marchés ruraux, uniques ou peu actifs."
+        ]
+      },
+      {
+        "h": "Organiser l’évaluation de votre refinancement",
+        "p": [
+          "Si vous ne savez pas si votre prêteur exigera une évaluation complète, il ne coûte rien d’avoir une soumission en main. Appraisal Canada est un service de jumelage : nous vous mettons en contact avec un évaluateur désigné par l’ICE dont la désignation convient à votre propriété, CRA ou AACI pour le résidentiel d’au plus quatre logements, et AACI pour le commercial, les plus grands immeubles locatifs et les terrains à développer, qui travaille selon les NUPPEC. Vérifiez d’abord auprès de votre prêteur s’il acceptera un rapport que vous organisez vous-même.",
+          "Indiquez-nous le type de propriété, l’emplacement et le destinataire du rapport, et nous vous enverrons une soumission gratuite et sans obligation. Nous travaillons en français et en anglais."
+        ]
+      }
+    ],
+    "allow": [
+      "dollar amount"
+    ]
+  },
+  "sources": [
+    {
+      "en": "Financial Consumer Agency of Canada: Borrowing against home equity",
+      "fr": "Agence de la consommation en matière financière du Canada : Puiser dans la valeur de votre maison",
+      "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
+      "urlFr": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/emprunt-valeur-net-maison.html"
+    },
+    {
+      "en": "Financial Consumer Agency of Canada: Home equity lines of credit",
+      "fr": "Agence de la consommation en matière financière du Canada : Marges de crédit hypothécaires",
+      "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
+      "urlFr": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/marge-credit-hypothecaire.html"
+    },
+    {
+      "en": "OSFI: Clarification on real estate secured lending products under Guideline B-20",
+      "fr": "BSIF : Clarification du régime s’appliquant aux produits de prêts garantis par un bien immobilier (B-20)",
+      "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/clarification-treatment-innovative-real-estate-secured-lending-products-under-guideline-b-20",
+      "urlFr": "https://www.osfi-bsif.gc.ca/fr/consignes/repertoire-consignes/clarification-du-regime-sappliquant-produits-prets-garantis-bien-immobilier-innovants-en-vertu-ligne"
+    },
+    {
+      "en": "OSFI: Guideline B-20, Residential Mortgage Underwriting Practices and Procedures",
+      "fr": "BSIF : Pratiques et procédures de souscription de prêts hypothécaires résidentiels, ligne directrice B-20",
+      "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/residential-mortgage-underwriting-practices-procedures-guideline-2017",
+      "urlFr": "https://www.osfi-bsif.gc.ca/fr/consignes/repertoire-consignes/pratiques-procedures-souscription-prets-hypothecaires-residentiels-ligne-directrice-2017"
+    },
+    {
+      "en": "Department of Finance Canada: Insured refinancing for secondary suites",
+      "fr": "Ministère des Finances du Canada : Refinancement assuré pour les logements accessoires",
+      "url": "https://www.canada.ca/en/department-finance/news/2024/12/2024-fall-economic-statement-making-it-easier-for-homeowners-to-build-secondary-suites.html",
+      "urlFr": "https://www.canada.ca/fr/ministere-finances/nouvelles/2024/12/enonce-economique-de-lautomne-de-2024--permettre-aux-proprietaires-de-construire-plus-facilement-des-logements-accessoires.html"
+    },
+    {
+      "en": "Canada Revenue Agency: Guide T4037, Capital Gains",
+      "fr": "Agence du revenu du Canada : Guide T4037, Gains en capital",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+      "urlFr": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4037/gains-capital.html"
+    },
+    {
+      "en": "Appraisal Institute of Canada: CUSPAP 2026",
+      "fr": "Institut canadien des évaluateurs : NUPPEC 2026",
+      "url": "https://www.aicanada.ca/about-aic/cuspap/",
+      "urlFr": "https://www.aicanada.ca/fr/a-propos-de-lice/cuspap/"
+    },
+    {
+      "en": "Appraisal Institute of Canada: What Appraisers Do",
+      "fr": "Institut canadien des évaluateurs : Ce que font les évaluateurs",
+      "url": "https://www.aicanada.ca/need-an-appraiser/what-appraisers-do/",
+      "urlFr": "https://www.aicanada.ca/fr/need-an-appraiser/ce-que-font-les-evaluateurs/"
+    },
+    {
+      "en": "Government of Quebec: Municipal property assessment (in French)",
+      "fr": "Gouvernement du Québec : À propos de l’évaluation foncière municipale",
+      "url": "https://www.quebec.ca/habitation-territoire/information-fonciere/evaluation-fonciere/a-propos"
+    }
+  ]
+}

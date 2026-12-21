@@ -1,0 +1,137 @@
+{
+  "slug": "what-do-appraisers-look-for",
+  "slugFr": "que-regarde-un-evaluateur",
+  "published": "2026-08-10",
+  "updated": "2026-12-21",
+  "minutes": 5,
+  "en": {
+    "title": "What Do Appraisers Look For? How Home Value Is Determined",
+    "description": "How Canadian appraisers determine property value: the three approaches to value, how comparable sales are adjusted, and why CUSPAP matters to lenders.",
+    "intro": "Homeowners often assume an appraisal is a walk-through and a gut feeling. In practice, a designated appraiser follows a structured process under the Canadian Uniform Standards of Professional Appraisal Practice (CUSPAP), weighing evidence drawn from the market rather than opinion. Here is what actually goes into the number.",
+    "sections": [
+      {
+        "h": "The three approaches to value",
+        "p": [
+          "Real estate appraisals rest on one or more of three recognized approaches. The direct comparison approach analyses recent sales of similar properties and adjusts them to the subject; it is the primary method for most houses, condominiums and townhouses. The cost approach estimates what it would cost to rebuild the improvements today, subtracts depreciation and adds the land value as if vacant; it suits new construction, unusual properties and insurance replacement cost work. The income approach converts the rent a property can reasonably produce into a value figure, and carries most commercial, industrial and multi-residential assignments.",
+          "An appraiser does not apply all three by default. CUSPAP requires the relevant ones to be applied, and the report must give reasons for leaving any of them out. A forty-year-old bungalow with a dozen recent sales on nearby streets rarely needs a cost approach; a purpose-built rental building with no close comparables usually needs the income approach to carry the conclusion."
+        ]
+      },
+      {
+        "h": "How comparable sales are chosen and adjusted",
+        "p": [
+          "Comparables are not simply the nearest recent sales. The appraiser looks for arm’s-length transactions of properties that competed with the subject for the same buyer (similar neighbourhood, style, size, lot, age and condition) and that closed recently enough to reflect the current market. Active and expired listings can support conclusions about market direction, but closed sales carry the weight.",
+          "Adjustments are then made line by line. A comparable with an extra bathroom, a finished basement, a double garage or two hundred more square feet is adjusted downward toward the subject; one on a busier street or a smaller lot is adjusted upward. The adjustment is not the cost of the feature; it is what the market has paid for it, often considerably less. If prices moved between a comparable’s sale date and the effective date of the appraisal, a time adjustment applies too."
+        ]
+      },
+      {
+        "h": "Location, lot, size, age, condition and permitted use",
+        "p": [
+          "Location does the heaviest lifting, at a fine grain: a school catchment, a transit line, a quiet crescent versus an arterial road, a ravine or waterfront exposure, and proximity to commercial or industrial uses can separate two otherwise identical houses. Lot size, shape, frontage, servicing and topography follow closely, and dominate for acreages and vacant land, where the parcel is the asset.",
+          "Inside the improvements, appraisers measure gross living area to a consistent standard, count above-grade bedrooms and bathrooms separately from below-grade space, and record effective age rather than chronological age alone. A 1965 home with newer windows, roof, furnace and wiring may have a much younger effective age. Construction quality, functional layout and deferred maintenance are recorded too.",
+          "Permitted use is the legal envelope around all of it. Zoning, official plan designation, legal non-conforming status, a registered secondary suite versus an unregistered one, easements and rights-of-way determine what an owner may legally do with the property. Appraisers look for the highest and best use: the reasonably probable use that is legally permissible, physically possible, financially feasible and maximally productive, not what a seller hopes will be allowed someday."
+        ]
+      },
+      {
+        "h": "What does not move the value",
+        "p": [
+          "Several things clients expect to count usually do not. What you still owe, what you spent on renovations, and what you need to clear a debt are not evidence of market value. A recent purchase price is looked at: CUSPAP calls for an analysis of a sale of the property within the three years before the effective date, when the information is available. It does not set the value, though. Nor does an assessment notice, which is prepared for taxation at a different date: July 1 of the previous year in British Columbia, or 18 months before the roll takes effect in Quebec.",
+          "Personal circumstances such as a separation, a job transfer or an urgent closing date cannot influence the conclusion either. CUSPAP requires impartiality, and a designated appraiser may not accept an assignment conditioned on reaching a predetermined value. Staging, furniture and decor are excluded, as are chattels that are not part of the real property. Nor does every renovation return its cost: a high-end kitchen in a modest neighbourhood usually recovers only part of the outlay, because value is bounded by what buyers in that segment will pay."
+        ]
+      },
+      {
+        "h": "Why lenders and courts commonly accept CUSPAP reports",
+        "p": [
+          "Appraisers holding a designation from the Appraisal Institute of Canada (AACI, or CRA, which here means Canadian Residential Appraiser and not the Canada Revenue Agency) must comply with CUSPAP. The standards govern scope of work, disclosure of assumptions and limiting conditions, retention of a working file supporting the conclusion, and independence from the outcome.",
+          "That structure is why a CUSPAP-compliant report is commonly accepted by lenders for mortgage financing and refinancing and by courts in separation and estate matters, and used where a supportable value must be documented, including capital gains reported to the Canada Revenue Agency. Acceptance is never automatic: whoever relies on the report decides, and may have its own requirements. A signed report also carries professional accountability behind it, which an automated online estimate does not."
+        ]
+      },
+      {
+        "h": "Get a value you can rely on",
+        "p": [
+          "The right appraiser depends on the property and the purpose. A house, condominium or small multiplex of up to four units is often well served by a CRA-designated appraiser (Canadian Residential Appraiser), while commercial, industrial, agricultural or otherwise complex real estate calls for an AACI. Appraisal Canada does not carry out inspections itself; it matches you with an appropriately designated AIC member for your property type, location and purpose, in English or French.",
+          "Tell us the property, the reason for the appraisal and your timing, and we will match you with an appraiser and send you a free, no-obligation quote."
+        ]
+      }
+    ]
+  },
+  "fr": {
+    "title": "Que regarde un évaluateur? Comment se détermine la valeur d’une maison",
+    "description": "Comment un évaluateur établit la valeur d’une propriété au Canada : les trois méthodes, le rajustement des ventes comparables et le rôle des NUPPEC.",
+    "intro": "On imagine souvent l’évaluation comme une visite rapide suivie d’une intuition. En réalité, l’évaluateur désigné suit une démarche structurée selon les Normes uniformes de pratique professionnelle en matière d’évaluation au Canada (NUPPEC) et pèse des données tirées du marché plutôt que des impressions. Voici ce qui entre vraiment dans le chiffre.",
+    "sections": [
+      {
+        "h": "Les trois méthodes d’évaluation",
+        "p": [
+          "L’évaluation immobilière repose sur une ou plusieurs de trois méthodes reconnues. La méthode de comparaison directe analyse les ventes récentes de propriétés semblables et les rajuste en fonction de la propriété évaluée; c’est la principale méthode pour la plupart des maisons, copropriétés et maisons en rangée. La méthode du coût estime ce qu’il en coûterait aujourd’hui pour reconstruire les bâtiments, en soustrait la dépréciation et y ajoute la valeur du terrain comme s’il était vacant; elle convient aux constructions neuves, aux propriétés inhabituelles et au coût de remplacement pour l’assurance. La méthode du revenu convertit en valeur le loyer qu’une propriété peut raisonnablement produire; elle porte la plupart des mandats commerciaux, industriels et multirésidentiels.",
+          "L’évaluateur n’applique pas les trois d’office. Les NUPPEC exigent d’appliquer celles qui sont pertinentes, et le rapport doit expliquer pourquoi l’une ou l’autre a été écartée. Un bungalow de quarante ans entouré d’une douzaine de ventes récentes a rarement besoin de la méthode du coût; un immeuble locatif sans comparable proche a généralement besoin de la méthode du revenu pour appuyer la conclusion."
+        ]
+      },
+      {
+        "h": "Comment les ventes comparables sont choisies et rajustées",
+        "p": [
+          "Les comparables ne sont pas simplement les ventes récentes les plus proches. L’évaluateur cherche des transactions entre parties sans lien de dépendance, portant sur des propriétés qui visaient le même acheteur (secteur, style, superficie, terrain, âge et état semblables) et conclues assez récemment pour refléter le marché actuel. Les inscriptions actives et expirées peuvent éclairer la tendance du marché, mais ce sont les ventes conclues qui ont du poids.",
+          "Les rajustements se font ensuite ligne par ligne. Un comparable qui a une salle de bain de plus, un sous-sol aménagé, un garage double ou deux cents pieds carrés supplémentaires est rajusté à la baisse; un comparable situé sur une rue plus passante ou un terrain plus petit l’est à la hausse. Le rajustement ne correspond pas au coût de la caractéristique, mais à ce que le marché a payé pour l’obtenir, souvent beaucoup moins. Si les prix ont bougé entre la vente du comparable et la date de l’évaluation, un rajustement pour le temps s’ajoute."
+        ]
+      },
+      {
+        "h": "Emplacement, terrain, superficie, âge, état et usages permis",
+        "p": [
+          "L’emplacement pèse le plus lourd, et dans le détail : le bassin d’une école, une ligne de transport en commun, un croissant tranquille plutôt qu’une artère, un ravin ou un bord de l’eau, la proximité de commerces ou d’industries peuvent séparer deux maisons autrement identiques. La superficie, la forme et la façade du terrain, ses services et sa topographie suivent de près, et dominent pour les grandes terres et les terrains vacants, où le terrain est l’actif lui-même.",
+          "À l’intérieur, l’évaluateur mesure l’aire habitable selon une norme constante, compte séparément les chambres et les salles de bain hors sol et celles du sous-sol, et note l’âge effectif plutôt que le seul âge réel. Une maison de 1965 dont les fenêtres, la toiture, le système de chauffage et le câblage ont été refaits peut avoir un âge effectif bien moindre. La qualité de la construction, l’aménagement fonctionnel et l’entretien reporté sont aussi consignés.",
+          "Les usages permis forment le cadre légal de l’ensemble. Le zonage, l’affectation au plan d’urbanisme, les droits acquis, un logement accessoire déclaré ou non, les servitudes et les droits de passage déterminent ce qu’un propriétaire peut légalement faire de la propriété; au Québec, le certificat de localisation en révèle une bonne partie. L’évaluateur cherche l’usage le meilleur et le plus profitable : l’usage raisonnablement probable qui est légalement permis, physiquement possible, financièrement réalisable et le plus productif, et non ce que le vendeur espère voir autorisé un jour."
+        ]
+      },
+      {
+        "h": "Ce qui ne change pas la valeur",
+        "p": [
+          "Plusieurs éléments sur lesquels les clients comptent n’entrent généralement pas en jeu. Ce que vous devez encore, ce que vous avez dépensé en rénovations et ce qu’il vous faut pour rembourser une dette ne prouvent pas la valeur marchande. Un prix d’achat récent, lui, est examiné : les NUPPEC demandent d’analyser toute vente de la propriété survenue dans les trois ans précédant la date de l’évaluation, lorsque l’information est disponible. Il ne fixe pas la valeur pour autant. L’avis d’évaluation municipale non plus, puisqu’il sert à la taxation et vise une autre date : au Québec, 18 mois avant l’entrée en vigueur du rôle d’évaluation; en Colombie-Britannique, le 1er juillet de l’année précédente.",
+          "La situation personnelle, qu’il s’agisse d’une séparation, d’une mutation ou d’une date de clôture urgente, ne peut pas non plus influer sur la conclusion. Les NUPPEC exigent l’impartialité, et un évaluateur désigné ne peut accepter un mandat dont la condition est d’arriver à une valeur fixée d’avance. La mise en valeur, les meubles et la décoration sont exclus, tout comme les biens meubles qui ne font pas partie de l’immeuble. Enfin, toutes les rénovations ne se remboursent pas : une cuisine haut de gamme dans un quartier modeste ne récupère habituellement qu’une partie de la dépense, car la valeur est limitée par ce que paieront les acheteurs de ce segment."
+        ]
+      },
+      {
+        "h": "Pourquoi prêteurs et tribunaux acceptent couramment ces rapports",
+        "p": [
+          "Les évaluateurs désignés par l’Institut canadien des évaluateurs (AACI, ou CRA, qui signifie ici évaluateur résidentiel canadien et non Agence du revenu du Canada) doivent respecter les NUPPEC. Ces normes encadrent la portée du travail, la divulgation des hypothèses et des conditions limitatives, la conservation d’un dossier de travail à l’appui de la conclusion et l’indépendance par rapport au résultat.",
+          "C’est cette structure qui explique qu’un rapport conforme aux NUPPEC soit couramment accepté par les prêteurs pour un financement ou un refinancement et par les tribunaux dans les dossiers de séparation et de succession, et qu’il serve lorsqu’une valeur doit être documentée, y compris pour un gain en capital déclaré à l’Agence du revenu du Canada. L’acceptation n’est jamais automatique : la décision revient à la personne ou à l’organisme qui s’y fie, qui peut avoir ses propres exigences. Un rapport signé engage aussi la responsabilité professionnelle de son auteur, ce qu’une estimation automatisée en ligne ne fait pas."
+        ]
+      },
+      {
+        "h": "Obtenir une valeur fiable",
+        "p": [
+          "Le bon évaluateur dépend de la propriété et du but du rapport. Une maison, une copropriété ou un petit immeuble d’au plus quatre logements convient souvent à un évaluateur désigné CRA (évaluateur résidentiel canadien), tandis qu’un immeuble commercial, industriel, agricole ou autrement complexe demande un AACI. Appraisal Canada ne fait pas d’inspections elle-même; elle vous jumelle à un membre désigné de l’ICE dont la désignation convient au type de propriété, à l’emplacement et au but, en français ou en anglais.",
+          "Parlez-nous de la propriété, de la raison de l’évaluation et de votre échéancier. Nous vous jumellerons à un évaluateur et vous enverrons une soumission gratuite et sans obligation."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "en": "Appraisal Institute of Canada: CUSPAP 2026",
+      "fr": "Institut canadien des évaluateurs : NUPPEC 2026",
+      "url": "https://www.aicanada.ca/about-aic/cuspap/",
+      "urlFr": "https://www.aicanada.ca/fr/a-propos-de-lice/cuspap/"
+    },
+    {
+      "en": "Appraisal Institute of Canada: What Appraisers Do",
+      "fr": "Institut canadien des évaluateurs : Ce que font les évaluateurs",
+      "url": "https://www.aicanada.ca/need-an-appraiser/what-appraisers-do/",
+      "urlFr": "https://www.aicanada.ca/fr/need-an-appraiser/ce-que-font-les-evaluateurs/"
+    },
+    {
+      "en": "Government of Quebec: Municipal property assessment (in French)",
+      "fr": "Gouvernement du Québec : À propos de l’évaluation foncière municipale",
+      "url": "https://www.quebec.ca/habitation-territoire/information-fonciere/evaluation-fonciere/a-propos"
+    },
+    {
+      "en": "Province of British Columbia: Property assessment glossary",
+      "fr": "Province de la Colombie-Britannique : Glossaire de l’évaluation foncière (en anglais)",
+      "url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/owning-a-home/property-assessment-review-panels2/property-assessment/property-assessment-glossary"
+    },
+    {
+      "en": "Canada Revenue Agency: Guide T4037, Capital Gains",
+      "fr": "Agence du revenu du Canada : Guide T4037, Gains en capital",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+      "urlFr": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4037/gains-capital.html"
+    }
+  ]
+}

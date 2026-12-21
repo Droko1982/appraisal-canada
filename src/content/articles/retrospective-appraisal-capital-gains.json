@@ -1,0 +1,198 @@
+{
+  "slug": "retrospective-appraisal-capital-gains",
+  "slugFr": "evaluation-retrospective-gains-en-capital",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "minutes": 6,
+  "en": {
+    "title": "Retrospective Appraisal for Capital Gains: How a Past Value Is Set",
+    "description": "When the Canada Revenue Agency rules call for a past property value, how an appraiser rebuilds an old market, and which records make the result stronger.",
+    "intro": "You moved out of your house years ago and rented it. Now you are selling, and your accountant asks what it was worth the month the tenants arrived. Nobody wrote it down. A retrospective appraisal answers that kind of question: it gives an opinion of market value at a date in the past. This guide explains when a past value comes up for capital gains, how it is worked out, and what you can do to make it more solid.",
+    "sections": [
+      {
+        "h": "Where the past value fits in the calculation",
+        "p": [
+          "A capital gain arises when you sell, or are considered to have sold, a capital property for more than its adjusted cost base plus the expenses of selling it. For a property you bought and later sold to a stranger, both ends of the calculation are real transactions and no appraisal is needed for either.",
+          "The difficulty starts when one end is not a sale on the open market. The Canada Revenue Agency then looks to fair market value, which it describes as usually the highest dollar value you could get in an open and unrestricted market, between a willing buyer and a willing seller acting independently of each other. If the event was in the past, the value has to be established for that past date."
+        ]
+      },
+      {
+        "h": "Events that create a date to remember",
+        "p": [
+          "Change of use. When you turn a home into a rental, or a rental into your home, you are generally considered to have sold the property at fair market value and to have bought it back at once for the same amount. A change to only part of the property can have a similar effect on that part.",
+          "Gifts and family transfers. If you give capital property away, you are considered to have sold it at fair market value at the time of the gift. If you sell to a relative for less than that value, the fair market value is still generally used as your selling price. The person who receives a gift generally takes the property at that same value, so both sides need the figure.",
+          "Inheritance. The cost to an heir is generally based on the value just before the death, with exceptions such as transfers to a spouse. The Canada Revenue Agency’s capital gains guide advises keeping a record of fair market value on the date you inherit a property, receive it as a gift or change its use.",
+          "Some changes of use can be covered by an election that avoids or postpones the deemed sale. These have conditions and filing steps, so ask an accountant whether one applied to you before you order an appraisal."
+        ]
+      },
+      {
+        "h": "How an appraiser works backwards",
+        "p": [
+          "The method is the same as for a current appraisal, with the calendar turned back. The appraiser confirms the effective date, then looks for properties that sold around that time, not the ones selling now. Older sales records, land registry documents, past listings, aerial images and market reports of the period help show what buyers were paying.",
+          "Next comes the property itself. The appraiser usually sees it today and has to describe it as it was then. A kitchen renovated after the date must be left out. A garage that was torn down since must be put back. If the zoning changed, the analysis uses what was permitted at the time.",
+          "Suppose a couple moved out of a semi-detached house in Guelph and rented it, then finished the basement three years later. The value at the change of use concerns the house with an unfinished basement, in the market of that month. Applying a percentage to today’s price would miss both points."
+        ]
+      },
+      {
+        "h": "Records that make the value stronger",
+        "p": [
+          "Begin with evidence of the date: the first lease, the moving invoice, a change of address, utility accounts or the deed for a gift. If the date is unclear, the best appraisal in the world may answer the wrong question.",
+          "Then look for evidence of condition. Old listing photos, a mortgage or insurance appraisal from the period, building permits, inspection reports and dated family pictures all help. A short timeline of works, with month and year, is often the most useful page you can provide.",
+          "Keep the invoices as well. The cost of additions and improvements can form part of the adjusted cost base, while maintenance and repairs cannot. That is your accountant’s calculation, but the same invoices tell the appraiser when each change was made."
+        ]
+      },
+      {
+        "h": "What the report should show",
+        "p": [
+          "Canadian appraisal standards (CUSPAP) define a retrospective value opinion as one whose effective date is earlier than the date of the report. The report should be written in the past tense and show both dates together, so a reader never mistakes it for a current value.",
+          "It should also identify the client, the authorized users and the use, explain the scope of work and state its assumptions. Those assumptions deserve a careful read. If the appraiser had to assume that the roof was in fair condition or that the suite did not exist yet, make sure this is true, because the conclusion depends on it. If the appraiser did not personally inspect the property, the report has to say so.",
+          "Ask in advance for anything your accountant needs, such as a split between land and building, a value for the rented portion only, or a value for a half interest."
+        ]
+      },
+      {
+        "h": "Common mistakes",
+        "p": [
+          "Working from today’s value and applying an index. An average for a city says little about one house, and much less about a rural property or a small apartment building.",
+          "Using the property tax assessment as if it were a market appraisal. It serves another purpose and may refer to another date. Using a mortgage appraisal from the right year can be helpful as evidence, but check its date, its purpose and who was allowed to rely on it.",
+          "Asking for a result. An appraiser cannot accept an assignment whose fee depends on reaching a certain figure, and a report that looks built to order helps nobody. The last mistake is confusing two sets of initials: in our field CRA also means Canadian Residential Appraiser, a professional designation. It has no connection with the Canada Revenue Agency, and holding it does not mean the tax authority has approved a value."
+        ]
+      },
+      {
+        "h": "A practical order of steps",
+        "p": [
+          "First, ask your accountant which event matters, what the exact date is and whether an election was filed. Second, collect the proof of the date and the condition. Third, order the appraisal with the date, the ownership share and any split written into the engagement. Fourth, read the description and the assumptions before the return is filed. Fifth, keep the report with your tax records, along with the documents you gave the appraiser.",
+          "If the event is happening now, for example you are about to rent out your home, have the value established now. It is easier to document a house you can still photograph.",
+          "This is general information, not tax or legal advice; confirm your situation with an accountant or a tax lawyer. When you know the date you need, Appraisal Canada can match you with an independent AIC-designated appraiser for the type of property and the area."
+        ]
+      }
+    ]
+  },
+  "fr": {
+    "title": "Évaluation rétrospective et gains en capital : établir une valeur passée",
+    "description": "Quand les règles de l’Agence du revenu du Canada exigent une valeur passée, comment l’évaluateur reconstitue le marché et quels documents l’appuient.",
+    "intro": "Vous avez quitté votre maison il y a des années pour la louer. Aujourd’hui, vous la vendez et votre comptable demande ce qu’elle valait le mois où les locataires sont arrivés. Personne ne l’a noté. L’évaluation rétrospective répond à ce genre de question : elle donne une opinion de la valeur marchande à une date passée. Voici dans quels cas elle est utile pour les gains en capital, comment on l’établit et comment la rendre plus solide.",
+    "sections": [
+      {
+        "h": "La place de la valeur passée dans le calcul",
+        "p": [
+          "Il y a gain en capital lorsque vous vendez, ou êtes considéré comme ayant vendu, une immobilisation pour un montant supérieur à son prix de base rajusté additionné des dépenses liées à la vente. Si vous avez acheté une propriété et l’avez revendue à un inconnu, les deux extrémités du calcul sont de vraies transactions et aucune évaluation n’est requise.",
+          "La difficulté apparaît quand l’une des deux n’est pas une vente sur le marché libre. L’Agence du revenu du Canada (ARC) se fonde alors sur la juste valeur marchande, soit habituellement la valeur la plus élevée que vous pourriez obtenir dans un marché ouvert et sans restriction, entre un acheteur et un vendeur consentants et indépendants l’un de l’autre. Si l’événement est passé, il faut établir la valeur à cette date."
+        ]
+      },
+      {
+        "h": "Les événements qui créent une date à retenir",
+        "p": [
+          "Le changement d’utilisation. Lorsque vous transformez votre maison en logement locatif, ou l’inverse, vous êtes généralement considéré comme ayant vendu la propriété à sa juste valeur marchande et l’ayant rachetée aussitôt au même montant. Un changement qui touche une partie seulement de la propriété peut avoir un effet semblable sur cette partie.",
+          "Les dons et les transferts en famille. Si vous donnez une immobilisation, vous êtes considéré comme l’ayant vendue à sa juste valeur marchande au moment du don. Si vous la vendez à un proche à un prix inférieur, c’est encore généralement la juste valeur marchande qui sert de prix de vente. La personne qui reçoit un don acquiert généralement le bien à cette même valeur : les deux parties ont donc besoin du chiffre.",
+          "L’héritage. Le coût pour l’héritier se fonde généralement sur la valeur juste avant le décès, sauf exceptions comme le transfert au conjoint. Le guide de l’ARC sur les gains en capital recommande de garder une trace de la juste valeur marchande à la date où vous héritez d’un bien, le recevez en don ou en changez l’utilisation.",
+          "Pour certains changements d’utilisation, un choix fiscal permet d’éviter ou de reporter la vente réputée. Il comporte des conditions et des formalités : demandez à un comptable si un tel choix s’appliquait à vous avant de commander une évaluation."
+        ]
+      },
+      {
+        "h": "Comment l’évaluateur remonte dans le temps",
+        "p": [
+          "La méthode est la même que pour une évaluation actuelle, mais on recule le calendrier. L’évaluateur confirme la date visée, puis cherche des propriétés vendues autour de cette date et non celles qui se vendent aujourd’hui. Les anciennes ventes, les documents du registre foncier, les inscriptions passées, les photos aériennes et les études de marché de l’époque montrent ce que les acheteurs payaient.",
+          "Vient ensuite la propriété elle-même. L’évaluateur la voit généralement aujourd’hui et doit la décrire telle qu’elle était. Une cuisine rénovée après la date doit être écartée. Un garage démoli depuis doit être pris en compte. Si le zonage a changé, l’analyse retient ce qui était permis à ce moment.",
+          "Prenons un couple qui a quitté une maison jumelée à Guelph pour la louer, puis a aménagé le sous-sol trois ans plus tard. La valeur au changement d’utilisation concerne la maison avec un sous-sol non fini, dans le marché de ce mois-là. Appliquer un pourcentage au prix d’aujourd’hui passerait à côté de ces deux éléments."
+        ]
+      },
+      {
+        "h": "Les documents qui renforcent la valeur",
+        "p": [
+          "Commencez par la preuve de la date : le premier bail, la facture de déménagement, un changement d’adresse, des comptes de services publics ou l’acte de donation. Si la date est incertaine, la meilleure évaluation risque de répondre à la mauvaise question.",
+          "Cherchez ensuite des preuves de l’état des lieux. Photos d’une ancienne inscription, évaluation faite à l’époque pour un prêt ou une assurance, permis de construction, rapports d’inspection et photos de famille datées sont tous utiles. Une courte chronologie des travaux, avec le mois et l’année, est souvent la page la plus précieuse que vous puissiez fournir.",
+          "Conservez aussi les factures. Le coût des agrandissements et des améliorations peut faire partie du prix de base rajusté, mais pas l’entretien ni les réparations. Ce calcul revient à votre comptable, mais ces mêmes factures indiquent à l’évaluateur quand chaque changement a eu lieu."
+        ]
+      },
+      {
+        "h": "Ce que le rapport doit montrer",
+        "p": [
+          "Les normes canadiennes d’évaluation (NUPPEC) définissent l’opinion de valeur rétrospective comme une opinion dont la date d’évaluation est antérieure à la date du rapport. Le texte doit être rédigé au passé et présenter les deux dates ensemble, afin que personne ne la prenne pour une valeur actuelle.",
+          "Le rapport doit aussi nommer le client et les utilisateurs autorisés, préciser l’utilisation, décrire l’envergure des travaux et énoncer ses hypothèses. Lisez ces hypothèses attentivement. Si l’évaluateur a dû supposer que le toit était en état acceptable ou que le logement secondaire n’existait pas encore, assurez-vous que c’est vrai, car la conclusion en dépend. S’il n’a pas inspecté lui-même la propriété, le rapport doit le mentionner.",
+          "Demandez d’avance ce dont votre comptable a besoin : une répartition entre le terrain et le bâtiment, la valeur de la seule partie louée ou celle d’une demie indivise."
+        ]
+      },
+      {
+        "h": "Les erreurs fréquentes",
+        "p": [
+          "Partir de la valeur actuelle et appliquer un indice. Une moyenne pour une ville en dit peu sur une maison donnée, et encore moins sur une propriété rurale ou un petit immeuble à logements.",
+          "Utiliser l’évaluation foncière municipale comme s’il s’agissait d’une évaluation marchande. Elle a un autre but et peut viser une autre date. Une évaluation hypothécaire de la bonne année peut servir d’indice, mais vérifiez sa date, son objectif et les personnes autorisées à s’y fier.",
+          "Demander un résultat. Un évaluateur ne peut pas accepter un mandat dont les honoraires dépendent d’un chiffre à atteindre, et un rapport qui semble fait sur commande n’aide personne. Dernière erreur : confondre les sigles. Dans notre domaine, CRA désigne un titre professionnel, celui d’évaluateur résidentiel canadien. Il n’a aucun lien avec l’Agence du revenu du Canada, dont le sigle anglais est le même, et ne signifie pas que le fisc a approuvé une valeur."
+        ]
+      },
+      {
+        "h": "Les étapes dans l’ordre",
+        "p": [
+          "D’abord, demandez à votre comptable quel événement compte, quelle est la date exacte et si un choix fiscal a été produit. Ensuite, réunissez les preuves de la date et de l’état des lieux. Troisièmement, commandez l’évaluation en faisant inscrire au mandat la date, la part de propriété et toute répartition voulue. Quatrièmement, lisez la description et les hypothèses avant de produire la déclaration. Enfin, conservez le rapport avec vos dossiers fiscaux, ainsi que les documents remis à l’évaluateur.",
+          "Si l’événement se produit maintenant, par exemple si vous êtes sur le point de louer votre maison, faites établir la valeur maintenant. Il est plus facile de documenter une maison qu’on peut encore photographier.",
+          "Cette information est générale et ne constitue pas un avis fiscal ou juridique; confirmez votre situation avec un comptable ou un avocat fiscaliste. Quand vous connaîtrez la date voulue, Appraisal Canada pourra vous jumeler avec un évaluateur indépendant désigné par l’Institut canadien des évaluateurs, selon le type de propriété et le secteur."
+        ]
+      }
+    ],
+    "metaTitle": "Évaluation rétrospective et gains en capital"
+  },
+  "sources": [
+    {
+      "en": "Canada Revenue Agency: Guide T4037, Capital Gains",
+      "fr": "Agence du revenu du Canada : guide T4037, Gains en capital",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+      "urlFr": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/publications/t4037/gains-capital.html"
+    },
+    {
+      "en": "Canada Revenue Agency: Principal residence and other real estate (changes in use)",
+      "fr": "Agence du revenu du Canada : résidence principale et autres biens immobiliers (changement d’utilisation)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+      "urlFr": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/revenu-personnel/ligne-12700-gains-capital/residence-principale-biens-immobiliers.html"
+    },
+    {
+      "en": "Canadian Uniform Standards of Professional Appraisal Practice (CUSPAP)",
+      "fr": "Normes uniformes de pratique professionnelle en matière d’évaluation au Canada (NUPPEC)",
+      "url": "https://www.aicanada.ca/about-aic/cuspap/canadian-uniform-standards-of-professional-appraisal-practice-cuspap/",
+      "urlFr": "https://www.aicanada.ca/fr/a-propos-de-lice/cuspap/normes-uniformes-de-pratique-professionnelle-en-matiere-devaluation-au-canada-nuppec/"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Capital gain: sale or deemed sale for more than ACB plus outlays and expenses to sell; definition of fair market value.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html"
+    },
+    {
+      "claim": "A change of use is generally treated as a sale at FMV and immediate reacquisition at the same amount; partial changes can have the same effect on that part; elections exist (subsections 45(2) and 45(3)).",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html"
+    },
+    {
+      "claim": "A gift of capital property is treated as a sale at FMV at the time of the gift; sale below FMV to a non-arm’s length person uses FMV; the recipient of a gift is generally considered to have acquired it at FMV.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html"
+    },
+    {
+      "claim": "Cost to an heir is generally the deceased’s deemed proceeds, generally FMV just before death, with exceptions such as a spouse.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html"
+    },
+    {
+      "claim": "Keep a record of FMV on the date you inherit, receive as a gift or change the use of a property.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html"
+    },
+    {
+      "claim": "Additions and improvements are part of ACB; maintenance and repairs are not.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html"
+    },
+    {
+      "claim": "Retrospective opinion: effective date before report date, past tense, both dates together; report must name client and users, use, scope, assumptions; lack of personal inspection must be disclosed (CUSPAP 6.2, 7.7.3, 7.8.1, 9.3.2).",
+      "url": "https://www.aicanada.ca/about-aic/cuspap/canadian-uniform-standards-of-professional-appraisal-practice-cuspap/"
+    },
+    {
+      "claim": "Appraisal fee cannot be contingent on a value or result (CUSPAP 5.12.1).",
+      "url": "https://www.aicanada.ca/about-aic/cuspap/canadian-uniform-standards-of-professional-appraisal-practice-cuspap/"
+    }
+  ],
+  "services": [
+    "capital-gains-retrospective-appraisal",
+    "estate-probate-appraisal"
+  ],
+  "cities": [
+    "guelph",
+    "toronto",
+    "vancouver",
+    "calgary"
+  ]
+}

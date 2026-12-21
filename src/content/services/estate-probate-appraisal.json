@@ -1,0 +1,216 @@
+{
+  "slug": "estate-probate-appraisal",
+  "slugFr": "evaluation-succession",
+  "purpose": "Probate",
+  "propertyType": "",
+  "en": {
+    "name": "Estate and probate",
+    "title": "Estate, Probate and Date-of-Death Appraisals",
+    "metaTitle": "Estate and Probate Appraisal | Appraisal Canada",
+    "description": "How to value a house for probate or an estate: the date-of-death value, what Ontario, British Columbia and Quebec ask for, and how to prepare the property.",
+    "intro": "If you are settling an estate, you are answering for somebody else’s property to a court, a tax authority and often to relatives. A date-of-death appraisal gives you a documented value for the real estate, prepared by someone with no stake in the outcome. It is easier to obtain before the house is emptied, renovated or sold.",
+    "sections": [
+      {
+        "h": "Who relies on the value",
+        "p": [
+          "The executor or estate trustee, called a liquidator in Quebec, is usually the one who orders the report. The people who read it may be more numerous: the probate court, a provincial ministry, the Canada Revenue Agency, the estate’s lawyer, notary or accountant, and the beneficiaries.",
+          "A single property can raise several questions at once. What goes on the probate application? What gain is reported on the final tax return? What should one heir pay to keep the cottage? The first two look back to the death. The third may call for today’s value. Decide with your professional adviser which ones you need answered before you order."
+        ]
+      },
+      {
+        "h": "Why the date of death matters",
+        "p": [
+          "For federal income tax, a person who dies is considered to have sold all their property just before death, and fair market value at the date of death is used to work out the gain or loss. A transfer to a surviving spouse or common-law partner can be treated differently if conditions are met. The accountant decides how those rules apply. The appraiser supplies the value.",
+          "The appraiser therefore places the property in the market of that day. Sales that closed long afterward carry little weight, even if they are more flattering. The house is described as it was then, including the worn roof or the kitchen nobody had touched, and not as it looks after the estate has cleaned and painted."
+        ]
+      },
+      {
+        "h": "Probate rules differ by province",
+        "p": [
+          "Ontario taxes the value of the estate at the date of death. The province says to use the appraised value of the real estate on that day even if it sells for more or less shortly afterward, with a mortgage or lien on it deducted. The representative must be able to support asset values with documents such as an appraiser’s opinion, and must file an information return within 180 calendar days after the estate certificate is issued.",
+          "British Columbia bases its probate fee on the gross value of the property that passes to the representative at the date of death, so do not assume that a deduction allowed in one province exists in another. Where the deceased owned property in two provinces, ask the lawyer whether each one needs its own filing."
+        ]
+      },
+      {
+        "h": "Quebec works differently",
+        "p": [
+          "In Quebec, a notarial will does not need to be probated. A handwritten will, or one signed before witnesses, does, either by a notary or by the Superior Court. That step validates the will. It is not the reason you need to value the house.",
+          "The value is needed for the liquidator’s inventory and for the family patrimony. If the deceased was married or in a civil union, the family patrimony is divided by value before the succession itself is settled, and it includes the residences used by the family. The surviving spouse’s share is worked out first. The notary will tell you which date and which residences to include."
+        ]
+      },
+      {
+        "h": "What the report covers and what to find first",
+        "p": [
+          "Expect a description of the property as at the date of death, the comparable sales chosen around that time, the reasoning that leads to the value, and any assumption the appraiser had to make about condition. If the visit takes place months later, that gap is stated openly.",
+          "Look for the death certificate, the will or proof of your authority to act, the deed, a property tax bill, recent photographs, repair invoices and any insurance or inspection file. Photograph every room before anything is removed or repaired. If a tenant or relative still lives there, arrange access early. If there are several properties, list them all, including vacant lots and shares in a cottage."
+        ]
+      },
+      {
+        "h": "Mistakes that cost executors time",
+        "p": [
+          "Using the municipal assessment because it is at hand is a common one. Others include ordering a current value when the file needs a past one, letting a beneficiary who wants to buy the house choose and instruct the appraiser alone, and waiting until the sale closes to think about the date of death. A sale soon after death is useful evidence, but it does not describe the market on the day itself.",
+          "For a house, a condominium or a small rental of up to four units, either a CRA (Canadian Residential Appraiser) or an AACI appraiser is qualified. A farm, a block of apartments or a storefront calls for an AACI. In Quebec, check with the notary which professional title is expected. Tell us the date of death, the province and the type of property, and we will look for a designated appraiser who takes on retrospective work there."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is an appraisal legally required for probate?",
+        "a": "It depends on the province and the file. Ontario, for example, asks representatives to be able to support the values they declare, and lists an appraiser’s opinion as one way to do it. Ask the estate’s lawyer or notary."
+      },
+      {
+        "q": "The death was several years ago. Is it too late?",
+        "a": "Usually not. Appraisers can research past sales and market conditions. The more you can show about the condition of the property at the time, the firmer the result."
+      },
+      {
+        "q": "One of the heirs wants to buy the house. Which value applies?",
+        "a": "The beneficiaries and their advisers decide. Many estates need two figures, one at the date of death for the filings and one current value for the buyout. Request both at the same time."
+      },
+      {
+        "q": "Can we clear out the house before the appraisal?",
+        "a": "Yes, but take dated photographs first and avoid repairs until the appraiser has seen it. Renovations make it harder to describe the home as it was."
+      }
+    ]
+  },
+  "fr": {
+    "name": "Succession",
+    "title": "Évaluation immobilière pour une succession",
+    "metaTitle": "Évaluation pour une succession | Appraisal Canada",
+    "description": "Établir la valeur d’une maison à la date du décès : règles au Québec, en Ontario et en Colombie-Britannique, documents à réunir et erreurs à éviter.",
+    "intro": "Régler une succession, c’est rendre compte du bien d’autrui à un tribunal, au fisc et souvent à la famille. Une évaluation à la date du décès vous donne une valeur documentée de l’immeuble, établie par une personne qui n’a rien à y gagner. Elle est plus facile à obtenir avant que la maison soit vidée, rénovée ou vendue.",
+    "sections": [
+      {
+        "h": "À qui sert cette valeur",
+        "p": [
+          "Le rapport est généralement commandé par le liquidateur, qu’on appelle exécuteur ou fiduciaire de la succession dans d’autres provinces. Ses lecteurs peuvent être plus nombreux : le tribunal, un ministère provincial, l’Agence du revenu du Canada (ARC), le notaire, l’avocat ou le comptable de la succession, et les héritiers.",
+          "Un même immeuble soulève souvent plusieurs questions. Quelle valeur inscrire à la demande d’homologation ou à l’inventaire? Quel gain déclarer dans la déclaration finale? Combien un héritier doit-il verser pour garder le chalet? Les deux premières renvoient au décès. La troisième peut exiger la valeur d’aujourd’hui. Voyez avec votre conseiller lesquelles se posent avant de commander."
+        ]
+      },
+      {
+        "h": "Pourquoi la date du décès compte",
+        "p": [
+          "Pour l’impôt fédéral, on considère que la personne décédée a vendu tous ses biens juste avant son décès, et c’est la juste valeur marchande à la date du décès qui sert à calculer le gain ou la perte. Un transfert au conjoint survivant peut être traité autrement si certaines conditions sont remplies. Le comptable détermine comment ces règles s’appliquent. L’évaluateur fournit la valeur.",
+          "Il replace donc la propriété dans le marché de ce jour-là. Les ventes conclues longtemps après pèsent peu, même si elles sont plus avantageuses. La maison est décrite telle qu’elle était, avec sa toiture usée ou sa cuisine d’origine, et non telle qu’elle paraît une fois nettoyée et repeinte par la succession."
+        ]
+      },
+      {
+        "h": "Des règles d’homologation propres à chaque province",
+        "p": [
+          "L’Ontario perçoit un impôt sur la valeur de la succession à la date du décès. La province demande d’utiliser la valeur estimative de l’immeuble ce jour-là, même s’il se vend plus ou moins cher peu après, et permet de déduire l’hypothèque ou le privilège qui le grève. Le représentant doit pouvoir justifier les valeurs par des documents, comme l’avis d’un évaluateur, et produire une déclaration de renseignements dans les 180 jours civils suivant la remise du certificat.",
+          "La Colombie-Britannique calcule ses frais d’homologation sur la valeur brute des biens transmis au représentant à la date du décès. Une déduction admise dans une province n’existe donc pas forcément dans une autre. Si le défunt possédait des immeubles dans deux provinces, demandez à l’avocat si chacune exige ses propres démarches."
+        ]
+      },
+      {
+        "h": "Le cas du Québec",
+        "p": [
+          "Au Québec, un testament notarié n’a pas à être vérifié. Un testament olographe ou devant témoins doit l’être, par un notaire ou par la Cour supérieure. Cette étape valide le testament. Ce n’est pas elle qui oblige à évaluer la maison.",
+          "La valeur sert plutôt à l’inventaire du liquidateur et au patrimoine familial. Si le défunt était marié ou uni civilement, le patrimoine familial est partagé en valeur avant le règlement de la succession elle-même, et il comprend les résidences utilisées par la famille. On établit d’abord la part du conjoint survivant. Le notaire vous dira quelle date et quelles résidences retenir."
+        ]
+      },
+      {
+        "h": "Le contenu du rapport et ce qu’il faut réunir",
+        "p": [
+          "Attendez-vous à une description de la propriété à la date du décès, aux ventes comparables retenues autour de cette période, au raisonnement qui mène à la valeur et aux hypothèses faites sur l’état des lieux. Si la visite a lieu des mois plus tard, cet écart est clairement indiqué.",
+          "Cherchez l’acte de décès, le testament ou la preuve de votre qualité, l’acte de vente, un compte de taxes, des photos récentes, les factures de réparation et tout dossier d’assurance ou d’inspection. Photographiez chaque pièce avant de retirer ou de réparer quoi que ce soit. Si un locataire ou un proche habite encore les lieux, organisez l’accès tôt. S’il y a plusieurs immeubles, dressez-en la liste complète, y compris les terrains et les parts dans un chalet."
+        ]
+      },
+      {
+        "h": "Les erreurs qui retardent un règlement",
+        "p": [
+          "Une erreur fréquente est de reprendre l’évaluation municipale parce qu’elle est à portée de main. On voit aussi des rapports à la valeur actuelle alors que le dossier exige une date passée, un héritier acheteur qui choisit et dirige seul l’évaluateur, ou une succession qui attend la vente pour penser à la date du décès. Une vente peu après le décès est un indice utile, mais elle ne décrit pas le marché du jour même.",
+          "Pour une maison, une copropriété ou un petit immeuble d’au plus quatre logements, un évaluateur désigné CRA (évaluateur résidentiel canadien) ou AACI est qualifié. Une ferme, un immeuble d’appartements ou un commerce demande un AACI. Au Québec, vérifiez auprès du notaire le titre professionnel attendu. Indiquez-nous la date du décès, la province et le type de propriété, et nous chercherons un évaluateur désigné qui accepte les mandats rétrospectifs à cet endroit."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "L’évaluation est-elle obligatoire?",
+        "a": "Cela dépend de la province et du dossier. L’Ontario, par exemple, exige que les valeurs déclarées puissent être justifiées et cite l’avis d’un évaluateur parmi les preuves possibles. Posez la question au notaire ou à l’avocat de la succession."
+      },
+      {
+        "q": "Le décès remonte à plusieurs années. Est-il trop tard?",
+        "a": "Généralement non. L’évaluateur peut retracer les ventes et les conditions du marché de l’époque. Plus vous documentez l’état de la propriété à ce moment, plus le résultat est solide."
+      },
+      {
+        "q": "Un héritier veut racheter la maison. Quelle valeur retenir?",
+        "a": "C’est aux héritiers et à leurs conseillers d’en décider. Bien des successions ont besoin de deux chiffres : l’un à la date du décès pour les déclarations, l’autre actuel pour le rachat. Demandez les deux en même temps."
+      },
+      {
+        "q": "Peut-on vider la maison avant la visite?",
+        "a": "Oui, mais prenez d’abord des photos datées et évitez les travaux tant que l’évaluateur n’est pas passé. Des rénovations rendent plus difficile la description de la maison telle qu’elle était."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "en": "Canada Revenue Agency: Taxable capital gains for someone who died",
+      "fr": "Agence du revenu du Canada : gains en capital d’une personne décédée",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/report-income/capital-gains.html",
+      "urlFr": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/evenements-vie/faire-impots-personne-decedee/preparer-declarations/declarer-revenus/gains-capital.html"
+    },
+    {
+      "en": "Government of Ontario: Estate Administration Tax",
+      "fr": "Gouvernement de l’Ontario : impôt sur l’administration des successions",
+      "url": "https://www.ontario.ca/page/estate-administration-tax",
+      "urlFr": "https://www.ontario.ca/fr/page/impot-sur-ladministration-des-successions"
+    },
+    {
+      "en": "British Columbia: Probate Fee Act",
+      "fr": "Colombie-Britannique : Probate Fee Act (en anglais)",
+      "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/99004_01"
+    },
+    {
+      "en": "Gouvernement du Québec: Probating the will",
+      "fr": "Gouvernement du Québec : vérification du testament",
+      "url": "https://www.quebec.ca/en/justice-et-etat-civil/testament-succession/succession/settlement/succession-will/probating",
+      "urlFr": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/succession/reglement-succession/succession-testament/verification"
+    },
+    {
+      "en": "Gouvernement du Québec: Family patrimony in a succession",
+      "fr": "Gouvernement du Québec : patrimoine familial et succession",
+      "url": "https://www.quebec.ca/en/justice-and-civil-status/wills-estate/successions/partitioning-liquidation",
+      "urlFr": "https://www.quebec.ca/justice-et-etat-civil/testament-succession/succession/partage-liquidation"
+    },
+    {
+      "en": "Appraisal Institute of Canada: What appraisers do",
+      "fr": "Institut canadien des évaluateurs : ce que font les évaluateurs",
+      "url": "https://www.aicanada.ca/need-an-appraiser/what-appraisers-do/",
+      "urlFr": "https://www.aicanada.ca/fr/need-an-appraiser/ce-que-font-les-evaluateurs/"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "For federal income tax, a person who dies is considered to have sold all their property just before death, and fair market value at the date of death is used to work out the gain or loss.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/report-income/capital-gains.html"
+    },
+    {
+      "claim": "A transfer to a surviving spouse or common-law partner can be treated differently if conditions are met.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/report-income/capital-gains.html"
+    },
+    {
+      "claim": "Ontario taxes the value of the estate at the date of death; use the appraised value of the real estate on that day even if it sells for more or less shortly afterward, with a mortgage or lien on it deducted.",
+      "url": "https://www.ontario.ca/page/estate-administration-tax"
+    },
+    {
+      "claim": "In Ontario the representative must be able to support asset values with documents such as an appraiser’s opinion, and must file an information return within 180 calendar days after the estate certificate is issued.",
+      "url": "https://www.ontario.ca/page/estate-administration-tax"
+    },
+    {
+      "claim": "British Columbia bases its probate fee on the gross value of the property that passes to the representative at the date of death.",
+      "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/99004_01"
+    },
+    {
+      "claim": "In Quebec, a notarial will does not need to be probated. A handwritten will, or one signed before witnesses, does, either by a notary or by the Superior Court.",
+      "url": "https://www.quebec.ca/en/justice-et-etat-civil/testament-succession/succession/settlement/succession-will/probating"
+    },
+    {
+      "claim": "If the deceased was married or in a civil union, the family patrimony is divided by value before the succession itself is settled, and it includes the residences used by the family; the liquidator produces an inventory.",
+      "url": "https://www.quebec.ca/en/justice-and-civil-status/wills-estate/successions/partitioning-liquidation"
+    },
+    {
+      "claim": "AACI members may appraise any property type; CRA members may appraise dwellings of up to four self-contained units and individual undeveloped residential sites.",
+      "url": "https://www.aicanada.ca/need-an-appraiser/what-appraisers-do/"
+    }
+  ],
+  "order": 3
+}
