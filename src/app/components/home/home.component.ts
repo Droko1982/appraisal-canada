@@ -1,47 +1,39 @@
-import { Component, inject, effect } from '@angular/core';
-import { RouterLink, RouterModule } from '@angular/router';
+import { Component, inject } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { LanguageService } from '../../services/language.service';
 import { SeoService } from '../../services/seo.service';
-import { JsonLdService, faqPage } from '../../services/jsonld.service';
-import { CITIES, CityInfo } from '../../data/cities';
-import { REGIONS, RegionInfo, citiesInRegion } from '../../data/regions';
+import { CITY_INDEX } from '../../data/generated/cities';
+import { PROVINCE_LINKS } from '../../data/generated/slugs';
+import { SERVICE_INDEX } from '../../data/generated/services';
+import { ARTICLE_INDEX } from '../../data/generated/articles';
+import { FaqComponent } from '../shared/faq.component';
+import { PageHeroComponent } from '../shared/page-hero.component';
+import { QuoteFormComponent } from '../shared/quote-form.component';
+import { TrustComponent } from '../shared/trust.component';
 
 @Component({
   selector: 'app-home',
   standalone: true,
-  imports: [RouterLink, RouterModule],
+  imports: [RouterLink, PageHeroComponent, QuoteFormComponent, TrustComponent, FaqComponent],
   templateUrl: './home.component.html',
-  styleUrl: './home.component.css'
 })
 export class HomeComponent {
   public L = inject(LanguageService);
-  private seo = inject(SeoService);
-  private jsonLd = inject(JsonLdService);
-  /** Towns grouped under their regional hub, then the remaining cities nationwide. */
-  readonly regionGroups: { region: RegionInfo; cities: CityInfo[] }[] =
-    REGIONS.map(region => ({ region, cities: citiesInRegion(region.slug) }));
-  readonly otherCities: CityInfo[] = CITIES.filter(c => !c.region);
-
-  name(x: { name: string; nameFr: string; nameEs: string }): string {
-    const l = this.L.lang();
-    return l === 'es' ? x.nameEs : l === 'fr' ? x.nameFr : x.name;
-  }
-  acrossCanada(): string {
-    const l = this.L.lang();
-    return l === 'es' ? 'En todo Canadá' : l === 'fr' ? 'Partout au Canada' : 'Across Canada';
-  }
+  readonly services = SERVICE_INDEX;
+  readonly articles = ARTICLE_INDEX.slice(0, 4);
+  readonly provinces = PROVINCE_LINKS.map(p => ({ ...p, cities: CITY_INDEX.filter(c => c.province === p.slug) }));
+  readonly badges = ['certificate', 'scale-balanced', 'handshake', 'language', 'circle-check'];
+  readonly faq = [1, 2, 3, 4, 5, 6].map(n => ({ q: this.L.t(`faq_q${n}`), a: this.L.t(`faq_a${n}`) }));
 
   constructor() {
-    effect(() => {
-      this.L.lang();
-      this.seo.set('home');
-      // Mirrors the six questions rendered in the FAQ section of this page.
-      this.jsonLd.set('ld-faq', faqPage(
-        [1, 2, 3, 4, 5, 6].map(n => ({
-          q: this.L.t(`faq_q${n}`),
-          a: this.L.t(`faq_a${n}`),
-        }))
-      ));
+    inject(SeoService).page(this.L.fr ? {
+      title: 'Évaluation immobilière au Canada | Soumission gratuite',
+      desc: 'Soumission gratuite pour une évaluation immobilière résidentielle ou commerciale partout au Canada. Évaluateurs indépendants désignés AACI et CRA, normes NUPPEC.',
+      faq: this.faq,
+    } : {
+      title: 'Real Estate Appraisal Canada | Free Quotes Nationwide',
+      desc: 'Free quotes for residential and commercial real estate appraisals across Canada. Independent AACI and CRA designated appraisers, CUSPAP standards, English and French.',
+      faq: this.faq,
     });
   }
 }

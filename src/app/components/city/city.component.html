@@ -1,83 +1,45 @@
-<section class="city-hero">
-  <div class="city-hero-inner">
-    <nav class="crumbs" aria-label="Breadcrumb">
-      <a routerLink="/">{{ homeLabel() }}</a> <span aria-hidden="true">›</span>
-      @if (region(); as r) {
-      <a [routerLink]="['/areas', r.slug]">{{ regionLabel() }}</a> <span aria-hidden="true">›</span>
-      }
-      <span>{{ cityName() }}</span>
-    </nav>
-    <h1>{{ heading() }}</h1>
-    <p>{{ subhead() }}</p>
-    <div class="city-actions">
-      <a routerLink="/contact" [queryParams]="{ city: city().slug }" class="c-btn c-btn-gold">{{ L.t('hero_cta') }}</a>
-      <a [href]="L.whatsappUrl()" target="_blank" rel="noopener" class="c-btn c-btn-wa">
-        <i class="fab fa-whatsapp"></i> {{ L.t('wa_btn') }}
-      </a>
-    </div>
-  </div>
-</section>
+<app-page-hero [title]="title" [sub]="c.blurb" [crumbs]="crumbs" />
 
-<div class="city-body">
-  <article class="city-card">
-    <p class="lead">{{ intro() }}</p>
-    <p class="muted">{{ blurb() }}</p>
-  </article>
-
-  @if (market()) {
-  <section class="city-block">
-    <h2>{{ marketTitle() }}</h2>
-    <p>{{ market() }}</p>
+<div class="body">
+  <section class="block prose">
+    <h2>{{ L.fr ? 'Le marché immobilier ' + at : 'The ' + c.name + ' property market' }}</h2>
+    <p>{{ c.market }}</p>
+    @for (p of c.context ?? []; track p) { <p>{{ p }}</p> }
   </section>
-  }
 
-  <section class="city-block">
-    <h2>{{ servicesTitle() }}</h2>
-    <ul class="city-services">
-      @for (s of services(); track s) {
-      <li><i class="fa-solid fa-circle-check"></i> {{ s }}</li>
-      }
+  <section class="block">
+    <h2>{{ L.fr ? 'Ce que l’évaluateur regarde ' + at : 'What an appraiser looks at in ' + c.name }}</h2>
+    <ul class="cards2">
+      @for (x of c.types ?? []; track x.t) { <li><h3>{{ x.t }}</h3><p>{{ x.d }}</p></li> }
     </ul>
   </section>
 
-  <section class="city-block">
-    <h2>{{ whyTitle() }}</h2>
-    <ul class="city-why">
-      @for (w of whyPoints(); track w) {
-      <li><i class="fa-solid fa-certificate"></i> {{ w }}</li>
-      }
-    </ul>
+  <app-quote-form [city]="c.name" [heading]="L.t('qf_title_in') + ' ' + c.name" />
+
+  <section class="block">
+    <h2>{{ L.fr ? 'Quartiers et secteurs desservis' : 'Neighbourhoods and areas covered' }}</h2>
+    <p class="prose">{{ c.areasText }}</p>
+    <ul class="chips">@for (a of c.areas ?? []; track a) { <li>{{ a }}</li> }</ul>
   </section>
 
-  <!-- FAQ (reused, good for SEO) -->
-  <section class="city-block">
-    <h2>{{ L.t('faq_title') }}</h2>
-    <details class="faq-item"><summary>{{ L.t('faq_q1') }}</summary><p>{{ L.t('faq_a1') }}</p></details>
-    <details class="faq-item"><summary>{{ L.t('faq_q2') }}</summary><p>{{ L.t('faq_a2') }}</p></details>
-    <details class="faq-item"><summary>{{ L.t('faq_q4') }}</summary><p>{{ L.t('faq_a4') }}</p></details>
+  <app-faq [items]="faq" />
+
+  <section class="block prose">
+    <h2>{{ L.fr ? 'Bon à savoir : ' + prov.name : 'Good to know in ' + prov.name }}</h2>
+    <p>{{ prov.note }}</p>
+    <p class="sources">{{ L.t('sources_title') }}{{ L.fr ? ' : ' : ': ' }}@for (s of provinceDoc.sources; track s.url; let last = $last) {<a [href]="(L.fr && s.urlFr) || s.url" target="_blank" rel="noopener">{{ L.fr ? s.fr : s.en }}</a>{{ last ? '' : ', ' }}}</p>
   </section>
 
-  <!-- CTA -->
-  <section class="city-cta">
-    <h2>{{ ctaTitle() }}</h2>
-    <div class="city-actions">
-      <a routerLink="/contact" [queryParams]="{ city: city().slug }" class="c-btn c-btn-gold">{{ L.t('hero_cta') }}</a>
-      <a [href]="L.whatsappUrl()" target="_blank" rel="noopener" class="c-btn c-btn-wa">
-        <i class="fab fa-whatsapp"></i> {{ L.t('wa_btn') }}
-      </a>
+  <section class="block">
+    <h2>{{ L.t('foot_services') }}</h2>
+    <div class="links">@for (s of services; track s.slug) { <a [routerLink]="L.link('/services/' + s.slug)">{{ s[L.lang()].name }}</a> }</div>
+  </section>
+
+  <section class="block">
+    <h2>{{ L.fr ? 'Autres villes' : 'Other cities' }}</h2>
+    <div class="links">
+      @for (x of nearby; track x.slug) { <a [routerLink]="L.link('/appraisal/' + x.slug)">{{ x[L.lang()] }}</a> }
+      <a [routerLink]="L.link('/appraisal/' + city.province)">{{ prov.name }}{{ L.fr ? ' : toutes les villes' : ': all cities' }}</a>
     </div>
-  </section>
-
-  <!-- Internal links -->
-  <section class="city-block">
-    <h2 class="nearby-title">{{ nearbyTitle() }}</h2>
-    <div class="nearby-links">
-      @for (c of nearby(); track c.slug) {
-      <a [routerLink]="['/appraisal', c.slug]">{{ nearbyLabel(c) }}</a>
-      }
-    </div>
-    @if (region(); as r) {
-    <p class="all-towns"><a [routerLink]="['/areas', r.slug]">{{ allTownsLabel() }} <i class="fa-solid fa-arrow-right"></i></a></p>
-    }
   </section>
 </div>

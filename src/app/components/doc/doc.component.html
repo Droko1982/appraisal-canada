@@ -1,0 +1,49 @@
+<app-page-hero [title]="d.title" [sub]="isService ? d.intro : ''" [crumbs]="crumbs" [cta]="isService" />
+
+<div class="body">
+  <article class="card prose">
+    @if (!isService) {
+    <p class="meta">{{ L.t('updated') }} <time [attr.datetime]="doc.updated">{{ updated }}</time> · {{ doc.minutes }} {{ L.t('min_read') }} · Appraisal Canada</p>
+    <p class="lead">{{ d.intro }}</p>
+    }
+    @for (s of d.sections; track $index) {
+    @if (s.h) { <h2>{{ s.h }}</h2> }
+    @for (p of s.p; track $index) { <p>{{ p }}</p> }
+    }
+    @if (doc.sources?.length) {
+    <h2 class="small">{{ L.t('sources_title') }}</h2>
+    <ul class="sources">
+      @for (s of doc.sources; track s.url) { <li><a [href]="(L.fr && s.urlFr) || s.url" target="_blank" rel="noopener">{{ L.fr ? s.fr : s.en }}</a></li> }
+    </ul>
+    }
+    <p class="meta">{{ L.t('disclaimer') }}</p>
+  </article>
+
+  <app-quote-form [purpose]="doc.purpose ?? ''" [propertyType]="doc.propertyType ?? ''" />
+
+  @if (d.faq?.length) { <app-faq [items]="d.faq!" /> }
+
+  @if (services.length) {
+  <section class="block">
+    <h2>{{ L.t('related_services') }}</h2>
+    <div class="links">@for (s of services; track s.slug) { <a [routerLink]="L.link('/services/' + s.slug)">{{ s[L.lang()].name }}</a> }</div>
+  </section>
+  }
+  @if (articles.length) {
+  <section class="block">
+    <h2>{{ L.t('related_articles') }}</h2>
+    <div class="cards2 linkcards">
+      @for (a of articles; track a.slug) {
+      <a [routerLink]="L.link('/resources/' + a.slug)"><h3>{{ a[L.lang()].title }}</h3><p>{{ a[L.lang()].description }}</p></a>
+      }
+    </div>
+  </section>
+  }
+  <section class="block">
+    <h2>{{ L.t('related_cities') }}</h2>
+    <div class="links">
+      @for (c of cities; track c.slug) { <a [routerLink]="L.link('/appraisal/' + c.slug)">{{ c[L.lang()] }}</a> }
+      <a [routerLink]="L.link('/appraisal')">{{ L.t('nav_all_cities') }}</a>
+    </div>
+  </section>
+</div>

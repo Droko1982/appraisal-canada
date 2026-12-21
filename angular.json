@@ -16,21 +16,29 @@
             "outputPath": "dist/quote_appraisal",
             "index": "src/index.html",
             "browser": "src/main.ts",
-            "polyfills": [
-              "zone.js"
-            ],
+            "polyfills": [],
             "tsConfig": "tsconfig.app.json",
             "assets": [
               "src/favicon.ico",
               "src/assets",
-              { "glob": "robots.txt", "input": "src", "output": "" },
-              { "glob": "sitemap.xml", "input": "src", "output": "" },
-              { "glob": "404.html", "input": "src", "output": "" },
-              { "glob": "thank-you.html", "input": "src", "output": "" }
+              {
+                "glob": "robots.txt",
+                "input": "src",
+                "output": ""
+              },
+              {
+                "glob": "404.html",
+                "input": "src",
+                "output": ""
+              },
+              {
+                "glob": "thank-you.html",
+                "input": "src",
+                "output": ""
+              }
             ],
             "styles": [
-              "node_modules/bootstrap/dist/css/bootstrap.min.css",
-              "node_modules/@fortawesome/fontawesome-free/css/all.min.css",
+              "src/styles/icons.css",
               "src/styles.css"
             ],
             "scripts": [],
@@ -45,8 +53,8 @@
               "budgets": [
                 {
                   "type": "initial",
-                  "maximumWarning": "500kb",
-                  "maximumError": "1mb"
+                  "maximumWarning": "400kb",
+                  "maximumError": "600kb"
                 },
                 {
                   "type": "anyComponentStyle",

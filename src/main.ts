@@ -1,6 +1,21 @@
-import { bootstrapApplication } from '@angular/platform-browser';
-import { appConfig } from './app/app.config';
-import { AppComponent } from './app/app.component';
+/**
+ * Every page is prerendered and works as plain HTML: links navigate, the short
+ * form posts, and the menu, theme and click tracking live in a small inline
+ * script (index.html). Angular therefore starts on the first interaction, and
+ * not while the page is loading. Pages built around a long form start at once.
+ */
+const events = ['pointerdown', 'pointermove', 'touchstart', 'keydown', 'focusin', 'scroll'];
+let started = false;
 
-bootstrapApplication(AppComponent, appConfig)
-  .catch((err) => console.error(err));
+function start(): void {
+  if (started) { return; }
+  started = true;
+  events.forEach(e => removeEventListener(e, start));
+  import('./bootstrap').catch(err => console.error(err));
+}
+
+if (/\/(contact|appraisers|evaluateurs)\/?$/.test(location.pathname)) {
+  start();
+} else {
+  events.forEach(e => addEventListener(e, start, { passive: true }));
+}

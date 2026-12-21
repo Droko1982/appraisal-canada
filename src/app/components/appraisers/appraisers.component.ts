@@ -1,15 +1,10 @@
-import { Component, inject, effect } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule, NgForm } from '@angular/forms';
 import { RouterLink } from '@angular/router';
-import { HttpClient } from '@angular/common/http';
-import { Title, Meta } from '@angular/platform-browser';
-import Swal from 'sweetalert2';
 import { LanguageService, Lang } from '../../services/language.service';
-
-const LEAD_EMAIL = 'info@appraisalcanada.ca';
-const LEAD_CC = 'morisee@hotmail.com';
-const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/ajax/${LEAD_EMAIL}`;
+import { SeoService } from '../../services/seo.service';
+import { LeadService } from '../../services/lead.service';
 
 interface AppDto {
   firstName: string; lastName: string; email: string; phone: string;
@@ -26,9 +21,7 @@ interface AppDto {
 })
 export class AppraisersComponent {
   public L = inject(LanguageService);
-  private http = inject(HttpClient);
-  private titleSvc = inject(Title);
-  private meta = inject(Meta);
+  private leads = inject(LeadService);
 
   sending = false;
   dto: AppDto = this.blank();
@@ -37,15 +30,8 @@ export class AppraisersComponent {
   readonly provinces = ['Ontario', 'Quebec', 'British Columbia', 'Alberta', 'Manitoba', 'Saskatchewan', 'Nova Scotia', 'New Brunswick', 'Newfoundland and Labrador', 'Prince Edward Island', 'Territories'];
 
   constructor() {
-    effect(() => {
-      const t = this.c();
-      this.titleSvc.setTitle(t.metaTitle);
-      this.meta.updateTag({ name: 'description', content: t.metaDesc });
-      this.meta.updateTag({ property: 'og:title', content: t.metaTitle });
-      this.meta.updateTag({ property: 'og:description', content: t.metaDesc });
-      this.meta.updateTag({ name: 'twitter:title', content: t.metaTitle });
-      this.meta.updateTag({ name: 'twitter:description', content: t.metaDesc });
-    });
+    const t = this.c();
+    inject(SeoService).page({ title: t.metaTitle, desc: t.metaDesc, crumbs: [{ name: this.L.t('nav_appraisers') }] });
   }
 
   private blank(): AppDto {
@@ -55,9 +41,10 @@ export class AppraisersComponent {
   private l(): Lang { return this.L.lang(); }
   c() { return CONTENT[this.l()] ?? CONTENT.en; }
 
-  submit(event: Event, form: NgForm): void {
+  async submit(event: Event, form: NgForm): Promise<void> {
     event.preventDefault();
     if (this.sending) { return; }
+    const Swal = (await import('sweetalert2')).default;
     if (form.invalid) {
       Object.values(form.controls).forEach(c => { c.markAsDirty(); c.markAsTouched(); });
       Swal.fire({
@@ -71,11 +58,7 @@ export class AppraisersComponent {
     }
     this.sending = true;
     const t = this.c();
-    const payload: Record<string, string> = {
-      _subject: 'New Appraiser Application — Appraisal Canada',
-      _template: 'table',
-      _captcha: 'false',
-      _cc: LEAD_CC,
+    const fields: Record<string, string> = {
       Source: 'Appraiser network application — appraisalcanada.ca',
       'First Name': this.dto.firstName,
       'Last Name': this.dto.lastName,
@@ -91,35 +74,19 @@ export class AppraisersComponent {
       Website: this.dto.website,
       Message: this.dto.message,
     };
-    const fail = () => {
-      this.sending = false;
-      Swal.fire({ icon: 'error', title: `<h3 style="color:#E74C3C;">${t.errTitle}</h3>`, html: `<p style="color:#555;">${t.errBody}</p>`, confirmButtonText: t.errBtn, confirmButtonColor: '#E74C3C' });
-    };
-
-    this.http.post<{ success?: string; message?: string }>(FORMSUBMIT_ENDPOINT, payload, {
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' }
-    }).subscribe({
-      next: (res) => {
-        // FormSubmit answers 200 even when it refuses the submission, so a
-        // rejected application would otherwise be reported as sent and wiped.
-        if (String(res?.success) !== 'true') {
-          console.error('FormSubmit rejected the application', res);
-          fail();
-          return;
-        }
-        this.sending = false;
-        window.gtag?.('event', 'generate_lead', { method: 'appraiser_application' });
-        Swal.fire({ icon: 'success', title: `<h3 style="color:#4CAF50;">${t.okTitle}</h3>`, html: `<p style="color:#555;">${t.okBody}</p>`, confirmButtonText: t.okBtn, confirmButtonColor: '#4CAF50', timer: 7000, timerProgressBar: true });
-        // resetForm() also clears dirty/touched, so the emptied form does not
-        // repaint itself as invalid behind the success dialog.
-        this.dto = this.blank();
-        form.resetForm();
-      },
-      error: (err) => {
-        console.error('FormSubmit request failed', err);
-        fail();
-      }
+    const ok = await this.leads.send({
+      subject: 'New Appraiser Application — Appraisal Canada',
+      replyTo: this.dto.email, method: 'appraiser_application', city: this.dto.regions, fields,
     });
+    this.sending = false;
+    if (!ok) {
+      Swal.fire({ icon: 'error', title: `<h3 style="color:#E74C3C;">${t.errTitle}</h3>`, html: `<p style="color:#555;">${t.errBody}</p>`, confirmButtonText: t.errBtn, confirmButtonColor: '#E74C3C' });
+      return;
+    }
+    Swal.fire({ icon: 'success', title: `<h3 style="color:#4CAF50;">${t.okTitle}</h3>`, html: `<p style="color:#555;">${t.okBody}</p>`, confirmButtonText: t.okBtn, confirmButtonColor: '#4CAF50', timer: 7000, timerProgressBar: true });
+    // resetForm() also clears dirty/touched, so the emptied form does not repaint itself as invalid.
+    this.dto = this.blank();
+    form.resetForm();
   }
 }
 
@@ -139,8 +106,8 @@ interface Content {
 
 const CONTENT: Record<Lang, Content> = {
   en: {
-    metaTitle: 'Join Our Appraiser Network — Get Appraisal Jobs | Appraisal Canada',
-    metaDesc: 'Are you an AIC-designated (AACI/CRA) or licensed appraiser in Canada? Join the Appraisal Canada network and receive new appraisal jobs in your area. Apply free — pay only per completed job.',
+    metaTitle: 'Join Our Appraiser Network | Appraisal Canada',
+    metaDesc: 'AIC-designated (AACI/CRA) or licensed appraiser in Canada? Join the Appraisal Canada network and receive appraisal jobs in your area. Free to apply.',
     heroTitle: 'Join Our Appraiser Network',
     heroSub: 'Are you an AIC-designated or licensed appraiser? Focus on your reports — we bring you new clients across Canada.',
     heroCta: 'Apply to join',
@@ -174,9 +141,9 @@ const CONTENT: Record<Lang, Content> = {
   },
   fr: {
     metaTitle: 'Rejoignez notre réseau d’évaluateurs | Appraisal Canada',
-    metaDesc: 'Vous êtes évaluateur désigné AIC (AACI/CRA) ou agréé au Canada? Rejoignez le réseau Appraisal Canada et recevez des mandats dans votre région. Inscription gratuite — vous ne payez que par mandat réalisé.',
+    metaDesc: 'Évaluateur désigné par l’ICE (AACI ou CRA) au Canada? Rejoignez le réseau Appraisal Canada et recevez des mandats dans votre région. Inscription gratuite.',
     heroTitle: 'Rejoignez notre réseau d’évaluateurs',
-    heroSub: 'Vous êtes évaluateur désigné AIC ou agréé? Concentrez-vous sur vos rapports — nous vous amenons de nouveaux clients partout au Canada.',
+    heroSub: 'Vous êtes évaluateur désigné par l’ICE? Concentrez-vous sur vos rapports — nous vous amenons de nouveaux clients partout au Canada.',
     heroCta: 'Poser ma candidature',
     benefitsTitle: 'Pourquoi vous joindre à Appraisal Canada',
     benefits: [
@@ -189,55 +156,21 @@ const CONTENT: Record<Lang, Content> = {
     howTitle: 'Comment ça fonctionne',
     steps: [
       { h: '1. Postulez', d: 'Remplissez le formulaire ci-dessous avec vos qualifications et votre zone.' },
-      { h: '2. Vérification', d: 'Nous confirmons votre désignation AIC / permis pour garder un réseau de confiance.' },
+      { h: '2. Vérification', d: 'Nous confirmons votre désignation de l’ICE ou votre permis pour garder un réseau de confiance.' },
       { h: '3. Jumelage', d: 'Quand un client a besoin d’une évaluation dans votre région et spécialité, nous vous l’envoyons.' },
     ],
     feeTitle: 'Des conditions simples et justes',
     feeText: 'Des frais de référence de 10 % s’appliquent par mandat réalisé — aucun coût initial ni frais mensuels. Vous payez uniquement quand vous êtes payé.',
     formTitle: 'Postuler au réseau',
-    formIntro: 'Ouvert aux évaluateurs agréés et désignés AIC (AACI / CRA / Candidat) au Canada.',
+    formIntro: 'Ouvert aux évaluateurs désignés par l’ICE (AACI, CRA ou stagiaire) et aux évaluateurs titulaires d’un permis au Canada.',
     reqNote: 'Les champs marqués * sont obligatoires. Nous vérifions les qualifications avant d’attribuer un mandat.',
     f_first: 'Prénom', f_last: 'Nom', f_email: 'Courriel', f_phone: 'Téléphone', f_company: 'Entreprise / Firme',
-    f_designation: 'Désignation AIC', f_designation_ph: 'Choisissez votre désignation', f_licence: 'N° de permis / d’inscription',
+    f_designation: 'Désignation de l’ICE', f_designation_ph: 'Choisissez votre désignation', f_licence: 'N° de permis / d’inscription',
     f_province: 'Province', f_province_ph: 'Choisissez votre province', f_regions: 'Régions / villes couvertes',
     f_specialties: 'Spécialités (résidentiel, commercial, équipement…)', f_experience: 'Années d’expérience',
     f_website: 'Site web (facultatif)', f_message: 'Autre information (facultatif)', f_select: 'Choisir',
     submit: 'Envoyer ma candidature',
     okTitle: 'Candidature reçue!', okBody: 'Merci. Nous examinerons vos qualifications et vous reviendrons sous peu.', okBtn: 'D’accord',
     errTitle: 'Erreur d’envoi', errBody: 'Un problème est survenu. Réessayez ou écrivez à info@appraisalcanada.ca.', errBtn: 'Réessayer',
-  },
-  es: {
-    metaTitle: 'Únete a nuestra red de tasadores | Appraisal Canada',
-    metaDesc: '¿Eres tasador designado AIC (AACI/CRA) o licenciado en Canadá? Únete a la red de Appraisal Canada y recibe trabajos de avalúo en tu zona. Inscripción gratis — solo pagas por trabajo realizado.',
-    heroTitle: 'Únete a nuestra red de tasadores',
-    heroSub: '¿Eres tasador designado AIC o licenciado? Concéntrate en tus informes — nosotros te traemos nuevos clientes en todo Canadá.',
-    heroCta: 'Postularme',
-    benefitsTitle: 'Por qué unirte a Appraisal Canada',
-    benefits: [
-      'Nuevos clientes y trabajos — sin hacer marketing',
-      'Trabaja en tu región y especialidad',
-      'Conserva tu independencia y tu marca',
-      'Nosotros conseguimos los clientes y el primer contacto',
-      'Sin costo inicial — solo pagas cuando te pagan',
-    ],
-    howTitle: 'Cómo funciona',
-    steps: [
-      { h: '1. Postúlate', d: 'Llena el formulario de abajo con tus credenciales y zona de cobertura.' },
-      { h: '2. Verificamos', d: 'Confirmamos tu designación AIC / licencia para mantener una red confiable.' },
-      { h: '3. Te asignamos', d: 'Cuando un cliente necesita un avalúo en tu zona y especialidad, te lo enviamos.' },
-    ],
-    feeTitle: 'Condiciones simples y justas',
-    feeText: 'Se aplica una comisión de referido del 10 % por trabajo realizado — sin costo inicial ni cuotas mensuales. Solo pagas cuando te pagan.',
-    formTitle: 'Postúlate a la red',
-    formIntro: 'Abierto a tasadores licenciados y designados AIC (AACI / CRA / Candidato) en Canadá.',
-    reqNote: 'Los campos con * son obligatorios. Verificamos las credenciales antes de asignar cualquier trabajo.',
-    f_first: 'Nombre', f_last: 'Apellido', f_email: 'Correo', f_phone: 'Teléfono', f_company: 'Empresa / Firma',
-    f_designation: 'Designación AIC', f_designation_ph: 'Elige tu designación', f_licence: 'N° de licencia / registro',
-    f_province: 'Provincia', f_province_ph: 'Elige tu provincia', f_regions: 'Regiones / ciudades que cubres',
-    f_specialties: 'Especialidades (residencial, comercial, equipo…)', f_experience: 'Años de experiencia',
-    f_website: 'Sitio web (opcional)', f_message: 'Algo más (opcional)', f_select: 'Elegir',
-    submit: 'Enviar postulación',
-    okTitle: '¡Postulación recibida!', okBody: 'Gracias. Revisaremos tus credenciales y te contactaremos pronto.', okBtn: 'De acuerdo',
-    errTitle: 'Error al enviar', errBody: 'Hubo un problema. Inténtalo de nuevo o escribe a info@appraisalcanada.ca.', errBtn: 'Reintentar',
   },
 };

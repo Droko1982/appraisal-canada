@@ -1,7 +1,7 @@
-<div class="d-flex justify-content-center align-items-center vh-30">
-  <div class="card" style="width: 100%; max-width: 820px; margin-top: 20px;">
+<div>
+  <div class="card">
     <div class="card-header text-center">
-      <h1 class="h2 left-5"><i class="fa-solid fa-clipboard-check"></i> {{ L.t('ct_title') }}</h1>
+      <h1 ><i class="fa-solid fa-clipboard-check"></i> {{ L.t('ct_title') }}</h1>
     </div>
 
     <div class="card-body p-4" style="margin-bottom: 20px;">
@@ -82,7 +82,7 @@
               [attr.aria-invalid]="reportTypeCtrl.invalid && reportTypeCtrl.touched">
               <option value="" selected class="text-center">{{ L.t('ct_reportType_ph') }}</option>
               @for (item of reportType; track item) {
-              <option class="text-center" [value]="item">{{item}}</option>
+              <option class="text-center" [value]="item">{{ label(item) }}</option>
               }
             </select>
           </div>
@@ -104,7 +104,7 @@
               [attr.aria-invalid]="propertyTypeCtrl.invalid && propertyTypeCtrl.touched">
               <option value="" selected class="text-center">{{ L.t('ct_propertyType_ph') }}</option>
               @for (item of propertyType; track $index) {
-              <option class="text-center" [value]="item">{{item}}</option>
+              <option class="text-center" [value]="item">{{ label(item) }}</option>
               }
             </select>
           </div>
@@ -118,7 +118,7 @@
               [attr.aria-invalid]="purposeTypeCtrl.invalid && purposeTypeCtrl.touched">
               <option value="" selected class="text-center">{{ L.t('ct_purposeType_ph') }}</option>
               @for (item of purposeType; track $index) {
-              <option class="text-center" [value]="item">{{item}}</option>
+              <option class="text-center" [value]="item">{{ label(item) }}</option>
               }
             </select>
           </div>
@@ -140,7 +140,7 @@
             <select class="form-select" name="purchaseType" id="purchaseType" [(ngModel)]="contacDto.purchaseType">
               <option value="" selected class="text-center">{{ L.t('ct_purchaseType_ph') }}</option>
               @for (item of purchase; track item) {
-              <option class="text-center" [value]="item">{{item}}</option>
+              <option class="text-center" [value]="item">{{ label(item) }}</option>
               }
             </select>
           </div>
@@ -154,7 +154,7 @@
               [(ngModel)]="contacDto.constructionCompany">
               <option value="" selected class="text-center">{{ L.t('ct_constructionCompany_ph') }}</option>
               @for (item of newConstruction; track item) {
-              <option class="text-center" [value]="item">{{item}}</option>
+              <option class="text-center" [value]="item">{{ label(item) }}</option>
               }
             </select>
           </div>
@@ -175,7 +175,7 @@
             <select class="form-select" name="houseModel" id="houseModel" [(ngModel)]="contacDto.houseModel">
               <option value="" selected class="text-center">{{ L.t('ct_houseModel_ph') }}</option>
               @for (item of modelHause; track item) {
-              <option class="text-center" [value]="item">{{item}}</option>
+              <option class="text-center" [value]="item">{{ label(item) }}</option>
               }
             </select>
           </div>
@@ -199,7 +199,7 @@
             <select class="form-select" name="mortgageType" id="mortgageType" [(ngModel)]="contacDto.mortgageType">
               <option value="" selected class="text-center">{{ L.t('ct_mortgageType_ph') }}</option>
               @for (item of refinance; track item) {
-              <option class="text-center" [value]="item">{{item}}</option>
+              <option class="text-center" [value]="item">{{ label(item) }}</option>
               }
             </select>
           </div>
@@ -238,7 +238,7 @@
             <select class="form-select" name="relocationType" id="relocationType" [(ngModel)]="contacDto.relocationType">
               <option value="" selected class="text-center">{{ L.t('ct_relocationType_ph') }}</option>
               @for (item of relocation; track item) {
-              <option class="text-center" [value]="item">{{item}}</option>
+              <option class="text-center" [value]="item">{{ label(item) }}</option>
               }
             </select>
           </div>
@@ -275,7 +275,7 @@
               [attr.aria-invalid]="dwellingStyleCtrl.invalid && dwellingStyleCtrl.touched">
               <option value="" selected class="text-center">{{ L.t('ct_dwellingStyle_ph') }}</option>
               @for (item of dwellingStyle; track item) {
-              <option class="text-center" [value]="item">{{item}}</option>
+              <option class="text-center" [value]="item">{{ label(item) }}</option>
               }
             </select>
           </div>
@@ -297,7 +297,7 @@
             <select class="form-select" name="parking" id="parking" [(ngModel)]="contacDto.parking">
               <option value="" selected class="text-center">{{ L.t('ct_select') }}</option>
               @for (item of parking; track item) {
-              <option class="text-center" [value]="item">{{item}}</option>
+              <option class="text-center" [value]="item">{{ label(item) }}</option>
               }
             </select>
           </div>
@@ -308,7 +308,7 @@
             <select class="form-select mt-2" name="parkingType" id="parkingType" [(ngModel)]="contacDto.parkingType">
               <option value="" selected class="text-center">{{ L.t('ct_parkingType_ph') }}</option>
               @for (item of parkingType; track item) {
-              <option class="text-center" [value]="item">{{item}}</option>
+              <option class="text-center" [value]="item">{{ label(item) }}</option>
               }
             </select>
           </div>
@@ -327,7 +327,7 @@
             <select class="form-select" name="locker" id="locker" [(ngModel)]="contacDto.locker">
               <option value="" selected class="text-center">{{ L.t('ct_select') }}</option>
               @for (item of parking; track item) {
-              <option class="text-center" [value]="item">{{item}}</option>
+              <option class="text-center" [value]="item">{{ label(item) }}</option>
               }
             </select>
           </div>
@@ -350,7 +350,7 @@
               [attr.aria-invalid]="dwellingTypeCtrl.invalid && dwellingTypeCtrl.touched">
               <option value="" selected class="text-center">{{ L.t('ct_dwellingType_ph') }}</option>
               @for (item of dwellingType; track item) {
-              <option class="text-center" [value]="item">{{item}}</option>
+              <option class="text-center" [value]="item">{{ label(item) }}</option>
               }
             </select>
           </div>
@@ -372,7 +372,7 @@
               [(ngModel)]="contacDto.isRetrospectiveAppraisal">
               <option value="" selected class="text-center">{{ L.t('ct_select') }}</option>
               @for (item of isRetrospectiveAppraisal; track item) {
-              <option class="text-center" [value]="item">{{item}}</option>
+              <option class="text-center" [value]="item">{{ label(item) }}</option>
               }
             </select>
           </div>

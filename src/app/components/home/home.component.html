@@ -1,163 +1,46 @@
-<!-- Selling hero -->
-<section class="hero">
-    <div class="hero-inner">
-        <h1 class="hero-title">{{ L.t('hero_headline') }}</h1>
-        <p class="hero-sub">{{ L.t('hero_sub') }}</p>
-        <div class="hero-actions">
-            <a routerLink="/contact" class="hero-cta">{{ L.t('hero_cta') }}</a>
-            <a [href]="L.whatsappUrl()" target="_blank" rel="noopener" class="hero-wa">
-                <i class="fab fa-whatsapp"></i> {{ L.t('wa_btn') }}
-            </a>
-        </div>
+<app-page-hero [title]="L.t('hero_headline')" [sub]="L.t('hero_sub')" />
+
+<ul class="trust-strip">
+  @for (b of badges; track b; let i = $index) { <li><i class="fa-solid fa-{{ b }}" aria-hidden="true"></i>{{ L.t('trust_' + (i + 1)) }}</li> }
+</ul>
+
+<div class="body">
+  <app-quote-form />
+
+  <section class="block">
+    <h2>{{ L.t('serv_title') }}</h2>
+    <p class="prose center">{{ L.t('serv_intro') }}</p>
+    <div class="cards3 linkcards">
+      @for (s of services; track s.slug) {
+      <a [routerLink]="L.link('/services/' + s.slug)"><h3>{{ s[L.lang()].name }}</h3><p>{{ s[L.lang()].description }}</p></a>
+      }
     </div>
-</section>
+  </section>
 
-<!-- Trust strip (factual, no partner names) -->
-<section class="trust-strip">
-    <div class="trust-inner">
-        <div class="trust-item"><i class="fa-solid fa-certificate"></i><span>{{ L.t('trust_1') }}</span></div>
-        <div class="trust-item"><i class="fa-solid fa-scale-balanced"></i><span>{{ L.t('trust_2') }}</span></div>
-        <div class="trust-item"><i class="fa-solid fa-handshake"></i><span>{{ L.t('trust_3') }}</span></div>
-        <div class="trust-item"><i class="fa-solid fa-language"></i><span>{{ L.t('trust_4') }}</span></div>
-        <div class="trust-item"><i class="fa-solid fa-circle-check"></i><span>{{ L.t('trust_5') }}</span></div>
+  <app-trust />
+
+  <section class="block prose">
+    <h2>{{ L.t('home_why_title') }}</h2>
+    <p>{{ L.t('home_intro') }}</p>
+    <p>{{ L.t('home_specialize') }}</p>
+    <h2>{{ L.t('home_benefits_title') }}</h2>
+    @for (n of [1, 2, 3, 4, 5]; track n) { <p><strong>{{ L.t('home_b' + n + '_t') }}</strong> {{ L.t('home_b' + n + '_d') }}</p> }
+  </section>
+
+  <section class="block">
+    <h2>{{ L.t('areas_served_title') }}</h2>
+    @for (p of provinces; track p.slug) {
+    <h3 class="center"><a [routerLink]="L.link('/appraisal/' + p.slug)">{{ p[L.lang()] }}</a></h3>
+    <div class="links">@for (c of p.cities; track c.slug) { <a [routerLink]="L.link('/appraisal/' + c.slug)">{{ c[L.lang()] }}</a> }</div>
+    }
+  </section>
+
+  <section class="block">
+    <h2>{{ L.t('related_articles') }}</h2>
+    <div class="cards2 linkcards">
+      @for (a of articles; track a.slug) { <a [routerLink]="L.link('/resources/' + a.slug)"><h3>{{ a[L.lang()].title }}</h3><p>{{ a[L.lang()].description }}</p></a> }
     </div>
-</section>
+  </section>
 
-<div class="home-container max-w-3xl mx-auto px-4 py-8 space-y-6">
-    <!-- Título -->
-    <h2 class="text-center text-2xl font-bold mb-4">{{ L.t('home_why_title') }}</h2>
-
-    <!-- Descripción inicial -->
-    <article>
-        <p class="text-justify leading-relaxed">{{ L.t('home_intro') }}</p>
-    </article>
-
-    <!-- Beneficios clave -->
-    <section>
-        <h2 class="text-center text-2xl font-bold mt-8">{{ L.t('home_benefits_title') }}</h2>
-
-        <ul class="space-y-4 mt-4">
-            <li class="flex flex-col">
-                <strong class="font-semibold">{{ L.t('home_b1_t') }}</strong>
-                <p class="text-justify leading-relaxed">{{ L.t('home_b1_d') }}</p>
-            </li>
-            <li class="flex flex-col">
-                <strong class="font-semibold">{{ L.t('home_b2_t') }}</strong>
-                <p class="text-justify leading-relaxed">{{ L.t('home_b2_d') }}</p>
-            </li>
-            <li class="flex flex-col">
-                <strong class="font-semibold">{{ L.t('home_b3_t') }}</strong>
-                <p class="text-justify leading-relaxed">{{ L.t('home_b3_d') }}</p>
-            </li>
-            <li class="flex flex-col">
-                <strong class="font-semibold">{{ L.t('home_b4_t') }}</strong>
-                <p class="text-justify leading-relaxed">{{ L.t('home_b4_d') }}</p>
-            </li>
-            <li class="flex flex-col">
-                <strong class="font-semibold">{{ L.t('home_b5_t') }}</strong>
-                <p class="text-justify leading-relaxed">{{ L.t('home_b5_d') }}</p>
-            </li>
-        </ul>
-    </section>
-
-    <!-- Texto final -->
-    <p class="text-justify leading-relaxed mt-4">{{ L.t('home_specialize') }}</p>
-
-    <p class="text-center leading-relaxed mt-4">
-        <strong>{{ L.t('home_contact_cta_pre') }}</strong>{{ L.t('home_contact_cta_post') }}
-    </p>
-
-    <!-- Botón de cotización -->
-    <div class="text-center mt-6">
-        <a href="" routerLink="/contact"
-            class="quote-button inline-block px-6 py-2 bg-blue-500 text-white font-semibold rounded-md hover:bg-blue-600 transition-colors">
-            {{ L.t('home_get_quote_btn') }}
-        </a>
-    </div>
+  <app-faq [items]="faq" />
 </div>
-
-<!-- How it works / trusted network -->
-<section class="hiw-section">
-    <div class="hiw-inner">
-        <h2 class="hiw-title">{{ L.t('hiw_title') }}</h2>
-        <div class="hiw-grid">
-            <div class="hiw-card">
-                <div class="hiw-num">1</div>
-                <h3>{{ L.t('hiw_1t') }}</h3>
-                <p>{{ L.t('hiw_1d') }}</p>
-            </div>
-            <div class="hiw-card">
-                <div class="hiw-num">2</div>
-                <h3>{{ L.t('hiw_2t') }}</h3>
-                <p>{{ L.t('hiw_2d') }}</p>
-            </div>
-            <div class="hiw-card">
-                <div class="hiw-num">3</div>
-                <h3>{{ L.t('hiw_3t') }}</h3>
-                <p>{{ L.t('hiw_3d') }}</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Areas we serve (city landing pages / internal links) -->
-<section class="areas-section">
-    <div class="areas-inner">
-        <h2 class="areas-title">{{ L.t('areas_served_title') }}</h2>
-        <p class="areas-sub">{{ L.t('areas_served_sub') }}</p>
-        @for (g of regionGroups; track g.region.slug) {
-        <div class="areas-group">
-            <h3 class="areas-region"><a [routerLink]="['/areas', g.region.slug]">{{ name(g.region) }}</a></h3>
-            <div class="areas-links">
-                @for (c of g.cities; track c.slug) {
-                <a [routerLink]="['/appraisal', c.slug]">{{ name(c) }}</a>
-                }
-            </div>
-        </div>
-        }
-        <div class="areas-group">
-            <h3 class="areas-region">{{ acrossCanada() }}</h3>
-            <div class="areas-links">
-                @for (c of otherCities; track c.slug) {
-                <a [routerLink]="['/appraisal', c.slug]">{{ name(c) }}</a>
-                }
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- FAQ (SEO) -->
-<section class="faq-section">
-    <div class="faq-inner">
-        <h2 class="faq-heading">{{ L.t('faq_title') }}</h2>
-
-        <details class="faq-item">
-            <summary>{{ L.t('faq_q1') }}</summary>
-            <p>{{ L.t('faq_a1') }}</p>
-        </details>
-        <details class="faq-item">
-            <summary>{{ L.t('faq_q2') }}</summary>
-            <p>{{ L.t('faq_a2') }}</p>
-        </details>
-        <details class="faq-item">
-            <summary>{{ L.t('faq_q3') }}</summary>
-            <p>{{ L.t('faq_a3') }}</p>
-        </details>
-        <details class="faq-item">
-            <summary>{{ L.t('faq_q4') }}</summary>
-            <p>{{ L.t('faq_a4') }}</p>
-        </details>
-        <details class="faq-item">
-            <summary>{{ L.t('faq_q5') }}</summary>
-            <p>{{ L.t('faq_a5') }}</p>
-        </details>
-        <details class="faq-item">
-            <summary>{{ L.t('faq_q6') }}</summary>
-            <p>{{ L.t('faq_a6') }}</p>
-        </details>
-
-        <div class="text-center" style="margin-top: 28px;">
-            <a href="" routerLink="/contact" class="quote-button">{{ L.t('home_get_quote_btn') }}</a>
-        </div>
-    </div>
-</section>

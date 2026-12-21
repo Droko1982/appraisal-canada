@@ -1,27 +1,29 @@
-# QuoteAppraisal
+# appraisalcanada.ca
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.5.
-
-## Development server
-
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
-
-## Code scaffolding
-
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Bilingual (EN / FR) static site: Angular 17, prerendered, served by GitHub Pages from the `gh-pages` branch.
 
 ## Build
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+```
+node scripts/build.mjs
+```
 
-## Running unit tests
+It runs, in order: `generate.mjs` (content → typed data and routes), `ng build` (prerender), `sitemap.mjs`, `verify.mjs`
+(canonical, hreflang, titles, JSON-LD, broken links, orphan pages, similarity between cities). It fails if any check fails.
+`npm run build` does the same, except where the folder path contains `&` (npm scripts break there).
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## Content
 
-## Running end-to-end tests
+Everything editable is in `src/content/` (one JSON file per page, both languages). `node scripts/check-content.mjs [slug…]` checks it.
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+- `cities/`, `regions/`: `"published": false` keeps a page out of the site. `INCLUDE_DRAFTS=1` includes drafts in a local build.
+- `services/`, `articles/`: `claims` lists legal and tax statements with their source. It is never shipped. `node scripts/claims.mjs` prints them all.
+- `testimonials.json`: real testimonials only. The block is hidden while it is empty.
 
-## Further help
+The URL decides the language (`src/app/services/paths.ts`). A new section must also be added to `scripts/lib.mjs`.
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+`CONTENT-TODO.md` lists what the owner has to confirm; `content-plan.md` is the editorial plan.
+
+## Deploy
+
+Copy `dist/quote_appraisal/browser/` onto the `gh-pages` branch, keeping `CNAME` and `.nojekyll`. `firebase.json` is a leftover: never run `firebase deploy`.

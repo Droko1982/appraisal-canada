@@ -1,38 +1,17 @@
 import { Component, inject } from '@angular/core';
-import { RouterModule } from '@angular/router';
-import { LanguageService, Lang } from '../../services/language.service';
-import { ThemeService } from '../../services/theme.service';
+import { RouterLink } from '@angular/router';
+import { LanguageService } from '../../services/language.service';
 
 @Component({
   selector: 'app-header',
   standalone: true,
-  imports: [RouterModule],
+  imports: [RouterLink],
   templateUrl: './header.component.html',
   styleUrl: './header.component.css'
 })
 export class HeaderComponent {
-
   public L = inject(LanguageService);
-  public theme = inject(ThemeService);
-
-  menuValue: boolean = false
-  menu_icon: string = 'fa-solid fa-bars';
-
-  openMenu() {
-    this.menuValue = !this.menuValue;
-    this.menu_icon = this.menuValue ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
-  }
-
-  closeMenu() {
-    this.menuValue = false;
-    this.menu_icon = 'fa-solid fa-bars';
-  }
-
-  toggleLang() {
-    this.L.toggle();
-  }
-
-  onLang(event: Event) {
-    this.L.set((event.target as HTMLSelectElement).value as Lang);
-  }
+  readonly nav = [
+    ['/services', 'nav_services'], ['/appraisal', 'nav_all_cities'], ['/resources', 'nav_resources'], ['/about', 'nav_about'],
+  ];
 }

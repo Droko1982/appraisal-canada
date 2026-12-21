@@ -1,34 +1,25 @@
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="" routerLink="/" [title]="L.t('nav_home')">
-      <img src="assets/logo-full.png" class="brand-full" alt="Appraisal Canada — real estate appraisals across Canada">
+    <a class="brand" [routerLink]="L.link('/')" [attr.aria-label]="'Appraisal Canada, ' + L.t('nav_home')">
+      <picture>
+        <source type="image/avif" srcset="assets/logo-300.avif 1x, assets/logo-600.avif 2x">
+        <img src="assets/logo-600.webp" class="brand-full" width="300" height="77" alt="Appraisal Canada">
+      </picture>
     </a>
 
-    <nav id="primary-nav" class="nav" [class.open]="menuValue" [attr.aria-label]="L.t('a11y_primary_nav')">
-      <a href="" routerLink="/" class="nav-link" (click)="closeMenu()">{{ L.t('nav_home') }}</a>
-      <a href="" routerLink="/services" class="nav-link" (click)="closeMenu()">{{ L.t('nav_services') }}</a>
-      <a href="" routerLink="/appraisers" class="nav-link" (click)="closeMenu()">{{ L.t('nav_appraisers') }}</a>
-      <a href="" routerLink="/resources" class="nav-link" (click)="closeMenu()">{{ L.t('nav_resources') }}</a>
-      <a href="" routerLink="/contact" class="nav-link nav-link-cta" (click)="closeMenu()">{{ L.t('nav_contact') }}</a>
+    <nav id="primary-nav" class="nav" [attr.aria-label]="L.t('a11y_primary_nav')">
+      @for (n of nav; track n[0]) { <a [routerLink]="L.link(n[0])" class="nav-link">{{ L.t(n[1]) }}</a> }
+      <a [routerLink]="L.link('/contact')" class="nav-link nav-link-cta">{{ L.t('nav_contact') }}</a>
     </nav>
 
     <div class="header-actions">
-      <button type="button" class="theme-toggle" (click)="theme.toggle()"
-        [attr.aria-label]="theme.theme() === 'dark' ? L.t('a11y_light_mode') : L.t('a11y_dark_mode')"
-        [title]="theme.theme() === 'dark' ? L.t('a11y_light_mode') : L.t('a11y_dark_mode')">
-        <i class="fa-solid" aria-hidden="true" [class.fa-moon]="theme.theme() === 'light'" [class.fa-sun]="theme.theme() === 'dark'"></i>
+      <a class="lang-link" [routerLink]="L.other().path" [attr.hreflang]="L.other().lang + '-CA'" [attr.lang]="L.other().lang">{{ L.other().label }}</a>
+      <!-- Both buttons are handled by the inline script in index.html, so they work before Angular starts. -->
+      <button type="button" class="theme-toggle" data-theme-toggle [attr.aria-label]="L.t('a11y_theme')">
+        <i class="fa-solid fa-moon" aria-hidden="true"></i><i class="fa-solid fa-sun" aria-hidden="true"></i>
       </button>
-      <div class="lang-select-wrap" [title]="L.t('a11y_language')">
-        <i class="fa-solid fa-globe" aria-hidden="true"></i>
-        <select class="lang-select" [value]="L.lang()" (change)="onLang($event)" [attr.aria-label]="L.t('a11y_language')">
-          @for (l of L.languages; track l.code) {
-          <option [value]="l.code">{{ l.label }}</option>
-          }
-        </select>
-      </div>
-      <button type="button" class="menu-icon" (click)="openMenu()"
-        [attr.aria-label]="L.t('a11y_menu')" [attr.aria-expanded]="menuValue" aria-controls="primary-nav">
-        <i class="{{menu_icon}}" aria-hidden="true"></i>
+      <button type="button" class="menu-icon" data-menu-toggle [attr.aria-label]="L.t('a11y_menu')" aria-expanded="false" aria-controls="primary-nav">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i><i class="fa-solid fa-xmark" aria-hidden="true"></i>
       </button>
     </div>
   </div>

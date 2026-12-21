@@ -1,8 +1,8 @@
-import { Component, inject, effect } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterLink } from '@angular/router';
-import { Title, Meta } from '@angular/platform-browser';
 import { LanguageService, Lang } from '../../services/language.service';
+import { SeoService } from '../../services/seo.service';
 
 interface Section { h: string; p: string[]; }
 
@@ -15,19 +15,14 @@ interface Section { h: string; p: string[]; }
 })
 export class PrivacyComponent {
   public L = inject(LanguageService);
-  private titleSvc = inject(Title);
-  private meta = inject(Meta);
 
   constructor() {
-    effect(() => {
-      const l = this.L.lang();
-      const t = l === 'fr' ? 'Politique de confidentialité | Appraisal Canada'
-        : l === 'es' ? 'Política de privacidad | Appraisal Canada'
-        : 'Privacy Policy | Appraisal Canada';
-      this.titleSvc.setTitle(t);
-      this.meta.updateTag({ name: 'description', content: this.intro() });
-      this.meta.updateTag({ property: 'og:title', content: t });
-      this.meta.updateTag({ property: 'og:description', content: this.intro() });
+    const fr = this.L.fr;
+    inject(SeoService).page({
+      title: `${this.title()} | Appraisal Canada`,
+      desc: fr ? 'Quels renseignements Appraisal Canada recueille, à quoi ils servent, avec qui ils sont partagés et comment exercer vos droits (LPRPDE).'
+        : 'What information Appraisal Canada collects, how it is used, who it is shared with and how to exercise your rights under PIPEDA.',
+      crumbs: [{ name: this.title() }],
     });
   }
 
@@ -36,21 +31,18 @@ export class PrivacyComponent {
   title(): string {
     switch (this.l()) {
       case 'fr': return 'Politique de confidentialité';
-      case 'es': return 'Política de privacidad';
       default: return 'Privacy Policy';
     }
   }
   updated(): string {
     switch (this.l()) {
       case 'fr': return 'Dernière mise à jour : 14 juillet 2026';
-      case 'es': return 'Última actualización: 14 de julio de 2026';
       default: return 'Last updated: July 14, 2026';
     }
   }
   intro(): string {
     switch (this.l()) {
       case 'fr': return 'Appraisal Canada respecte votre vie privée. Cette politique explique quels renseignements nous recueillons, comment nous les utilisons et vos droits, conformément à la Loi sur la protection des renseignements personnels et les documents électroniques (LPRPDE / PIPEDA) du Canada.';
-      case 'es': return 'Appraisal Canada respeta tu privacidad. Esta política explica qué información recopilamos, cómo la usamos y tus derechos, conforme a la ley canadiense PIPEDA.';
       default: return 'Appraisal Canada respects your privacy. This policy explains what information we collect, how we use it, and your rights, in accordance with Canada’s Personal Information Protection and Electronic Documents Act (PIPEDA).';
     }
   }
@@ -80,30 +72,6 @@ export class PrivacyComponent {
           'Pour toute question sur cette politique : info@appraisalcanada.ca.'] },
         { h: 'Modifications', p: [
           'Nous pouvons mettre à jour cette politique. La date « dernière mise à jour » indiquera tout changement.'] },
-      ];
-      case 'es': return [
-        { h: 'Información que recopilamos', p: [
-          'Información que nos proporcionas: al llenar nuestro formulario recopilamos tu nombre, correo, teléfono, dirección de la propiedad y los detalles de tu solicitud de avalúo.',
-          'Información recopilada automáticamente: usamos Google Analytics para entender el uso del sitio (páginas vistas, dispositivo, ubicación aproximada, cookies).'] },
-        { h: 'Cómo la usamos', p: [
-          'Para responder a tu solicitud de cotización y conectarte con un tasador adecuado.',
-          'Para comunicarnos contigo y mejorar nuestro sitio y servicios.'] },
-        { h: 'Con quién la compartimos', p: [
-          'Para prestar el servicio, compartimos los detalles de tu solicitud con la firma o el tasador seleccionado para atenderte.',
-          'Usamos proveedores de confianza: entrega de formularios (FormSubmit), estadísticas (Google Analytics) y mensajería (WhatsApp).',
-          'NO vendemos tu información personal.'] },
-        { h: 'Cookies y analítica', p: [
-          'Usamos cookies de Google Analytics para medir el uso del sitio. Puedes desactivar las cookies en tu navegador.'] },
-        { h: 'Retención de datos', p: [
-          'Conservamos tu información solo el tiempo necesario para atender tu solicitud y cumplir con la ley.'] },
-        { h: 'Tus derechos', p: [
-          'Puedes solicitar acceso, corrección o eliminación de tu información personal escribiéndonos a info@appraisalcanada.ca.'] },
-        { h: 'Seguridad', p: [
-          'Tomamos medidas razonables para proteger tu información. Ninguna transmisión por Internet es 100% segura.'] },
-        { h: 'Contáctanos', p: [
-          'Para cualquier pregunta sobre esta política: info@appraisalcanada.ca.'] },
-        { h: 'Cambios', p: [
-          'Podemos actualizar esta política. La fecha de "última actualización" reflejará cualquier cambio.'] },
       ];
       default: return [
         { h: 'Information we collect', p: [
@@ -135,7 +103,6 @@ export class PrivacyComponent {
   backHome(): string {
     switch (this.l()) {
       case 'fr': return '← Retour à l’accueil';
-      case 'es': return '← Volver al inicio';
       default: return '← Back to home';
     }
   }

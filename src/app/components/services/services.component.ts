@@ -1,88 +1,40 @@
-import { CommonModule, NgFor, NgIf } from '@angular/common';
-import { Component, inject, effect } from '@angular/core';
-import { Router, RouterModule } from '@angular/router';
+import { Component, inject } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { LanguageService } from '../../services/language.service';
-import { SeoService } from '../../services/seo.service';
+import { ORG, SeoService } from '../../services/seo.service';
+import { SERVICE_INDEX } from '../../data/generated/services';
+import { PROVINCE_LINKS } from '../../data/generated/slugs';
+import { PageHeroComponent } from '../shared/page-hero.component';
+import { QuoteFormComponent } from '../shared/quote-form.component';
+import { TrustComponent } from '../shared/trust.component';
 
 @Component({
   selector: 'app-services',
   standalone: true,
-  imports: [RouterModule, NgIf, NgFor, CommonModule],
+  imports: [RouterLink, PageHeroComponent, QuoteFormComponent, TrustComponent],
   templateUrl: './services.component.html',
-  styleUrl: './services.component.css'
 })
 export class ServicesComponent {
-
   public L = inject(LanguageService);
-  private seo = inject(SeoService);
+  readonly services = SERVICE_INDEX;
+  readonly provinces = PROVINCE_LINKS;
+  /** Offered through the full quote form, without a page of their own. */
+  readonly others = this.L.fr
+    ? ['Construction neuve et avancement des travaux', 'Machinerie et équipement', 'Contestation d’évaluation foncière', 'Expropriation et emprises', 'Loyer du marché', 'Vente forcée et reprise hypothécaire']
+    : ['New construction and progress inspections', 'Machinery and equipment', 'Property tax assessment appeals', 'Expropriation and rights-of-way', 'Market rent', 'Power of sale and foreclosure'];
 
-  private servicesEn: string[] = [
-    'Residential Appraisals',
-    'Commercial Appraisals',
-    'Land / Vacant Land Appraisals',
-    'Machinery & Equipment Appraisals',
-    'Consulting Services',
-    'Mortgage Financing',
-    'Relocation Appraisals – BGRS, Government & Corporate',
-    'Matrimonial / Separation of Assets',
-    'New Construction',
-    'Capital Gains',
-    'Pre-list and Pre-sale Valuations',
-    'Power of Sale / Foreclosure',
-    'Property Tax Assessment Appeals',
-    'Insurance / Replacement Cost Valuations',
-    'Expropriation / Right-of-Way Acquisitions',
-    'Wills and Estates',
-  ];
-
-  private servicesFr: string[] = [
-    'Évaluations résidentielles',
-    'Évaluations commerciales',
-    'Évaluations de terrains',
-    'Évaluations de machinerie et d’équipement',
-    'Services de consultation',
-    'Financement hypothécaire',
-    'Réinstallations – BGRS, gouvernement et entreprises',
-    'Matrimonial / séparation des biens',
-    'Construction neuve',
-    'Gains en capital',
-    'Évaluations avant mise en vente',
-    'Vente sous seing / saisie',
-    'Contestations d’évaluation foncière',
-    'Assurance / coût de remplacement',
-    'Expropriation / acquisitions d’emprise',
-    'Testaments et successions',
-  ];
-
-  private servicesEs: string[] = [
-    'Avalúos residenciales',
-    'Avalúos comerciales',
-    'Avalúos de terrenos',
-    'Avalúos de maquinaria y equipo',
-    'Servicios de consultoría',
-    'Financiamiento hipotecario',
-    'Reubicaciones – BGRS, gobierno y corporativo',
-    'Matrimonial / división de bienes',
-    'Construcción nueva',
-    'Ganancias de capital',
-    'Valoraciones previas a la venta',
-    'Venta forzada / ejecución hipotecaria',
-    'Apelaciones de impuesto predial',
-    'Seguro / costo de reemplazo',
-    'Expropiación / servidumbre de paso',
-    'Testamentos y sucesiones',
-  ];
-
-  constructor(private router: Router) {
-    effect(() => { this.L.lang(); this.seo.set('services'); });
-  }
-
-  get services(): string[] {
-    const l = this.L.lang();
-    return l === 'fr' ? this.servicesFr : l === 'es' ? this.servicesEs : this.servicesEn;
-  }
-
-  getAppraiser() {
-    this.router.navigate(['/contact']);
+  constructor() {
+    const fr = this.L.fr;
+    inject(SeoService).page({
+      title: fr ? 'Services d’évaluation immobilière | Appraisal Canada' : 'Real Estate Appraisal Services | Appraisal Canada',
+      desc: fr
+        ? 'Hypothèque, divorce, succession, gains en capital, immeuble commercial, terrain, assurance, réinstallation : l’évaluation adaptée à votre situation, partout au Canada.'
+        : 'Mortgage, divorce, estate, capital gains, commercial, land, insurance and relocation appraisals: the right report for your situation, across Canada.',
+      crumbs: [{ name: this.L.t('nav_services') }],
+      graph: [{
+        '@type': 'OfferCatalog', name: this.L.t('serv_title'), provider: ORG,
+        itemListElement: SERVICE_INDEX.map(s => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s[this.L.lang()].title } })),
+      }],
+    });
   }
 }

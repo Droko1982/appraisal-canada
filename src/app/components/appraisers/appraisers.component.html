@@ -2,7 +2,7 @@
   <div class="apr-hero-inner">
     <h1>{{ c().heroTitle }}</h1>
     <p>{{ c().heroSub }}</p>
-    <a href="#apply" class="apr-cta">{{ c().heroCta }}</a>
+    <a [routerLink]="[]" fragment="apply" class="apr-cta">{{ c().heroCta }}</a>
   </div>
 </section>
 
@@ -120,5 +120,5 @@
     </div>
   </section>
 
-  <a routerLink="/" class="apr-back">← {{ L.t('nav_home') }}</a>
+  <a [routerLink]="L.link('/')" class="apr-back">← {{ L.t('nav_home') }}</a>
 </div>

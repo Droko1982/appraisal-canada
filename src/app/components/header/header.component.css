@@ -23,12 +23,6 @@
   text-decoration: none;
   margin-right: auto;
 }
-.brand-logo {
-  width: 58px;
-  height: 58px;
-  flex-shrink: 0;
-  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.25));
-}
 .brand-full {
   height: 50px;
   width: auto;
@@ -37,25 +31,6 @@
   padding: 6px 14px;
   border-radius: 10px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
-}
-.brand-text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.1;
-}
-.brand-name {
-  font-family: 'Poppins', sans-serif;
-  font-weight: 800;
-  font-size: 1.55rem;
-  color: #ffffff;
-  letter-spacing: .2px;
-}
-.brand-tagline {
-  font-size: 0.72rem;
-  letter-spacing: 1.4px;
-  text-transform: uppercase;
-  color: #f5a623;
-  font-weight: 600;
 }
 
 /* Nav */
@@ -112,40 +87,11 @@
   border-color: #ffffff;
 }
 
-.lang-select-wrap {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  border: 1.5px solid rgba(255, 255, 255, 0.6);
-  border-radius: 20px;
-  padding: 5px 10px 5px 12px;
-  color: #ffffff;
-  transition: .2s ease;
+.lang-link {
+  color: #ffffff; font-weight: 600; font-size: .92rem; padding: 6px 13px; border-radius: 20px;
+  border: 1.5px solid rgba(255, 255, 255, .6);
 }
-.lang-select-wrap:hover {
-  background: rgba(255, 255, 255, 0.12);
-}
-.lang-select-wrap i { font-size: 0.85rem; }
-.lang-select {
-  background: transparent;
-  color: #ffffff;
-  border: none;
-  font-size: 0.9rem;
-  font-weight: 600;
-  cursor: pointer;
-  outline: none;
-  padding-right: 2px;
-}
-/* outline:none above strips the focus ring; put a visible one back for keyboard users. */
-.lang-select:focus-visible {
-  outline: 3px solid var(--gold);
-  outline-offset: 3px;
-  border-radius: 4px;
-}
-.lang-select option {
-  color: #0f3460;
-  background: #ffffff;
-}
+.lang-link:hover { background: #ffffff; color: #0f3460; }
 .menu-icon {
   display: none;
   background: none;
@@ -156,10 +102,15 @@
   padding: 4px 6px;
 }
 
+/* Icon pairs: the state lives on <html> (theme) and on the button (menu). */
+.theme-toggle .fa-sun, .menu-icon .fa-xmark { display: none; }
+:host-context([data-theme="dark"]) .theme-toggle .fa-sun { display: inline-block; }
+:host-context([data-theme="dark"]) .theme-toggle .fa-moon { display: none; }
+.menu-icon[aria-expanded="true"] .fa-xmark { display: inline-block; }
+.menu-icon[aria-expanded="true"] .fa-bars { display: none; }
+
 /* Mobile */
-@media (max-width: 860px) {
-  .brand-name { font-size: 1.25rem; }
-  .brand-logo { width: 48px; height: 48px; }
+@media (max-width: 980px) {
   .brand-full { height: 40px; padding: 5px 10px; }
   .header-inner { gap: 10px; }
   .menu-icon { display: block; }
@@ -187,8 +138,5 @@
 }
 
 @media (max-width: 420px) {
-  .brand-tagline { display: none; }
-  .brand-name { font-size: 1.1rem; }
   .brand-full { height: 34px; padding: 4px 8px; }
-  .lang-select { font-size: 0.8rem; }
 }

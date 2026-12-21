@@ -1,0 +1,48 @@
+<app-page-hero [title]="title" [sub]="sub" [crumbs]="crumbs" />
+
+<div class="body">
+  @if (kind === 'all') {
+  @for (g of groups; track g.slug) {
+  <section class="block">
+    <h2><a [routerLink]="L.link('/appraisal/' + g.slug)">{{ g.copy.name }}</a></h2>
+    <div class="links">@for (c of g.cities; track c.slug) { <a [routerLink]="L.link('/appraisal/' + c.slug)">{{ c[L.lang()] }}</a> }</div>
+  </section>
+  }
+  } @else {
+  <section class="block">
+    <h2>{{ L.fr ? 'Villes desservies' : 'Cities we serve' }}</h2>
+    <div class="cards2 linkcards">
+      @for (c of cities; track c.slug) {
+      <a [routerLink]="L.link('/appraisal/' + c.slug)"><h3>{{ c[L.lang()] }}</h3><p>{{ blurbs[c.slug][L.lang()] }}</p></a>
+      }
+    </div>
+  </section>
+  }
+
+  <app-quote-form />
+
+  @if (note) {
+  <section class="block prose">
+    <h2>{{ L.fr ? 'Bon à savoir : ' + name : 'Good to know in ' + name }}</h2>
+    <p>{{ note }}</p>
+    <ul class="sources">@for (s of sources; track s.url) { <li><a [href]="(L.fr && s.urlFr) || s.url" target="_blank" rel="noopener">{{ L.fr ? s.fr : s.en }}</a></li> }</ul>
+  </section>
+  }
+
+  <app-trust />
+
+  <section class="block">
+    <h2>{{ L.t('foot_services') }}</h2>
+    <div class="links">@for (s of services; track s.slug) { <a [routerLink]="L.link('/services/' + s.slug)">{{ s[L.lang()].name }}</a> }</div>
+  </section>
+
+  @if (kind !== 'all') {
+  <section class="block">
+    <h2>{{ L.t('foot_provinces') }}</h2>
+    <div class="links">
+      @for (g of groups; track g.slug) { <a [routerLink]="L.link('/appraisal/' + g.slug)">{{ g.copy.name }}</a> }
+      <a [routerLink]="L.link('/appraisal')">{{ L.t('nav_all_cities') }}</a>
+    </div>
+  </section>
+  }
+</div>

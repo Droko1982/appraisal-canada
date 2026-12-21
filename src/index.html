@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-CA">
 
 <head>
   <meta charset="utf-8">
@@ -7,19 +7,61 @@
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- Google Analytics (GA4) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DSH29PPQZT"></script>
+  <!-- Site verification: paste the codes from Google Search Console / Bing Webmaster Tools and uncomment.
+  <meta name="google-site-verification" content="">
+  <meta name="msvalidate.01" content="">
+  -->
+
+  <link rel="preload" href="assets/fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Google Analytics (GA4). Events queue in dataLayer at once; the library itself loads on the
+       first interaction or 6 s after load, so it never competes with rendering. -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-DSH29PPQZT');
+    gtag('config', 'G-DSH29PPQZT', { language: document.documentElement.lang });
+    (function () {
+      var done = false, on = ['pointerdown', 'keydown', 'scroll', 'touchstart'];
+      function load() {
+        if (done) return; done = true;
+        on.forEach(function (e) { removeEventListener(e, load); });
+        var s = document.createElement('script'); s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-DSH29PPQZT'; document.head.appendChild(s);
+      }
+      on.forEach(function (e) { addEventListener(e, load, { passive: true }); });
+      addEventListener('load', function () { setTimeout(load, 6000); });
+      // A visitor who leaves before that is still counted.
+      addEventListener('pagehide', load);
+    })();
   </script>
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Header buttons and contact-tap tracking. Outside Angular so they work from the first moment. -->
+  <script>
+    addEventListener('click', function (ev) {
+      var t = ev.target, d = document, root = d.documentElement;
+      if (!t || !t.closest) return;
+      if (t.closest('[data-theme-toggle]')) {
+        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('ac_theme', next); } catch (e) {}
+        return;
+      }
+      var btn = d.querySelector('[data-menu-toggle]'), nav = d.getElementById('primary-nav');
+      if (btn && nav && (btn.contains(t) || t.closest('#primary-nav a'))) {
+        var open = btn.contains(t) && !nav.classList.contains('open');
+        nav.classList.toggle('open', open);
+        btn.setAttribute('aria-expanded', open);
+      }
+      var a = t.closest('a'), href = (a && a.getAttribute('href')) || '';
+      var name = href.indexOf('wa.me') > -1 ? 'whatsapp_click' : href.indexOf('tel:') === 0 ? 'click_to_call' : href.indexOf('mailto:') === 0 ? 'contact_email' : '';
+      if (name) {
+        var city = /^\/(?:appraisal|fr\/evaluation-immobiliere)\/([^\/]+)/.exec(location.pathname);
+        gtag('event', name, { link_url: href, language: root.lang.slice(0, 2), city: city ? city[1] : '(not set)' });
+      }
+    });
+  </script>
 
   <!-- Apply saved theme before render to avoid flash -->
   <script>
@@ -37,20 +79,11 @@
   <!-- Primary SEO -->
   <meta name="description"
     content="Free, fast quotes for residential and commercial real estate appraisals anywhere in Canada. AACI &amp; CRA designated appraisers — get your quote today.">
-  <meta name="keywords"
-    content="real estate appraisal Canada, property appraisal, home appraisal, house appraisal, commercial appraisal, residential appraisal, machinery and equipment appraisal, equipment appraisal, equipment valuation, business asset appraisal, land appraisal, vacant land appraisal, lot appraisal, acreage appraisal, appraisal quote, appraisal cost, how much does an appraisal cost, appraiser near me, certified appraiser, AACI, CRA, CUSPAP, mortgage appraisal, refinance appraisal, divorce appraisal, capital gains appraisal, estate appraisal, relocation appraisal, BGRS appraisal, government relocation appraisal, Ontario, Quebec, British Columbia, Alberta, Manitoba, Saskatchewan, Nova Scotia, New Brunswick, Newfoundland, PEI, évaluation immobilière, évaluation d'équipement, évaluateur agréé, soumission évaluation, coût évaluation, Ottawa, Toronto, Mississauga, Hamilton, Windsor, Montréal, Québec, Laval, Gatineau, Vancouver, Victoria, Surrey, Kelowna, Calgary, Edmonton, Winnipeg, Regina, Saskatoon, Halifax, Moncton, St. John's">
   <meta name="author" content="Appraisal Canada">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="geo.region" content="CA">
   <meta name="geo.placename" content="Canada">
   <meta name="theme-color" content="#0f3460">
-  <link rel="canonical" href="https://appraisalcanada.ca/">
-
-  <!-- Language alternates (trilingual EN/FR/ES site) -->
-  <link rel="alternate" hreflang="en-ca" href="https://appraisalcanada.ca/">
-  <link rel="alternate" hreflang="fr-ca" href="https://appraisalcanada.ca/">
-  <link rel="alternate" hreflang="es" href="https://appraisalcanada.ca/">
-  <link rel="alternate" hreflang="x-default" href="https://appraisalcanada.ca/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -64,7 +97,6 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_CA">
   <meta property="og:locale:alternate" content="fr_CA">
-  <meta property="og:locale:alternate" content="es_ES">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
@@ -77,220 +109,23 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
+    "@type": ["Organization", "ProfessionalService"],
     "@id": "https://appraisalcanada.ca/#organization",
     "name": "Appraisal Canada",
     "alternateName": "AppraisalCanada.ca",
-    "description": "Professional real estate appraisal quotes across Canada. Residential, commercial, land and equipment valuations by AACI and CRA designated appraisers. Service in English, French and Spanish.",
+    "description": "Matching service for real estate appraisals in Canada. Connects clients with independent AACI and CRA designated appraisers for residential, commercial, land and equipment valuations. Service in English and French.",
     "areaServed": [
-          {
-                "@type": "Country",
-                "name": "Canada"
-          },
-          {
-                "@type": "AdministrativeArea",
-                "name": "Ontario"
-          },
-          {
-                "@type": "AdministrativeArea",
-                "name": "Quebec"
-          },
-          {
-                "@type": "AdministrativeArea",
-                "name": "British Columbia"
-          },
-          {
-                "@type": "AdministrativeArea",
-                "name": "Alberta"
-          },
-          {
-                "@type": "AdministrativeArea",
-                "name": "Manitoba"
-          },
-          {
-                "@type": "AdministrativeArea",
-                "name": "Nova Scotia"
-          },
-          {
-                "@type": "AdministrativeArea",
-                "name": "Saskatchewan"
-          },
-          {
-                "@type": "AdministrativeArea",
-                "name": "New Brunswick"
-          },
-          {
-                "@type": "AdministrativeArea",
-                "name": "Newfoundland and Labrador"
-          },
-          {
-                "@type": "AdministrativeArea",
-                "name": "Prince Edward Island"
-          },
-          {
-                "@type": "City",
-                "name": "Ottawa"
-          },
-          {
-                "@type": "City",
-                "name": "Toronto"
-          },
-          {
-                "@type": "City",
-                "name": "Mississauga"
-          },
-          {
-                "@type": "City",
-                "name": "Hamilton"
-          },
-          {
-                "@type": "City",
-                "name": "London"
-          },
-          {
-                "@type": "City",
-                "name": "Kitchener–Waterloo"
-          },
-          {
-                "@type": "City",
-                "name": "Kingston"
-          },
-          {
-                "@type": "City",
-                "name": "Barrie"
-          },
-          {
-                "@type": "City",
-                "name": "Montréal"
-          },
-          {
-                "@type": "City",
-                "name": "Gatineau"
-          },
-          {
-                "@type": "City",
-                "name": "Vancouver"
-          },
-          {
-                "@type": "City",
-                "name": "Calgary"
-          },
-          {
-                "@type": "City",
-                "name": "Edmonton"
-          },
-          {
-                "@type": "City",
-                "name": "Winnipeg"
-          },
-          {
-                "@type": "City",
-                "name": "Halifax"
-          },
-          {
-                "@type": "City",
-                "name": "Québec City"
-          },
-          {
-                "@type": "City",
-                "name": "Laval"
-          },
-          {
-                "@type": "City",
-                "name": "Victoria"
-          },
-          {
-                "@type": "City",
-                "name": "Surrey"
-          },
-          {
-                "@type": "City",
-                "name": "Kelowna"
-          },
-          {
-                "@type": "City",
-                "name": "Windsor"
-          },
-          {
-                "@type": "City",
-                "name": "Regina"
-          },
-          {
-                "@type": "City",
-                "name": "Saskatoon"
-          },
-          {
-                "@type": "City",
-                "name": "Moncton"
-          },
-          {
-                "@type": "City",
-                "name": "St. John's"
-          },
-          {
-                "@type": "City",
-                "name": "Brampton"
-          },
-          {
-                "@type": "City",
-                "name": "Vaughan"
-          },
-          {
-                "@type": "City",
-                "name": "Markham"
-          },
-          {
-                "@type": "City",
-                "name": "Richmond Hill"
-          },
-          {
-                "@type": "City",
-                "name": "Oakville"
-          },
-          {
-                "@type": "City",
-                "name": "Burlington"
-          },
-          {
-                "@type": "City",
-                "name": "Oshawa"
-          },
-          {
-                "@type": "City",
-                "name": "Milton"
-          },
-          {
-                "@type": "City",
-                "name": "Guelph"
-          },
-          {
-                "@type": "City",
-                "name": "Cambridge"
-          },
-          {
-                "@type": "City",
-                "name": "Niagara Falls"
-          },
-          {
-                "@type": "City",
-                "name": "St. Catharines"
-          },
-          {
-                "@type": "City",
-                "name": "Longueuil"
-          },
-          {
-                "@type": "City",
-                "name": "Sherbrooke"
-          },
-          {
-                "@type": "City",
-                "name": "Burnaby"
-          },
-          {
-                "@type": "City",
-                "name": "Richmond"
-          }
+      { "@type": "Country", "name": "Canada" },
+      { "@type": "AdministrativeArea", "name": "Ontario" },
+      { "@type": "AdministrativeArea", "name": "Quebec" },
+      { "@type": "AdministrativeArea", "name": "British Columbia" },
+      { "@type": "AdministrativeArea", "name": "Alberta" },
+      { "@type": "AdministrativeArea", "name": "Manitoba" },
+      { "@type": "AdministrativeArea", "name": "Saskatchewan" },
+      { "@type": "AdministrativeArea", "name": "Nova Scotia" },
+      { "@type": "AdministrativeArea", "name": "New Brunswick" },
+      { "@type": "AdministrativeArea", "name": "Newfoundland and Labrador" },
+      { "@type": "AdministrativeArea", "name": "Prince Edward Island" }
     ],
     "serviceType": [
           "Real Estate Appraisal",
@@ -327,12 +162,11 @@
           "Condominium Appraisal"
     ],
     "url": "https://appraisalcanada.ca/",
-    "logo": "https://appraisalcanada.ca/assets/favicon-ac.png",
+    "logo": { "@type": "ImageObject", "url": "https://appraisalcanada.ca/assets/logo-full.png", "width": 760, "height": 194 },
     "image": "https://appraisalcanada.ca/assets/og.png",
-    "availableLanguage": ["en", "fr", "es"],
+    "availableLanguage": ["en", "fr"],
     "email": "info@appraisalcanada.ca",
     "telephone": "+1-905-367-6998",
-    "priceRange": "$$",
     "address": {
       "@type": "PostalAddress",
       "addressCountry": "CA"
@@ -348,7 +182,7 @@
           "Capital gains and deemed disposition valuations",
           "Divorce, separation and matrimonial asset division",
           "Estate settlement and probate valuation",
-          "BGRS and government relocation appraisals",
+          "Relocation appraisals",
           "HST rebate valuations for Canada Revenue Agency",
           "Property tax and assessment appeals",
           "New construction progress inspections",
@@ -359,7 +193,7 @@
       "contactType": "customer service",
       "telephone": "+1-905-367-6998",
       "email": "info@appraisalcanada.ca",
-      "availableLanguage": ["English", "French", "Spanish"],
+      "availableLanguage": ["English", "French"],
       "areaServed": "CA"
     }
   }
@@ -375,13 +209,13 @@
     "name": "Appraisal Canada",
     "description": "Free real estate appraisal quotes across Canada",
     "publisher": { "@id": "https://appraisalcanada.ca/#organization" },
-    "inLanguage": ["en-CA", "fr-CA", "es"]
+    "inLanguage": ["en-CA", "fr-CA"]
   }
   </script>
 
   <!-- Favicon (Appraisal Canada emblem) -->
-  <link rel="icon" type="image/png" href="assets/favicon-ac.png" sizes="256x256">
-  <link rel="apple-touch-icon" href="assets/favicon-ac.png">
+  <link rel="icon" type="image/png" href="assets/favicon-96.png" sizes="96x96">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 </head>
 
 <body>

@@ -1,6 +1,7 @@
 import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { LanguageService } from '../../services/language.service';
+import { PROVINCE_LINKS } from '../../data/generated/slugs';
 
 @Component({
   selector: 'app-footer',
@@ -15,7 +16,11 @@ export class FooterComponent {
   // Business line (Ontario / GTA — 905).
   readonly phoneDisplay = '+1 (905) 367-6998';
   readonly phoneTel = '+19053676998';
-  readonly whatsapp = '19053676998';             // requires WhatsApp Business registered on this line
   readonly email = 'info@appraisalcanada.ca';
   readonly year = new Date().getFullYear();
+  readonly provinces = PROVINCE_LINKS;
+  readonly company = [
+    ['/services', 'foot_services'], ['/appraisal', 'nav_all_cities'], ['/resources', 'nav_resources'],
+    ['/about', 'nav_about'], ['/appraisers', 'nav_appraisers'], ['/contact', 'nav_contact'],
+  ];
 }

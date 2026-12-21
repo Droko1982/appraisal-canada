@@ -1,26 +1,12 @@
-import { Component, OnInit, inject, effect } from '@angular/core';
+import { Component, OnInit, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule, NgForm } from '@angular/forms';
-import { HttpClient } from '@angular/common/http';
 import { ContacDTO } from '../../dto/contac-dto';
-import Swal from 'sweetalert2';
-import { ActivatedRoute, Router } from '@angular/router';
+import { ActivatedRoute } from '@angular/router';
 import { LanguageService } from '../../services/language.service';
 import { SeoService } from '../../services/seo.service';
-
-/**
- * Where appraisal leads are delivered.
- * FormSubmit.co needs ONLY this email address — no account, no API keys.
- * First submission (or the one-time activation email FormSubmit sends here) turns it on;
- * after that every request lands in this inbox.
- * NOTE: Wieland & Associates' EmailJS integration was intentionally removed so no leads route to them.
- */
-/** What the FormSubmit AJAX endpoint returns. It answers 200 even on refusal. */
-interface FormSubmitResponse { success?: string; message?: string; }
-
-const LEAD_EMAIL = 'info@appraisalcanada.ca';
-const LEAD_CC = 'morisee@hotmail.com';
-const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/ajax/${LEAD_EMAIL}`;
+import { LEAD_EMAIL, LeadService } from '../../services/lead.service';
+import { PROPERTY_TYPES, PURPOSES, optionLabel } from '../../data/quote-options';
 
 @Component({
   selector: 'app-contact',
@@ -32,8 +18,7 @@ const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/ajax/${LEAD_EMAIL}`;
 export class ContactComponent implements OnInit {
 
   public L = inject(LanguageService);
-  private http = inject(HttpClient);
-  private seo = inject(SeoService);
+  private leads = inject(LeadService);
 
   contacDto: ContacDTO = new ContacDTO();
   propertyType: string[];
@@ -53,8 +38,16 @@ export class ContactComponent implements OnInit {
 
   private activated = inject(ActivatedRoute);
 
-  constructor(private route: Router) {
-    effect(() => { this.L.lang(); this.seo.set('contact'); });
+  constructor() {
+    const fr = this.L.fr;
+    inject(SeoService).page({
+      title: fr ? 'Soumission d’évaluation gratuite | Appraisal Canada' : 'Get a Free Appraisal Quote in Canada | Appraisal Canada',
+      desc: fr
+        ? 'Demandez une soumission gratuite et sans engagement pour une évaluation immobilière partout au Canada. Résidentiel, commercial, terrain. Service en français et en anglais.'
+        : 'Request a free, no-obligation real estate appraisal quote anywhere in Canada. Residential, commercial and land. Service in English and French.',
+      crumbs: [{ name: this.L.t('nav_contact') }],
+      graph: [{ '@type': 'ContactPage', name: this.L.t('ct_title') }],
+    });
     this.contacDto = new ContacDTO();
     this.propertyType = [];
     this.reportType = [];
@@ -77,9 +70,9 @@ export class ContactComponent implements OnInit {
     // The city data is loaded on demand so it stays out of the initial bundle.
     const slug = this.activated.snapshot.queryParamMap.get('city');
     if (slug) {
-      import('../../data/cities').then(({ CITY_BY_SLUG }) => {
-        const c = CITY_BY_SLUG[slug];
-        if (c && !this.contacDto.city) { this.contacDto.city = c.name; }
+      import('../../data/generated/cities').then(({ CITY_INDEX }) => {
+        const c = CITY_INDEX.find(x => x.slug === slug);
+        if (c && !this.contacDto.city) { this.contacDto.city = c[this.L.lang()]; }
       });
     }
     this.uploadPropertyType();
@@ -93,9 +86,13 @@ export class ContactComponent implements OnInit {
     this.uploadIsRetrospectiveAppraisal();
   }
 
-  public sendEmail(event: Event, form: NgForm): void {
+  label(value: string): string { return optionLabel(value, this.L.fr); }
+
+  public async sendEmail(event: Event, form: NgForm): Promise<void> {
     event.preventDefault();
     if (this.sending) { return; }
+    // Loaded on use: the dialog library is only needed once someone submits.
+    const Swal = (await import('sweetalert2')).default;
     if (form.invalid) {
       Object.values(form.controls).forEach(c => { c.markAsDirty(); c.markAsTouched(); });
       Swal.fire({
@@ -112,16 +109,7 @@ export class ContactComponent implements OnInit {
     }
     this.sending = true;
 
-    const payload: Record<string, string> = {
-      _subject: 'New Appraisal Request — Appraisal Canada',
-      _template: 'table',
-      _captcha: 'false',
-      _cc: LEAD_CC,
-      // Without this the lead email arrives from FormSubmit's own address, so
-      // hitting Reply answers FormSubmit instead of the client and the quote
-      // never reaches them. FormSubmit only auto-detects a field literally
-      // named "email"; ours is "Email", so set the reply address explicitly.
-      _replyto: this.contacDto.emailAddress,
+    const fields: Record<string, string> = {
       Source: 'Appraisal Canada — appraisalcanada.ca',
       'First Name': this.contacDto.firstName,
       'Last Name': this.contacDto.lastName,
@@ -169,37 +157,12 @@ export class ContactComponent implements OnInit {
       'Additional Information': this.contacDto.additionalInfo,
     };
 
-    // Each lead only sees the branches that apply to it, so most of the keys
-    // above are blank. Drop them so the lead email lists just the questions
-    // this client was actually asked. Keys starting with "_" are FormSubmit
-    // directives and must always be sent.
-    for (const key of Object.keys(payload)) {
-      if (!key.startsWith('_') && !String(payload[key] ?? '').trim()) {
-        delete payload[key];
-      }
-    }
-    // Email is a required field, so this should never fire; it guards against a
-    // future edit making it optional. FormSubmit tolerates a blank _replyto
-    // (verified), but sending one would set an empty Reply-To header, so drop it.
-    if (!String(payload['_replyto'] ?? '').trim()) { delete payload['_replyto']; }
-
-    this.http.post<FormSubmitResponse>(FORMSUBMIT_ENDPOINT, payload, {
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' }
-    }).subscribe({
-      next: (res) => {
-        // FormSubmit answers 200 even when it refuses a submission — most often
-        // while the recipient address is not activated, or when it rate-limits.
-        // Treating any 200 as delivered told the visitor their request was sent,
-        // wiped the form, and counted a GA4 conversion for a lead that never
-        // arrived, which also hid the outage. Check what it actually said.
-        if (String(res?.success) !== 'true') {
-          console.error('FormSubmit rejected the submission', res);
-          this.sending = false;
-          this.showFailure();
-          return;
-        }
-        this.sending = false;
-        window.gtag?.('event', 'generate_lead', { method: 'quote_form' });
+    const ok = await this.leads.send({
+      subject: 'New Appraisal Request — Appraisal Canada',
+      replyTo: this.contacDto.emailAddress, method: 'quote_form', city: this.contacDto.city, fields,
+    });
+    this.sending = false;
+    if (!ok) { this.showFailure(); return; }
         Swal.fire({
           icon: 'success',
           title: `<h3 style="color: #4CAF50;">${this.L.t('ok_title')}</h3>`,
@@ -219,13 +182,6 @@ export class ContactComponent implements OnInit {
         // rejection.
         this.contacDto = new ContacDTO();
         form.resetForm();
-      },
-      error: (err) => {
-        console.error('FormSubmit request failed', err);
-        this.sending = false;
-        this.showFailure();
-      }
-    });
   }
 
   /** Scrolls to and focuses the first control that failed validation. */
@@ -242,7 +198,8 @@ export class ContactComponent implements OnInit {
    * Shown whenever the lead did not get through. Includes the phone and
    * WhatsApp numbers so a failed submit still ends in a way to reach us.
    */
-  private showFailure(): void {
+  private async showFailure(): Promise<void> {
+    const Swal = (await import('sweetalert2')).default;
     Swal.fire({
       icon: 'error',
       title: `<h3 style="color: #E74C3C;">${this.L.t('err_title')}</h3>`,
@@ -264,12 +221,7 @@ export class ContactComponent implements OnInit {
   }
 
   private uploadPropertyType() {
-    this.propertyType = [
-      "Residential",
-      "Commercial",
-      "Land / Vacant Land",
-      "Machinery / Equipment",
-    ];
+    this.propertyType = PROPERTY_TYPES;
   }
 
   private uploadReportType() {
@@ -290,26 +242,7 @@ export class ContactComponent implements OnInit {
   }
 
   private uploadPurposeType() {
-    this.purposeType = [
-      "Purchase",
-      "Refinance",
-      "Capital Gains",
-      "Divorce",
-      "Pre-List / Pre-Sale",
-      "Relocation",
-      "Estate Settlement With Buyout",
-      "Estate Settlement Title Transfer",
-      "Probate",
-      "Title Transfer",
-      "Power Of Sale Or Foreclosure",
-      "Consumer Proposal",
-      "HST Rebate - Canada Revenue",
-      "Prenups",
-      "Update",
-      "Internal Asset Management",
-      "Assist Marketing Subject Property",
-      "Other"
-    ],
+    this.purposeType = PURPOSES;
 
       this.purchase = [
         "MLS Sale",
