@@ -36,8 +36,8 @@ export class PrivacyComponent {
   }
   updated(): string {
     switch (this.l()) {
-      case 'fr': return 'Dernière mise à jour : 14 juillet 2026';
-      default: return 'Last updated: July 14, 2026';
+      case 'fr': return 'Dernière mise à jour : 21 décembre 2026';
+      default: return 'Last updated: December 21, 2026';
     }
   }
   intro(): string {
@@ -52,9 +52,13 @@ export class PrivacyComponent {
       case 'fr': return [
         { h: 'Renseignements que nous recueillons', p: [
           'Renseignements que vous fournissez : lorsque vous remplissez notre formulaire, nous recueillons votre nom, courriel, numéro de téléphone, adresse de la propriété et les détails de votre demande d’évaluation.',
+          'Candidatures d’évaluateurs : lorsqu’un évaluateur pose sa candidature au réseau, nous recueillons son nom, ses coordonnées, sa firme, sa désignation, son numéro de permis, sa zone desservie et son expérience.',
+          'Coordonnées d’affaires que les firmes d’évaluation publient elles-mêmes, par exemple sur leur site web ou dans un répertoire professionnel.',
           'Renseignements recueillis automatiquement : nous utilisons Google Analytics pour comprendre l’utilisation du site (pages visitées, appareil, données approximatives de localisation, cookies).'] },
         { h: 'Comment nous les utilisons', p: [
           'Pour répondre à votre demande de soumission et vous mettre en relation avec un évaluateur approprié.',
+          'Pour vérifier la désignation et le permis des évaluateurs qui posent leur candidature.',
+          'Pour inviter des firmes d’évaluation à se joindre au réseau, à partir des coordonnées d’affaires qu’elles publient.',
           'Pour communiquer avec vous et améliorer notre site et nos services.'] },
         { h: 'Partage de vos renseignements', p: [
           'Pour fournir le service, nous transmettons les détails de votre demande à la firme d’évaluation ou à l’évaluateur sélectionné pour vous servir.',
@@ -65,7 +69,8 @@ export class PrivacyComponent {
         { h: 'Conservation des données', p: [
           'Nous conservons vos renseignements uniquement le temps nécessaire pour traiter votre demande et nous conformer à la loi.'] },
         { h: 'Vos droits', p: [
-          'Vous pouvez demander l’accès, la correction ou la suppression de vos renseignements personnels en nous écrivant à info@appraisalcanada.ca.'] },
+          'Vous pouvez demander l’accès, la correction ou la suppression de vos renseignements personnels en nous écrivant à info@appraisalcanada.ca.',
+          'Vous pouvez cesser de recevoir nos courriels en tout temps en répondant « DÉSABONNEMENT » ou en écrivant à info@appraisalcanada.ca. Nous donnons suite à votre demande dans un délai de 10 jours ouvrables.'] },
         { h: 'Sécurité', p: [
           'Nous prenons des mesures raisonnables pour protéger vos renseignements. Aucune transmission sur Internet n’est totalement sécurisée.'] },
         { h: 'Nous joindre', p: [
@@ -76,9 +81,13 @@ export class PrivacyComponent {
       default: return [
         { h: 'Information we collect', p: [
           'Information you provide: when you complete our form, we collect your name, email, phone number, property address and the details of your appraisal request.',
+          'Appraiser applications: when an appraiser applies to join the network, we collect their name, contact details, firm, designation, licence number, coverage area and experience.',
+          'Business contact details that appraisal firms publish themselves, for example on their website or in a professional directory.',
           'Information collected automatically: we use Google Analytics to understand site usage (pages visited, device, approximate location, cookies).'] },
         { h: 'How we use it', p: [
           'To respond to your quote request and connect you with an appropriate appraiser.',
+          'To check the designation and licence of appraisers who apply to the network.',
+          'To invite appraisal firms to join the network, using the business contact details they publish.',
           'To communicate with you and improve our site and services.'] },
         { h: 'How we share it', p: [
           'To provide the service, we share your request details with the appraisal firm or appraiser selected to serve you.',
@@ -89,7 +98,8 @@ export class PrivacyComponent {
         { h: 'Data retention', p: [
           'We keep your information only as long as needed to handle your request and comply with the law.'] },
         { h: 'Your rights', p: [
-          'You may request access to, correction of, or deletion of your personal information by emailing info@appraisalcanada.ca.'] },
+          'You may request access to, correction of, or deletion of your personal information by emailing info@appraisalcanada.ca.',
+          'You can stop our emails at any time by replying "UNSUBSCRIBE" or writing to info@appraisalcanada.ca. We act on your request within 10 business days.'] },
         { h: 'Security', p: [
           'We take reasonable measures to protect your information. No transmission over the internet is fully secure.'] },
         { h: 'Contact us', p: [
