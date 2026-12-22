@@ -37,8 +37,8 @@ export class PrivacyComponent {
   }
   updated(): string {
     switch (this.l()) {
-      case 'fr': return 'Dernière mise à jour : 21 décembre 2026';
-      default: return 'Last updated: December 21, 2026';
+      case 'fr': return 'Dernière mise à jour : 22 décembre 2026';
+      default: return 'Last updated: December 22, 2026';
     }
   }
   intro(): string {
