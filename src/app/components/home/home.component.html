@@ -30,7 +30,7 @@
   <section class="block">
     <h2>{{ L.t('areas_served_title') }}</h2>
     @for (p of provinces; track p.slug) {
-    <h3 class="center"><a [routerLink]="L.link('/appraisal/' + p.slug)">{{ p[L.lang()] }}</a></h3>
+    <h3 class="center"><a [routerLink]="L.link('/appraisal/' + p.slug)">{{ L.province(p.slug, p[L.lang()]) }}</a></h3>
     <div class="links">@for (c of p.cities; track c.slug) { <a [routerLink]="L.link('/appraisal/' + c.slug)">{{ c[L.lang()] }}</a> }</div>
     }
   </section>
