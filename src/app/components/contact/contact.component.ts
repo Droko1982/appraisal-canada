@@ -45,8 +45,8 @@ export class ContactComponent implements OnInit {
     inject(SeoService).page({
       title: fr ? 'Soumission d’évaluation gratuite | Appraisal Canada' : 'Get a Free Appraisal Quote in Canada | Appraisal Canada',
       desc: fr
-        ? 'Demandez une soumission gratuite et sans engagement pour une évaluation immobilière partout au Canada. Résidentiel, commercial, terrain. Service en français et en anglais.'
-        : 'Request a free, no-obligation real estate appraisal quote anywhere in Canada. Residential, commercial and land. Service in English and French.',
+        ? 'Soumission gratuite et sans engagement pour une évaluation immobilière partout au Canada, sauf au Québec. Résidentiel, commercial, terrain. En français ou en anglais.'
+        : 'Request a free, no-obligation real estate appraisal quote across Canada, except Quebec. Residential, commercial and land. Service in English and French.',
       crumbs: [{ name: this.L.t('nav_contact') }],
       graph: [{ '@type': 'ContactPage', name: this.L.t('ct_title') }],
     });

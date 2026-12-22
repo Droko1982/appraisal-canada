@@ -28,8 +28,8 @@ export class ServicesComponent {
     inject(SeoService).page({
       title: fr ? 'Services d’évaluation immobilière | Appraisal Canada' : 'Real Estate Appraisal Services | Appraisal Canada',
       desc: fr
-        ? 'Hypothèque, divorce, succession, gains en capital, immeuble commercial, terrain, assurance, réinstallation : l’évaluation adaptée à votre situation, partout au Canada.'
-        : 'Mortgage, divorce, estate, capital gains, commercial, land, insurance and relocation appraisals: the right report for your situation, across Canada.',
+        ? 'Hypothèque, divorce, succession, gains en capital, commercial, terrain, assurance, réinstallation : l’évaluation adaptée à votre cas, partout au Canada, sauf au Québec.'
+        : 'Mortgage, divorce, estate, capital gains, commercial, land, insurance and relocation appraisals: the right report for your situation, across Canada, except Quebec.',
       crumbs: [{ name: this.L.t('nav_services') }],
       graph: [{
         '@type': 'OfferCatalog', name: this.L.t('serv_title'), provider: ORG,
