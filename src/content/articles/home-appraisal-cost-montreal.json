@@ -2,8 +2,9 @@
   "slug": "home-appraisal-cost-montreal",
   "slugFr": "cout-evaluation-immobiliere-montreal",
   "published": "2026-12-21",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "minutes": 5,
+  "province": "quebec",
   "en": {
     "allow": [
       "\"évaluateur agréé\" is an OEAQ title"
@@ -65,8 +66,7 @@
       {
         "h": "An example of a clear request",
         "p": [
-          "“Triplex in Villeray, one unit occupied by us, two rented, finished basement connected to the ground floor. Separation: current value of the whole building. Report for our two lawyers. Certificate of location, leases and roofing invoices available. All three units can be visited on the same day.” A request like that lets someone set a price without padding it for the unknown.",
-          "Appraisal Canada is a matching service. Send us these details once, and we will look for an appraiser designated by the Appraisal Institute of Canada whose designation suits your building. The quote is free and carries no obligation."
+          "“Triplex in Villeray, one unit occupied by us, two rented, finished basement connected to the ground floor. Separation: current value of the whole building. Report for our two lawyers. Certificate of location, leases and roofing invoices available. All three units can be visited on the same day.” A request like that lets someone set a price without padding it for the unknown."
         ]
       }
     ]
@@ -132,8 +132,7 @@
       {
         "h": "Un exemple de demande claire",
         "p": [
-          "« Triplex à Villeray, un logement occupé par nous, deux loués, sous-sol fini relié au rez-de-chaussée. Séparation : valeur actuelle de l’immeuble entier. Rapport destiné à nos deux avocats. Certificat de localisation, baux et factures de toiture disponibles. Les trois logements peuvent être visités le même jour. » Une demande comme celle-là permet de fixer un prix sans marge pour l’inconnu.",
-          "Appraisal Canada est un service de jumelage. Envoyez-nous ces renseignements une seule fois, et nous chercherons un évaluateur désigné par l’Institut canadien des évaluateurs dont le titre convient à votre immeuble. La soumission est gratuite et sans obligation."
+          "« Triplex à Villeray, un logement occupé par nous, deux loués, sous-sol fini relié au rez-de-chaussée. Séparation : valeur actuelle de l’immeuble entier. Rapport destiné à nos deux avocats. Certificat de localisation, baux et factures de toiture disponibles. Les trois logements peuvent être visités le même jour. » Une demande comme celle-là permet de fixer un prix sans marge pour l’inconnu."
         ]
       }
     ]

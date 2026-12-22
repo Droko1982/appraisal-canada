@@ -2,8 +2,9 @@
   "slug": "estate-appraisal-quebec",
   "slugFr": "evaluation-succession-quebec",
   "published": "2026-12-21",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "minutes": 5,
+  "province": "quebec",
   "en": {
     "allow": [
       "\"évaluateur agréé\" is an OEAQ title"
@@ -65,7 +66,7 @@
         "h": "Three mistakes to avoid",
         "p": [
           "The first is copying the value on the tax bill. In Quebec, the roll reflects market conditions eighteen months before it takes effect, and it is then used for three years. The second is distributing too soon. Without authorization from Revenu Québec and the Canada Revenue Agency, the liquidator can be held personally liable for amounts owing, up to the value of the property distributed. The third is letting the heir who wants to buy choose the appraiser alone. Even an excellent report will be met with suspicion.",
-          "This article is general information and does not replace advice from a notary, lawyer or accountant. Once you know which date and which professional title you need, Appraisal Canada can look for an independent appraiser designated by the Appraisal Institute of Canada. Tell us the location, the type of property, the date of death and the share the deceased held."
+          "This article is general information and does not replace advice from a notary, lawyer or accountant."
         ]
       }
     ]
@@ -131,7 +132,7 @@
         "h": "Trois erreurs à éviter",
         "p": [
           "La première est de reprendre la valeur du compte de taxes. Au Québec, le rôle reflète les conditions du marché dix-huit mois avant son entrée en vigueur, puis sert pendant trois ans. La deuxième est de distribuer trop vite. Sans les autorisations de Revenu Québec et de l’ARC, le liquidateur peut être tenu personnellement responsable des sommes dues, jusqu’à concurrence de la valeur des biens distribués. La troisième est de laisser l’héritier qui veut acheter choisir seul l’évaluateur. Même excellent, le rapport sera reçu avec méfiance.",
-          "Ce texte donne de l’information générale et ne remplace pas l’avis d’un notaire, d’un avocat ou d’un comptable. Quand vous saurez quelle date et quel titre il vous faut, Appraisal Canada pourra chercher pour vous un évaluateur indépendant désigné par l’Institut canadien des évaluateurs. Indiquez l’endroit, le type d’immeuble, la date du décès et la part que détenait la personne décédée."
+          "Ce texte donne de l’information générale et ne remplace pas l’avis d’un notaire, d’un avocat ou d’un comptable."
         ]
       }
     ]
