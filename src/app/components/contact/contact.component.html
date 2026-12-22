@@ -74,7 +74,9 @@
             <input #city="ngModel" class="form-control"
               [ngClass]="city.invalid && city.dirty ? 'is-invalid' : ''"
               [attr.aria-invalid]="city.invalid && city.dirty" type="text" name="city"
-              id="city" autocomplete="address-level2" [(ngModel)]="contacDto.city" required [placeholder]="L.t('ct_city_ph')" />
+              id="city" autocomplete="address-level2" [(ngModel)]="contacDto.city" required [placeholder]="L.t('ct_city_ph')"
+              aria-describedby="city-note" />
+            <small class="city-note text-muted" id="city-note">{{ L.t('qc_city_note') }}</small>
           </div>
         </div>
 

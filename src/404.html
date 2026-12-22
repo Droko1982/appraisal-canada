@@ -120,6 +120,7 @@
     button.send:hover { filter: brightness(1.05); }
     button.send:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
     .formnote { color: var(--muted); font-size: 12.5px; text-align: center; margin: 12px 0 0; }
+    .fieldnote { color: var(--muted); font-size: 12.5px; margin: 5px 0 0; }
     .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 
     /* Where to go instead */
@@ -211,7 +212,8 @@
 
       <div class="row">
         <label for="a">Property address <span class="req">*</span></label>
-        <input id="a" type="text" name="Property address" required placeholder="Street address, city and province">
+        <input id="a" type="text" name="Property address" required placeholder="Street address, city and province" aria-describedby="a-note">
+        <p class="fieldnote" id="a-note">We are not taking requests for properties in Quebec right now.</p>
       </div>
 
       <div class="two">

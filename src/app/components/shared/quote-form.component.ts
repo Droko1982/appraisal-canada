@@ -39,9 +39,12 @@ import { PROPERTY_TYPES, PURPOSES, optionLabel } from '../../data/quote-options'
           @for (o of purposes; track o) { <option [value]="o" [attr.selected]="o === purpose ? '' : null">{{ label(o) }}</option> }
         </select>
       </label>
-      <label>{{ L.t('ct_city') }} *
-        <input type="text" name="City / Town" required autocomplete="address-level2" [attr.value]="city || null">
-      </label>
+      <div>
+        <label>{{ L.t('ct_city') }} *
+          <input type="text" name="City / Town" required autocomplete="address-level2" [attr.value]="city || null" aria-describedby="qf-city-note">
+        </label>
+        <small class="qf-hint" id="qf-city-note">{{ L.t('qc_city_note') }}</small>
+      </div>
       <label>{{ L.t('qf_name') }} *
         <input type="text" name="Name" required autocomplete="name">
       </label>

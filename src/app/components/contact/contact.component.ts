@@ -7,7 +7,7 @@ import { LanguageService } from '../../services/language.service';
 import { SeoService } from '../../services/seo.service';
 import { LEAD_EMAIL, LeadService } from '../../services/lead.service';
 import { PROPERTY_TYPES, PURPOSES, optionLabel } from '../../data/quote-options';
-import { MAILING_ADDRESS } from '../../data/business';
+import { MAILING_ADDRESS, isInfoOnly } from '../../data/business';
 
 @Component({
   selector: 'app-contact',
@@ -74,7 +74,8 @@ export class ContactComponent implements OnInit {
     if (slug) {
       import('../../data/generated/cities').then(({ CITY_INDEX }) => {
         const c = CITY_INDEX.find(x => x.slug === slug);
-        if (c && !this.contacDto.city) { this.contacDto.city = c[this.L.lang()]; }
+        // Not for a city where we take no requests (data/business.ts).
+        if (c && !isInfoOnly(c.province) && !this.contacDto.city) { this.contacDto.city = c[this.L.lang()]; }
       });
     }
     this.uploadPropertyType();
