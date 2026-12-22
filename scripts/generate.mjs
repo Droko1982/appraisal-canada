@@ -40,7 +40,10 @@ write('slugs.ts', `export const SLUG_FR = {
   resources: ${J(diff(articles))},
 } as { [section: string]: { [slug: string]: string } };
 export const PROVINCE_LINKS: { slug: string; en: string; fr: string }[] = ${J(provinces.map(p => ({ slug: p.slug, en: p.en.name, fr: p.fr.name })))};
-export const REGION_LINKS: { slug: string; province: string; en: string; fr: string }[] = ${J(regions.map(r => ({ slug: r.slug, province: cities.find(c => c.region === r.slug)?.province ?? '', en: r.en.name, fr: r.fr.name })))};`);
+export const REGION_LINKS: { slug: string; province: string; en: string; fr: string }[] = ${J(regions.map(r => ({ slug: r.slug, province: cities.find(c => c.region === r.slug)?.province ?? '', en: r.en.name, fr: r.fr.name })))};
+// Which province a page is about, so the header and footer know an information-only page (data/business.ts).
+export const PROVINCE_CITIES: { [province: string]: string[] } = ${J(Object.fromEntries(provinces.map(p => [p.slug, cities.filter(c => c.province === p.slug).map(c => c.slug)])))};
+export const ARTICLE_PROVINCE: { [article: string]: string } = ${J(Object.fromEntries(articles.filter(a => a.province).map(a => [a.slug, a.province])))};`);
 
 write('cities.ts', `import type { CityDoc, CityRef } from '../types';
 export const CITY_INDEX: CityRef[] = ${J(cities.map(c => ({ slug: c.slug, province: c.province, region: c.region, en: c.en.name, fr: c.fr.name })))};

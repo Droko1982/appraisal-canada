@@ -1,10 +1,11 @@
-import { Injectable, inject, signal } from '@angular/core';
+import { Injectable, computed, inject, signal } from '@angular/core';
 import { DOCUMENT, Location } from '@angular/common';
 import { Router, RoutesRecognized } from '@angular/router';
 import { filter } from 'rxjs';
 import { DICT } from './dictionary';
 import { Lang, SITE_URL, absolute, langOf, localize, toEnglish, toFrench } from './paths';
 import { isInfoOnly } from '../data/business';
+import { ARTICLE_PROVINCE, PROVINCE_CITIES } from '../data/generated/slugs';
 
 export type { Lang } from './paths';
 
@@ -31,6 +32,19 @@ export class LanguageService {
   }
 
   get fr(): boolean { return this.lang() === 'fr'; }
+
+  /**
+   * The current page is about a province where we take no requests for now (a province page, one of
+   * its cities or an article about it). The header and footer then leave out their calls to action.
+   * Read from the URL, which is set before the page's components are created.
+   */
+  readonly infoOnly = computed(() => {
+    const [section, slug] = toEnglish(this.path()).split('/').filter(Boolean);
+    if (!slug) { return false; }
+    if (section === 'resources') { return isInfoOnly(ARTICLE_PROVINCE[slug]); }
+    if (section !== 'appraisal') { return false; }
+    return isInfoOnly(PROVINCE_CITIES[slug] ? slug : Object.keys(PROVINCE_CITIES).find(p => PROVINCE_CITIES[p].includes(slug)));
+  });
 
   /** Router path of an English route in the current language: link('/services'). */
   link(enPath: string): string { return localize(enPath, this.lang()); }

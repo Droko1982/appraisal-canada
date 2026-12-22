@@ -10,10 +10,10 @@
     </nav>
     <div>
       <h2>{{ L.t('nav_contact') }}</h2>
-      <a [href]="'tel:' + phoneTel">{{ phoneDisplay }}</a>
+      @if (!L.infoOnly()) { <a [href]="'tel:' + phoneTel">{{ phoneDisplay }}</a> }
       <a [href]="'mailto:' + email">{{ email }}</a>
       @if (address) { <address class="foot-address">{{ address }}</address> }
-      <a [href]="L.whatsappUrl()" target="_blank" rel="noopener">WhatsApp</a>
+      @if (!L.infoOnly()) { <a [href]="L.whatsappUrl()" target="_blank" rel="noopener">WhatsApp</a> }
       <a [routerLink]="L.other().path" [attr.hreflang]="L.other().lang + '-CA'" [attr.lang]="L.other().lang">{{ L.other().label }}</a>
     </div>
   </div>
@@ -25,7 +25,8 @@
   </p>
 </footer>
 
-<!-- Desktop: floating call / WhatsApp buttons -->
+<!-- Desktop: floating call / WhatsApp buttons. Neither they nor the phone bar appear on information-only pages. -->
+@if (!L.infoOnly()) {
 <div class="icon-container">
   <a [href]="'tel:' + phoneTel" class="contact-icon" [attr.aria-label]="L.t('call_aria')"><i class="fas fa-phone-alt" aria-hidden="true"></i></a>
   <a [href]="L.whatsappUrl()" class="contact-icon whatsapp" target="_blank" rel="noopener" [attr.aria-label]="L.t('whatsapp_aria')"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
@@ -37,3 +38,4 @@
   <a [href]="L.whatsappUrl()" target="_blank" rel="noopener" class="mb-wa"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
   <a [href]="'tel:' + phoneTel" class="mb-call"><i class="fas fa-phone-alt" aria-hidden="true"></i> {{ L.t('bar_call') }}</a>
 </div>
+}
