@@ -1,10 +1,12 @@
-<app-page-hero [title]="title" [sub]="sub" [crumbs]="crumbs" />
+<app-page-hero [title]="title" [sub]="sub" [crumbs]="crumbs" [cta]="!infoOnly" />
 
 <div class="body">
+  @if (infoOnly) { <app-quebec-notice /> }
+
   @if (kind === 'all') {
   @for (g of groups; track g.slug) {
   <section class="block">
-    <h2><a [routerLink]="L.link('/appraisal/' + g.slug)">{{ g.copy.name }}</a></h2>
+    <h2><a [routerLink]="L.link('/appraisal/' + g.slug)">{{ L.province(g.slug, g.copy.name) }}</a></h2>
     <div class="links">@for (c of g.cities; track c.slug) { <a [routerLink]="L.link('/appraisal/' + c.slug)">{{ c[L.lang()] }}</a> }</div>
   </section>
   }
@@ -13,7 +15,7 @@
   <section class="block prose"><h2>{{ L.fr ? 'Le marché : ' + name : 'The ' + name + ' market' }}</h2><p>{{ overview }}</p></section>
   }
   <section class="block">
-    <h2>{{ L.fr ? 'Villes desservies' : 'Cities we serve' }}</h2>
+    <h2>{{ L.fr ? (infoOnly ? 'Villes' : 'Villes desservies') : (infoOnly ? 'Cities' : 'Cities we serve') }}</h2>
     <div class="cards2 linkcards">
       @for (c of cities; track c.slug) {
       <a [routerLink]="L.link('/appraisal/' + c.slug)"><h3>{{ c[L.lang()] }}</h3><p>{{ blurbs[c.slug][L.lang()] }}</p></a>
@@ -29,7 +31,7 @@
   </section>
   }
 
-  <app-quote-form />
+  @if (!infoOnly) { <app-quote-form /> }
 
   @if (note) {
   <section class="block prose">
@@ -39,7 +41,7 @@
   </section>
   }
 
-  <app-trust />
+  @if (!infoOnly) { <app-trust /> }
 
   <section class="block">
     <h2>{{ L.t('foot_services') }}</h2>
@@ -50,7 +52,7 @@
   <section class="block">
     <h2>{{ L.t('foot_provinces') }}</h2>
     <div class="links">
-      @for (g of groups; track g.slug) { <a [routerLink]="L.link('/appraisal/' + g.slug)">{{ g.copy.name }}</a> }
+      @for (g of groups; track g.slug) { <a [routerLink]="L.link('/appraisal/' + g.slug)">{{ L.province(g.slug, g.copy.name) }}</a> }
       <a [routerLink]="L.link('/appraisal')">{{ L.t('nav_all_cities') }}</a>
     </div>
   </section>

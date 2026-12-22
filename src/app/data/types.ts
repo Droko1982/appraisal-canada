@@ -21,6 +21,8 @@ export interface DocCopy {
 export interface Doc {
   slug: string; slugFr?: string; published?: string; updated?: string; minutes?: number;
   purpose?: string; propertyType?: string; services?: string[]; cities?: string[];
+  /** Province the article is about, when its pages are information only (data/business.ts). */
+  province?: string;
   en: DocCopy; fr: DocCopy; sources?: Source[];
 }
 export interface DocRef {

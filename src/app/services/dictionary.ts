@@ -212,6 +212,12 @@ const en: Dictionary = {
   related_articles: 'Guides',
   related_cities: 'Appraisals by city',
   city_promise: 'We look for a designated appraiser who works in your area. If we cannot find the right one, we tell you before you commit to anything.',
+
+  // Quebec: information only for now (data/business.ts)
+  qc_notice_title: 'We are not taking requests in Quebec right now',
+  qc_notice_text: 'This page is for information only. For an appraisal in Quebec, please contact the Ordre des évaluateurs agréés du Québec (OEAQ), the province’s professional order of appraisers, at oeaq.qc.ca.',
+  qc_city_note: 'We are not taking requests for properties in Quebec right now.',
+  qc_heading: 'Quebec (information only)',
 };
 
 const fr: Dictionary = {
@@ -426,6 +432,12 @@ const fr: Dictionary = {
   related_articles: 'Guides',
   related_cities: 'Évaluations par ville',
   city_promise: 'Nous cherchons un évaluateur désigné qui travaille dans votre secteur. Si nous ne trouvons pas la bonne personne, nous vous le disons avant tout engagement.',
+
+  // Québec : pages d'information seulement pour le moment (data/business.ts)
+  qc_notice_title: 'Nous n’acceptons pas de demandes au Québec pour le moment',
+  qc_notice_text: 'Cette page est offerte à titre d’information seulement. Pour une évaluation au Québec, veuillez communiquer avec l’Ordre des évaluateurs agréés du Québec (OEAQ), à oeaq.qc.ca.',
+  qc_city_note: 'Nous n’acceptons pas de demandes pour des propriétés au Québec pour le moment.',
+  qc_heading: 'Québec (information seulement)',
 };
 
 export const DICT = { en, fr };

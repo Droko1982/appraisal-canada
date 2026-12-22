@@ -1,6 +1,8 @@
 <app-page-hero [title]="d.title" [sub]="isService ? d.intro : ''" [crumbs]="crumbs" [cta]="isService" />
 
 <div class="body">
+  @if (infoOnly) { <app-quebec-notice /> }
+
   <article class="card prose">
     @if (!isService) {
     <p class="meta">{{ L.t('updated') }} <time [attr.datetime]="doc.updated">{{ updated }}</time> · {{ doc.minutes }} {{ L.t('min_read') }} · Appraisal Canada</p>
@@ -19,7 +21,7 @@
     <p class="meta">{{ L.t('disclaimer') }}</p>
   </article>
 
-  <app-quote-form [purpose]="doc.purpose ?? ''" [propertyType]="doc.propertyType ?? ''" />
+  @if (!infoOnly) { <app-quote-form [purpose]="doc.purpose ?? ''" [propertyType]="doc.propertyType ?? ''" /> }
 
   @if (d.faq?.length) { <app-faq [items]="d.faq!" /> }
 
@@ -45,5 +47,9 @@
       @for (c of cities; track c.slug) { <a [routerLink]="L.link('/appraisal/' + c.slug)">{{ c[L.lang()] }}</a> }
       <a [routerLink]="L.link('/appraisal')">{{ L.t('nav_all_cities') }}</a>
     </div>
+    @if (citiesInfo.length) {
+    <h3 class="center">{{ L.t('qc_heading') }}</h3>
+    <div class="links">@for (c of citiesInfo; track c.slug) { <a [routerLink]="L.link('/appraisal/' + c.slug)">{{ c[L.lang()] }}</a> }</div>
+    }
   </section>
 </div>

@@ -4,6 +4,7 @@ import { Router, RoutesRecognized } from '@angular/router';
 import { filter } from 'rxjs';
 import { DICT } from './dictionary';
 import { Lang, SITE_URL, absolute, langOf, localize, toEnglish, toFrench } from './paths';
+import { isInfoOnly } from '../data/business';
 
 export type { Lang } from './paths';
 
@@ -48,6 +49,11 @@ export class LanguageService {
   /** Translate a key for the active language. Falls back to English, then to the key itself. */
   t(key: string): string {
     return DICT[this.lang()][key] ?? DICT.en[key] ?? key;
+  }
+
+  /** A province's name in lists and headings, flagged when its pages are information only (data/business.ts). */
+  province(slug: string, name: string): string {
+    return isInfoOnly(slug) ? this.t('qc_heading') : name;
   }
 
   /** Business WhatsApp line (Ontario / GTA). */
