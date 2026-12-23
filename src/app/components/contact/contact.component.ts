@@ -7,7 +7,7 @@ import { LanguageService } from '../../services/language.service';
 import { SeoService } from '../../services/seo.service';
 import { LEAD_EMAIL, LeadService } from '../../services/lead.service';
 import { PROPERTY_TYPES, PURPOSES, optionLabel } from '../../data/quote-options';
-import { MAILING_ADDRESS } from '../../data/business';
+import { MAILING_ADDRESS, isInfoOnly } from '../../data/business';
 
 @Component({
   selector: 'app-contact',
@@ -45,8 +45,8 @@ export class ContactComponent implements OnInit {
     inject(SeoService).page({
       title: fr ? 'Soumission d’évaluation gratuite | Appraisal Canada' : 'Get a Free Appraisal Quote in Canada | Appraisal Canada',
       desc: fr
-        ? 'Demandez une soumission gratuite et sans engagement pour une évaluation immobilière partout au Canada. Résidentiel, commercial, terrain. Service en français et en anglais.'
-        : 'Request a free, no-obligation real estate appraisal quote anywhere in Canada. Residential, commercial and land. Service in English and French.',
+        ? 'Soumission gratuite et sans engagement pour une évaluation immobilière partout au Canada, sauf au Québec. Résidentiel, commercial, terrain. En français ou en anglais.'
+        : 'Request a free, no-obligation real estate appraisal quote across Canada, except Quebec. Residential, commercial and land. Service in English and French.',
       crumbs: [{ name: this.L.t('nav_contact') }],
       graph: [{ '@type': 'ContactPage', name: this.L.t('ct_title') }],
     });
@@ -74,7 +74,8 @@ export class ContactComponent implements OnInit {
     if (slug) {
       import('../../data/generated/cities').then(({ CITY_INDEX }) => {
         const c = CITY_INDEX.find(x => x.slug === slug);
-        if (c && !this.contacDto.city) { this.contacDto.city = c[this.L.lang()]; }
+        // Not for a city where we take no requests (data/business.ts).
+        if (c && !isInfoOnly(c.province) && !this.contacDto.city) { this.contacDto.city = c[this.L.lang()]; }
       });
     }
     this.uploadPropertyType();

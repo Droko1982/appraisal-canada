@@ -13,7 +13,7 @@
   ],
   "en": {
     "name": "Trois-Rivières",
-    "blurb": "From the old streets by the St. Lawrence to Cap-de-la-Madeleine and Pointe-du-Lac: we introduce you to an independent appraiser for a house, plex, student rental or commercial building.",
+    "blurb": "From the old streets by the St. Lawrence to Cap-de-la-Madeleine and Pointe-du-Lac: houses, plexes, student rentals and commercial buildings.",
     "market": "In Trois-Rivières one question comes up before the neighbourhood does: what is known about the concrete in the foundation? Pyrrhotite, a mineral found in some aggregates, has damaged thousands of buildings in the region, mostly built between the late 1990s and 2008. For houses of that period, a laboratory result or proof of replacement can matter more than the kitchen. The rest of the stock is mixed: post-war bungalows, working-class plexes, condos near the river and hobby farms on the outskirts.",
     "areas": [
       "Downtown",
@@ -74,7 +74,7 @@
   "fr": {
     "name": "Trois-Rivières",
     "at": "à Trois-Rivières",
-    "blurb": "Des vieilles rues au bord du fleuve jusqu’au Cap-de-la-Madeleine et à Pointe-du-Lac : nous vous présentons un évaluateur indépendant pour une maison, un plex, un logement étudiant ou un immeuble commercial.",
+    "blurb": "Des vieilles rues au bord du fleuve jusqu’au Cap-de-la-Madeleine et à Pointe-du-Lac : maisons, plex, logements étudiants et immeubles commerciaux.",
     "market": "À Trois-Rivières, une question passe avant celle du quartier : que sait-on du béton de la fondation? La pyrrhotite, un minéral présent dans certains granulats, a endommagé des milliers de bâtiments de la région, surtout construits entre la fin des années 1990 et 2008. Pour une maison de cette époque, un résultat de laboratoire ou une preuve de remplacement compte parfois plus que la cuisine. Le reste du parc est varié : bungalows d’après-guerre, plex ouvriers, condos près du fleuve et fermettes en périphérie.",
     "areas": [
       "Centre-ville",

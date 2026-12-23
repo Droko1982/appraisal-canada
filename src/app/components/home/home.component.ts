@@ -28,11 +28,11 @@ export class HomeComponent {
   constructor() {
     inject(SeoService).page(this.L.fr ? {
       title: 'Évaluation immobilière au Canada | Soumission gratuite',
-      desc: 'Soumission gratuite pour une évaluation immobilière résidentielle ou commerciale partout au Canada. Évaluateurs indépendants désignés AACI et CRA, normes NUPPEC.',
+      desc: 'Soumission gratuite pour une évaluation immobilière résidentielle ou commerciale partout au Canada, sauf au Québec. Évaluateurs désignés AACI et CRA, normes NUPPEC.',
       faq: this.faq,
     } : {
-      title: 'Real Estate Appraisal Canada | Free Quotes Nationwide',
-      desc: 'Free quotes for residential and commercial real estate appraisals across Canada. Independent AACI and CRA designated appraisers, CUSPAP standards, English and French.',
+      title: 'Real Estate Appraisal Canada | Free Quotes',
+      desc: 'Free quotes for residential and commercial real estate appraisals across Canada, except Quebec. AACI and CRA designated appraisers, CUSPAP standards, English and French.',
       faq: this.faq,
     });
   }

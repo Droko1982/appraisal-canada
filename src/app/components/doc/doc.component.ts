@@ -7,16 +7,19 @@ import type { CityRef, Doc, DocCopy, DocRef } from '../../data/types';
 import { SERVICE_INDEX } from '../../data/generated/services';
 import { ARTICLE_INDEX } from '../../data/generated/articles';
 import { CITY_INDEX } from '../../data/generated/cities';
+import { PROVINCE_LINKS } from '../../data/generated/slugs';
 import { ARTICLE_SERVICES, MAIN_CITIES } from '../../data/related';
+import { isInfoOnly } from '../../data/business';
 import { FaqComponent } from '../shared/faq.component';
 import { PageHeroComponent } from '../shared/page-hero.component';
+import { QuebecNoticeComponent } from '../shared/quebec-notice.component';
 import { QuoteFormComponent } from '../shared/quote-form.component';
 
 /** Service pages (/services/<slug>/) and resource articles (/resources/<slug>/) share one layout. */
 @Component({
   selector: 'app-doc',
   standalone: true,
-  imports: [RouterLink, PageHeroComponent, QuoteFormComponent, FaqComponent],
+  imports: [RouterLink, PageHeroComponent, QuoteFormComponent, FaqComponent, QuebecNoticeComponent],
   templateUrl: './doc.component.html',
 })
 export class DocComponent {
@@ -25,6 +28,8 @@ export class DocComponent {
   readonly isService = this.data['kind'] === 'services';
   readonly doc: Doc = this.data['doc'];
   readonly d: DocCopy = this.doc[this.L.lang()];
+  /** About a province where we take no requests for now: information only. */
+  readonly infoOnly = isInfoOnly(this.doc.province);
   readonly crumbs = [
     this.isService ? { name: this.L.t('nav_services'), path: '/services' } : { name: this.L.t('nav_resources'), path: '/resources' },
     { name: this.d.name ?? this.d.title },
@@ -32,6 +37,8 @@ export class DocComponent {
   readonly services: DocRef[];
   readonly articles: DocRef[];
   readonly cities: CityRef[];
+  /** Related cities in an information-only province, listed under their own heading. */
+  readonly citiesInfo: CityRef[];
   readonly updated = this.doc.updated
     ? new Intl.DateTimeFormat(`${this.L.lang()}-CA`, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(this.doc.updated)) : '';
 
@@ -48,7 +55,9 @@ export class DocComponent {
       const shared = (a: DocRef) => (ARTICLE_SERVICES[a.slug] ?? []).filter(s => mine.includes(s)).length;
       this.articles = ARTICLE_INDEX.filter(a => a.slug !== slug).sort((a, b) => shared(b) - shared(a)).slice(0, 4);
     }
-    this.cities = pick(CITY_INDEX, this.doc.cities?.length ? this.doc.cities : MAIN_CITIES);
+    const cities = pick(CITY_INDEX, this.doc.cities?.length ? this.doc.cities : MAIN_CITIES);
+    this.cities = cities.filter(c => !isInfoOnly(c.province));
+    this.citiesInfo = cities.filter(c => isInfoOnly(c.province));
 
     const seo = inject(SeoService);
     const title = this.d.metaTitle ?? this.d.title;
@@ -58,7 +67,8 @@ export class DocComponent {
       graph: [this.isService
         ? {
           '@type': 'Service', name: this.d.title, serviceType: this.d.name, description: this.d.description,
-          provider: ORG, areaServed: { '@type': 'Country', name: 'Canada' },
+          // Every province and territory we take requests for, which is not the whole country.
+          provider: ORG, areaServed: PROVINCE_LINKS.filter(p => !isInfoOnly(p.slug)).map(p => ({ '@type': 'AdministrativeArea', name: p[lang] })),
         }
         : {
           '@type': 'Article', headline: this.d.title, description: this.d.description, inLanguage: `${lang}-CA`,

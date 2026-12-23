@@ -3,7 +3,7 @@ type Dictionary = Record<string, string>;
 const en: Dictionary = {
   // Brand / header
   brand_name: 'Appraisal Canada',
-  hero_headline: 'Free Real Estate Appraisal Quotes Anywhere in Canada',
+  hero_headline: 'Free Real Estate Appraisal Quotes Across Canada, Except Quebec',
   hero_sub: 'Residential and commercial property valuations by independent AACI and CRA designated appraisers. Tell us what you need and get a quote with no obligation.',
   hero_cta: 'Get a Free Quote',
   nav_home: 'Home',
@@ -48,7 +48,7 @@ const en: Dictionary = {
   // How it works / trusted network
   hiw_title: 'How It Works',
   areas_served_title: 'Appraisals in Your City',
-  areas_served_sub: 'Local real estate, commercial and equipment appraisals across Canada.',
+  areas_served_sub: 'Local real estate, commercial and equipment appraisals across Canada, except Quebec.',
   trust_1: 'AIC-designated appraisers',
   trust_2: 'CUSPAP standards',
   trust_4: 'Bilingual service',
@@ -61,7 +61,7 @@ const en: Dictionary = {
   faq_q2: 'How long does a home appraisal take?',
   faq_a2: 'It depends on the property, its location, how soon an inspection can be booked and the type of report. Give us your deadline on the form so it can be confirmed with the quote.',
   faq_q3: 'What areas of Canada do you cover?',
-  faq_a3: 'We take requests from anywhere in Canada. Whether we can match you depends on the place, the type of property and the purpose, so we look for a designated appraiser who works in your area and tell you before you commit to anything. If we cannot find the right one, we say so.',
+  faq_a3: 'We take requests across Canada, except Quebec for now. Whether we can match you depends on the place, the type of property and the purpose, so we look for a designated appraiser who works in your area and tell you before you commit to anything. If we cannot find the right one, we say so.',
   faq_q4: 'Are your appraisers certified?',
   faq_a4: 'Yes. We match you with independent appraisers who hold the AACI or CRA designation of the Appraisal Institute of Canada and follow the Canadian Uniform Standards of Professional Appraisal Practice (CUSPAP).',
   faq_q5: 'What can a real estate appraisal be used for?',
@@ -73,7 +73,7 @@ const en: Dictionary = {
   serv_title: 'Our Services',
   serv_intro: 'Appraisals for a loan, a separation, an estate, a tax file or a sale do not ask the same question, so they do not use the same date, scope or report. Choose your situation to see what the appraisal has to cover.',
   serv_areas_title: 'Appraisals by Province',
-  serv_areas_intro: 'Local pages for the cities we serve, grouped by province.',
+  serv_areas_intro: 'Local pages for the cities we serve, grouped by province. The Quebec pages are for information only.',
   serv_desig_title: 'Professional Appraiser Designations',
   serv_aaci_t: 'Accredited Appraiser Canadian Institute (AACI)',
   serv_aaci_d:
@@ -212,12 +212,18 @@ const en: Dictionary = {
   related_articles: 'Guides',
   related_cities: 'Appraisals by city',
   city_promise: 'We look for a designated appraiser who works in your area. If we cannot find the right one, we tell you before you commit to anything.',
+
+  // Quebec: information only for now (data/business.ts)
+  qc_notice_title: 'We are not taking requests in Quebec right now',
+  qc_notice_text: 'This page is for information only. For an appraisal in Quebec, please contact the Ordre des évaluateurs agréés du Québec (OEAQ), the province’s professional order of appraisers, at oeaq.qc.ca.',
+  qc_city_note: 'We are not taking requests for properties in Quebec right now.',
+  qc_heading: 'Quebec (information only)',
 };
 
 const fr: Dictionary = {
   // Brand / header
   brand_name: 'Appraisal Canada',
-  hero_headline: 'Soumission gratuite pour une évaluation immobilière partout au Canada',
+  hero_headline: 'Soumission gratuite pour une évaluation immobilière partout au Canada, sauf au Québec',
   hero_sub: 'Évaluations résidentielles et commerciales par des évaluateurs indépendants désignés AACI et CRA. Décrivez votre besoin et recevez une soumission sans engagement.',
   hero_cta: 'Obtenez une soumission gratuite',
   nav_home: 'Accueil',
@@ -262,7 +268,7 @@ const fr: Dictionary = {
   // How it works / trusted network
   hiw_title: 'Comment ça fonctionne',
   areas_served_title: 'Évaluations dans votre ville',
-  areas_served_sub: 'Évaluations immobilières, commerciales et d’équipement partout au Canada.',
+  areas_served_sub: 'Évaluations immobilières, commerciales et d’équipement partout au Canada, sauf au Québec.',
   trust_1: 'Évaluateurs désignés par l’ICE',
   trust_2: 'Normes NUPPEC',
   trust_4: 'Service bilingue',
@@ -275,7 +281,7 @@ const fr: Dictionary = {
   faq_q2: 'Combien de temps prend une évaluation résidentielle?',
   faq_a2: 'Tout dépend de la propriété, de son emplacement, de la date possible d’inspection et du type de rapport. Indiquez votre échéance dans le formulaire pour qu’elle soit confirmée avec la soumission.',
   faq_q3: 'Quelles régions du Canada couvrez-vous?',
-  faq_a3: 'Nous acceptons les demandes de partout au Canada. Le jumelage dépend de l’endroit, du type de propriété et de l’objet de l’évaluation : nous cherchons un évaluateur désigné qui travaille dans votre secteur et vous informons avant tout engagement. Si nous ne trouvons pas la bonne personne, nous vous le disons.',
+  faq_a3: 'Nous acceptons les demandes partout au Canada, sauf au Québec pour le moment. Le jumelage dépend de l’endroit, du type de propriété et de l’objet de l’évaluation : nous cherchons un évaluateur désigné qui travaille dans votre secteur et vous informons avant tout engagement. Si nous ne trouvons pas la bonne personne, nous vous le disons.',
   faq_q4: 'Les évaluateurs sont-ils désignés?',
   faq_a4: 'Oui. Nous vous mettons en relation avec des évaluateurs indépendants titulaires de la désignation AACI ou CRA de l’Institut canadien des évaluateurs, qui suivent les Normes uniformes de pratique professionnelle en matière d’évaluation au Canada (NUPPEC).',
   faq_q5: 'À quoi sert une évaluation immobilière?',
@@ -287,7 +293,7 @@ const fr: Dictionary = {
   serv_title: 'Nos services',
   serv_intro: 'Une évaluation pour un prêt, une séparation, une succession, un dossier fiscal ou une vente ne répond pas à la même question : la date, l’étendue et le rapport changent. Choisissez votre situation pour voir ce que l’évaluation doit couvrir.',
   serv_areas_title: 'Évaluations par province',
-  serv_areas_intro: 'Des pages locales pour les villes desservies, regroupées par province.',
+  serv_areas_intro: 'Des pages locales pour les villes desservies, regroupées par province. Les pages du Québec sont offertes à titre d’information seulement.',
   serv_desig_title: 'Désignations professionnelles d’évaluateur',
   serv_aaci_t: 'Évaluateur accrédité de l’Institut canadien (AACI)',
   serv_aaci_d:
@@ -426,6 +432,12 @@ const fr: Dictionary = {
   related_articles: 'Guides',
   related_cities: 'Évaluations par ville',
   city_promise: 'Nous cherchons un évaluateur désigné qui travaille dans votre secteur. Si nous ne trouvons pas la bonne personne, nous vous le disons avant tout engagement.',
+
+  // Québec : pages d'information seulement pour le moment (data/business.ts)
+  qc_notice_title: 'Nous n’acceptons pas de demandes au Québec pour le moment',
+  qc_notice_text: 'Cette page est offerte à titre d’information seulement. Pour une évaluation au Québec, veuillez communiquer avec l’Ordre des évaluateurs agréés du Québec (OEAQ), à oeaq.qc.ca.',
+  qc_city_note: 'Nous n’acceptons pas de demandes pour des propriétés au Québec pour le moment.',
+  qc_heading: 'Québec (information seulement)',
 };
 
 export const DICT = { en, fr };

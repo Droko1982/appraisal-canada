@@ -1,6 +1,8 @@
-<app-page-hero [title]="title" [sub]="c.blurb" [crumbs]="crumbs" />
+<app-page-hero [title]="title" [sub]="c.blurb" [crumbs]="crumbs" [cta]="!infoOnly" />
 
 <div class="body">
+  @if (infoOnly) { <app-quebec-notice /> }
+
   <section class="block prose">
     <h2>{{ L.fr ? 'Le marché immobilier ' + at : 'The ' + c.name + ' property market' }}</h2>
     <p>{{ c.market }}</p>
@@ -14,11 +16,13 @@
     </ul>
   </section>
 
+  @if (!infoOnly) {
   <p class="prose center meta">{{ L.t('city_promise') }}</p>
   <app-quote-form [city]="c.name" [heading]="L.t('qf_title_in') + ' ' + c.name" />
+  }
 
   <section class="block">
-    <h2>{{ L.fr ? 'Quartiers et secteurs desservis' : 'Neighbourhoods and areas covered' }}</h2>
+    <h2>{{ L.fr ? (infoOnly ? 'Quartiers et secteurs' : 'Quartiers et secteurs desservis') : (infoOnly ? 'Neighbourhoods and areas' : 'Neighbourhoods and areas covered') }}</h2>
     <p class="prose">{{ c.areasText }}</p>
     <ul class="chips">@for (a of c.areas ?? []; track a) { <li>{{ a }}</li> }</ul>
   </section>
@@ -41,7 +45,14 @@
     <div class="links">
       @for (x of nearby; track x.slug) { <a [routerLink]="L.link('/appraisal/' + x.slug)">{{ x[L.lang()] }}</a> }
       @if (region; as r) { <a [routerLink]="L.link('/areas/' + r.slug)">{{ r[L.lang()] }}</a> }
-      <a [routerLink]="L.link('/appraisal/' + city.province)">{{ prov.name }}{{ L.fr ? ' : toutes les villes' : ': all cities' }}</a>
+      @if (!infoOnly) { <a [routerLink]="L.link('/appraisal/' + city.province)">{{ prov.name }}{{ L.fr ? ' : toutes les villes' : ': all cities' }}</a> }
     </div>
+    @if (nearbyInfo.length || infoOnly) {
+    <h3 class="center">{{ L.t('qc_heading') }}</h3>
+    <div class="links">
+      @for (x of nearbyInfo; track x.slug) { <a [routerLink]="L.link('/appraisal/' + x.slug)">{{ x[L.lang()] }}</a> }
+      @if (infoOnly) { <a [routerLink]="L.link('/appraisal/' + city.province)">{{ prov.name }}{{ L.fr ? ' : toutes les villes' : ': all cities' }}</a> }
+    </div>
+    }
   </section>
 </div>

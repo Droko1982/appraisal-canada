@@ -14,7 +14,7 @@
   ],
   "en": {
     "name": "Montréal",
-    "blurb": "From the Plateau, Westmount and NDG to the West Island and off-island suburbs, in English and French.",
+    "blurb": "From the Plateau, Westmount and NDG to the West Island and off-island suburbs.",
     "market": "Montréal's defining asset is the plex: duplexes and triplexes lining Rosemont, Villeray and the Plateau, valued on rental income as much as on sales of similar buildings. Undivided co-ownership, still common in the central boroughs, is treated differently by lenders than divided condominiums, and the appraiser has to establish which applies. Elsewhere the range is wide: Griffintown and Ville-Marie towers, Westmount and Outremont heritage properties, and 1960s West Island bungalows in Pointe-Claire and Dollard-des-Ormeaux.",
     "areas": [
       "Plateau-Mont-Royal",
@@ -77,7 +77,7 @@
   "fr": {
     "name": "Montréal",
     "at": "à Montréal",
-    "blurb": "Du Plateau, de Westmount et NDG à l’Ouest-de-l’Île et aux banlieues hors île, en français et en anglais.",
+    "blurb": "Du Plateau, de Westmount et NDG à l’Ouest-de-l’Île et aux banlieues hors île.",
     "market": "L’actif emblématique de Montréal demeure le plex : duplex et triplex de Rosemont, Villeray et du Plateau, dont la valeur repose autant sur les revenus de location que sur les ventes d’immeubles semblables. La copropriété indivise, encore courante dans les arrondissements centraux, n’est pas traitée comme la copropriété divise par les prêteurs, et l’évaluateur désigné doit établir clairement de quel régime il s’agit. Le reste va des tours de Griffintown aux propriétés patrimoniales de Westmount et d’Outremont, jusqu’aux bungalows des années 1960 de Pointe-Claire et Dollard-des-Ormeaux.",
     "areas": [
       "Le Plateau-Mont-Royal",

@@ -9,7 +9,7 @@
 
     <nav id="primary-nav" class="nav" [attr.aria-label]="L.t('a11y_primary_nav')">
       @for (n of nav; track n[0]) { <a [routerLink]="L.link(n[0])" class="nav-link">{{ L.t(n[1]) }}</a> }
-      <a [routerLink]="L.link('/contact')" class="nav-link nav-link-cta">{{ L.t('nav_contact') }}</a>
+      @if (!L.infoOnly()) { <a [routerLink]="L.link('/contact')" class="nav-link nav-link-cta">{{ L.t('nav_contact') }}</a> }
     </nav>
 
     <div class="header-actions">

@@ -10,7 +10,9 @@ import { REGION_LINKS } from '../../data/generated/slugs';
 import { PROVINCES } from '../../data/generated/provinces';
 import { REGIONS } from '../../data/generated/regions';
 import { SERVICE_INDEX } from '../../data/generated/services';
+import { isInfoOnly } from '../../data/business';
 import { PageHeroComponent } from '../shared/page-hero.component';
+import { QuebecNoticeComponent } from '../shared/quebec-notice.component';
 import { QuoteFormComponent } from '../shared/quote-form.component';
 import { TrustComponent } from '../shared/trust.component';
 
@@ -18,13 +20,15 @@ import { TrustComponent } from '../shared/trust.component';
 @Component({
   selector: 'app-area',
   standalone: true,
-  imports: [RouterLink, PageHeroComponent, QuoteFormComponent, TrustComponent],
+  imports: [RouterLink, PageHeroComponent, QuoteFormComponent, TrustComponent, QuebecNoticeComponent],
   templateUrl: './area.component.html',
 })
 export class AreaComponent {
   public L = inject(LanguageService);
   private data = inject(ActivatedRoute).snapshot.data;
   readonly kind: 'all' | 'province' | 'region' = this.data['kind'];
+  /** A province where we take no requests for now: the page is information only. */
+  readonly infoOnly = this.kind === 'province' && isInfoOnly(this.data['slug']);
   readonly services = SERVICE_INDEX;
   readonly blurbs = CITY_BLURBS;
   readonly groups = PROVINCES.map(p => ({ slug: p.slug, copy: p[this.L.lang()], cities: CITY_INDEX.filter(c => c.province === p.slug) }));
@@ -45,12 +49,19 @@ export class AreaComponent {
       this.name = c.name; this.at = c.at; this.note = c.note; this.sub = c.intro; this.sources = p.sources;
       this.regions = REGION_LINKS.filter(r => r.province === slug);
       this.cities = CITY_INDEX.filter(x => x.province === slug);
-      this.title = fr ? `Évaluation immobilière ${c.at}` : `Real Estate Appraisal ${c.at}`;
       this.crumbs = [{ name: root, path: '/appraisal' }, { name: c.name }];
       const list = this.cities.slice(0, 4).map(x => x[lang]).join(', ');
-      desc = fr
-        ? `Évaluation immobilière ${c.at} : ${list}. Évaluateurs désignés AACI et CRA, soumission gratuite.`
-        : `Real estate appraisals ${c.at}: ${list}. Independent AACI and CRA designated appraisers. Free quote, no obligation.`;
+      if (this.infoOnly) {
+        this.title = fr ? `Évaluation immobilière ${c.at} : ce qu’il faut savoir` : `Real Estate Appraisal ${c.at}: What to Know`;
+        desc = fr
+          ? `Comment se fait l’évaluation immobilière ${c.at} : ${list}. Information seulement : aucune demande acceptée au Québec pour le moment.`
+          : `How property is appraised ${c.at}: ${list}. Information only: we are not taking requests in Quebec right now.`;
+      } else {
+        this.title = fr ? `Évaluation immobilière ${c.at}` : `Real Estate Appraisal ${c.at}`;
+        desc = fr
+          ? `Évaluation immobilière ${c.at} : ${list}. Évaluateurs désignés AACI et CRA, soumission gratuite.`
+          : `Real estate appraisals ${c.at}: ${list}. Independent AACI and CRA designated appraisers. Free quote, no obligation.`;
+      }
     } else if (this.kind === 'region') {
       const c = REGIONS.find(x => x.slug === slug)![lang];
       this.name = c.name; this.title = c.title; this.sub = c.sub ?? ''; this.overview = c.intro;
@@ -73,7 +84,8 @@ export class AreaComponent {
     inject(SeoService).page({
       title: this.title.length <= 48 ? `${this.title} | Appraisal Canada` : this.title, desc, crumbs: this.crumbs,
       graph: [
-        ...(this.kind === 'all' ? [] : [{
+        // No Service, and so no area served, where we take no requests.
+        ...(this.kind === 'all' || this.infoOnly ? [] : [{
           '@type': 'Service', name: this.title, serviceType: fr ? 'Évaluation immobilière' : 'Real estate appraisal', provider: ORG,
           areaServed: { '@type': 'AdministrativeArea', name: this.name },
         }]),
